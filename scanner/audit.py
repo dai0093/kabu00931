@@ -59,9 +59,7 @@ for it in L("data/asset_rules.json")["items"]:
         z=y(it["ticker"],"3y",True)
         if it["rule"].startswith("1年"):chk(f"ルール {it['name']} 1年騰落",it["r252"],(z.iloc[-1]/z.iloc[-253]-1)*100,0.5)
         else:
-            m=z.resample("ME").last();m=m[m.index<=z.index[-1]]
-            if m.index[-1].month==z.index[-1].month and z.index[-1]<m.index[-1]+pd.offsets.MonthEnd(0): m=m.iloc[:-1]
-            m=m[m.index<pd.Timestamp(z.index[-1].year,z.index[-1].month,1)]
+            m=z.resample("ME").last();m=m[m.index<=z.index[-1]]  # Toolと同じ：月末の日付が最新データ日以前の月＝確定した月
             chk(f"ルール {it['name']} 月末と10か月平均の差",it["gap"],(m.iloc[-1]/m.iloc[-10:].mean()-1)*100,0.3)
     except Exception as e: P.append(f"ルール {it.get('name')}: {e}")
 # 個別株（idx_daily）
