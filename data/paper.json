@@ -245,6 +245,13 @@
    "value_def": 6134605,
    "target": 0.0,
    "nikkei": 6120315
+  },
+  {
+   "date": "2026-12-02",
+   "value": 6309073,
+   "value_def": 6134605,
+   "target": 0.0,
+   "nikkei": 6148391
   }
  ],
  "trades": [
@@ -329,10 +336,13 @@
    "entry": 4804,
    "stop": 4541,
    "shares": 200,
-   "status": "保有中",
+   "status": "決済",
    "buy": 4808.803999999999,
+   "sell": 4830.165,
+   "why": "25日線割れ",
    "entry_date": "2026-10-16",
-   "last": 4855.0,
+   "exit_date": "2026-12-02",
+   "pnl": 4272.200000000157,
    "taken": true
   },
   {
@@ -423,7 +433,7 @@
    "status": "保有中",
    "buy": 6657.650999999999,
    "entry_date": "2026-11-02",
-   "last": 7167.0,
+   "last": 7122.0,
    "taken": true
   },
   {
@@ -484,7 +494,7 @@
    "status": "保有中",
    "buy": 4215.210999999999,
    "entry_date": "2026-11-06",
-   "last": 4329.0,
+   "last": 4309.0,
    "taken": false
   },
   {
@@ -497,7 +507,7 @@
    "status": "保有中",
    "buy": 3894.8909999999996,
    "entry_date": "2026-11-06",
-   "last": 4141.0,
+   "last": 4178.0,
    "taken": false
   },
   {
@@ -510,15 +520,15 @@
    "status": "保有中",
    "buy": 4303.299,
    "entry_date": "2026-11-13",
-   "last": 4317.0,
+   "last": 4354.0,
    "taken": true
   }
  ],
- "closed": 7,
- "hit": 0,
+ "closed": 8,
+ "hit": 1,
  "miss": 7,
- "pf": 0.0,
- "realized": -354481,
+ "pf": 0.01,
+ "realized": -350209,
  "tax_est": 0,
  "expect": {
   "win_rate": 35.2,
