@@ -866,7 +866,7 @@ window.renderSFN=()=>{try{const el=document.getElementById('stkfan');if(!el||!SF
  const f=n=>Math.round(n).toLocaleString(),pc=x=>(x>=0?'+':'')+x.toFixed(0)+'%',ANC=SFN.anchor;
  const bd=(d0,n)=>{const x=new Date(d0);let k=0;while(k<n){x.setDate(x.getDate()+1);if(x.getDay()%6)k++}return x},md=x=>`${x.getFullYear()%100}/${x.getMonth()+1}/${x.getDate()}`;
  let h=`<div class="ttl"><span class="nm">個別株の予測と実績（キオクシア・イビデン・アドバンテスト）</span><span class="tag" style="background:#58a6ff">参考</span></div>
- <div class="note">起点を${ANC}に固定した予測（検証93）。SOXが今日と同じ形だった過去${SFN.episodes.length}局面のその後1年 × 各銘柄のSOXへの揺れ（β）。黄＝予測の中央値、帯＝半分／8割の例の幅、緑＝実績（起点の後も毎日伸びます）、橙＝セリングクライマックス（最安）の日と値。値段をピンポイントで当てることは予測出来なかった側です。</div>`;
+ <div class="note">起点＝最新の終値（${ANC}、毎日更新）。11/25の合図から今日までと同じ日数がたった時点から先の、SOXが同じ形だった過去${SFN.episodes.length}局面のその後1年 × 各銘柄のSOXへの揺れ（β）。黄＝予測の中央値、帯＝半分／8割の例の幅、緑＝実績、橙＝セリングクライマックス（最安）の日と値。値段をピンポイントで当てることは予測出来なかった側です。</div>`;
  Object.entries(SFN.stocks).forEach(([nm,d])=>{const L=IXD[nm];if(!L)return;const hk=Object.keys(L).sort(),ai0=hk.findIndex(k=>k>=ANC),ai=ai0<0?hk.length-1:ai0;
   const pre=hk.slice(Math.max(0,ai-120),ai+1),post=hk.slice(ai+1),NH=pre.length,NF=d.q.p50.length,TOT=NH+NF-1;
   const H0=pre.map(k=>L[k]),A1=[L[hk[ai]]].concat(post.map(k=>L[k]));
@@ -886,7 +886,7 @@ window.renderSFN=()=>{try{const el=document.getElementById('stkfan');if(!el||!SF
   const pend=ai0<0;h+=`<div class="ttl" style="margin-top:14px"><span class="nm">${nm}　${pend?`起点 ${f(d.p0)}円（${ANC.slice(5)}途中値）`:`今 ${f(last)}円（${hk[hk.length-1].slice(5)}）`}</span></div><svg viewBox="0 0 ${W} ${Hh}" width="100%" style="color:var(--sub)">${g}</svg>
    <div class="row"><span>セリングクライマックス（最安）</span><b style="color:#ffb84d">${md(bd(ANC,td))}ごろ ${f(tp)}円（${pc((tp/d.p0-1)*100)}）</b></div>
    <div class="note">厳しめ ${f(d.trough_px[0])}円（${pc((d.trough_px[0]/d.p0-1)*100)}）／軽め ${f(d.trough_px[2])}円（${pc((d.trough_px[2]/d.p0-1)*100)}）。時期の幅 ${md(bd(ANC,d.trough_day[0]))}〜${md(bd(ANC,Math.min(NF-1,d.trough_day[2])))}。1年高値 ${f(d.hi)}円・β ${d.beta}</div>
-   ${pend?`<div class="note">起点の日（${ANC}）の終値が入ると、毎日の実績と予測の比較が出ます。</div>`:`<div class="row"><span>実績と予測（${k}営業日目）</span><b>${f(last)}円／予測 ${f(pf)}円</b></div><div class="note">半分の例の幅 ${f(lo)}〜${f(hi)}円 → <b>${where}</b></div>`}
+   ${(()=>{const F=d.first;if(!F||!F.p50)return '';const kk=d.k||0,P5=F.p50[Math.min(kk,F.p50.length-1)],L5=F.p25[Math.min(kk,F.p25.length-1)],H5=F.p75[Math.min(kk,F.p75.length-1)],w=last<L5?'初回予測より下（予測出来なかった）':last>H5?'初回予測より上（予測出来なかった）':'初回予測の範囲内（予測出来た）';return `<div class="row"><span>答え合わせ：${F.anchor}の初回予測（${kk}営業日目）</span><b>実績 ${f(last)}円／予測 ${f(P5)}円</b></div><div class="note">半分の例の幅 ${f(L5)}〜${f(H5)}円 → <b>${w}</b>。初回の底の予測は ${f(F.trough_px[1])}円でした。</div>`})()}
    <div class="note" style="color:var(--fg)">アドバイス：今は買わない。持っていればToolの判定（持ち高0%）どおり売る。買い戻しは、底の時期を過ぎ、底打ちの条件（SOX5日+5%・週足の戻り高値の上抜け）がそろってから。</div>`});
  el.innerHTML=h}catch(e){console.log('sfn',e)}};
 
