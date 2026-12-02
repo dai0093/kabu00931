@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T15:56+09:00",
+ "at": "2026-12-02T16:44+09:00",
  "th": -7.0,
  "hits": [
   {
@@ -8,7 +8,13 @@
    "r": -7.8,
    "price": 249,
    "prev": 270,
-   "news": []
+   "news": [
+    {
+     "title": "日産自が大幅続落、１ドル＝１６０円台後半まで円安進行も自動車株への買い意欲限られる - 株探",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OSXJmUEhFWkdOREpLbTUzaUFIVi1vM0ROcFdNUDRUZUtwajJmQmc2eGo1TTlGRExyc2hWQWQtU0FleWh1U1lfdklLWXBEMmZRUWk5eDE4T1ZMelpKX0RuYQ?oc=5",
+     "date": "Wed, 02 Dec 2026 01:39:00 GMT"
+    }
+   ]
   }
  ]
 }
