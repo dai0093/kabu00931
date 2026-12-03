@@ -1,5 +1,26 @@
 {
- "at": "2026-12-03T09:00+09:00",
+ "at": "2026-12-03T09:21+09:00",
  "th": -7.0,
- "hits": []
+ "hits": [
+  {
+   "code": "7013",
+   "name": "IHI",
+   "r": -99.0,
+   "price": null,
+   "prev": 2462,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "IHI株価はなぜ下落した？今後どこまで上がるか見通しを解説！ - かぶリッジ",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mTjJNQm9SN3pzUUFIUmViUFZ0U1ZKWXMyYnQ2anpoSVVJRmw1bnV3d2lOM1RiWjJfMWd2dWJlVUQ2Y1h4UEctbmt5S2ZPU3A4?oc=5",
+     "date": "Wed, 02 Dec 2026 07:06:37 GMT"
+    },
+    {
+     "title": "【アナリスト評価】ＩＨＩ、レーティング強気を継続、目標株価3,250円に引下げ（米系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZnhvWHRSS2NuSjB2M2JqVWF3SEdtYzFwZE9vR05paGdVTFloZm81OWZtNVFMdTFka0V2aUlpR2JhVVVwZXhzRE5BZW5qWlNkNDVXLUZQY29vT0luUWlyVUlNWFBZYzY3UEo0OXJ2SmtUQzZOTXlZYUlXTkppTkVjVnl0ZUEyX1U?oc=5",
+     "date": "Wed, 02 Dec 2026 05:06:51 GMT"
+    }
+   ]
+  }
+ ]
 }
