@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T16:28+09:00",
+ "at": "2026-12-04T16:31+09:00",
  "date": "2026-12-04",
  "alerts": [
   {
@@ -162,6 +162,12 @@
    "t": "16:28",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・OpenAI Misses Internal Revenue Targets, Reigniting Fears Over AI Spending Boom - TradingView（27分前）\n・NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs - Stocktwits（6分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "t": "16:31",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ - Reuters（5分前）\n・オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ(ロイター) - Yahoo!ファイナンス（5分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
