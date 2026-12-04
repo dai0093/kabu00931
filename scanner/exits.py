@@ -5,9 +5,9 @@
 
 ルール（2026/12/4 イビデン6679円の取り逃しから）
   利確の指値   ＝ 目標 × 0.995（キリ番・抵抗帯のヒゲで届かないのを防ぐ）。目標省略時は 取得単価 ＋ ATR×3
-  損切りの逆指値 ＝ 取得単価 − ATR×2（ATR＝日足14日の平均の値幅）
+  損切りの逆指値 ＝ 取得単価 − ATR×2（ATR＝日足14日の平均の値幅）。ただし最大−8%
   トレーリング  ＝ 指値に一度届いたら有効。高値 × 0.96
-  ブレイク失敗  ＝ 有効化した後に指値を割り込んだら売り
+  ブレイク失敗  ＝ 有効化した後に指値×0.98を割り込んだら売り（同じ足のヒゲで即売りしない）
 SBIは国内株のトレーリング注文が無いため、
   ・引け後（EOD）：逆指値を引き上げる値を通知 → SBIの逆指値を訂正するだけ
   ・場中（INTRADAY=1）：到達・売り・損切り接近を通知。条件が続く間は再通知（1日4回まで）
@@ -29,6 +29,8 @@ LIMIT_K = 0.995       # 目標の0.5%下に指値
 ATR_STOP = 2.0
 ATR_TGT = 3.0
 MAX_RESEND = 4
+FAIL_K = 0.98         # ブレイク失敗＝指値の2%下を割る（同じ足のヒゲだけで売らない。検証11/11で6,609円売り→高値6,985円を逃したため）
+STOP_CAP = 0.92      # 損切りは最大−8%（ATR×2だとイビデンで−29%になったため）
 CLICK = "https://dai0093.github.io/kabu00931/signals.html#exits"
 
 
@@ -58,7 +60,7 @@ def col(df, t):
 
 def levels(cost, target, atr):
     tgt = target or cost + ATR_TGT * atr
-    return {"limit": rd(tgt * LIMIT_K), "stop0": rd(cost - ATR_STOP * atr, up=True), "target": round(tgt)}
+    return {"limit": rd(tgt * LIMIT_K), "stop0": rd(max(cost - ATR_STOP * atr, cost * STOP_CAP), up=True), "target": round(tgt)}
 
 
 def step(st, lv, price, hi):
@@ -71,9 +73,10 @@ def step(st, lv, price, hi):
     trail = rd(st["peak"] * (1 - TRAIL), up=True) if st.get("armed") else None
     st["trail"] = trail
     if st.get("armed"):
-        line = max(trail, lv["limit"])
+        fail = rd(lv["limit"] * FAIL_K, up=True)
+        line = max(trail, fail)
         if price <= line:
-            why = "ブレイク失敗（指値を割り込み）" if price <= lv["limit"] else f"高値{st['peak']:,.0f}円から−4%"
+            why = f"ブレイク失敗（指値{lv['limit']:,}円の2%下 {fail:,}円を割り込み）" if trail < fail else f"高値{st['peak']:,.0f}円から−4%"
             out.append(("sell", "売り", f"{why}。現在 {price:,.0f}円 ≦ 売り線 {line:,}円。成行で売る", 5))
     if price <= lv["stop0"]:
         out.append(("stop", "損切り", f"現在 {price:,.0f}円 ≦ 損切り {lv['stop0']:,}円。逆指値が約定していなければ成行で売る", 5))
@@ -172,7 +175,7 @@ def run():
                 if prev is None:
                     ntfy(f"【出口の設定】{h['name']}({c})",
                          f"SBIに2本だけ入れてください（期間は最長で）\n半分：OCO 指値 {lv['limit']:,}円／逆指値 {stop:,}円\n残り半分：逆指値 {stop:,}円のみ（以後は引け後の通知どおり引き上げ）\n"
-                         f"計算：指値＝目標{lv['target']:,}×0.995／逆指値＝取得{h['cost']:,.0f}−ATR{atr:,.0f}×2", 4)
+                         f"計算：指値＝目標{lv['target']:,}×0.995／逆指値＝max(取得{h['cost']:,.0f}−ATR{atr:,.0f}×2, 取得×0.92)", 4)
                     st["told_stop"] = stop
                 elif stop > prev:
                     ntfy(f"【逆指値の引き上げ】{h['name']}({c})",
@@ -203,7 +206,7 @@ def replay(code, target, days=20):
          f"- 期間：{start} 〜 {q.index[-1].date()}（15分足）",
          f"- 目標 {target:,}円 → 利確の指値 = {target:,} × 0.995 = {lv['limit']:,}円",
          f"- 取得単価（仮）= {target:,} ÷ 1.08 = {cost:,}円、ATR14 = {atr14(dd0):,.0f}円",
-         f"- 損切り = {cost:,} − {atr14(dd0):,.0f} × 2 = {lv['stop0']:,}円",
+         f"- 損切り = max({cost:,} − {atr14(dd0):,.0f} × 2, {cost:,} × 0.92) = {lv['stop0']:,}円",
          "- 場中通知は「データ遅れ20分＋実行間隔20分」を見込み、条件成立の2本後（30分後）の15分足の終値で売れたとして計算", ""]
     st, lag, fired = {"peak": 0}, 2, []
     for i in range(len(q)):
