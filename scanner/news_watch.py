@@ -85,6 +85,29 @@ def corr_alarm():
         seen.add(k)
         return f"15分で{len(down)}/{len(R)}銘柄がそろって−1%以上下げた（平均{avg:+.1f}%）\n"+"、".join(f"{n}{R[n]:+.1f}%" for n in R)+"\n検証104：急落した15日すべてで高値の15〜20分後に検知。この合図の後2時間でさらに−2%以上下げた割合36%（ふだん13%）。判定（持ち高）は防御方針Cのまま。"
     return None
+
+# 検証105：A＝寄り崩れ（9:20までに7銘柄の前日比の平均が−2%以下。急落日10/15・空振り8/45）
+#          B＝ゆっくり下げ（7銘柄の平均がその日の高値から−3%。急落日15/15・空振り16/45）
+def basket_alarm():
+    import pandas as pd
+    now=datetime.now(JST);today=now.date();rel=[];G={}
+    for t,n in CB.items():
+        try:
+            d=yf.download(t,period="5d",interval="5m",progress=False,auto_adjust=False)
+            d.columns=[c[0] if isinstance(c,tuple) else c for c in d.columns];c=d.Close.dropna();c.index=c.index.tz_convert("Asia/Tokyo")
+            g=c[c.index.date==today];p=c[c.index.date<today]
+            if len(g) and len(p): rel.append((float(g.iloc[-1])/float(p.iloc[-1])-1)*100);G[n]=g/float(g.iloc[0])
+        except Exception as e: print(t,e)
+    out=[]
+    if len(rel)>=5:
+        avg=sum(rel)/len(rel)
+        if (now.hour==9 and now.minute<=20) and avg<=-2.0 and ("A",str(today)) not in seen:
+            seen.add(("A",str(today)));out.append(f"【寄り崩れ】7銘柄の前日比の平均 {avg:+.1f}%（9:20までに−2%以下）。検証105：急落日の10/15で出た（空振り8/45）")
+    if len(G)>=5:
+        bk=pd.DataFrame(G).ffill().mean(axis=1);fh=(bk.iloc[-1]/bk.max()-1)*100
+        if fh<=-3.0 and ("B",str(today)) not in seen:
+            seen.add(("B",str(today)));out.append(f"【ゆっくり下げ】7銘柄の平均がその日の高値（{bk.idxmax().strftime('%H:%M')}）から{fh:.1f}%。検証105：急落日15/15で出た（空振り16/45）")
+    return out
 end=time.time()+float(os.environ.get("RUN_SEC","20700"))
 while time.time()<end:
     try:
@@ -93,6 +116,7 @@ while time.time()<end:
         f=futs()
         if f: push("【先物の急落】",("\n".join(f))+"\nニュースの確認を。判定（持ち高）はToolの防御方針Cのまま。")
         if 9<=datetime.now(JST).hour<16:
+            for m in basket_alarm(): push("【AI株 急落の予兆】",m+"\n判定（持ち高）は防御方針Cのまま。","5")
             ca=corr_alarm()
             if ca: push("【AI株 そろって下落＝急落の予兆】",ca,"5")
         if 8<=datetime.now(JST).hour<16:
