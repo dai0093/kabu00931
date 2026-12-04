@@ -1,5 +1,20 @@
 {
- "at": "2026-12-04T12:44+09:00",
+ "at": "2026-12-04T13:04+09:00",
  "th": -7.0,
- "hits": []
+ "hits": [
+  {
+   "code": "6525",
+   "name": "KOKUSAI",
+   "r": -7.2,
+   "price": 5347,
+   "prev": 5764,
+   "news": [
+    {
+     "title": "ＫＯＫＵＳＡＩ－ＳＭＢＣ日興が目標株価引き下げ NANDフラッシュ向け売上高は過去最高水準へ - Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50bkZBY1M3RVJBNlVGN1pOVzBVVEJLdkVHQ3ZLY3FvOVZHandNem5GWXcwZUNjcW1INTNvUDVZblJtdHRZc2dRcDYwN2hYMFA4aF9hRlU0VnFCZw?oc=5",
+     "date": "Fri, 04 Dec 2026 00:44:00 GMT"
+    }
+   ]
+  }
+ ]
 }
