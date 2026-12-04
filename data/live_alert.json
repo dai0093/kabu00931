@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T15:38+09:00",
+ "at": "2026-12-04T15:41+09:00",
  "date": "2026-12-04",
  "alerts": [
   {
@@ -85,59 +85,65 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Bill Gates Warns Of Anthropic, OpenAI And Elon Musk's 'Unprecedented' Power - Forbes Middle East（2分前）\n・Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia’s stock - Chattanooga Times Free Press（14分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "t": "15:41",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・暗号のＡＩ脅威、米が警告 - 大分合同新聞（8分前）\n・Warnock presses Nvidia CEO on $25M donation to 'Trump's ballroom' - Modern Ghana（11分前）\n・Senators grill Jensen Huang: Admission of infidelity, chip smuggling, questions about Elvis and more - شبكة تواصل الإخبارية（5分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 28065.0,
-   "fh": -10.4,
-   "fp": -6.1,
+   "px": 27990.0,
+   "fh": -10.6,
+   "fp": -6.3,
    "hi_t": "09:35"
   },
   {
    "n": "キオクシア",
-   "px": 9762.0,
-   "fh": -15.2,
-   "fp": -6.4,
+   "px": 9714.0,
+   "fh": -15.6,
+   "fp": -6.8,
    "hi_t": "09:50"
   },
   {
    "n": "イビデン",
-   "px": 6116.0,
-   "fh": -12.7,
-   "fp": -7.4,
+   "px": 6094.0,
+   "fh": -13.0,
+   "fp": -7.7,
    "hi_t": "10:55"
   },
   {
    "n": "フジクラ",
-   "px": 2479.5,
-   "fh": -11.1,
+   "px": 2478.5,
+   "fh": -11.2,
    "fp": -5.2,
    "hi_t": "09:50"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8497.0,
-   "fh": -8.4,
-   "fp": -7.8,
+   "px": 8477.0,
+   "fh": -8.6,
+   "fp": -8.0,
    "hi_t": "09:30"
   },
   {
    "n": "ソフトバンクG",
-   "px": 3163.0,
-   "fh": -19.4,
-   "fp": -7.8,
+   "px": 3157.0,
+   "fh": -19.6,
+   "fp": -8.0,
    "hi_t": "10:55"
   },
   {
    "n": "半導体ETF",
-   "px": 3199.0,
-   "fh": -8.8,
-   "fp": -5.8,
+   "px": 3196.0,
+   "fh": -8.9,
+   "fp": -5.9,
    "hi_t": "09:50"
   }
  ],
- "avg_fh": -12.3,
- "avg_fp": -6.6
+ "avg_fh": -12.5,
+ "avg_fp": -6.8
 }
