@@ -397,7 +397,8 @@
   "crash_out": false,
   "crash_why": "5日騰落 +6% / 値幅(ATR) 2.9% / 25日線乖離 +8%",
   "method": "高値更新",
-  "status": "open"
+  "status": "open",
+  "sell_signal": "終値が25日線を割った → 明日の寄りで売り"
  },
  {
   "date": "2026-11-05",
@@ -440,5 +441,26 @@
   "crash_why": "5日騰落 +1% / 値幅(ATR) 2.8% / 25日線乖離 +7%",
   "method": "高値更新",
   "status": "open"
+ },
+ {
+  "date": "2026-12-04",
+  "code": "4704",
+  "name": "トレンドマイクロ",
+  "vol_ratio": 1.81,
+  "entry": 8238,
+  "stop": 7626,
+  "target": 9156,
+  "shares": 100,
+  "cost": 823800,
+  "risk_yen": 61200,
+  "risk_per_share": 612,
+  "by_risk": 100,
+  "by_cash": 100,
+  "crash_p": 0.467,
+  "crash_thr": 0.582,
+  "crash_out": false,
+  "crash_why": "5日騰落 +8% / 値幅(ATR) 3.7% / 25日線乖離 +13%",
+  "method": "高値更新",
+  "status": "pending"
  }
 ]
