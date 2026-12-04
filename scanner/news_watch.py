@@ -40,6 +40,30 @@ def futs():
                 seen.add(k);out.append(f"{nm} 15分{r15:+.2f}%・1時間{r60:+.2f}%（{d.index[-1].tz_convert('Asia/Tokyo').strftime('%H:%M') if d.index[-1].tzinfo else ''}）")
         except Exception as e: print(tk,e)
     return out
+
+# 1日の中の急落（その日の高値から）：検証103で、早め＝年20〜30回・本番＝年5〜15回になる下げ幅
+DAY={"^N225":("日経平均",2.0,3.0),"200A.T":("日経半導体ETF",5.0,7.0),"6857.T":("アドバンテスト",7.0,10.0),"285A.T":("キオクシア",10.0,13.0),
+     "4062.T":("イビデン",8.0,11.0),"5803.T":("フジクラ",8.0,11.0),"8035.T":("東京エレクトロン",6.0,8.0),"9984.T":("ソフトバンクG",7.0,10.0)}
+def dayfall():
+    out=[];big=0;today=datetime.now(JST).date()
+    for tk,(nm,w1,w2) in DAY.items():
+        try:
+            d=yf.download(tk,period="5d",interval="5m",progress=False,auto_adjust=False)
+            d.columns=[c[0] if isinstance(c,tuple) else c for c in d.columns];d=d.dropna()
+            d.index=d.index.tz_convert("Asia/Tokyo") if d.index.tzinfo else d.index.tz_localize("UTC").tz_convert("Asia/Tokyo")
+            t=d[d.index.date==today]
+            if len(t)<3: continue
+            prev=float(d[d.index.date<today].Close.iloc[-1]);hi=float(t.High.max());px=float(t.Close.iloc[-1])
+            fh=(px/hi-1)*100;fp=(px/prev-1)*100;tm=t.High.idxmax().strftime("%H:%M")
+            for lv,th in (("本番",w2),("早め",w1)):
+                if fh<=-th:
+                    if lv=="本番": big+=1
+                    k=(tk,str(today),lv)
+                    if k not in seen:
+                        seen.add(k);out.append(f"{'■' if lv=='本番' else '□'}{nm} 高値{hi:,.0f}（{tm}）から{fh:+.1f}%・前日比{fp:+.1f}%（基準−{th}%）")
+                    break
+        except Exception as e: print(tk,e)
+    return out,big
 end=time.time()+float(os.environ.get("RUN_SEC","20700"))
 while time.time()<end:
     try:
@@ -47,5 +71,8 @@ while time.time()<end:
         if h: push("【AIニュース】悪い見出しを検知",("\n".join(f"・{t}（{a}分前）" for t,l,a in h[:5]))+"\n先物・半導体株の動きを確認。判定（持ち高）は変えません（未検証の通知）。")
         f=futs()
         if f: push("【先物の急落】",("\n".join(f))+"\nニュースの確認を。判定（持ち高）はToolの防御方針Cのまま。")
+        if 8<=datetime.now(JST).hour<16:
+            df,big=dayfall()
+            if df: push(("【AI株 一斉急落】" if big>=3 else "【1日の中の急落】"),"\n".join(df)+"\n■＝本番（年5〜15回の下げ幅）□＝早め（年20〜30回）。検証103。判定（持ち高）は防御方針Cのまま。","5" if big else "4")
     except Exception as e: print("ループ失敗",e)
     time.sleep(180)
