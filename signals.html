@@ -287,7 +287,7 @@ async function unlock(pass,remember){
 let EX=null;
 function renderExits(){const el=document.getElementById('exits');if(!el)return;
  const cs=EX&&EX.codes?Object.entries(EX.codes):[];
- if(!cs.length){el.innerHTML='';return}
+ if(!cs.length){el.innerHTML='<h2 id="exitsH">売りの指示（SBIに入れる値）</h2><div class="panel"><div class="note"><b>まだ動いていません：取得単価つきの保有が登録されていません。</b>GitHubのSecret「HOLDINGS」を <code>{"4062": ["イビデン", 100, 6184, 6679]}</code> の形（コード: [銘柄名, 株数, 取得単価, 目標価格]、目標は省略可）に更新すると、次の更新（場中は約20分おき・引け後16:27）から、ここにSBIへ入れる指値・逆指値と売りの通知が出ます。</div></div>';return}
  const AL={hit:'指値に到達',sell:'売り',stop:'損切り',near:'損切り接近'};
  el.innerHTML='<h2 id="exitsH">売りの指示（SBIに入れる値）</h2>'+cs.map(([c,x])=>{
   const act=(x.active||[]).filter(k=>k!=='hit');
