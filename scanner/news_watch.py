@@ -7,6 +7,7 @@ import yfinance as yf
 JST=timezone(timedelta(hours=9));T=os.environ.get("NTFY_TOPIC")
 Q=["OpenAI revenue","OpenAI","オープンAI","Nvidia","エヌビディア","AI bubble","AIバブル","CoreWeave","Anthropic revenue","data center capex","hyperscaler capex cut","Microsoft OpenAI","Oracle OpenAI","AI spending","半導体 急落"]
 NEG=re.compile(r"(?i)miss|below|short of|shortfall|falls short|slow|slump|cut|delay|scrap|cancel|probe|investigat|downgrade|warn|plunge|tumble|sell-?off|bubble|default|layoff|下回|未達|減速|鈍化|急落|暴落|延期|中止|削減|調査|格下げ|警告|下方修正|破綻|売り")
+AIW=re.compile(r"(?i)openai|オープンAI|nvidia|エヌビディア|\bAI\b|ＡＩ|人工知能|chatgpt|gpt-|coreweave|anthropic|data ?center|データセンター|hyperscaler|半導体|semiconductor|chip|oracle|softbank|ソフトバンク|micron|broadcom|tsmc|kioxia|キオクシア|advantest|アドバンテスト")
 seen=set();last_px={}
 import subprocess
 ALOG=[]
@@ -52,7 +53,7 @@ def news():
                 t=html.unescape(t)
                 try: age=(datetime.now(timezone.utc)-parsedate_to_datetime(d)).total_seconds()/60
                 except Exception: continue
-                if age<=30 and NEG.search(t) and t not in seen:
+                if age<=30 and NEG.search(t) and AIW.search(t) and t not in seen:  # 2026-12-04修正：AIと無関係の見出し（米雇用など）を除く
                     seen.add(t);hits.append((t,l,int(age)))
     return hits
 def futs():
