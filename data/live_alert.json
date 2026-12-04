@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T16:15+09:00",
+ "at": "2026-12-04T16:18+09:00",
  "date": "2026-12-04",
  "alerts": [
   {
@@ -138,6 +138,12 @@
    "t": "16:15",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・韓国株、半導体急落で個人の大口投資家が「拾い買い」…Samsung ElectronicsとSKハイニックスを同時買い - BigGo ファイナンス（19分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "t": "16:18",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・South Korean Stocks Plunge 5%, Discontinue Six-Session Winning Streak on OpenAI Q4 Revenue Target Slump - www.marketscreener.com（4分前）\n・韓国株5%安、OpenAIの売上高鈍化懸念で - Chosunbiz（5分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
