@@ -17,6 +17,6 @@ now=datetime.now(JST);soon=[r for r in rows if now.isoformat()[:16]<=r["at"]<=(n
 print(len(rows),"件",soon)
 T=os.environ.get("NTFY_TOPIC")
 if T and soon:
-    body="\n".join(f"・{r['at'][5:16].replace('T',' ')} {r['name']}（{r['t']}）" for r in soon)+"\n決算の翌日はAI関連株が大きく動きやすい（検証102参照）。判定は防御方針Cのまま。"
+    body="\n".join(f"・{r['at'][5:16].replace('T',' ')} {r['name']}（{r['t']}）" for r in soon)+"\n検証102：エヌビディア・マイクロン・マイクロソフトの決算の翌日、アドバンテストの値動きはふだんの約1.4倍（2.3%→3.2〜3.6%）。ただし下げやすいわけではない（−3%以下の割合は増えない）。判定は防御方針Cのまま。"
     q=urllib.parse.urlencode({"title":"【AI決算の予定】2日以内","priority":"4"})
     urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{T}?{q}",data=body.encode(),method="POST"),timeout=20)
