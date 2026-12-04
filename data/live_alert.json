@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T16:03+09:00",
+ "at": "2026-12-04T16:06+09:00",
  "date": "2026-12-04",
  "alerts": [
   {
@@ -114,6 +114,12 @@
    "t": "16:03",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Nikkei Falls More Than 1,500 Points Intraday as AI, Semiconductor Stocks Sold on Report OpenAI Revenue Missing Targets - finance.biggo.com（8分前）\n・Crypto market value sinks below $2 trillion on AI, quantum panic - Luxembourg Times（0分前）\n・Nvidia turmoil accelerates global investors' sell-off of TSMC sh",
+   "prio": "5"
+  },
+  {
+   "t": "16:06",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・‘Time to Hold Lutnick Accountable’: Ro Khanna Calls for Impeachment Over Stalled Nvidia Chip Export Probes - Benzinga（6分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
