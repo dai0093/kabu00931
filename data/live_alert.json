@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T15:47+09:00",
+ "at": "2026-12-04T15:50+09:00",
  "date": "2026-12-04",
  "alerts": [
   {
@@ -90,6 +90,12 @@
    "t": "15:41",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・暗号のＡＩ脅威、米が警告 - 大分合同新聞（8分前）\n・Warnock presses Nvidia CEO on $25M donation to 'Trump's ballroom' - Modern Ghana（11分前）\n・Senators grill Jensen Huang: Admission of infidelity, chip smuggling, questions about Elvis and more - شبكة تواصل الإخبارية（5分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "t": "15:50",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Bitcoin plunges to two-year low amid AI security fears - Latest news from Azerbaijan（19分前）\n・半導体急落で押し目買いに賭ける…ヒョンデ・モービスは売却【株式投資の達人は今】 - 매일경제（19分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
