@@ -1,121 +1,30 @@
 {
- "at": "2026-12-04T15:03+09:00",
+ "at": "2026-12-04T15:46+09:00",
  "th": -7.0,
  "hits": [
   {
    "code": "6525",
    "name": "KOKUSAI",
-   "r": -12.6,
-   "price": 5040,
+   "r": -11.5,
+   "price": 5100,
    "prev": 5764,
-   "news": [
-    {
-     "title": "KOKUSAI－SMBC日興が目標株価引き下げ NANDフラッシュ向け売上高は過去最高水準へ〔DZH 個別株情報〕(時事通信) - Yahoo!ファイナンス",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ3hoSDJ0T25kcVlDV2FhQXczaERYOHVWVW5Sa1dCQmg3NjdWbFdVSXhCRzBaWmRva2xNcTRWd3lKM1VHN0JXSzkzTE9UMXNfVGFabUQydUQtTlg1T2ZZblpVV0ZhdEVMaXZvbktlcGxpWWRud05GM0xyOVlHemtUaDRLeEx3LWc?oc=5",
-     "date": "Fri, 04 Dec 2026 01:06:34 GMT"
-    },
-    {
-     "title": "ＫＯＫＵＳＡＩ－ＳＭＢＣ日興が目標株価引き下げ NANDフラッシュ向け売上高は過去最高水準へ - Moomoo",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50bkZBY1M3RVJBNlVGN1pOVzBVVEJLdkVHQ3ZLY3FvOVZHandNem5GWXcwZUNjcW1INTNvUDVZblJtdHRZc2dRcDYwN2hYMFA4aF9hRlU0VnFCZw?oc=5",
-     "date": "Fri, 04 Dec 2026 00:44:00 GMT"
-    }
-   ]
+   "news": []
   },
   {
-   "code": "4062",
-   "name": "イビデン",
-   "r": -9.1,
-   "price": 5943,
-   "prev": 6537,
+   "code": "8035",
+   "name": "東京エレクトロン",
+   "r": -7.6,
+   "price": 8476,
+   "prev": 9170,
    "news": []
   },
   {
    "code": "9984",
    "name": "ソフトバンクG",
-   "r": -8.4,
-   "price": 3121,
+   "r": -7.4,
+   "price": 3158,
    "prev": 3409,
-   "news": [
-    {
-     "title": "ソフトバンクG株が下落転換、一時15%高から急失速－米OpenAI報道で - Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN0lyeHlQZ2dlNEJMUU55LTNOeC1qcDRsOEJWdVNTbnQ0UjFyTjFLLXNSemowMC1EaDRFeGpFU2tISFY1bGZ0VlhZb09uNmVuYkhDWFZvbzJSbzRua19RQ3dQT0dGQnJuVUlPREo5ZDR3MUdIY1plMXhjc3I3QzMyMHVGY0tNTkNPYzR1aXJB?oc=5",
-     "date": "Fri, 04 Dec 2026 03:51:00 GMT"
-    }
-   ]
-  },
-  {
-   "code": "8035",
-   "name": "東京エレクトロン",
-   "r": -8.0,
-   "price": 8434,
-   "prev": 9170,
-   "news": [
-    {
-     "title": "東京エレクトロン－SMBC日興が目標株価引き下げ AIDC投資見通しに左右されるが業績堅調は不変〔DZH 個別株情報〕 - Yahoo!ファイナンス",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMzkxQXA5bFBkNXRYX3l5YXhZZHNCclNaWl9XU3hsLWJpQlAwZjdTaTM4STVPRXM5Ukt5Rk9NZjRTQ0tBVFJoYUVSY3cxYk5wbVJmZFZmVnNxMGR4OTBVRXI0bUpXU0Utc2lkemttMDVXb2hMeGlRMEhyaWdqRlcyNVlLYVVCa1k?oc=5",
-     "date": "Fri, 04 Dec 2026 01:31:00 GMT"
-    }
-   ]
-  },
-  {
-   "code": "6976",
-   "name": "太陽誘電",
-   "r": -8.0,
-   "price": 7431,
-   "prev": 8073,
-   "news": [
-    {
-     "title": "太陽誘電－SMBC日興が目標株価引き下げ DC投資懸念のなか収益性上昇度合いに注目〔DZH 個別株情報〕(時事通信) - Yahoo!ファイナンス",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaFU5Z3Z5SzNIQllGSVNwQjBUQzBad05uSEtZYjhtbXNIdUl1VXZYOUpYZFpmVk4tQW9uWWpaN2tMNWZVUklDanJJVlNZU0ZBemZTdi1XcHQzWWgyQkppUE5XTXo5LVRVdHBEQ19PM1ZnRlFOdzdMRGxLckdXWWdEejhWcGltVHc?oc=5",
-     "date": "Thu, 03 Dec 2026 03:57:28 GMT"
-    },
-    {
-     "title": "【アナリスト評価】太陽誘電、レーティング中立を据置き、目標株価7,800円に引下げ（日系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ0hQWTlYcUQ3NGxTQUNCeDNIS2xIc18xTlV6S3FPOXlhQnplR2EyU2duWUVzTS1adlJDbktLRm5mdE1GV2ZJMEU4Mm16Zk9lTFlWRHd5YS1uUENWWWZuT1pFWWRCb3dxOTZSckE3WDV0dmZmRWxPQVR4SDJPYnZpb19sOWJDWms?oc=5",
-     "date": "Wed, 02 Dec 2026 11:46:31 GMT"
-    }
-   ]
-  },
-  {
-   "code": "5801",
-   "name": "古河電工",
-   "r": -7.9,
-   "price": 2094,
-   "prev": 2274,
    "news": []
-  },
-  {
-   "code": "285A",
-   "name": "キオクシア",
-   "r": -7.6,
-   "price": 9577,
-   "prev": 10370,
-   "news": [
-    {
-     "title": "【最高値から8割下落】キオクシアHD株の今後は 元手1000万円→利益12億円の億り人・公認会計士「年末はきついと思うが、大規模な自社株買いが現実になれば、株価反発の可能性」（マネーポストWEB） - Yahoo!ニュース",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vMXJhUzNqR1JlSnk1bG14RHpNS3phQXBKR1JVUnBDN1lXdGcwSDV2dlBXNXJnWnN3RzZQelcxckxRUzc4ckFVWmpmR1ZiaGotS2hKRVphcjNtT0lHelpnUmJFTkUwZ2xYVjZLSmZ5OUNUaTRSRjI3ajlqbGtEcDg?oc=5",
-     "date": "Wed, 02 Dec 2026 22:15:00 GMT"
-    }
-   ]
-  },
-  {
-   "code": "6146",
-   "name": "ディスコ",
-   "r": -7.1,
-   "price": 45450,
-   "prev": 48900,
-   "news": [
-    {
-     "title": "【アナリスト評価】ディスコ、レーティング中立を据置き、目標株価55,300円に引下げ（日系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWE5yTVhnTUNTazJFVERUMGhzVllFWi1hOUphTUpvYnd3dlNLZUtLVENKSE43RlM3SWVHRzhWWXhkMXI5ZUJuQ1NHRTFiQkpiT3hucVNZMlpxUWhINzRBcHJmRHRjV1BoaFc4MzFnYzRvd0djcGFBcW9ERGFRT0xuUldNMXlqRTA?oc=5",
-     "date": "Thu, 03 Dec 2026 09:39:35 GMT"
-    },
-    {
-     "title": "ディスコ－野村が目標株価引き下げ AI関連のリスク意識を反映し適用PERを見直し - Moomoo",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NZmV0OEc0QnNNSDhrdV81YWxaWmZHNHRtX2IxeTQ0SFlfVkJZTF9yXzFYbktGTG40bTRKYXF6bXdhejZIcFBWcnFPejZvcm44QVBXeFY4bVNRdw?oc=5",
-     "date": "Fri, 04 Dec 2026 01:26:51 GMT"
-    }
-   ]
   }
  ]
 }

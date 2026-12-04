@@ -14,7 +14,7 @@
  "us10": {
   "value": 5.076,
   "observedAt": "2026-12-03",
-  "change": "前日比 -0.000（Yahoo確定終値）",
+  "change": "前日比 +0.000（Yahoo確定終値）",
   "source": "https://finance.yahoo.com/quote/%5ETNX/"
  },
  "t10y2y": {
@@ -41,7 +41,7 @@
   "source": "https://finance.yahoo.com/quote/%5ESOX/"
  },
  "nkf": {
-  "value": -0.94,
+  "value": 1.05,
   "observedAt": "2026-12-03",
   "change": "CME日経先物 前日比%（Yahoo）",
   "source": "https://finance.yahoo.com/quote/NKD%3DF/"
@@ -70,5 +70,5 @@
   "change": "仏−独10年 月次平均（ECB）",
   "source": "https://data.ecb.europa.eu/"
  },
- "_at": "2026-12-04T13:50+09:00"
+ "_at": "2026-12-04T15:45+09:00"
 }
