@@ -122,10 +122,12 @@ def ntfy(title, body, pr):
 
 
 def held():
-    raw = os.environ.get("HOLDINGS", "").strip()
+    from private import raw_holdings, sync_inbox
+    try: sync_inbox()
+    except Exception as ex: print("受け取り失敗", ex)
     out = {}
     try:
-        for k, v in json.loads(raw).items():
+        for k, v in raw_holdings().items():
             if len(v) >= 3 and v[2]:
                 out[str(k)] = {"name": v[0], "shares": float(v[1]), "cost": float(v[2]), "target": float(v[3]) if len(v) >= 4 and v[3] else None}
     except Exception as e:

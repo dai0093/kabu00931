@@ -157,7 +157,7 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 </div>
 
 <div id="sells"></div>
-<h2>保有中</h2><div id="crashsum"></div><div id="exits"></div><div id="hold"></div><div id="unreg"></div>
+<h2>保有中</h2><div id="crashsum"></div><div id="exits"></div><div id="holdin"></div><div id="hold"></div><div id="unreg"></div>
 <div class="panel"><div class="ttl"><span class="nm">購入した銘柄を手動で追加</span></div>
  <label>銘柄コード（例 7203・338A）</label><input id="mc" maxlength="4" autocapitalize="characters" oninput="mName()">
  <div class="note" id="mn">コードを入れると銘柄名を表示します</div>
@@ -278,16 +278,44 @@ function applyPriv(){if(!PV||!S)return;
 async function unlock(pass,remember){
  try{PV=await decryptPriv(pass)}catch(e){PV=null}
  const L=document.getElementById('lock');
- if(PV){if(remember){try{localStorage.setItem(PK,pass)}catch(e){}}L.style.display='none';applyPriv();render();try{EX=await decryptPriv(pass,'data/exits.enc')}catch(e){EX=null}renderExits()}
+ if(PV){window.__PASS=pass;if(remember){try{localStorage.setItem(PK,pass)}catch(e){}}L.style.display='none';applyPriv();render();try{EX=await decryptPriv(pass,'data/exits.enc')}catch(e){EX=null}renderExits();renderHoldIn()}
  else{L.style.display='block';L.innerHTML=`<b>保有データのロック解除</b><div class="note">パスフレーズが違うか、まだ保有データがありません</div>
   <input id="pp" type="password" autocomplete="current-password"><label><input id="pr" type="checkbox" checked style="width:auto"> この端末に記憶する</label>
   <div class="btns"><button class="pri" onclick="unlock(document.getElementById('pp').value,document.getElementById('pr').checked)">解除</button></div>`}}
 
+
+/* 保有の入力（Toolから）：スマホ内でパスワード暗号化 → ntfyへ送信 → GitHub側が受け取り data/holdings_user.enc に保存 */
+async function encPriv(pass,obj){const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));
+ const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pass),'PBKDF2',false,['deriveKey']);
+ const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:310000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['encrypt']);
+ const ct=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},key,new TextEncoder().encode(JSON.stringify(obj))));
+ const all=new Uint8Array(16+12+ct.length);all.set(salt,0);all.set(iv,16);all.set(ct,28);let s='';all.forEach(b=>s+=String.fromCharCode(b));return btoa(s)}
+async function inboxTopic(pass){const d=new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode('kabu-hold-in:'+pass)));return 'kh'+[...d].map(b=>b.toString(16).padStart(2,'0')).join('').slice(0,24)}
+async function renderHoldIn(){const el=document.getElementById('holdin');if(!el)return;const pass=window.__PASS;if(!pass){el.innerHTML='';return}
+ let U=null;try{U=await decryptPriv(pass,'data/holdings_user.enc')}catch(e){U=null}
+ const rows=U&&U.holdings?Object.entries(U.holdings).map(([c,v])=>[c,v[0],v[1],v[2]||'',v[3]||'']):(PV&&PV.held?PV.held.map(x=>[x.code,x.name,x.shares||'','','']):[]);
+ if(!rows.length)rows.push(['','','','','']);
+ const inp=(v,ph,w,t)=>`<input value="${String(v).replace(/"/g,'&quot;')}" placeholder="${ph}" style="width:${w};font-size:15px;padding:6px;border-radius:6px;border:1px solid #3a5a7a;background:#0b1e33;color:#fff" ${t?'inputmode="decimal"':''}>`;
+ const row=r=>`<div class="hrow" style="display:grid;grid-template-columns:4.2em 1fr;gap:4px;margin:6px 0;padding:6px;border:1px solid #2a4a6b;border-radius:8px">${inp(r[0],'コード','100%')}${inp(r[1],'銘柄名','100%')}${inp(r[2],'株数','100%',1)}${inp(r[3],'取得単価','100%',1)}<span></span>${inp(r[4],'目標価格（省略可）','100%',1)}</div>`;
+ el.innerHTML=`<div class="panel"><div class="ttl"><span class="nm">保有の入力（売りの指示に使う）</span></div>
+ <div class="note">${U?`受け取り済み：${esc((U.at||'').replace('T',' ').slice(0,16))}（${Object.keys(U.holdings).length}銘柄）`:'まだ受け取っていません（今はSecret「HOLDINGS」を使用）'}。入力内容はこのスマホの中でパスワードで暗号化してから送ります（公開ページに平文は出ません）。売った銘柄はコードの欄を空にして送信。</div>
+ <div id="hrows">${rows.map(row).join('')}</div>
+ <button id="hadd" style="font-size:15px;padding:8px 12px;margin:4px 6px 4px 0;border-radius:8px">＋ 行を追加</button><button id="hsend" style="font-size:15px;padding:8px 14px;border-radius:8px;background:#2ea043;color:#fff;border:0">送信</button>
+ <div class="note" id="hmsg"></div></div>`;
+ el.querySelector('#hadd').onclick=()=>{el.querySelector('#hrows').insertAdjacentHTML('beforeend',row(['','','','','']))};
+ el.querySelector('#hsend').onclick=async()=>{const m=el.querySelector('#hmsg');try{const H={};let bad=[];
+   el.querySelectorAll('.hrow').forEach(r=>{const v=[...r.querySelectorAll('input')].map(i=>i.value.trim());if(!v[0])return;const sh=+v[2],co=+v[3],tg=v[4]?+v[4]:null;
+    if(!/^[0-9A-Z]{4}$/.test(v[0].toUpperCase())||!(sh>0)||!(co>0)||(v[4]&&!(tg>0))){bad.push(v[0]);return}H[v[0].toUpperCase()]=[v[1]||v[0],sh,co,tg]});
+   if(bad.length){m.innerHTML='<b style="color:#ff6b6b">入力を確認：'+esc(bad.join('、'))+'（コード4桁・株数・取得単価は必須）</b>';return}
+   m.textContent='暗号化して送信中…';const body=await encPriv(pass,{at:new Date(Date.now()+9*3600e3).toISOString().slice(0,19),holdings:H});
+   const r=await fetch('https://ntfy.sh/'+await inboxTopic(pass),{method:'POST',body});if(!r.ok)throw new Error('送信失敗 '+r.status);
+   m.innerHTML='<b style="color:#6fdc8c">送信しました（'+Object.keys(H).length+'銘柄）。</b>取引時間中は約20分以内、それ以外は1時間以内に受け取り、売りの指示が計算されます。'}catch(e){m.innerHTML='<b style="color:#ff6b6b">'+esc(String(e))+'</b>'}};
+}
 /* 出口エンジン（scanner/exits.py）：SBIに入れておく指値・逆指値と、未対応の通知 */
 let EX=null;
 function renderExits(){const el=document.getElementById('exits');if(!el)return;
  const cs=EX&&EX.codes?Object.entries(EX.codes):[];
- if(!cs.length){el.innerHTML='<h2 id="exitsH">売りの指示（SBIに入れる値）</h2><div class="panel"><div class="note"><b>まだ動いていません：取得単価つきの保有が登録されていません。</b>GitHubのSecret「HOLDINGS」を <code>{"4062": ["イビデン", 100, 6184, 6679]}</code> の形（コード: [銘柄名, 株数, 取得単価, 目標価格]、目標は省略可）に更新すると、次の更新（場中は約20分おき・引け後16:27）から、ここにSBIへ入れる指値・逆指値と売りの通知が出ます。</div></div>';return}
+ if(!cs.length){el.innerHTML='<h2 id="exitsH">売りの指示（SBIに入れる値）</h2><div class="panel"><div class="note"><b>まだ動いていません：取得単価つきの保有が登録されていません。</b>すぐ下の「保有の入力」に、コード・株数・取得単価（目標は省略可）を入れて送信すると、次の更新からここにSBIへ入れる指値・逆指値と売りの通知が出ます。</div></div>';return}
  const AL={hit:'指値に到達',sell:'売り',stop:'損切り',near:'損切り接近'};
  el.innerHTML='<h2 id="exitsH">売りの指示（SBIに入れる値）</h2>'+cs.map(([c,x])=>{
   const act=(x.active||[]).filter(k=>k!=='hit');
