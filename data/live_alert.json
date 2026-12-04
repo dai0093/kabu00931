@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T15:28+09:00",
+ "at": "2026-12-04T15:32+09:00",
  "date": "2026-12-04",
  "alerts": [
   {
@@ -67,6 +67,12 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・OpenAI's revenue stalls at a $50B run rate, about 20% below its internal Q4 target, sending AI stocks lower - Dealroom（2分前）\n・OpenAI falls short of internal revenue targets as year-end push intensifies, WSJ reports - TradingView（12分前）\n・NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says Open",
    "prio": "5"
+  },
+  {
+   "t": "15:32",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Nasdaq futures fall 2.5% amid reports OpenAI is missing revenue targets - FlipItMoney（1分前）\n・U.S. Congress Expands NVIDIA Probe to Broader Operations - 조선일보（5分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [
@@ -79,47 +85,47 @@
   },
   {
    "n": "キオクシア",
-   "px": 9740.0,
+   "px": 9742.0,
    "fh": -15.4,
    "fp": -6.6,
    "hi_t": "09:50"
   },
   {
    "n": "イビデン",
-   "px": 6082.0,
-   "fh": -13.2,
-   "fp": -7.9,
+   "px": 6101.0,
+   "fh": -12.9,
+   "fp": -7.6,
    "hi_t": "10:55"
   },
   {
    "n": "フジクラ",
-   "px": 2479.0,
+   "px": 2480.5,
    "fh": -11.1,
-   "fp": -5.2,
+   "fp": -5.1,
    "hi_t": "09:50"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8495.0,
-   "fh": -8.4,
-   "fp": -7.9,
+   "px": 8510.0,
+   "fh": -8.3,
+   "fp": -7.7,
    "hi_t": "09:30"
   },
   {
    "n": "ソフトバンクG",
-   "px": 3155.0,
-   "fh": -19.6,
-   "fp": -8.1,
+   "px": 3174.0,
+   "fh": -19.1,
+   "fp": -7.5,
    "hi_t": "10:55"
   },
   {
    "n": "半導体ETF",
-   "px": 3199.0,
-   "fh": -8.8,
-   "fp": -5.8,
+   "px": 3202.0,
+   "fh": -8.7,
+   "fp": -5.7,
    "hi_t": "09:50"
   }
  ],
- "avg_fh": -12.4,
- "avg_fp": -6.8
+ "avg_fh": -12.3,
+ "avg_fp": -6.6
 }
