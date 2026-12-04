@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T16:34+09:00",
+ "at": "2026-12-04T16:37+09:00",
  "date": "2026-12-04",
  "alerts": [
   {
@@ -174,6 +174,12 @@
    "t": "16:34",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・OpenAI falls short of internal fourth-quarter revenue targets, report says - BusinessLine（25分前）\n・NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs - TradingView（14分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "t": "16:37",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・OpenAI Has Missed Its Internal Revenue Targets By 20% Because Of Lackluster Response To GPT 6.2, WSJ Reports - OfficeChai（10分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
