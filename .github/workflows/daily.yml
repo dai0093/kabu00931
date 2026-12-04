@@ -23,6 +23,11 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           HOLDINGS: ${{ secrets.HOLDINGS }}
           DASH_PASS: ${{ secrets.DASH_PASS }}
+      - run: python scanner/exits.py || echo exits失敗
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          HOLDINGS: ${{ secrets.HOLDINGS }}
+          DASH_PASS: ${{ secrets.DASH_PASS }}
       - run: |
           git config user.name "kabu-bot"
           git config user.email "kabu-bot@users.noreply.github.com"

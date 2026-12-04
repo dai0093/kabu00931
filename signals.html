@@ -157,7 +157,7 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 </div>
 
 <div id="sells"></div>
-<h2>保有中</h2><div id="crashsum"></div><div id="hold"></div><div id="unreg"></div>
+<h2>保有中</h2><div id="crashsum"></div><div id="exits"></div><div id="hold"></div><div id="unreg"></div>
 <div class="panel"><div class="ttl"><span class="nm">購入した銘柄を手動で追加</span></div>
  <label>銘柄コード（例 7203・338A）</label><input id="mc" maxlength="4" autocapitalize="characters" oninput="mName()">
  <div class="note" id="mn">コードを入れると銘柄名を表示します</div>
@@ -262,8 +262,8 @@ const esc=x=>String(x??'').replace(/[&<>"'`]/g,ch=>({'&':'&amp;','<':'&lt;','>':
 const safeUrl=u=>/^https:\/\//.test(String(u||''))?esc(u):'#';
 /* 個人データ（保有銘柄）の復号：AES-256-GCM、鍵はパスフレーズからPBKDF2（31万回）で生成 */
 const PK='kabu00931_pass';let PV=null;
-async function decryptPriv(pass){
- const r=await fetch('data/private.enc?t='+Date.now());if(!r.ok)return null;
+async function decryptPriv(pass,path){
+ const r=await fetch((path||'data/private.enc')+'?t='+Date.now());if(!r.ok)return null;
  const raw=Uint8Array.from(atob((await r.text()).trim()),c=>c.charCodeAt(0));
  const salt=raw.slice(0,16),iv=raw.slice(16,28),ct=raw.slice(28);
  const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pass),'PBKDF2',false,['deriveKey']);
@@ -278,10 +278,25 @@ function applyPriv(){if(!PV||!S)return;
 async function unlock(pass,remember){
  try{PV=await decryptPriv(pass)}catch(e){PV=null}
  const L=document.getElementById('lock');
- if(PV){if(remember){try{localStorage.setItem(PK,pass)}catch(e){}}L.style.display='none';applyPriv();render()}
+ if(PV){if(remember){try{localStorage.setItem(PK,pass)}catch(e){}}L.style.display='none';applyPriv();render();try{EX=await decryptPriv(pass,'data/exits.enc')}catch(e){EX=null}renderExits()}
  else{L.style.display='block';L.innerHTML=`<b>保有データのロック解除</b><div class="note">パスフレーズが違うか、まだ保有データがありません</div>
   <input id="pp" type="password" autocomplete="current-password"><label><input id="pr" type="checkbox" checked style="width:auto"> この端末に記憶する</label>
   <div class="btns"><button class="pri" onclick="unlock(document.getElementById('pp').value,document.getElementById('pr').checked)">解除</button></div>`}}
+
+/* 出口エンジン（scanner/exits.py）：SBIに入れておく指値・逆指値と、未対応の通知 */
+let EX=null;
+function renderExits(){const el=document.getElementById('exits');if(!el)return;
+ const cs=EX&&EX.codes?Object.entries(EX.codes):[];
+ if(!cs.length){el.innerHTML='';return}
+ const AL={hit:'指値に到達',sell:'売り',stop:'損切り',near:'損切り接近'};
+ el.innerHTML='<h2 id="exitsH">売りの指示（SBIに入れる値）</h2>'+cs.map(([c,x])=>{
+  const act=(x.active||[]).filter(k=>k!=='hit');
+  return `<div class="panel${act.length?' alert':''}"><div class="ttl"><span class="nm">${esc(c)}　${esc(x.name)}</span>${act.length?`<span class="tag" style="background:#ff5555">未対応：${act.map(k=>AL[k]||k).join('・')}</span>`:''}</div>
+  <div class="row"><span>現在値</span><b>${yen(x.price)}</b></div>
+  <div class="row"><span>半分：OCOの指値</span><b class="up">${yen(x.limit)}</b></div>
+  <div class="row"><span>SBIの逆指値（両方）</span><b>${yen(x.sbi_stop)}</b></div>
+  <div class="note">指値 ＝ 目標 ${yen(x.target)} × 0.995<br>損切り ＝ 取得 ${yen(x.cost)} − ATR ${yen(x.atr)} × 2 ＝ ${yen(x.stop0)}${x.armed?`<br>トレーリング ＝ 高値 ${yen(x.peak)} × 0.96 ＝ ${yen(x.trail)}`:'<br>指値に届いたらトレーリング（高値−4%）が始まります'}</div>
+  <div class="note">更新 ${esc(x.at||'')}</div></div>`}).join('')}
 function lockNow(){try{localStorage.removeItem(PK)}catch(e){}location.reload()}
 
 /* ローソク足：陽線=赤、陰線=青。▲買い、▽現在、白線で結ぶ。点線=損切り */
