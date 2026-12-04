@@ -1,0 +1,51 @@
+"""AIニュースと先物の監視（3分おき）。①AI関連の悪い見出し（30分以内） ②ナスダック100先物・日経先物の急落 を見つけたら即通知。
+判定（持ち高）には使わない＝通知だけ（効き目は未検証）。"""
+import os,re,time,json,html,urllib.parse,urllib.request
+from datetime import datetime,timedelta,timezone
+from email.utils import parsedate_to_datetime
+import yfinance as yf
+JST=timezone(timedelta(hours=9));T=os.environ.get("NTFY_TOPIC")
+Q=["OpenAI revenue","OpenAI","オープンAI","Nvidia","エヌビディア","AI bubble","AIバブル","CoreWeave","Anthropic revenue","data center capex","hyperscaler capex cut","Microsoft OpenAI","Oracle OpenAI","AI spending","半導体 急落"]
+NEG=re.compile(r"(?i)miss|below|short of|shortfall|falls short|slow|slump|cut|delay|scrap|cancel|probe|investigat|downgrade|warn|plunge|tumble|sell-?off|bubble|default|layoff|下回|未達|減速|鈍化|急落|暴落|延期|中止|削減|調査|格下げ|警告|下方修正|破綻|売り")
+seen=set();last_px={}
+def push(title,body,prio="5"):
+    print("通知",title,body[:120])
+    if not T: return
+    q=urllib.parse.urlencode({"title":title,"priority":prio,"tags":"rotating_light","click":"https://dai0093.github.io/kabu00931/signals.html"})
+    try: urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{T}?{q}",data=body.encode(),method="POST"),timeout=20)
+    except Exception as e: print("ntfy失敗",e)
+def news():
+    hits=[]
+    for kw in Q:
+        for hl,gl,ce in (("en-US","US","US:en"),("ja","JP","JP:ja")):
+            if (hl=="ja")!=bool(re.search(r"[ぁ-んァ-ン一-龥]",kw)): continue
+            u="https://news.google.com/rss/search?"+urllib.parse.urlencode({"q":kw+" when:1h","hl":hl,"gl":gl,"ceid":ce})
+            try: x=urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0"}),timeout=20).read().decode("utf-8","ignore")
+            except Exception: continue
+            for t,l,d in re.findall(r"<item>.*?<title>(.*?)</title>.*?<link>(.*?)</link>.*?<pubDate>(.*?)</pubDate>",x,re.S):
+                t=html.unescape(t)
+                try: age=(datetime.now(timezone.utc)-parsedate_to_datetime(d)).total_seconds()/60
+                except Exception: continue
+                if age<=30 and NEG.search(t) and t not in seen:
+                    seen.add(t);hits.append((t,l,int(age)))
+    return hits
+def futs():
+    out=[]
+    for tk,nm,th15,th60 in (("NQ=F","ナスダック100先物",-0.8,-1.3),("NIY=F","日経平均先物(CME)",-0.8,-1.3),("^N225","日経平均",-0.8,-1.3),("^SOX","SOX指数",-1.5,-2.5)):
+        try:
+            d=yf.download(tk,period="2d",interval="5m",progress=False,auto_adjust=True)["Close"].squeeze().dropna()
+            if len(d)<14: continue
+            r15=(d.iloc[-1]/d.iloc[-4]-1)*100;r60=(d.iloc[-1]/d.iloc[-13]-1)*100;k=(tk,str(d.index[-1])[:16])
+            if (r15<=th15 or r60<=th60) and k not in seen:
+                seen.add(k);out.append(f"{nm} 15分{r15:+.2f}%・1時間{r60:+.2f}%（{d.index[-1].tz_convert('Asia/Tokyo').strftime('%H:%M') if d.index[-1].tzinfo else ''}）")
+        except Exception as e: print(tk,e)
+    return out
+end=time.time()+float(os.environ.get("RUN_SEC","20700"))
+while time.time()<end:
+    try:
+        h=news()
+        if h: push("【AIニュース】悪い見出しを検知",("\n".join(f"・{t}（{a}分前）" for t,l,a in h[:5]))+"\n先物・半導体株の動きを確認。判定（持ち高）は変えません（未検証の通知）。")
+        f=futs()
+        if f: push("【先物の急落】",("\n".join(f))+"\nニュースの確認を。判定（持ち高）はToolの防御方針Cのまま。")
+    except Exception as e: print("ループ失敗",e)
+    time.sleep(180)

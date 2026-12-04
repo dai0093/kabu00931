@@ -23,10 +23,13 @@ jobs:
       - run: python3 scanner/morning.py
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      - run: python3 scanner/ai_events.py || echo "AI決算予定 失敗"
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       - run: |
           git config user.name "kabu-bot"
           git config user.email "kabu-bot@users.noreply.github.com"
-          git add data/morning_sent.txt data/morning.json data/signals.json && git commit -m "morning sent" && git pull --rebase -X theirs && git push || echo "no change"
+          git add data/morning_sent.txt data/morning.json data/signals.json data/ai_events.json && git commit -m "morning sent" && git pull --rebase -X theirs && git push || echo "no change"
       - name: 途中判定ループが動いていなければ起動
         if: always()
         env:
