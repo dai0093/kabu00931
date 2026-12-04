@@ -1,20 +1,20 @@
 {
  "vix": {
-  "value": 18.46,
-  "observedAt": "2026-12-03",
-  "change": "前日比 +0.08（Yahoo確定終値）",
+  "value": 21.67,
+  "observedAt": "2026-12-04",
+  "change": "前日比 +3.21（Yahoo確定終値）",
   "source": "https://finance.yahoo.com/quote/%5EVIX/"
  },
  "vixd": {
   "value": 0,
-  "observedAt": "2026-12-03",
+  "observedAt": "2026-12-04",
   "change": "VIX25以上の連続日数（確定終値から計算）",
   "source": "https://finance.yahoo.com/quote/%5EVIX/"
  },
  "us10": {
-  "value": 5.076,
-  "observedAt": "2026-12-03",
-  "change": "前日比 +0.000（Yahoo確定終値）",
+  "value": 5.022,
+  "observedAt": "2026-12-04",
+  "change": "前日比 -0.054（Yahoo確定終値）",
   "source": "https://finance.yahoo.com/quote/%5ETNX/"
  },
  "t10y2y": {
@@ -24,43 +24,43 @@
   "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
  },
  "soxdd": {
-  "value": -31.7,
-  "observedAt": "2026-12-03",
+  "value": -36.0,
+  "observedAt": "2026-12-04",
   "change": "250日高値比（Yahoo）",
   "source": "https://finance.yahoo.com/quote/%5ESOX/"
  },
  "sox40": {
-  "value": -31.7,
+  "value": -36.0,
   "on": false,
-  "observedAt": "2026-12-03"
+  "observedAt": "2026-12-04"
  },
  "sox": {
-  "value": 10002.29,
-  "observedAt": "2026-12-03",
+  "value": 9362.48,
+  "observedAt": "2026-12-04",
   "change": "",
   "source": "https://finance.yahoo.com/quote/%5ESOX/"
  },
  "nkf": {
-  "value": 1.05,
-  "observedAt": "2026-12-03",
+  "value": -2.73,
+  "observedAt": "2026-12-04",
   "change": "CME日経先物 前日比%（Yahoo）",
   "source": "https://finance.yahoo.com/quote/NKD%3DF/"
  },
  "hy_px": {
-  "value": -0.15,
-  "observedAt": "2026-12-03",
+  "value": -0.02,
+  "observedAt": "2026-12-04",
   "change": "HYG÷IEF 20日変化%（HY OASの代替・検証46）",
   "source": "https://finance.yahoo.com/quote/HYG/"
  },
  "nfci_px": {
-  "value": 0.52,
-  "observedAt": "2026-12-03",
+  "value": 0.6,
+  "observedAt": "2026-12-04",
   "change": "金融ストレス合成（VIX・社債・米銀のzスコア平均、NFCIの代替・検証46）",
   "source": "https://finance.yahoo.com/quote/%5EVIX/"
  },
  "pc_px": {
-  "value": 3.72,
-  "observedAt": "2026-12-03",
+  "value": -0.56,
+  "observedAt": "2026-12-04",
   "change": "私募信用運用会社株（BX・APO・KKR・ARES）5日中央値%（代替・検証46）",
   "source": "https://finance.yahoo.com/quote/BX/"
  },
@@ -70,5 +70,5 @@
   "change": "仏−独10年 月次平均（ECB）",
   "source": "https://data.ecb.europa.eu/"
  },
- "_at": "2026-12-05T01:28+09:00"
+ "_at": "2026-12-05T08:14+09:00"
 }
