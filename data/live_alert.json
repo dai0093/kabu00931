@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T16:09+09:00",
+ "at": "2026-12-04T16:12+09:00",
  "date": "2026-12-04",
  "alerts": [
   {
@@ -126,6 +126,12 @@
    "t": "16:09",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Warren questions Nvidia chip smuggling inquiries, raises concern over company investigation - www.tokenpost.com（29分前）\n・Nscale Delays IPO to Next Year as AI Data Center Funding Pressure Hits CoreWeave (CRWV) and Nebius (NBIS) - GuruFocus（4分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "t": "16:12",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・OpenAI's annualized revenue stalls at $50B, misses target by 20% - NewsBytes（6分前）\n・オープンAIの成長ストップでAI株が急落：バブル崩壊の懸念強まる - アゴラ 言論プラットフォーム（7分前）\n・Why Is Anthropic (ANT) Stock Up 8% Today? NSA Encryption Warning and Record High Explained - MEXC（6分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
