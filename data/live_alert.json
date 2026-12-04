@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T16:22+09:00",
+ "at": "2026-12-04T16:25+09:00",
  "date": "2026-12-04",
  "alerts": [
   {
@@ -150,6 +150,12 @@
    "t": "16:22",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・AI stocks tumble as OpenAI expected to miss revenue targets - Business Post（4分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "t": "16:25",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Sell-side sidecar (futures market circuit breaker) triggered in both major markets for the first time in 10 trading days… Plunges on OpenAI and Jensen Huang shock - 머니투데이（5分前）\n・コスピ、5％台の急落…OpenAI成長鈍化懸念で両市場に売りサイドカー - 亜州日報（5分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
