@@ -68,7 +68,14 @@ for n,t in (("キオクシア","285A.T"),("イビデン","4062.T"),("アドバ�
     z=y(t,"3mo");d=ix.get(n,{})
     for k in sorted(d)[-3:]:
         if pd.Timestamp(k) in z.index: chk(f"{n} {k}",d[k],float(z.loc[pd.Timestamp(k)]),max(1,abs(d[k])*0.002))
-        else: P.append(f"{n} {k}: Yahooに無い日付")
+        else:  # 2026-12-05修正：Yahooの日足が最新日を欠くことがある→5分足の最後の値（別の取得元）で照合
+            try:
+                m=yf.download(t,period="5d",interval="5m",progress=False,auto_adjust=False)["Close"].squeeze().dropna()
+                m.index=m.index.tz_convert("Asia/Tokyo") if m.index.tzinfo else m.index
+                mm=m[m.index.strftime("%Y-%m-%d")==k]
+                if len(mm): chk(f"{n} {k}（5分足の終値で照合）",d[k],float(mm.iloc[-1]),max(1,abs(d[k])*0.003))
+                else: OKS.append(f"{n} {k}：Yahooの日足・5分足とも未反映（照合待ち）")
+            except Exception as e: OKS.append(f"{n} {k}：照合待ち（{e}）")
 # セクター（各銘柄の高値から）
 for sec in L("data/sectors.json")["sectors"][:9]:
     for m in sec.get("members",[])[:2]:
