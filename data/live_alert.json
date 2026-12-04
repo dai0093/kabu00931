@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T15:35+09:00",
+ "at": "2026-12-04T15:38+09:00",
  "date": "2026-12-04",
  "alerts": [
   {
@@ -79,59 +79,65 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・OpenAI falls short of internal revenue targets as year-end push intensifies, WSJ reports - Seeking Alpha（18分前）\n・NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target - Yahoo Finance（25分前）\n・Bill Gates Warns of AI Risks: \"Major Cyberattacks Will Happen Every ",
    "prio": "5"
+  },
+  {
+   "t": "15:38",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Bill Gates Warns Of Anthropic, OpenAI And Elon Musk's 'Unprecedented' Power - Forbes Middle East（2分前）\n・Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia’s stock - Chattanooga Times Free Press（14分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 28015.0,
-   "fh": -10.6,
-   "fp": -6.3,
+   "px": 28065.0,
+   "fh": -10.4,
+   "fp": -6.1,
    "hi_t": "09:35"
   },
   {
    "n": "キオクシア",
-   "px": 9693.0,
-   "fh": -15.8,
-   "fp": -7.0,
+   "px": 9762.0,
+   "fh": -15.2,
+   "fp": -6.4,
    "hi_t": "09:50"
   },
   {
    "n": "イビデン",
-   "px": 6087.0,
-   "fh": -13.1,
-   "fp": -7.8,
+   "px": 6116.0,
+   "fh": -12.7,
+   "fp": -7.4,
    "hi_t": "10:55"
   },
   {
    "n": "フジクラ",
-   "px": 2472.0,
-   "fh": -11.4,
-   "fp": -5.5,
+   "px": 2479.5,
+   "fh": -11.1,
+   "fp": -5.2,
    "hi_t": "09:50"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8493.0,
-   "fh": -8.5,
-   "fp": -7.9,
+   "px": 8497.0,
+   "fh": -8.4,
+   "fp": -7.8,
    "hi_t": "09:30"
   },
   {
    "n": "ソフトバンクG",
-   "px": 3162.0,
+   "px": 3163.0,
    "fh": -19.4,
-   "fp": -7.9,
+   "fp": -7.8,
    "hi_t": "10:55"
   },
   {
    "n": "半導体ETF",
-   "px": 3191.0,
-   "fh": -9.0,
-   "fp": -6.1,
+   "px": 3199.0,
+   "fh": -8.8,
+   "fp": -5.8,
    "hi_t": "09:50"
   }
  ],
- "avg_fh": -12.5,
- "avg_fp": -6.9
+ "avg_fh": -12.3,
+ "avg_fp": -6.6
 }
