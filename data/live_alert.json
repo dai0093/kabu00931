@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T16:12+09:00",
+ "at": "2026-12-04T16:15+09:00",
  "date": "2026-12-04",
  "alerts": [
   {
@@ -132,6 +132,12 @@
    "t": "16:12",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・OpenAI's annualized revenue stalls at $50B, misses target by 20% - NewsBytes（6分前）\n・オープンAIの成長ストップでAI株が急落：バブル崩壊の懸念強まる - アゴラ 言論プラットフォーム（7分前）\n・Why Is Anthropic (ANT) Stock Up 8% Today? NSA Encryption Warning and Record High Explained - MEXC（6分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "t": "16:15",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・韓国株、半導体急落で個人の大口投資家が「拾い買い」…Samsung ElectronicsとSKハイニックスを同時買い - BigGo ファイナンス（19分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
