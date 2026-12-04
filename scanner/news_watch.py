@@ -64,6 +64,27 @@ def dayfall():
                     break
         except Exception as e: print(tk,e)
     return out,big
+
+# 検証104：AI関連7銘柄が15分でそろって下げた（5銘柄以上が−1.0%以下・平均−1.2%以下）＝急落の予兆。急落日15/15で検知、その後2時間でさらに−2%以上下げた割合36%（ふだん13%）
+CB={"6857.T":"アドバンテスト","285A.T":"キオクシア","4062.T":"イビデン","5803.T":"フジクラ","8035.T":"東京エレクトロン","9984.T":"ソフトバンクG","200A.T":"半導体ETF"}
+def corr_alarm():
+    import pandas as pd
+    today=datetime.now(JST).date();R={}
+    for t,n in CB.items():
+        try:
+            d=yf.download(t,period="2d",interval="5m",progress=False,auto_adjust=False)
+            d.columns=[c[0] if isinstance(c,tuple) else c for c in d.columns];c=d.Close.dropna()
+            c.index=c.index.tz_convert("Asia/Tokyo");c=c[c.index.date==today]
+            if len(c)>=4: R[n]=(float(c.iloc[-1])/float(c.iloc[-4])-1)*100
+        except Exception as e: print(t,e)
+    if len(R)<5: return None
+    down=[n for n,v in R.items() if v<=-1.0];avg=sum(R.values())/len(R)
+    if len(down)>=5 and avg<=-1.2:
+        k=("corr",str(today),datetime.now(JST).hour)
+        if k in seen: return None
+        seen.add(k)
+        return f"15分で{len(down)}/{len(R)}銘柄がそろって−1%以上下げた（平均{avg:+.1f}%）\n"+"、".join(f"{n}{R[n]:+.1f}%" for n in R)+"\n検証104：急落した15日すべてで高値の15〜20分後に検知。この合図の後2時間でさらに−2%以上下げた割合36%（ふだん13%）。判定（持ち高）は防御方針Cのまま。"
+    return None
 end=time.time()+float(os.environ.get("RUN_SEC","20700"))
 while time.time()<end:
     try:
@@ -71,6 +92,9 @@ while time.time()<end:
         if h: push("【AIニュース】悪い見出しを検知",("\n".join(f"・{t}（{a}分前）" for t,l,a in h[:5]))+"\n先物・半導体株の動きを確認。判定（持ち高）は変えません（未検証の通知）。")
         f=futs()
         if f: push("【先物の急落】",("\n".join(f))+"\nニュースの確認を。判定（持ち高）はToolの防御方針Cのまま。")
+        if 9<=datetime.now(JST).hour<16:
+            ca=corr_alarm()
+            if ca: push("【AI株 そろって下落＝急落の予兆】",ca,"5")
         if 8<=datetime.now(JST).hour<16:
             df,big=dayfall()
             if df: push(("【AI株 一斉急落】" if big>=3 else "【1日の中の急落】"),"\n".join(df)+"\n■＝本番（年5〜15回の下げ幅）□＝早め（年20〜30回）。検証103。判定（持ち高）は防御方針Cのまま。","5" if big else "4")
