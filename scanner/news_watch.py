@@ -8,8 +8,34 @@ JST=timezone(timedelta(hours=9));T=os.environ.get("NTFY_TOPIC")
 Q=["OpenAI revenue","OpenAI","オープンAI","Nvidia","エヌビディア","AI bubble","AIバブル","CoreWeave","Anthropic revenue","data center capex","hyperscaler capex cut","Microsoft OpenAI","Oracle OpenAI","AI spending","半導体 急落"]
 NEG=re.compile(r"(?i)miss|below|short of|shortfall|falls short|slow|slump|cut|delay|scrap|cancel|probe|investigat|downgrade|warn|plunge|tumble|sell-?off|bubble|default|layoff|下回|未達|減速|鈍化|急落|暴落|延期|中止|削減|調査|格下げ|警告|下方修正|破綻|売り")
 seen=set();last_px={}
+import subprocess
+ALOG=[]
+def snapshot():
+    import pandas as pd
+    today=datetime.now(JST).date();rows=[]
+    for t,n in CB.items():
+        try:
+            d=yf.download(t,period="5d",interval="5m",progress=False,auto_adjust=False)
+            d.columns=[c[0] if isinstance(c,tuple) else c for c in d.columns];d=d.dropna();d.index=d.index.tz_convert("Asia/Tokyo")
+            g=d[d.index.date==today];p=d[d.index.date<today]
+            if len(g) and len(p):
+                hi=float(g.High.max());px=float(g.Close.iloc[-1]);pc=float(p.Close.iloc[-1])
+                rows.append({"n":n,"px":round(px,1),"fh":round((px/hi-1)*100,1),"fp":round((px/pc-1)*100,1),"hi_t":g.High.idxmax().strftime("%H:%M")})
+        except Exception as e: print(t,e)
+    return rows
+def save_state(force=False):
+    st={"at":datetime.now(JST).isoformat(timespec="minutes"),"date":str(datetime.now(JST).date()),"alerts":ALOG[-30:],"stocks":snapshot()}
+    st["avg_fh"]=round(sum(r["fh"] for r in st["stocks"])/len(st["stocks"]),1) if st["stocks"] else None
+    st["avg_fp"]=round(sum(r["fp"] for r in st["stocks"])/len(st["stocks"]),1) if st["stocks"] else None
+    json.dump(st,open("data/live_alert.json","w"),ensure_ascii=False,indent=1)
+    try:
+        subprocess.run("git add data/live_alert.json && git commit -qm 'live alert' && for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done",shell=True,timeout=90)
+    except Exception as e: print("保存失敗",e)
+
 def push(title,body,prio="5"):
     print("通知",title,body[:120])
+    try: ALOG.append({"t":datetime.now(JST).strftime("%H:%M"),"title":title,"body":body.split("判定（持ち高）")[0].strip()[:300],"prio":prio})
+    except Exception: pass
     if not T: return
     q=urllib.parse.urlencode({"title":title,"priority":prio,"tags":"rotating_light","click":"https://dai0093.github.io/kabu00931/signals.html"})
     try: urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{T}?{q}",data=body.encode(),method="POST"),timeout=20)
@@ -123,4 +149,7 @@ while time.time()<end:
             df,big=dayfall()
             if df: push(("【AI株 一斉急落】" if big>=3 else "【1日の中の急落】"),"\n".join(df)+"\n■＝本番（年5〜15回の下げ幅）□＝早め（年20〜30回）。検証103。判定（持ち高）は防御方針Cのまま。","5" if big else "4")
     except Exception as e: print("ループ失敗",e)
+    try:
+        if 8<=datetime.now(JST).hour<16 or ALOG: save_state()
+    except Exception as e: print("状態保存失敗",e)
     time.sleep(180)

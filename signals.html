@@ -96,6 +96,15 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 }
 @media (min-width:1150px){#fold2{grid-template-columns:1fr 1fr 1fr}#foldD{columns:3}}
 </style>
+<style>
+#crashbar{display:none;margin:8px 0 10px;border-radius:12px;background:#3a0d12;border:2px solid #ff4d4d;box-shadow:0 0 18px #ff4d4d55;padding:10px 12px}
+#crashbar .h{font-size:20px;font-weight:900;color:#ff6b6b}
+#crashbar .s{font-size:13px;color:#ffd0d0;margin:2px 0 6px}
+#crashbar .st{display:grid;grid-template-columns:1fr auto auto;gap:2px 10px;font-size:14px;font-variant-numeric:tabular-nums}
+#crashbar .st b{text-align:right}
+#crashbar .al{margin-top:8px;font-size:13px;border-top:1px solid #ff4d4d55;padding-top:6px}
+#crashbar .al div{margin:3px 0}
+</style>
 </head>
 <body>
 <main>
@@ -109,6 +118,7 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 <div id="v2nav" style="position:sticky;top:0;z-index:20;display:flex;gap:6px;overflow-x:auto;padding:8px 0;background:var(--bg)">
  <a href="#kpi" class="v2b">要点</a> <a href="#reb" class="v2b">①持つ割合</a><a href="#sigdate" class="v2b">②暴落の合図と日付</a><a href="#shock" class="v2b">③過去ショック</a><a href="#spill" class="v2b">④AI関連の波及</a><a href="#detail" class="v2b">詳細</a></div>
 <style>.v2b{flex:none;padding:7px 11px;border-radius:16px;background:var(--panel2);color:var(--fg);text-decoration:none;font-size:13px;font-weight:700;border:1px solid #ffffff22}</style>
+<div id="crashbar"></div>
 <div id="kpi"></div>
 <div class="panel" id="reb"></div>
 <div class="panel" id="sigdate"></div>
@@ -955,6 +965,20 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
  window.foldLayout=lay;let t;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(lay,200)});
  setTimeout(lay,2500);setTimeout(lay,7000);
 })();
+</script>
+<script>
+/* 暴落警報（3分おきの監視の結果。data/live_alert.json） */
+(function(){async function upd(){try{const r=await fetch('data/live_alert.json?'+Date.now());if(!r.ok)return;const a=await r.json();const el=document.getElementById('crashbar');if(!el)return;
+ const t=new Date(),td=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
+ if(a.date!==td){el.style.display='none';return}
+ const S=a.stocks||[],big=S.filter(x=>x.fh<=-7).length,al=a.alerts||[],lvl=al.length||big>=3||(a.avg_fh!=null&&a.avg_fh<=-3);
+ if(!lvl){el.style.display='none';return}
+ const c=v=>v<=-7?'#ff6b6b':v<=-3?'#f0c060':'#ddd';
+ el.style.display='block';el.innerHTML=`<div class="h">⚠ 暴落警報：AI関連株</div><div class="s">7銘柄の平均 その日の高値から <b style="color:${c(a.avg_fh)}">${a.avg_fh}%</b>・前日比 ${a.avg_fp}%（${a.at.slice(11,16)}時点・3分おきに更新）</div>
+ <div class="st"><span style="color:#ffb0b0">銘柄</span><span style="color:#ffb0b0">高値から</span><span style="color:#ffb0b0">前日比</span>${S.map(x=>`<span>${x.n}</span><b style="color:${c(x.fh)}">${x.fh}%</b><b>${x.fp}%</b>`).join('')}</div>
+ ${al.length?`<div class="al"><b>今日の警報（${al.length}件）</b>${al.slice().reverse().map(x=>`<div><b>${x.t}</b> ${x.title.replace(/</g,'&lt;')}<br><span style="color:#ffd0d0">${x.body.replace(/</g,'&lt;').replace(/\n/g,'<br>')}</span></div>`).join('')}</div>`:''}
+ <div class="s" style="margin-top:6px">知らせるだけの警報です（検証104・105）。持ち高の判定は防御方針Cのまま。</div>`}catch(e){}}
+ upd();setInterval(upd,60000)})();
 </script>
 </body>
 </html>
