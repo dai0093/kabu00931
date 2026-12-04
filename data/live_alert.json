@@ -1,13 +1,7 @@
 {
- "at": "2026-12-04T16:49+09:00",
+ "at": "2026-12-04T16:53+09:00",
  "date": "2026-12-04",
  "alerts": [
-  {
-   "t": "14:57",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・OpenAI Shock Sends Kospi Down 4.8%, Below 5,300 - bloomingbit（6分前）\n・暗号資産のＡＩ脅威、米が警告 ビットコイン価格一時１割超急落 - 山陽新聞（19分前）\n・Nvidia’s Jensen Huang Says He Wasn’t in Love With Alice Huang, US Senator Mocks CEO for Missing Red Flags - Mashable India（4分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
   {
    "t": "14:57",
    "title": "【AI株 一斉急落】",
@@ -180,6 +174,12 @@
    "t": "16:49",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・‘Missing the Mark’ in AI. Jensen, OpenAI, DeepSeek & Agents. ARD #221 - AI: Reset to Zero（4分前）\n・オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ（ロイター） - Yahoo!ニュース（24分前）\n・オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ - Infoseek（24分前）\n・NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ",
+   "prio": "5"
+  },
+  {
+   "t": "16:53",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・OpenAI Revenue Miss, Global Tech Rout Send China Stocks Tumbling - marketscreener.com（7分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
