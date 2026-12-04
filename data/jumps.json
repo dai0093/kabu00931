@@ -1,12 +1,12 @@
 {
- "at": "2026-12-04T13:21+09:00",
+ "at": "2026-12-04T13:42+09:00",
  "th": -7.0,
  "hits": [
   {
    "code": "6525",
    "name": "KOKUSAI",
-   "r": -9.3,
-   "price": 5227,
+   "r": -8.6,
+   "price": 5271,
    "prev": 5764,
    "news": [
     {
@@ -18,20 +18,6 @@
      "title": "ＫＯＫＵＳＡＩ－ＳＭＢＣ日興が目標株価引き下げ NANDフラッシュ向け売上高は過去最高水準へ - Moomoo",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50bkZBY1M3RVJBNlVGN1pOVzBVVEJLdkVHQ3ZLY3FvOVZHandNem5GWXcwZUNjcW1INTNvUDVZblJtdHRZc2dRcDYwN2hYMFA4aF9hRlU0VnFCZw?oc=5",
      "date": "Fri, 04 Dec 2026 00:44:00 GMT"
-    }
-   ]
-  },
-  {
-   "code": "8035",
-   "name": "東京エレクトロン",
-   "r": -7.1,
-   "price": 8517,
-   "prev": 9170,
-   "news": [
-    {
-     "title": "東京エレクトロン－SMBC日興が目標株価引き下げ AIDC投資見通しに左右されるが業績堅調は不変〔DZH 個別株情報〕 - Yahoo!ファイナンス",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMzkxQXA5bFBkNXRYX3l5YXhZZHNCclNaWl9XU3hsLWJpQlAwZjdTaTM4STVPRXM5Ukt5Rk9NZjRTQ0tBVFJoYUVSY3cxYk5wbVJmZFZmVnNxMGR4OTBVRXI0bUpXU0Utc2lkemttMDVXb2hMeGlRMEhyaWdqRlcyNVlLYVVCa1k?oc=5",
-     "date": "Fri, 04 Dec 2026 01:31:00 GMT"
     }
    ]
   }
