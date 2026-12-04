@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T01:28+09:00",
+ "at": "2026-12-05T02:54+09:00",
  "th": -7.0,
  "hits": [
   {
@@ -41,13 +41,7 @@
    "r": -7.4,
    "price": 3158,
    "prev": 3409,
-   "news": [
-    {
-     "title": "ソフトバンクG株が下落転換、一時15%高から急失速－米OpenAI報道で - Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN0lyeHlQZ2dlNEJMUU55LTNOeC1qcDRsOEJWdVNTbnQ0UjFyTjFLLXNSemowMC1EaDRFeGpFU2tISFY1bGZ0VlhZb09uNmVuYkhDWFZvbzJSbzRua19RQ3dQT0dGQnJuVUlPREo5ZDR3MUdIY1plMXhjc3I3QzMyMHVGY0tNTkNPYzR1aXJB?oc=5",
-     "date": "Fri, 04 Dec 2026 03:51:00 GMT"
-    }
-   ]
+   "news": []
   }
  ]
 }
