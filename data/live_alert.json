@@ -1,13 +1,7 @@
 {
- "at": "2026-12-04T16:46+09:00",
+ "at": "2026-12-04T16:49+09:00",
  "date": "2026-12-04",
  "alerts": [
-  {
-   "t": "14:54",
-   "title": "【AI株 一斉急落】",
-   "body": "■日経平均 高値62,158（09:50）から-3.4%・前日比-2.5%（基準−3.0%）\n■日経半導体ETF 高値3,508（09:50）から-8.9%・前日比-5.9%（基準−7.0%）\n■アドバンテスト 高値31,320（09:35）から-10.7%・前日比-6.4%（基準−10.0%）\n■キオクシア 高値11,510（09:50）から-15.0%・前日比-6.1%（基準−13.0%）\n■イビデン 高値7,006（10:55）から-13.1%・前日比-7.8%（基準−11.0%）\n□フジクラ 高値2,790（09:50）から-10.8%・前日比-4.8%（基準−8.0%）\n■東京エレク",
-   "prio": "5"
-  },
   {
    "t": "14:57",
    "title": "【AIニュース】悪い見出しを検知",
@@ -180,6 +174,12 @@
    "t": "16:46",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Sam Altman’s OpenAI falls 20% short of its fourth-quarter revenue target as ChatGPT maker eyes potential I - The Economic Times（12分前）\n・Nasdaq futures crash up to 3% as AI jitters return after OpenAI falls short of revenue targets - Moneycontrol.com（7分前）\n・‘At Least 50% Below Where It Should Be’: Fut",
+   "prio": "5"
+  },
+  {
+   "t": "16:49",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・‘Missing the Mark’ in AI. Jensen, OpenAI, DeepSeek & Agents. ARD #221 - AI: Reset to Zero（4分前）\n・オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ（ロイター） - Yahoo!ニュース（24分前）\n・オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ - Infoseek（24分前）\n・NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ",
    "prio": "5"
   }
  ],
