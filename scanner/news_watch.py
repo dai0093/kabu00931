@@ -9,8 +9,19 @@ Q=["OpenAI revenue","OpenAI","オープンAI","Nvidia","エヌビディア","AI 
 NEG=re.compile(r"(?i)miss|below|short of|shortfall|falls short|slow|slump|cut|delay|scrap|cancel|probe|investigat|downgrade|warn|plunge|tumble|sell-?off|bubble|default|layoff|下回|未達|減速|鈍化|急落|暴落|延期|中止|削減|調査|格下げ|警告|下方修正|破綻|売り")
 AIW=re.compile(r"(?i)openai|オープンAI|nvidia|エヌビディア|\bAI\b|ＡＩ|人工知能|chatgpt|gpt-|coreweave|anthropic|data ?center|データセンター|hyperscaler|半導体|semiconductor|chip|oracle|softbank|ソフトバンク|micron|broadcom|tsmc|kioxia|キオクシア|advantest|アドバンテスト")
 seen=set();last_px={}
+def in_hours():  # 通常の通知：平日8:00〜15:30（寄り付きの1時間前〜大引け）
+    n=datetime.now(JST);return n.weekday()<5 and (8*60)<=n.hour*60+n.minute<=(15*60+30)
+try:
+    _st=json.load(open("data/live_alert.json"))
+    if _st.get("date")==str(datetime.now(JST).date()):
+        for k in _st.get("keys",[]): seen.add(tuple(k) if isinstance(k,list) else k)
+except Exception: pass
 import subprocess
 ALOG=[]
+try:
+    _st2=json.load(open('data/live_alert.json'))
+    if _st2.get('date')==str(datetime.now(JST).date()): ALOG.extend(_st2.get('alerts',[]))
+except Exception: pass
 def snapshot():
     import pandas as pd
     today=datetime.now(JST).date();rows=[]
@@ -25,7 +36,7 @@ def snapshot():
         except Exception as e: print(t,e)
     return rows
 def save_state(force=False):
-    st={"at":datetime.now(JST).isoformat(timespec="minutes"),"date":str(datetime.now(JST).date()),"alerts":ALOG[-30:],"stocks":snapshot()}
+    st={"at":datetime.now(JST).isoformat(timespec="minutes"),"date":str(datetime.now(JST).date()),"alerts":ALOG[-30:],"stocks":snapshot() if in_hours() else [],"keys":[list(k) for k in seen if isinstance(k,tuple)]}
     st["avg_fh"]=round(sum(r["fh"] for r in st["stocks"])/len(st["stocks"]),1) if st["stocks"] else None
     st["avg_fp"]=round(sum(r["fp"] for r in st["stocks"])/len(st["stocks"]),1) if st["stocks"] else None
     json.dump(st,open("data/live_alert.json","w"),ensure_ascii=False,indent=1)
@@ -35,6 +46,7 @@ def save_state(force=False):
 
 def push(title,body,prio="5"):
     print("通知",title,body[:120])
+    if not in_hours() and prio!="5": return
     try: ALOG.append({"t":datetime.now(JST).strftime("%H:%M"),"title":title,"body":body.split("判定（持ち高）")[0].strip()[:300],"prio":prio})
     except Exception: pass
     if not T: return
@@ -53,7 +65,9 @@ def news():
                 t=html.unescape(t)
                 try: age=(datetime.now(timezone.utc)-parsedate_to_datetime(d)).total_seconds()/60
                 except Exception: continue
-                if age<=30 and NEG.search(t) and AIW.search(t) and t not in seen:  # 2026-12-04修正：AIと無関係の見出し（米雇用など）を除く
+                kk=("news",re.sub(r"\W","",t.lower())[:30])
+                if age<=30 and NEG.search(t) and AIW.search(t) and t not in seen and kk not in seen:
+                    seen.add(kk)  # 2026-12-04修正：AIと無関係の見出し（米雇用など）を除く
                     seen.add(t);hits.append((t,l,int(age)))
     return hits
 def futs():
@@ -62,9 +76,15 @@ def futs():
         try:
             d=yf.download(tk,period="2d",interval="5m",progress=False,auto_adjust=True)["Close"].squeeze().dropna()
             if len(d)<14: continue
-            r15=(d.iloc[-1]/d.iloc[-4]-1)*100;r60=(d.iloc[-1]/d.iloc[-13]-1)*100;k=(tk,str(d.index[-1])[:16])
-            if (r15<=th15 or r60<=th60) and k not in seen:
-                seen.add(k);out.append(f"{nm} 15分{r15:+.2f}%・1時間{r60:+.2f}%（{d.index[-1].tz_convert('Asia/Tokyo').strftime('%H:%M') if d.index[-1].tzinfo else ''}）")
+            r15=(d.iloc[-1]/d.iloc[-4]-1)*100;r60=(d.iloc[-1]/d.iloc[-13]-1)*100
+            worst=min(r15*1.6,r60)  # 15分の下げは1時間に換算して比べる
+            tiers=[t for t in (th60,-2.5,-4.0,-6.0) if worst<=t]
+            if not tiers: continue
+            tier=min(tiers)
+            if not in_hours() and tier>-2.5: continue  # 時間外は大きな下げだけ
+            k=("fut",tk,str(datetime.now(JST).date()),tier)
+            if k in seen: continue  # 同じ銘柄・同じ段階は1日1回。さらに悪化した時だけ再通知
+            seen.add(k);out.append(f"{nm} 15分{r15:+.2f}%・1時間{r60:+.2f}%（段階{tier}%）")
         except Exception as e: print(tk,e)
     return out
 
@@ -107,7 +127,7 @@ def corr_alarm():
     if len(R)<5: return None
     down=[n for n,v in R.items() if v<=-1.0];avg=sum(R.values())/len(R)
     if len(down)>=5 and avg<=-1.2:
-        k=("corr",str(today),datetime.now(JST).hour)
+        k=("corr",str(today),int(avg//1))
         if k in seen: return None
         seen.add(k)
         return f"15分で{len(down)}/{len(R)}銘柄がそろって−1%以上下げた（平均{avg:+.1f}%）\n"+"、".join(f"{n}{R[n]:+.1f}%" for n in R)+"\n検証104：急落した15日すべてで高値の15〜20分後に検知。この合図の後2時間でさらに−2%以上下げた割合36%（ふだん13%）。判定（持ち高）は防御方針Cのまま。"
@@ -138,7 +158,7 @@ def basket_alarm():
 end=time.time()+float(os.environ.get("RUN_SEC","20700"))
 while time.time()<end:
     try:
-        h=news()
+        h=news() if in_hours() else []
         if h: push("【AIニュース】悪い見出しを検知",("\n".join(f"・{t}（{a}分前）" for t,l,a in h[:5]))+"\n先物・半導体株の動きを確認。判定（持ち高）は変えません（未検証の通知）。")
         f=futs()
         if f: push("【先物の急落】",("\n".join(f))+"\nニュースの確認を。判定（持ち高）はToolの防御方針Cのまま。")
@@ -151,6 +171,6 @@ while time.time()<end:
             if df: push(("【AI株 一斉急落】" if big>=3 else "【1日の中の急落】"),"\n".join(df)+"\n■＝本番（年5〜15回の下げ幅）□＝早め（年20〜30回）。検証103。判定（持ち高）は防御方針Cのまま。","5" if big else "4")
     except Exception as e: print("ループ失敗",e)
     try:
-        if 8<=datetime.now(JST).hour<16 or ALOG: save_state()
+        if in_hours() or ALOG: save_state()
     except Exception as e: print("状態保存失敗",e)
     time.sleep(180)

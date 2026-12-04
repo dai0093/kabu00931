@@ -2,7 +2,7 @@ name: news_watch
 on:
   workflow_dispatch:
   schedule:
-    - cron: "15 23 * * 0-4"   # 8:15 JST 日本の取引時間
+    - cron: "0 23 * * 0-4"    # 8:00 JST（寄り付きの1時間前）から
     - cron: "0 13 * * 1-5"    # 22:00 JST 米国の取引時間
 permissions:
   contents: write
