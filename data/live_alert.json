@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T16:25+09:00",
+ "at": "2026-12-04T16:28+09:00",
  "date": "2026-12-04",
  "alerts": [
   {
@@ -156,6 +156,12 @@
    "t": "16:25",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Sell-side sidecar (futures market circuit breaker) triggered in both major markets for the first time in 10 trading days… Plunges on OpenAI and Jensen Huang shock - 머니투데이（5分前）\n・コスピ、5％台の急落…OpenAI成長鈍化懸念で両市場に売りサイドカー - 亜州日報（5分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "t": "16:28",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・OpenAI Misses Internal Revenue Targets, Reigniting Fears Over AI Spending Boom - TradingView（27分前）\n・NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs - Stocktwits（6分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
