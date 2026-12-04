@@ -155,6 +155,23 @@ def basket_alarm():
         if fh<=-3.0 and ("B",str(today)) not in seen:
             seen.add(("B",str(today)));out.append(f"【ゆっくり下げ】7銘柄の平均がその日の高値（{bk.idxmax().strftime('%H:%M')}）から{fh:.1f}%。検証105：急落日15/15で出た（空振り16/45）")
     return out
+
+# 検証107：連騰の後の朝の急騰＝反落しやすい（直前5日+15%以上かつ高値が前日比+5%以上 → 引けでマイナス19%・ふだん2%、高値→安値−8%以上15%・ふだん8%）
+def surge_caution():
+    today=datetime.now(JST).date();ups=[];p5=[]
+    for t,n in CB.items():
+        try:
+            d=yf.download(t,period="15d",interval="1d",progress=False,auto_adjust=False);d.columns=[c[0] if isinstance(c,tuple) else c for c in d.columns];d=d.dropna()
+            m=yf.download(t,period="1d",interval="5m",progress=False,auto_adjust=False);m.columns=[c[0] if isinstance(c,tuple) else c for c in m.columns];m=m.dropna()
+            past=d[d.index.date<today].Close
+            if len(past)<6 or not len(m): continue
+            ups.append((float(m.High.max())/float(past.iloc[-1])-1)*100);p5.append((float(past.iloc[-1])/float(past.iloc[-6])-1)*100)
+        except Exception as e: print(t,e)
+    if len(ups)<5: return None
+    u=sum(ups)/len(ups);q=sum(p5)/len(p5);k=("surge",str(today))
+    if u>=5 and q>=15 and k not in seen:
+        seen.add(k);return f"AI関連7銘柄：直前5日で平均{q:+.1f}%上げた後、今朝さらに高値が前日比平均{u:+.1f}%。\n検証107：この形の日は、引けで前日比マイナスになる割合19%（ふだん2%）、高値から安値まで−8%以上崩れる割合15%（ふだん8%）。2023年以降は4日中3日が引けでマイナス（12/4を含む）。\n高値での買い増しは避け、持っているなら『売りの指示』の逆指値を確認。"
+    return None
 end=time.time()+float(os.environ.get("RUN_SEC","20700"))
 while time.time()<end:
     try:
@@ -163,6 +180,10 @@ while time.time()<end:
         f=futs()
         if f: push("【先物の急落】",("\n".join(f))+"\nニュースの確認を。判定（持ち高）はToolの防御方針Cのまま。")
         if 9<=datetime.now(JST).hour<16:
+            n_=datetime.now(JST)
+            if (n_.hour==9) or (n_.hour==10 and n_.minute<=30):
+                sc=surge_caution()
+                if sc: push("【注意】連騰の後の急騰＝反落しやすい形",sc,"4")
             for m in basket_alarm(): push("【AI株 急落の予兆】",m+"\n判定（持ち高）は防御方針Cのまま。","5")
             ca=corr_alarm()
             if ca: push("【AI株 そろって下落＝急落の予兆】",ca,"5")
