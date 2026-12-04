@@ -1,31 +1,31 @@
 {
- "at": "2026-12-04T14:22+09:00",
+ "at": "2026-12-04T14:42+09:00",
  "th": -7.0,
  "hits": [
   {
    "code": "6525",
    "name": "KOKUSAI",
-   "r": -9.7,
-   "price": 5203,
+   "r": -11.2,
+   "price": 5116,
    "prev": 5764,
    "news": [
-    {
-     "title": "ＫＯＫＵＳＡＩ－ＳＭＢＣ日興が目標株価引き下げ NANDフラッシュ向け売上高は過去最高水準へ - Moomoo",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50bkZBY1M3RVJBNlVGN1pOVzBVVEJLdkVHQ3ZLY3FvOVZHandNem5GWXcwZUNjcW1INTNvUDVZblJtdHRZc2dRcDYwN2hYMFA4aF9hRlU0VnFCZw?oc=5",
-     "date": "Fri, 04 Dec 2026 00:44:00 GMT"
-    },
     {
      "title": "KOKUSAI－SMBC日興が目標株価引き下げ NANDフラッシュ向け売上高は過去最高水準へ〔DZH 個別株情報〕(時事通信) - Yahoo!ファイナンス",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ3hoSDJ0T25kcVlDV2FhQXczaERYOHVWVW5Sa1dCQmg3NjdWbFdVSXhCRzBaWmRva2xNcTRWd3lKM1VHN0JXSzkzTE9UMXNfVGFabUQydUQtTlg1T2ZZblpVV0ZhdEVMaXZvbktlcGxpWWRud05GM0xyOVlHemtUaDRLeEx3LWc?oc=5",
      "date": "Fri, 04 Dec 2026 01:06:34 GMT"
+    },
+    {
+     "title": "ＫＯＫＵＳＡＩ－ＳＭＢＣ日興が目標株価引き下げ NANDフラッシュ向け売上高は過去最高水準へ - Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50bkZBY1M3RVJBNlVGN1pOVzBVVEJLdkVHQ3ZLY3FvOVZHandNem5GWXcwZUNjcW1INTNvUDVZblJtdHRZc2dRcDYwN2hYMFA4aF9hRlU0VnFCZw?oc=5",
+     "date": "Fri, 04 Dec 2026 00:44:00 GMT"
     }
    ]
   },
   {
    "code": "8035",
    "name": "東京エレクトロン",
-   "r": -7.2,
-   "price": 8509,
+   "r": -7.7,
+   "price": 8462,
    "prev": 9170,
    "news": [
     {
