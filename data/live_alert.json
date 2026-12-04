@@ -1,13 +1,7 @@
 {
- "at": "2026-12-04T16:43+09:00",
+ "at": "2026-12-04T16:46+09:00",
  "date": "2026-12-04",
  "alerts": [
-  {
-   "t": "14:54",
-   "title": "【AI株 急落の予兆】",
-   "body": "【ゆっくり下げ】7銘柄の平均がその日の高値（10:50）から-11.6%。検証105：急落日15/15で出た（空振り16/45）",
-   "prio": "5"
-  },
   {
    "t": "14:54",
    "title": "【AI株 一斉急落】",
@@ -180,6 +174,12 @@
    "t": "16:40",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・【速報】日経平均株価 午後に下げ幅拡大 オープンAI報道で半導体株に売り - テレ朝NEWS（11分前）\n・AI Encryption Threat: NSA Warning as Google, Apple and 6 Tech Giants Urge Security Upgrade - theopenpress.in（11分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "t": "16:46",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Sam Altman’s OpenAI falls 20% short of its fourth-quarter revenue target as ChatGPT maker eyes potential I - The Economic Times（12分前）\n・Nasdaq futures crash up to 3% as AI jitters return after OpenAI falls short of revenue targets - Moneycontrol.com（7分前）\n・‘At Least 50% Below Where It Should Be’: Fut",
    "prio": "5"
   }
  ],
