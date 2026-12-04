@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T15:25+09:00",
+ "at": "2026-12-04T15:28+09:00",
  "date": "2026-12-04",
  "alerts": [
   {
@@ -61,59 +61,65 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・NVIDIA(エヌビディア)CEO「チップ入りの機器が密輸されている」と上院で証言｜米株はサイバー株が急騰、仮想通貨株は急落 - CRYPTO TIMES（17分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "t": "15:28",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・OpenAI's revenue stalls at a $50B run rate, about 20% below its internal Q4 target, sending AI stocks lower - Dealroom（2分前）\n・OpenAI falls short of internal revenue targets as year-end push intensifies, WSJ reports - TradingView（12分前）\n・NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says Open",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 28040.0,
-   "fh": -10.5,
-   "fp": -6.2,
+   "px": 28095.0,
+   "fh": -10.3,
+   "fp": -6.0,
    "hi_t": "09:35"
   },
   {
    "n": "キオクシア",
-   "px": 9674.0,
-   "fh": -16.0,
-   "fp": -7.2,
+   "px": 9740.0,
+   "fh": -15.4,
+   "fp": -6.6,
    "hi_t": "09:50"
   },
   {
    "n": "イビデン",
-   "px": 6058.0,
-   "fh": -13.5,
-   "fp": -8.3,
+   "px": 6082.0,
+   "fh": -13.2,
+   "fp": -7.9,
    "hi_t": "10:55"
   },
   {
    "n": "フジクラ",
-   "px": 2471.5,
-   "fh": -11.4,
-   "fp": -5.5,
+   "px": 2479.0,
+   "fh": -11.1,
+   "fp": -5.2,
    "hi_t": "09:50"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8478.0,
-   "fh": -8.6,
-   "fp": -8.0,
+   "px": 8495.0,
+   "fh": -8.4,
+   "fp": -7.9,
    "hi_t": "09:30"
   },
   {
    "n": "ソフトバンクG",
-   "px": 3132.0,
-   "fh": -20.2,
-   "fp": -8.7,
+   "px": 3155.0,
+   "fh": -19.6,
+   "fp": -8.1,
    "hi_t": "10:55"
   },
   {
    "n": "半導体ETF",
-   "px": 3190.0,
-   "fh": -9.1,
-   "fp": -6.1,
+   "px": 3199.0,
+   "fh": -8.8,
+   "fp": -5.8,
    "hi_t": "09:50"
   }
  ],
- "avg_fh": -12.8,
- "avg_fp": -7.1
+ "avg_fh": -12.4,
+ "avg_fp": -6.8
 }
