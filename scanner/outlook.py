@@ -119,6 +119,7 @@ cpos = {str(d.date()): i for i, d in enumerate(cal)}
 for e in LG:
     i = cpos.get(e["asOf"]); e.setdefault("result", {})
     if i is None: continue
+    if e["asOf"] != asof and not np.isnan(C.iloc[i]): e["close"] = round(float(C.iloc[i]), 0)  # 2026-12-05修正：途中値（1321補完）で記録された終値を確定値に直す（採点は元から確定値）
     for k in P:
         h = int(k.split("d")[0])
         if k in e["result"] or i + h >= len(C) - 1: continue
