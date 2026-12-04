@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T16:18+09:00",
+ "at": "2026-12-04T16:22+09:00",
  "date": "2026-12-04",
  "alerts": [
   {
@@ -144,6 +144,12 @@
    "t": "16:18",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・South Korean Stocks Plunge 5%, Discontinue Six-Session Winning Streak on OpenAI Q4 Revenue Target Slump - www.marketscreener.com（4分前）\n・韓国株5%安、OpenAIの売上高鈍化懸念で - Chosunbiz（5分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "t": "16:22",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・AI stocks tumble as OpenAI expected to miss revenue targets - Business Post（4分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
