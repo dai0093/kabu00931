@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T15:32+09:00",
+ "at": "2026-12-04T15:35+09:00",
  "date": "2026-12-04",
  "alerts": [
   {
@@ -73,59 +73,65 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Nasdaq futures fall 2.5% amid reports OpenAI is missing revenue targets - FlipItMoney（1分前）\n・U.S. Congress Expands NVIDIA Probe to Broader Operations - 조선일보（5分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "t": "15:35",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・OpenAI falls short of internal revenue targets as year-end push intensifies, WSJ reports - Seeking Alpha（18分前）\n・NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target - Yahoo Finance（25分前）\n・Bill Gates Warns of AI Risks: \"Major Cyberattacks Will Happen Every ",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 28095.0,
-   "fh": -10.3,
-   "fp": -6.0,
+   "px": 28015.0,
+   "fh": -10.6,
+   "fp": -6.3,
    "hi_t": "09:35"
   },
   {
    "n": "キオクシア",
-   "px": 9742.0,
-   "fh": -15.4,
-   "fp": -6.6,
+   "px": 9693.0,
+   "fh": -15.8,
+   "fp": -7.0,
    "hi_t": "09:50"
   },
   {
    "n": "イビデン",
-   "px": 6101.0,
-   "fh": -12.9,
-   "fp": -7.6,
+   "px": 6087.0,
+   "fh": -13.1,
+   "fp": -7.8,
    "hi_t": "10:55"
   },
   {
    "n": "フジクラ",
-   "px": 2480.5,
-   "fh": -11.1,
-   "fp": -5.1,
+   "px": 2472.0,
+   "fh": -11.4,
+   "fp": -5.5,
    "hi_t": "09:50"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8510.0,
-   "fh": -8.3,
-   "fp": -7.7,
+   "px": 8493.0,
+   "fh": -8.5,
+   "fp": -7.9,
    "hi_t": "09:30"
   },
   {
    "n": "ソフトバンクG",
-   "px": 3174.0,
-   "fh": -19.1,
-   "fp": -7.5,
+   "px": 3162.0,
+   "fh": -19.4,
+   "fp": -7.9,
    "hi_t": "10:55"
   },
   {
    "n": "半導体ETF",
-   "px": 3202.0,
-   "fh": -8.7,
-   "fp": -5.7,
+   "px": 3191.0,
+   "fh": -9.0,
+   "fp": -6.1,
    "hi_t": "09:50"
   }
  ],
- "avg_fh": -12.3,
- "avg_fp": -6.6
+ "avg_fh": -12.5,
+ "avg_fp": -6.9
 }
