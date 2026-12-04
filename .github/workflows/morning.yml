@@ -20,6 +20,22 @@ jobs:
       - run: python3 scanner/risk_refresh.py || echo "市場リスク更新失敗"
         working-directory: .
         env: { PYTHONPATH: scanner }
+      - name: 米国の終値で取り直しが済んでいなければ更新を起動（定時の実行が飛ばされた時の予備）
+        run: |
+          python3 - <<'PY'
+          import json,datetime,subprocess
+          a=json.load(open("data/assets.json"));u=a.get("updatedAt","")
+          t=datetime.datetime.fromisoformat(u.replace("Z","+00:00"))
+          now=datetime.datetime.now(datetime.timezone.utc)
+          # 米国の引け（UTC21:00）より前の更新のままなら起動
+          close=now.replace(hour=21,minute=0,second=0,microsecond=0)
+          if close>now: close-=datetime.timedelta(days=1)
+          if t<close+datetime.timedelta(minutes=20):
+              print("米国の終値が未反映", u); subprocess.run(["gh","workflow","run","finwatch.yml","-R","${{ github.repository }}"])
+          else: print("反映済み", u)
+          PY
+        env:
+          GH_TOKEN: ${{ github.token }}
       - run: python3 scanner/morning.py
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
