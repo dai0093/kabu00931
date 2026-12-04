@@ -103,162 +103,169 @@
    "date": "2026-10-30",
    "value": 6507512,
    "value_def": 6406763,
-   "target": 0.5,
+   "target": 1.0,
    "nikkei": 6417860
   },
   {
    "date": "2026-11-02",
    "value": 6484418,
-   "value_def": 6403354,
+   "value_def": 6399945,
    "target": 0.5,
    "nikkei": 6396742
   },
   {
    "date": "2026-11-04",
    "value": 6434006,
-   "value_def": 6360470,
+   "value_def": 6357083,
    "target": 0.5,
    "nikkei": 6306165
   },
   {
    "date": "2026-11-05",
    "value": 6580877,
-   "value_def": 6296198,
+   "value_def": 6292846,
    "target": 0.5,
    "nikkei": 6193533
   },
   {
    "date": "2026-11-06",
    "value": 6042646,
-   "value_def": 6134605,
+   "value_def": 6131338,
    "target": 0.0,
    "nikkei": 5824106
   },
   {
    "date": "2026-11-09",
    "value": 6200666,
-   "value_def": 6134605,
+   "value_def": 6131338,
    "target": 0.0,
    "nikkei": 5960061
   },
   {
    "date": "2026-11-10",
    "value": 6212345,
-   "value_def": 6134605,
+   "value_def": 6131338,
    "target": 0.0,
    "nikkei": 6130833
   },
   {
    "date": "2026-11-11",
    "value": 6269200,
-   "value_def": 6134605,
+   "value_def": 6131338,
    "target": 0.0,
    "nikkei": 6210842
   },
   {
    "date": "2026-11-12",
    "value": 6249895,
-   "value_def": 6134605,
+   "value_def": 6131338,
    "target": 0.0,
    "nikkei": 6167316
   },
   {
    "date": "2026-11-13",
    "value": 6303460,
-   "value_def": 6134605,
+   "value_def": 6131338,
    "target": 0.0,
    "nikkei": 6200069
   },
   {
    "date": "2026-11-16",
    "value": 6264626,
-   "value_def": 6134605,
+   "value_def": 6131338,
    "target": 0.0,
    "nikkei": 6049957
   },
   {
    "date": "2026-11-17",
    "value": 6228482,
-   "value_def": 6134605,
+   "value_def": 6131338,
    "target": 0.0,
    "nikkei": 5968673
   },
   {
    "date": "2026-11-18",
    "value": 6192751,
-   "value_def": 6134605,
+   "value_def": 6131338,
    "target": 0.0,
    "nikkei": 5985288
   },
   {
    "date": "2026-11-19",
    "value": 6232923,
-   "value_def": 6134605,
+   "value_def": 6131338,
    "target": 0.0,
    "nikkei": 6027871
   },
   {
    "date": "2026-11-20",
    "value": 6049001,
-   "value_def": 6134605,
+   "value_def": 6131338,
    "target": 0.0,
    "nikkei": 5722892
   },
   {
    "date": "2026-11-24",
    "value": 6202109,
-   "value_def": 6134605,
+   "value_def": 6131338,
    "target": 0.0,
    "nikkei": 5946790
   },
   {
    "date": "2026-11-25",
    "value": 6238207,
-   "value_def": 6134605,
+   "value_def": 6131338,
    "target": 0.0,
    "nikkei": 5781197
   },
   {
    "date": "2026-11-26",
    "value": 6224015,
-   "value_def": 6134605,
+   "value_def": 6131338,
    "target": 0.0,
    "nikkei": 5830635
   },
   {
    "date": "2026-11-27",
    "value": 6281814,
-   "value_def": 6134605,
+   "value_def": 6131338,
    "target": 0.0,
    "nikkei": 5953531
   },
   {
    "date": "2026-11-30",
    "value": 6310836,
-   "value_def": 6134605,
+   "value_def": 6131338,
    "target": 0.0,
    "nikkei": 6091404
   },
   {
    "date": "2026-12-01",
    "value": 6297797,
-   "value_def": 6134605,
+   "value_def": 6131338,
    "target": 0.0,
    "nikkei": 6120315
   },
   {
    "date": "2026-12-02",
    "value": 6309073,
-   "value_def": 6134605,
+   "value_def": 6131338,
    "target": 0.0,
    "nikkei": 6148391
   },
   {
    "date": "2026-12-03",
    "value": 6432398,
-   "value_def": 6134605,
+   "value_def": 6131338,
    "target": 0.0,
    "nikkei": 6247480
+  },
+  {
+   "date": "2026-12-04",
+   "value": 6331433,
+   "value_def": 6131338,
+   "target": 0.0,
+   "nikkei": 6090120
   }
  ],
  "trades": [
