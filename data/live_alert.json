@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T15:50+09:00",
+ "at": "2026-12-04T15:54+09:00",
  "date": "2026-12-04",
  "alerts": [
   {
@@ -96,6 +96,12 @@
    "t": "15:50",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Bitcoin plunges to two-year low amid AI security fears - Latest news from Azerbaijan（19分前）\n・半導体急落で押し目買いに賭ける…ヒョンデ・モービスは売却【株式投資の達人は今】 - 매일경제（19分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "t": "15:54",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Nvidia CEO Jensen Huang has admitted to extramarital affairs and said he did not believe he had shared sensitive or confidential information with Alice Huang, a former Megaspeed executive. In a written statement ahead of Tuesday's closed-door interview wit - Instagram（6分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
