@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T15:09+09:00",
+ "at": "2026-12-07T15:12+09:00",
  "date": "2026-12-07",
  "alerts": [
   {
@@ -157,56 +157,62 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipm - Benzinga（10分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "t": "15:12",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Taiwan Stocks Plunge 5% as Nvidia Reviews Chip Shipments - cwibc.co.id（3分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 27940.0,
+   "px": 27945.0,
    "fh": -4.5,
    "fp": -0.1,
    "hi_t": "09:00"
   },
   {
    "n": "キオクシア",
-   "px": 10390.0,
-   "fh": -4.9,
-   "fp": 6.9,
+   "px": 10315.0,
+   "fh": -5.6,
+   "fp": 6.1,
    "hi_t": "09:25"
   },
   {
    "n": "イビデン",
-   "px": 5852.0,
-   "fh": -8.7,
-   "fp": -4.1,
+   "px": 5841.0,
+   "fh": -8.8,
+   "fp": -4.2,
    "hi_t": "09:00"
   },
   {
    "n": "フジクラ",
-   "px": 2336.0,
-   "fh": -6.7,
-   "fp": -5.6,
+   "px": 2338.5,
+   "fh": -6.6,
+   "fp": -5.5,
    "hi_t": "09:00"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8319.0,
+   "px": 8318.0,
    "fh": -6.4,
    "fp": -1.9,
    "hi_t": "09:00"
   },
   {
    "n": "ソフトバンクG",
-   "px": 3113.0,
+   "px": 3114.0,
    "fh": -3.7,
    "fp": -1.4,
    "hi_t": "09:00"
   },
   {
    "n": "半導体ETF",
-   "px": 3181.0,
-   "fh": -7.1,
-   "fp": -0.4,
+   "px": 3175.0,
+   "fh": -7.3,
+   "fp": -0.6,
    "hi_t": "09:00"
   }
  ],
@@ -242,6 +248,10 @@
   [
    "news",
    "nvidiadelaysquarterlyfilingasb"
+  ],
+  [
+   "news",
+   "taiwanstocksplunge5asnvidiarev"
   ],
   [
    "news",
@@ -352,6 +362,6 @@
    "trumpdemanded50cutofnvidiachin"
   ]
  ],
- "avg_fh": -6.0,
- "avg_fp": -0.9
+ "avg_fh": -6.1,
+ "avg_fp": -1.1
 }
