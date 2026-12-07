@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T15:18+09:00",
+ "at": "2026-12-07T15:21+09:00",
  "date": "2026-12-07",
  "alerts": [
   {
@@ -175,34 +175,40 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Taiwan Stocks Plunge 5.07% as AI Supply-Chain Fears Hit Markets - www.tokenpost.com（8分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "t": "15:21",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・GITEX 2026: UAE AI minister warns speed of adoption will determine economic winners - Gulf News（8分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 27895.0,
-   "fh": -4.6,
+   "px": 27870.0,
+   "fh": -4.7,
    "fp": -0.3,
    "hi_t": "09:00"
   },
   {
    "n": "キオクシア",
-   "px": 10345.0,
-   "fh": -5.3,
-   "fp": 6.5,
+   "px": 10355.0,
+   "fh": -5.2,
+   "fp": 6.6,
    "hi_t": "09:25"
   },
   {
    "n": "イビデン",
-   "px": 5851.0,
-   "fh": -8.7,
-   "fp": -4.1,
+   "px": 5846.0,
+   "fh": -8.8,
+   "fp": -4.2,
    "hi_t": "09:00"
   },
   {
    "n": "フジクラ",
-   "px": 2347.5,
-   "fh": -6.2,
+   "px": 2346.0,
+   "fh": -6.3,
    "fp": -5.2,
    "hi_t": "09:00"
   },
@@ -215,9 +221,9 @@
   },
   {
    "n": "ソフトバンクG",
-   "px": 3136.0,
-   "fh": -3.0,
-   "fp": -0.7,
+   "px": 3134.0,
+   "fh": -3.1,
+   "fp": -0.8,
    "hi_t": "09:00"
   },
   {
@@ -232,6 +238,10 @@
   [
    "news",
    "nvidia株の売り圧力でアジア株式市場が下落idnfina"
+  ],
+  [
+   "news",
+   "gitex2026uaeaiministerwarnsspe"
   ],
   [
    "news",
