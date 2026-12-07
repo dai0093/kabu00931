@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-07",
- "updatedAt": "2026-12-08T06:39+09:00",
+ "updatedAt": "2026-12-08T06:59+09:00",
  "provisional": true,
  "policy": "C",
  "target": 0.0,
@@ -147,7 +147,7 @@
   "nk1": -0.61,
   "nk5": -0.82,
   "sox_prev": -6.4,
-  "jp_d1": -3.2
+  "jp_d1": -1.6
  },
  "note": "",
  "loosen_warn": []
