@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T14:47+09:00",
+ "at": "2026-12-07T14:50+09:00",
  "date": "2026-12-07",
  "alerts": [
   {
@@ -127,56 +127,62 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Warner: We're Going To Look Pretty Stupid If We Have Some Kind Of Meltdown Over AI \"Circular Financing\" - RealClearPolitics（5分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "t": "14:50",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Taiwan Joins US Probe Into AI Server Diversion to China - Dainik Jagran MP CG（3分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 28135.0,
+   "px": 28150.0,
    "fh": -3.8,
-   "fp": 0.6,
+   "fp": 0.7,
    "hi_t": "09:00"
   },
   {
    "n": "キオクシア",
-   "px": 10465.0,
-   "fh": -4.2,
-   "fp": 7.7,
+   "px": 10500.0,
+   "fh": -3.9,
+   "fp": 8.0,
    "hi_t": "09:25"
   },
   {
    "n": "イビデン",
-   "px": 5895.0,
+   "px": 5896.0,
    "fh": -8.0,
-   "fp": -3.4,
+   "fp": -3.3,
    "hi_t": "09:00"
   },
   {
    "n": "フジクラ",
-   "px": 2353.0,
+   "px": 2352.5,
    "fh": -6.0,
    "fp": -4.9,
    "hi_t": "09:00"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8337.0,
-   "fh": -6.2,
+   "px": 8342.0,
+   "fh": -6.1,
    "fp": -1.6,
    "hi_t": "09:00"
   },
   {
    "n": "ソフトバンクG",
-   "px": 3106.0,
-   "fh": -3.9,
-   "fp": -1.6,
+   "px": 3115.0,
+   "fh": -3.6,
+   "fp": -1.4,
    "hi_t": "09:00"
   },
   {
    "n": "半導体ETF",
-   "px": 3193.0,
+   "px": 3196.0,
    "fh": -6.7,
-   "fp": 0.0,
+   "fp": 0.1,
    "hi_t": "09:00"
   }
  ],
@@ -278,6 +284,10 @@
   ],
   [
    "news",
+   "taiwanjoinsusprobeintoaiserver"
+  ],
+  [
+   "news",
    "trendforcecuts2027aiservergrow"
   ],
   [
@@ -302,6 +312,6 @@
    "trumpdemanded50cutofnvidiachin"
   ]
  ],
- "avg_fh": -5.5,
- "avg_fp": -0.5
+ "avg_fh": -5.4,
+ "avg_fp": -0.3
 }
