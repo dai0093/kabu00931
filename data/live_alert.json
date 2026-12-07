@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T14:34+09:00",
+ "at": "2026-12-07T14:37+09:00",
  "date": "2026-12-07",
  "alerts": [
   {
@@ -115,56 +115,62 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・FBI Launches Foreign Agent Probe Into Alice Huang After Nvidia CEO Jensen Huang Acknowledged Affair In Co - Benzinga（7分前）\n・アジア株 台湾急落、エヌビディア懸念波及 韓国LGエネ迅速対応評価で下げ縮小 - みんかぶ FX/為替（14分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "t": "14:37",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・US conducting criminal probe against Alice Huang in Nvidia’s Jensen Huang case: report - The Business Times（6分前）\n・US Attorney General says he sees no evidence Jensen Huang or Nvidia broke criminal law, as smuggling probe continues - dotdotnews（14分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 28155.0,
-   "fh": -3.8,
+   "px": 28170.0,
+   "fh": -3.7,
    "fp": 0.7,
    "hi_t": "09:00"
   },
   {
    "n": "キオクシア",
-   "px": 10410.0,
-   "fh": -4.7,
-   "fp": 7.1,
+   "px": 10345.0,
+   "fh": -5.3,
+   "fp": 6.5,
    "hi_t": "09:25"
   },
   {
    "n": "イビデン",
-   "px": 5907.0,
-   "fh": -7.8,
-   "fp": -3.2,
+   "px": 5900.0,
+   "fh": -7.9,
+   "fp": -3.3,
    "hi_t": "09:00"
   },
   {
    "n": "フジクラ",
-   "px": 2344.0,
-   "fh": -6.3,
-   "fp": -5.3,
+   "px": 2340.5,
+   "fh": -6.5,
+   "fp": -5.4,
    "hi_t": "09:00"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8324.0,
-   "fh": -6.3,
-   "fp": -1.8,
+   "px": 8315.0,
+   "fh": -6.4,
+   "fp": -1.9,
    "hi_t": "09:00"
   },
   {
    "n": "ソフトバンクG",
-   "px": 3098.0,
+   "px": 3097.0,
    "fh": -4.2,
    "fp": -1.9,
    "hi_t": "09:00"
   },
   {
    "n": "半導体ETF",
-   "px": 3192.0,
-   "fh": -6.8,
-   "fp": -0.0,
+   "px": 3186.0,
+   "fh": -7.0,
+   "fp": -0.2,
    "hi_t": "09:00"
   }
  ],
@@ -200,6 +206,10 @@
   [
    "news",
    "nvidiadelaysquarterlyfilingasb"
+  ],
+  [
+   "news",
+   "usconductingcriminalprobeagain"
   ],
   [
    "news",
@@ -269,6 +279,10 @@
    "アジア株台湾急落エヌビディア懸念波及韓国lgエネ迅速対応評価"
   ],
   [
+   "news",
+   "usattorneygeneralsaysheseesnoe"
+  ],
+  [
    "8035.T",
    "2026-12-07",
    "早め"
@@ -278,6 +292,6 @@
    "trumpdemanded50cutofnvidiachin"
   ]
  ],
- "avg_fh": -5.7,
- "avg_fp": -0.6
+ "avg_fh": -5.9,
+ "avg_fp": -0.8
 }
