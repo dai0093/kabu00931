@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T13:50+09:00",
+ "at": "2026-12-07T13:53+09:00",
  "date": "2026-12-07",
  "alerts": [
   {
@@ -79,56 +79,62 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・'I'm A Preacher, Your Sins' Warnock SILENCES Nvidia CEO Jensen Huang Counting His Sins In Hearing - Oneindia（16分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "t": "13:53",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Nvidia and Jensen Huang have not broken any US laws, says Attorney General amid ongoing probe - Digit（22分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 27795.0,
-   "fh": -5.0,
-   "fp": -0.6,
+   "px": 27845.0,
+   "fh": -4.8,
+   "fp": -0.4,
    "hi_t": "09:00"
   },
   {
    "n": "キオクシア",
-   "px": 10445.0,
-   "fh": -4.4,
-   "fp": 7.5,
+   "px": 10485.0,
+   "fh": -4.0,
+   "fp": 7.9,
    "hi_t": "09:25"
   },
   {
    "n": "イビデン",
-   "px": 5855.0,
-   "fh": -8.6,
-   "fp": -4.0,
+   "px": 5871.0,
+   "fh": -8.4,
+   "fp": -3.8,
    "hi_t": "09:00"
   },
   {
    "n": "フジクラ",
-   "px": 2337.0,
-   "fh": -6.6,
-   "fp": -5.6,
+   "px": 2341.0,
+   "fh": -6.5,
+   "fp": -5.4,
    "hi_t": "09:00"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8319.0,
-   "fh": -6.4,
-   "fp": -1.9,
+   "px": 8325.0,
+   "fh": -6.3,
+   "fp": -1.8,
    "hi_t": "09:00"
   },
   {
    "n": "ソフトバンクG",
-   "px": 3090.0,
-   "fh": -4.4,
-   "fp": -2.2,
+   "px": 3099.0,
+   "fh": -4.1,
+   "fp": -1.9,
    "hi_t": "09:00"
   },
   {
    "n": "半導体ETF",
-   "px": 3180.0,
-   "fh": -7.1,
-   "fp": -0.4,
+   "px": 3186.0,
+   "fh": -7.0,
+   "fp": -0.2,
    "hi_t": "09:00"
   }
  ],
@@ -136,6 +142,10 @@
   [
    "news",
    "相場展望12月7日号米国株米国問題児エヌビディアに続いてオー"
+  ],
+  [
+   "news",
+   "nvidiaandjensenhuanghavenotbro"
   ],
   [
    "B",
@@ -210,6 +220,6 @@
    "trumpdemanded50cutofnvidiachin"
   ]
  ],
- "avg_fh": -6.1,
- "avg_fp": -1.0
+ "avg_fh": -5.9,
+ "avg_fp": -0.8
 }
