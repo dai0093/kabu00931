@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T13:44+09:00",
+ "at": "2026-12-07T13:47+09:00",
  "date": "2026-12-07",
  "alerts": [
   {
@@ -67,49 +67,55 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Trump demanded 50% cut of Nvidia China chip sales, Huang testifies - Korea JoongAng Daily（6分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "t": "13:47",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Bitcoin plunges to nearly 3-year low as fears of AI cracking crypto locks shake investors - India Today（7分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 27725.0,
-   "fh": -5.2,
+   "px": 27710.0,
+   "fh": -5.3,
    "fp": -0.9,
    "hi_t": "09:00"
   },
   {
    "n": "キオクシア",
-   "px": 10390.0,
+   "px": 10395.0,
    "fh": -4.9,
-   "fp": 6.9,
+   "fp": 7.0,
    "hi_t": "09:25"
   },
   {
    "n": "イビデン",
-   "px": 5839.0,
+   "px": 5835.0,
    "fh": -8.9,
    "fp": -4.3,
    "hi_t": "09:00"
   },
   {
    "n": "フジクラ",
-   "px": 2333.5,
+   "px": 2331.5,
    "fh": -6.8,
-   "fp": -5.7,
+   "fp": -5.8,
    "hi_t": "09:00"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8286.0,
+   "px": 8278.0,
    "fh": -6.8,
-   "fp": -2.2,
+   "fp": -2.3,
    "hi_t": "09:00"
   },
   {
    "n": "ソフトバンクG",
-   "px": 3087.0,
-   "fh": -4.5,
-   "fp": -2.2,
+   "px": 3085.0,
+   "fh": -4.6,
+   "fp": -2.3,
    "hi_t": "09:00"
   },
   {
@@ -163,6 +169,10 @@
   [
    "news",
    "bigtrendscitigroupcutsnvidianv"
+  ],
+  [
+   "news",
+   "bitcoinplungestonearly3yearlow"
   ],
   [
    "news",
