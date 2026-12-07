@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T14:50+09:00",
+ "at": "2026-12-07T14:53+09:00",
  "date": "2026-12-07",
  "alerts": [
   {
@@ -133,56 +133,62 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Taiwan Joins US Probe Into AI Server Diversion to China - Dainik Jagran MP CG（3分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "t": "14:53",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Taiwan Joins US Investigation Into AI Server Diversion to China After Jensen Huang's Congressional Hearing - Dainik Jagran MP CG（6分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 28150.0,
-   "fh": -3.8,
-   "fp": 0.7,
+   "px": 28120.0,
+   "fh": -3.9,
+   "fp": 0.6,
    "hi_t": "09:00"
   },
   {
    "n": "キオクシア",
-   "px": 10500.0,
-   "fh": -3.9,
-   "fp": 8.0,
+   "px": 10435.0,
+   "fh": -4.5,
+   "fp": 7.4,
    "hi_t": "09:25"
   },
   {
    "n": "イビデン",
-   "px": 5896.0,
-   "fh": -8.0,
-   "fp": -3.3,
+   "px": 5872.0,
+   "fh": -8.4,
+   "fp": -3.7,
    "hi_t": "09:00"
   },
   {
    "n": "フジクラ",
-   "px": 2352.5,
-   "fh": -6.0,
-   "fp": -4.9,
+   "px": 2346.0,
+   "fh": -6.3,
+   "fp": -5.2,
    "hi_t": "09:00"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8342.0,
-   "fh": -6.1,
-   "fp": -1.6,
+   "px": 8327.0,
+   "fh": -6.3,
+   "fp": -1.8,
    "hi_t": "09:00"
   },
   {
    "n": "ソフトバンクG",
-   "px": 3115.0,
-   "fh": -3.6,
-   "fp": -1.4,
+   "px": 3111.0,
+   "fh": -3.8,
+   "fp": -1.5,
    "hi_t": "09:00"
   },
   {
    "n": "半導体ETF",
-   "px": 3196.0,
-   "fh": -6.7,
-   "fp": 0.1,
+   "px": 3189.0,
+   "fh": -6.9,
+   "fp": -0.1,
    "hi_t": "09:00"
   }
  ],
@@ -272,6 +278,10 @@
   ],
   [
    "news",
+   "taiwanjoinsusinvestigationinto"
+  ],
+  [
+   "news",
    "台湾株一時5急落エヌビディアが米規制順守で半導体出荷を再点検"
   ],
   [
@@ -312,6 +322,6 @@
    "trumpdemanded50cutofnvidiachin"
   ]
  ],
- "avg_fh": -5.4,
- "avg_fp": -0.3
+ "avg_fh": -5.7,
+ "avg_fp": -0.6
 }
