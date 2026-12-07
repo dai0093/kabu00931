@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T15:15+09:00",
+ "at": "2026-12-07T15:18+09:00",
  "date": "2026-12-07",
  "alerts": [
   {
@@ -169,56 +169,62 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Nvidia Taiwan Employee Tied to Smuggling of 74 AI Servers to China; U.S., Taiwan Launch Joint Probe - BigGo Finance（10分前）\n・TrendForce cuts 2027 AI server shipment growth forecast to 30% - Telecompaper（1分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "t": "15:18",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Taiwan Stocks Plunge 5.07% as AI Supply-Chain Fears Hit Markets - www.tokenpost.com（8分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 27905.0,
+   "px": 27895.0,
    "fh": -4.6,
-   "fp": -0.2,
+   "fp": -0.3,
    "hi_t": "09:00"
   },
   {
    "n": "キオクシア",
-   "px": 10325.0,
-   "fh": -5.5,
-   "fp": 6.2,
+   "px": 10345.0,
+   "fh": -5.3,
+   "fp": 6.5,
    "hi_t": "09:25"
   },
   {
    "n": "イビデン",
-   "px": 5843.0,
-   "fh": -8.8,
-   "fp": -4.2,
+   "px": 5851.0,
+   "fh": -8.7,
+   "fp": -4.1,
    "hi_t": "09:00"
   },
   {
    "n": "フジクラ",
-   "px": 2342.0,
-   "fh": -6.4,
-   "fp": -5.4,
+   "px": 2347.5,
+   "fh": -6.2,
+   "fp": -5.2,
    "hi_t": "09:00"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8312.0,
-   "fh": -6.5,
-   "fp": -1.9,
+   "px": 8324.0,
+   "fh": -6.3,
+   "fp": -1.8,
    "hi_t": "09:00"
   },
   {
    "n": "ソフトバンクG",
-   "px": 3121.0,
-   "fh": -3.5,
-   "fp": -1.2,
+   "px": 3136.0,
+   "fh": -3.0,
+   "fp": -0.7,
    "hi_t": "09:00"
   },
   {
    "n": "半導体ETF",
-   "px": 3175.0,
-   "fh": -7.3,
-   "fp": -0.6,
+   "px": 3178.0,
+   "fh": -7.2,
+   "fp": -0.5,
    "hi_t": "09:00"
   }
  ],
@@ -328,6 +334,10 @@
   ],
   [
    "news",
+   "taiwanstocksplunge507asaisuppl"
+  ],
+  [
+   "news",
    "台湾株一時5急落エヌビディアが米規制順守で半導体出荷を再点検"
   ],
   [
@@ -376,6 +386,6 @@
    "trumpdemanded50cutofnvidiachin"
   ]
  ],
- "avg_fh": -6.1,
- "avg_fp": -1.0
+ "avg_fh": -5.9,
+ "avg_fp": -0.9
 }
