@@ -1,190 +1,94 @@
 {
- "at": "2026-12-04T23:17+09:00",
- "date": "2026-12-04",
+ "at": "2026-12-07T12:56+09:00",
+ "date": "2026-12-07",
  "alerts": [
   {
-   "t": "14:57",
-   "title": "【AI株 一斉急落】",
-   "body": "■フジクラ 高値2,790（09:50）から-11.3%・前日比-5.3%（基準−11.0%）\n■＝本番（年5〜15回の下げ幅）□＝早め（年20〜30回）。検証103。",
+   "t": "12:56",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Microsoft AI CEO Mustafa Suleyman warns of self-sustaining agents - TechGig（11分前）\n・Congress Misses Opportunity to Press Huang on NVIDIA Chips to Russia - The South Shore Press（22分前）\n・\"Big Trends\": Citigroup cuts NVIDIA (NVDA.US) price target to $190, saying governance issues temporarily overshadow ",
    "prio": "5"
   },
   {
-   "t": "15:00",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・OpenAI misses internal revenue target as growth slows - Traders Union（6分前）\n・【速報】日経平均株価　一時6万円割れ　オープンAI報道で半導体株に売り - ｄメニューニュース（10分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "15:03",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Stocks Slump on AI Revenue Concerns, Bitcoin Falls: Markets Wrap - Bloomberg.com（7分前）\n・【速報】日経平均株価 一時6万円割れ オープンAIに関する報道で半導体株に売り（テレビ朝日系（ANN）） - Yahoo!ニュース（11分前）\n・【速報】日経平均株価 一時6万円割れ オープンAI報道で半導体株に売り – Quebee キュエビー - QAB 琉球朝日放送（13分前）\n・日経平均1700円超安、6万円割れ 「オープンAI苦戦」で半導体に売り - 日本経済新聞（11分前）\n・Nvidia CEO Jense",
-   "prio": "5"
-  },
-  {
-   "t": "15:10",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・OpenAI Revenue Growth Slowing? GPT-6.2 Cools, Annualized Revenue Stalls at $50 Billion - TradingKey（1分前）\n・【速報】日経平均株価 一時1500円以上値下がり オープンAIの売上高見通しが社内目標を下回ることが影響か - Excite エキサイト（26分前）\n・Nvidia lawyer says former Megaspeed executive sought job, contradicts CEO on key issues - Red Lake Nation News（10分前）\n",
-   "prio": "5"
-  },
-  {
-   "t": "15:16",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target - Stocktwits（28分前）\n・日経平均1800円超安、6万円割れ 「オープンAI苦戦」で半導体に売り - 日本経済新聞（12分前）\n・Nvidia CEO Jensen Huang Loses Top-Secret Nuclear Clearance as Congress Expands China Probe - BigGo Finance（21分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "15:22",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・NVIDIA(エヌビディア)CEO「チップ入りの機器が密輸されている」と上院で証言｜米株はサイバー株が急騰、仮想通貨株は急落 - CRYPTO TIMES（17分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "15:28",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・OpenAI's revenue stalls at a $50B run rate, about 20% below its internal Q4 target, sending AI stocks lower - Dealroom（2分前）\n・OpenAI falls short of internal revenue targets as year-end push intensifies, WSJ reports - TradingView（12分前）\n・NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says Open",
-   "prio": "5"
-  },
-  {
-   "t": "15:32",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Nasdaq futures fall 2.5% amid reports OpenAI is missing revenue targets - FlipItMoney（1分前）\n・U.S. Congress Expands NVIDIA Probe to Broader Operations - 조선일보（5分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "15:35",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・OpenAI falls short of internal revenue targets as year-end push intensifies, WSJ reports - Seeking Alpha（18分前）\n・NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target - Yahoo Finance（25分前）\n・Bill Gates Warns of AI Risks: \"Major Cyberattacks Will Happen Every ",
-   "prio": "5"
-  },
-  {
-   "t": "15:38",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Bill Gates Warns Of Anthropic, OpenAI And Elon Musk's 'Unprecedented' Power - Forbes Middle East（2分前）\n・Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia’s stock - Chattanooga Times Free Press（14分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "15:41",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・暗号のＡＩ脅威、米が警告 - 大分合同新聞（8分前）\n・Warnock presses Nvidia CEO on $25M donation to 'Trump's ballroom' - Modern Ghana（11分前）\n・Senators grill Jensen Huang: Admission of infidelity, chip smuggling, questions about Elvis and more - شبكة تواصل الإخبارية（5分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "15:50",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Bitcoin plunges to two-year low amid AI security fears - Latest news from Azerbaijan（19分前）\n・半導体急落で押し目買いに賭ける…ヒョンデ・モービスは売却【株式投資の達人は今】 - 매일경제（19分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "15:54",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Nvidia CEO Jensen Huang has admitted to extramarital affairs and said he did not believe he had shared sensitive or confidential information with Alice Huang, a former Megaspeed executive. In a written statement ahead of Tuesday's closed-door interview wit - Instagram（6分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "16:00",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Nasdaq 100 futures drop 2.6% on OpenAI sales miss news, Wall Street Journal reports - Traders Union（24分前）\n・Jensen Huang discloses relationship amid probe into alleged chip diversion - Bol News（19分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "16:03",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Nikkei Falls More Than 1,500 Points Intraday as AI, Semiconductor Stocks Sold on Report OpenAI Revenue Missing Targets - finance.biggo.com（8分前）\n・Crypto market value sinks below $2 trillion on AI, quantum panic - Luxembourg Times（0分前）\n・Nvidia turmoil accelerates global investors' sell-off of TSMC sh",
-   "prio": "5"
-  },
-  {
-   "t": "16:06",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・‘Time to Hold Lutnick Accountable’: Ro Khanna Calls for Impeachment Over Stalled Nvidia Chip Export Probes - Benzinga（6分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "16:09",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Warren questions Nvidia chip smuggling inquiries, raises concern over company investigation - www.tokenpost.com（29分前）\n・Nscale Delays IPO to Next Year as AI Data Center Funding Pressure Hits CoreWeave (CRWV) and Nebius (NBIS) - GuruFocus（4分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "16:12",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・OpenAI's annualized revenue stalls at $50B, misses target by 20% - NewsBytes（6分前）\n・オープンAIの成長ストップでAI株が急落：バブル崩壊の懸念強まる - アゴラ 言論プラットフォーム（7分前）\n・Why Is Anthropic (ANT) Stock Up 8% Today? NSA Encryption Warning and Record High Explained - MEXC（6分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "16:15",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・韓国株、半導体急落で個人の大口投資家が「拾い買い」…Samsung ElectronicsとSKハイニックスを同時買い - BigGo ファイナンス（19分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "16:18",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・South Korean Stocks Plunge 5%, Discontinue Six-Session Winning Streak on OpenAI Q4 Revenue Target Slump - www.marketscreener.com（4分前）\n・韓国株5%安、OpenAIの売上高鈍化懸念で - Chosunbiz（5分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "16:22",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・AI stocks tumble as OpenAI expected to miss revenue targets - Business Post（4分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "16:25",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Sell-side sidecar (futures market circuit breaker) triggered in both major markets for the first time in 10 trading days… Plunges on OpenAI and Jensen Huang shock - 머니투데이（5分前）\n・コスピ、5％台の急落…OpenAI成長鈍化懸念で両市場に売りサイドカー - 亜州日報（5分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "16:28",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・OpenAI Misses Internal Revenue Targets, Reigniting Fears Over AI Spending Boom - TradingView（27分前）\n・NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs - Stocktwits（6分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "16:31",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ - Reuters（5分前）\n・オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ(ロイター) - Yahoo!ファイナンス（5分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "16:34",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・OpenAI falls short of internal fourth-quarter revenue targets, report says - BusinessLine（25分前）\n・NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs - TradingView（14分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "16:37",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・OpenAI Has Missed Its Internal Revenue Targets By 20% Because Of Lackluster Response To GPT 6.2, WSJ Reports - OfficeChai（10分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "16:40",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・【速報】日経平均株価 午後に下げ幅拡大 オープンAI報道で半導体株に売り - テレ朝NEWS（11分前）\n・AI Encryption Threat: NSA Warning as Google, Apple and 6 Tech Giants Urge Security Upgrade - theopenpress.in（11分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "16:46",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Sam Altman’s OpenAI falls 20% short of its fourth-quarter revenue target as ChatGPT maker eyes potential I - The Economic Times（12分前）\n・Nasdaq futures crash up to 3% as AI jitters return after OpenAI falls short of revenue targets - Moneycontrol.com（7分前）\n・‘At Least 50% Below Where It Should Be’: Fut",
-   "prio": "5"
-  },
-  {
-   "t": "16:49",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・‘Missing the Mark’ in AI. Jensen, OpenAI, DeepSeek & Agents. ARD #221 - AI: Reset to Zero（4分前）\n・オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ（ロイター） - Yahoo!ニュース（24分前）\n・オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ - Infoseek（24分前）\n・NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ",
-   "prio": "5"
-  },
-  {
-   "t": "16:53",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・OpenAI Revenue Miss, Global Tech Rout Send China Stocks Tumbling - marketscreener.com（7分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
+   "t": "12:56",
+   "title": "【1日の中の急落】",
+   "body": "□日経半導体ETF 高値3,424（09:00）から-6.4%・前日比+0.4%（基準−5.0%）\n■＝本番（年5〜15回の下げ幅）□＝早め（年20〜30回）。検証103。",
+   "prio": "4"
   }
  ],
- "stocks": [],
- "keys": [],
- "avg_fh": null,
- "avg_fp": null
+ "stocks": [
+  {
+   "n": "アドバンテスト",
+   "px": 28155.0,
+   "fh": -3.8,
+   "fp": 0.7,
+   "hi_t": "09:00"
+  },
+  {
+   "n": "キオクシア",
+   "px": 10600.0,
+   "fh": -3.0,
+   "fp": 9.1,
+   "hi_t": "09:25"
+  },
+  {
+   "n": "イビデン",
+   "px": 5943.0,
+   "fh": -7.2,
+   "fp": -2.6,
+   "hi_t": "09:00"
+  },
+  {
+   "n": "フジクラ",
+   "px": 2353.5,
+   "fh": -6.0,
+   "fp": -4.9,
+   "hi_t": "09:00"
+  },
+  {
+   "n": "東京エレクトロン",
+   "px": 8365.0,
+   "fh": -5.9,
+   "fp": -1.3,
+   "hi_t": "09:00"
+  },
+  {
+   "n": "ソフトバンクG",
+   "px": 3134.0,
+   "fh": -3.1,
+   "fp": -0.8,
+   "hi_t": "09:00"
+  },
+  {
+   "n": "半導体ETF",
+   "px": 3205.0,
+   "fh": -6.4,
+   "fp": 0.4,
+   "hi_t": "09:00"
+  }
+ ],
+ "keys": [
+  [
+   "news",
+   "trendforcecuts2027aiservergrow"
+  ],
+  [
+   "news",
+   "microsoftaiceomustafasuleymanw"
+  ],
+  [
+   "200A.T",
+   "2026-12-07",
+   "早め"
+  ],
+  [
+   "news",
+   "bigtrendscitigroupcutsnvidianv"
+  ],
+  [
+   "news",
+   "congressmissesopportunitytopre"
+  ]
+ ],
+ "avg_fh": -5.1,
+ "avg_fp": 0.1
 }
