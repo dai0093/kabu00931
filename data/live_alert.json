@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T14:40+09:00",
+ "at": "2026-12-07T14:43+09:00",
  "date": "2026-12-07",
  "alerts": [
   {
@@ -121,35 +121,41 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・US conducting criminal probe against Alice Huang in Nvidia’s Jensen Huang case: report - The Business Times（6分前）\n・US Attorney General says he sees no evidence Jensen Huang or Nvidia broke criminal law, as smuggling probe continues - dotdotnews（14分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "t": "14:43",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Warner: We're Going To Look Pretty Stupid If We Have Some Kind Of Meltdown Over AI \"Circular Financing\" - RealClearPolitics（5分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 28130.0,
+   "px": 28135.0,
    "fh": -3.8,
    "fp": 0.6,
    "hi_t": "09:00"
   },
   {
    "n": "キオクシア",
-   "px": 10385.0,
-   "fh": -4.9,
-   "fp": 6.9,
+   "px": 10420.0,
+   "fh": -4.6,
+   "fp": 7.2,
    "hi_t": "09:25"
   },
   {
    "n": "イビデン",
-   "px": 5908.0,
-   "fh": -7.8,
-   "fp": -3.1,
+   "px": 5914.0,
+   "fh": -7.7,
+   "fp": -3.0,
    "hi_t": "09:00"
   },
   {
    "n": "フジクラ",
-   "px": 2344.5,
-   "fh": -6.3,
-   "fp": -5.3,
+   "px": 2350.0,
+   "fh": -6.1,
+   "fp": -5.1,
    "hi_t": "09:00"
   },
   {
@@ -161,16 +167,16 @@
   },
   {
    "n": "ソフトバンクG",
-   "px": 3099.0,
+   "px": 3100.0,
    "fh": -4.1,
-   "fp": -1.9,
+   "fp": -1.8,
    "hi_t": "09:00"
   },
   {
    "n": "半導体ETF",
-   "px": 3188.0,
-   "fh": -6.9,
-   "fp": -0.2,
+   "px": 3190.0,
+   "fh": -6.8,
+   "fp": -0.1,
    "hi_t": "09:00"
   }
  ],
@@ -283,6 +289,10 @@
    "usattorneygeneralsaysheseesnoe"
   ],
   [
+   "news",
+   "warnerweregoingtolookprettystu"
+  ],
+  [
    "8035.T",
    "2026-12-07",
    "早め"
@@ -292,6 +302,6 @@
    "trumpdemanded50cutofnvidiachin"
   ]
  ],
- "avg_fh": -5.7,
- "avg_fp": -0.7
+ "avg_fh": -5.6,
+ "avg_fp": -0.6
 }
