@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T13:12+09:00",
+ "at": "2026-12-07T13:15+09:00",
  "date": "2026-12-07",
  "alerts": [
   {
@@ -43,81 +43,66 @@
    "title": "【1日の中の急落】",
    "body": "□イビデン 高値6,407（09:00）から-8.1%・前日比-3.4%（基準−8.0%）\n■＝本番（年5〜15回の下げ幅）□＝早め（年20〜30回）。検証103。",
    "prio": "4"
+  },
+  {
+   "t": "13:15",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Nvidia delays quarterly filing as board probes CEO Huang - Big News Network.com（8分前）\n・台湾株一時5%急落、エヌビディアが米規制順守で半導体出荷を再点検－TSMC4%超安 - Bloomberg（8分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 27995.0,
+   "px": 28005.0,
    "fh": -4.3,
    "fp": 0.1,
    "hi_t": "09:00"
   },
   {
    "n": "キオクシア",
-   "px": 10555.0,
-   "fh": -3.4,
-   "fp": 8.6,
+   "px": 10575.0,
+   "fh": -3.2,
+   "fp": 8.8,
    "hi_t": "09:25"
   },
   {
    "n": "イビデン",
-   "px": 5901.0,
-   "fh": -7.9,
-   "fp": -3.3,
+   "px": 5907.0,
+   "fh": -7.8,
+   "fp": -3.2,
    "hi_t": "09:00"
   },
   {
    "n": "フジクラ",
-   "px": 2343.5,
-   "fh": -6.4,
-   "fp": -5.3,
+   "px": 2350.0,
+   "fh": -6.1,
+   "fp": -5.1,
    "hi_t": "09:00"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8359.0,
+   "px": 8360.0,
    "fh": -5.9,
    "fp": -1.4,
    "hi_t": "09:00"
   },
   {
    "n": "ソフトバンクG",
-   "px": 3112.0,
-   "fh": -3.7,
-   "fp": -1.5,
+   "px": 3109.0,
+   "fh": -3.8,
+   "fp": -1.6,
    "hi_t": "09:00"
   },
   {
    "n": "半導体ETF",
-   "px": 3197.0,
+   "px": 3199.0,
    "fh": -6.6,
-   "fp": 0.1,
+   "fp": 0.2,
    "hi_t": "09:00"
   }
  ],
  "keys": [
-  [
-   "news",
-   "frontieraimodelsthreatencorecr"
-  ],
-  [
-   "news",
-   "trendforcecuts2027aiservergrow"
-  ],
-  [
-   "news",
-   "microsoftaiceomustafasuleymanw"
-  ],
-  [
-   "200A.T",
-   "2026-12-07",
-   "早め"
-  ],
-  [
-   "news",
-   "bigtrendscitigroupcutsnvidianv"
-  ],
   [
    "B",
    "2026-12-07"
@@ -128,19 +113,48 @@
   ],
   [
    "news",
-   "taiexplungesmorethan2000points"
-  ],
-  [
-   "8035.T",
-   "2026-12-07",
-   "早め"
+   "nvidiadelaysquarterlyfilingasb"
   ],
   [
    "4062.T",
    "2026-12-07",
    "早め"
+  ],
+  [
+   "200A.T",
+   "2026-12-07",
+   "早め"
+  ],
+  [
+   "news",
+   "microsoftaiceomustafasuleymanw"
+  ],
+  [
+   "news",
+   "bigtrendscitigroupcutsnvidianv"
+  ],
+  [
+   "news",
+   "台湾株一時5急落エヌビディアが米規制順守で半導体出荷を再点検"
+  ],
+  [
+   "news",
+   "taiexplungesmorethan2000points"
+  ],
+  [
+   "news",
+   "frontieraimodelsthreatencorecr"
+  ],
+  [
+   "news",
+   "trendforcecuts2027aiservergrow"
+  ],
+  [
+   "8035.T",
+   "2026-12-07",
+   "早め"
   ]
  ],
- "avg_fh": -5.5,
- "avg_fp": -0.4
+ "avg_fh": -5.4,
+ "avg_fp": -0.3
 }
