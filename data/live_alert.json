@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T11:37+09:00",
+ "at": "2026-12-08T11:40+09:00",
  "date": "2026-12-08",
  "alerts": [
   {
@@ -13,56 +13,62 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・日経平均、一時1000円安 米AI株急落が波及し半導体中心に売り - BigGo ファイナンス（12分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "t": "11:40",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・“Samsung SDS, a Real Beneficiary of AI Security”... Shinsegae Cuts Target Price 19% as Luxury Sales Slow [Stocktopia] - 파이낸셜뉴스（27分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 27320.0,
-   "fh": -0.9,
-   "fp": -1.8,
+   "px": 27260.0,
+   "fh": -1.1,
+   "fp": -2.0,
    "hi_t": "11:10"
   },
   {
    "n": "キオクシア",
-   "px": 9598.0,
-   "fh": -4.2,
-   "fp": -6.6,
+   "px": 9548.0,
+   "fh": -4.7,
+   "fp": -7.1,
    "hi_t": "09:10"
   },
   {
    "n": "イビデン",
-   "px": 5705.0,
-   "fh": -2.8,
-   "fp": -2.3,
+   "px": 5680.0,
+   "fh": -3.2,
+   "fp": -2.7,
    "hi_t": "09:10"
   },
   {
    "n": "フジクラ",
-   "px": 2335.5,
-   "fh": -1.1,
-   "fp": -0.2,
+   "px": 2332.0,
+   "fh": -1.3,
+   "fp": -0.3,
    "hi_t": "11:15"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8443.0,
-   "fh": -0.7,
-   "fp": 1.6,
+   "px": 8426.0,
+   "fh": -0.9,
+   "fp": 1.4,
    "hi_t": "11:05"
   },
   {
    "n": "ソフトバンクG",
-   "px": 3138.0,
-   "fh": -2.5,
-   "fp": 0.8,
+   "px": 3124.0,
+   "fh": -3.0,
+   "fp": 0.3,
    "hi_t": "09:20"
   },
   {
    "n": "半導体ETF",
-   "px": 3155.0,
-   "fh": -0.8,
-   "fp": -0.5,
+   "px": 3148.0,
+   "fh": -1.0,
+   "fp": -0.7,
    "hi_t": "11:05"
   }
  ],
@@ -72,57 +78,12 @@
    "jdvancesaysnvidiachiefjensenhu"
   ],
   [
-   "newspush",
-   "2026-12-08",
-   1796695709.285624
-  ],
-  [
-   "news",
-   "usstockmarkettrendsdecember8te"
-  ],
-  [
-   "news",
-   "ftboothsurveyaipocalypsedelaye"
-  ],
-  [
    "news",
    "sp500teslaandnvidialossesexten"
   ],
   [
    "news",
-   "michaelburrywarnsofaispendingb"
-  ],
-  [
-   "news",
-   "nvidiasmakeorbreakwednesdaywha"
-  ],
-  [
-   "news",
-   "jensenhuangnotunderinvestigati"
-  ],
-  [
-   "news",
-   "michaelburrywarnsaispendingcou"
-  ],
-  [
-   "news",
-   "exclusivenvidiaracestomeetearn"
-  ],
-  [
-   "news",
-   "aistocksplungewallstreetlosesg"
-  ],
-  [
-   "news",
    "nvidiaplunges13intwodaysasjens"
-  ],
-  [
-   "news",
-   "vanceconfirmsnvidiaceonotunder"
-  ],
-  [
-   "news",
-   "everyoneistalkingaboutaicapita"
   ],
   [
    "news",
@@ -134,19 +95,7 @@
   ],
   [
    "news",
-   "couldnvidiasharestradebelow100"
-  ],
-  [
-   "news",
    "vancesaysustoldnvidiasjensenhu"
-  ],
-  [
-   "news",
-   "bernsteindowngradesmicronandcu"
-  ],
-  [
-   "news",
-   "tumblerridgeshooterschatgptlog"
   ],
   [
    "news",
@@ -154,15 +103,39 @@
   ],
   [
    "news",
-   "openaichiefscientistissuesrare"
+   "エヌビディアが2日間で13急落ジェンスンフアン氏の復職が訴訟"
+  ],
+  [
+   "news",
+   "aistocksplungewallstreetlosesg"
+  ],
+  [
+   "news",
+   "アドバンテスト株が一時43安nvidia株4日続落で売り波及"
+  ],
+  [
+   "news",
+   "日経平均一時1000円安米ai株急落が波及し半導体中心に売り"
+  ],
+  [
+   "news",
+   "usstockmarkettrendsdecember8te"
+  ],
+  [
+   "news",
+   "michaelburrywarnsaispendingcou"
+  ],
+  [
+   "news",
+   "couldnvidiasharestradebelow100"
+  ],
+  [
+   "news",
+   "tumblerridgeshooterschatgptlog"
   ],
   [
    "news",
    "democratsenchrisvanhollenwarns"
-  ],
-  [
-   "news",
-   "usstockmarkettodaynasdaqandsp5"
   ],
   [
    "news",
@@ -173,8 +146,30 @@
    "bloombergintelligencecutitsneo"
   ],
   [
+   "newspush",
+   "2026-12-08",
+   1796693597.9199107
+  ],
+  [
    "news",
-   "エヌビディアが2日間で13急落ジェンスンフアン氏の復職が訴訟"
+   "エヌビディアに新たな試練四半期報告書の提出延期内部統制問題が"
+  ],
+  [
+   "newspush",
+   "2026-12-08",
+   1796695709.285624
+  ],
+  [
+   "news",
+   "michaelburrywarnsofaispendingb"
+  ],
+  [
+   "news",
+   "everyoneistalkingaboutaicapita"
+  ],
+  [
+   "news",
+   "usstockmarkettodaynasdaqandsp5"
   ],
   [
    "news",
@@ -182,24 +177,52 @@
   ],
   [
    "news",
-   "warningfornvidiaifwebelievea80"
-  ],
-  [
-   "news",
-   "アドバンテスト株が一時43安nvidia株4日続落で売り波及"
-  ],
-  [
-   "newspush",
-   "2026-12-08",
-   1796693597.9199107
-  ],
-  [
-   "news",
    "wallstreetdropsasaigrowthworri"
   ],
   [
    "news",
-   "エヌビディアに新たな試練四半期報告書の提出延期内部統制問題が"
+   "ftboothsurveyaipocalypsedelaye"
+  ],
+  [
+   "news",
+   "nvidiaracestomeetearningsrepor"
+  ],
+  [
+   "news",
+   "nvidiasmakeorbreakwednesdaywha"
+  ],
+  [
+   "news",
+   "jensenhuangnotunderinvestigati"
+  ],
+  [
+   "news",
+   "exclusivenvidiaracestomeetearn"
+  ],
+  [
+   "news",
+   "samsungsdsarealbeneficiaryofai"
+  ],
+  [
+   "news",
+   "vanceconfirmsnvidiaceonotunder"
+  ],
+  [
+   "newspush",
+   "2026-12-08",
+   1796697627.1514006
+  ],
+  [
+   "news",
+   "bernsteindowngradesmicronandcu"
+  ],
+  [
+   "news",
+   "openaichiefscientistissuesrare"
+  ],
+  [
+   "news",
+   "warningfornvidiaifwebelievea80"
   ],
   [
    "news",
@@ -211,17 +234,9 @@
   ],
   [
    "news",
-   "日経平均一時1000円安米ai株急落が波及し半導体中心に売り"
-  ],
-  [
-   "news",
-   "nvidiaracestomeetearningsrepor"
-  ],
-  [
-   "news",
    "エヌビディアとサプライヤー各社米国の半導体工場建設は労働力と"
   ]
  ],
- "avg_fh": -1.9,
- "avg_fp": -1.3
+ "avg_fh": -2.2,
+ "avg_fp": -1.6
 }
