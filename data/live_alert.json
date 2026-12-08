@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T12:09+09:00",
+ "at": "2026-12-08T12:12+09:00",
  "date": "2026-12-08",
  "alerts": [
   {
@@ -18,6 +18,12 @@
    "t": "11:40",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・“Samsung SDS, a Real Beneficiary of AI Security”... Shinsegae Cuts Target Price 19% as Luxury Sales Slow [Stocktopia] - 파이낸셜뉴스（27分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "t": "12:12",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・NSA weighs curbs on AI cryptography research amid warnings from firms - 한겨레（5分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
@@ -166,6 +172,10 @@
    "bloombergintelligencecutitsneo"
   ],
   [
+   "news",
+   "nsaweighscurbsonaicryptography"
+  ],
+  [
    "newspush",
    "2026-12-08",
    1796693597.9199107
@@ -238,6 +248,11 @@
   [
    "news",
    "vanceconfirmsnvidiaceonotunder"
+  ],
+  [
+   "newspush",
+   "2026-12-08",
+   1796699543.45544
   ],
   [
    "newspush",
