@@ -176,6 +176,11 @@ end=time.time()+float(os.environ.get("RUN_SEC","20700"))
 while time.time()<end:
     try:
         h=news() if in_hours() else []
+        # 2026-12-08修正：ニュースの通知は30分に1回・1日4回まで（見出しが少しずつ違うと3分おきに出ていた）
+        _nk=[k for k in seen if isinstance(k,tuple) and k[0]=="newspush" and k[1]==str(datetime.now(JST).date())]
+        _last=max([k[2] for k in _nk],default=0)
+        if h and (len(_nk)>=4 or time.time()-_last<1800): h=[]
+        if h: seen.add(("newspush",str(datetime.now(JST).date()),time.time()))
         if h: push("【AIニュース】悪い見出しを検知",("\n".join(f"・{t}（{a}分前）" for t,l,a in h[:5]))+"\n先物・半導体株の動きを確認。判定（持ち高）は変えません（未検証の通知）。")
         f=futs()
         if f: push("【先物の急落】",("\n".join(f))+"\nニュースの確認を。判定（持ち高）はToolの防御方針Cのまま。")
