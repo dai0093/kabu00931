@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T03:49+09:00",
+ "at": "2026-12-09T08:53+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -19,17 +19,88 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・“Samsung SDS, a Real Beneficiary of AI Security”... Shinsegae Cuts Target Price 19% as Luxury Sales Slow [Stocktopia] - 파이낸셜뉴스（27分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "t": "08:53",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・ChatGPT told Tumbler Ridge shooter she was a 'red-zone risk,' assured her 'no sirens': court docs - CBC（16分前）\n・Microsoft Warns AI Companies Can’t Be Trusted to Police Themselves - Newsweek（10分前）\n・Tumbler Ridge shooting: What latest court documents reveal about ChatGPT - Barrie 360（19分前）\n・The Lawyer",
+   "prio": "5"
   }
  ],
  "stocks": [],
  "keys": [
   [
    "news",
-   "nvidiaracestomeetearningsrepor"
+   "exclusivenvidiaracestomeetearn"
+  ],
+  [
+   "newspush",
+   "2026-12-08",
+   1796695709.285624
   ],
   [
    "news",
-   "warningfornvidiaifwebelievea80"
+   "usstockmarkettodaynasdaqandsp5"
+  ],
+  [
+   "news",
+   "michaelburrywarnsofaispendingb"
+  ],
+  [
+   "news",
+   "vanceconfirmsnvidiaceonotunder"
+  ],
+  [
+   "news",
+   "microsoftwarnsaicompaniescantb"
+  ],
+  [
+   "news",
+   "hardtobelievealarmaslawyerstum"
+  ],
+  [
+   "news",
+   "nvidiasharesunderpressureoverd"
+  ],
+  [
+   "news",
+   "エヌビディアとサプライヤー各社米国の半導体工場建設は労働力と"
+  ],
+  [
+   "news",
+   "jensenhuangnotunderinvestigati"
+  ],
+  [
+   "news",
+   "tumblerridgeshootingwhatlatest"
+  ],
+  [
+   "news",
+   "日経平均一時1000円安米ai株急落が波及し半導体中心に売り"
+  ],
+  [
+   "news",
+   "thelawyerwithunenviabletaskofi"
+  ],
+  [
+   "news",
+   "ftboothsurveyaipocalypsedelaye"
+  ],
+  [
+   "news",
+   "democratsenchrisvanhollenwarns"
+  ],
+  [
+   "news",
+   "openaichiefscientistwarnsofaia"
+  ],
+  [
+   "news",
+   "couldnvidiasharestradebelow100"
+  ],
+  [
+   "news",
+   "bernsteindowngradesmicronandcu"
   ],
   [
    "newspush",
@@ -38,7 +109,7 @@
   ],
   [
    "news",
-   "asiansharesextendslumpasaijitt"
+   "3chargedbyfederalprosecutorsfo"
   ],
   [
    "news",
@@ -46,23 +117,11 @@
   ],
   [
    "news",
-   "エヌビディアが2日間で13急落ジェンスンフアン氏の復職が訴訟"
+   "jdvancesaysnvidiachiefjensenhu"
   ],
   [
    "news",
-   "samsungsdsarealbeneficiaryofai"
-  ],
-  [
-   "news",
-   "nvidiaplunges13intwodaysasjens"
-  ],
-  [
-   "news",
-   "アドバンテスト株が一時43安nvidia株4日続落で売り波及"
-  ],
-  [
-   "news",
-   "usstockmarkettrendsdecember8te"
+   "bloombergintelligencecutitsneo"
   ],
   [
    "news",
@@ -70,39 +129,60 @@
   ],
   [
    "news",
+   "asiansharesextendslumpasaijitt"
+  ],
+  [
+   "news",
+   "justicedepartmenttieschineseex"
+  ],
+  [
+   "news",
+   "nvidiaplunges13intwodaysasjens"
+  ],
+  [
+   "news",
+   "executiveindictedinnvidiaserve"
+  ],
+  [
+   "news",
    "southkoreasbithumbcutsfollowup"
   ],
   [
-   "news",
-   "couldnvidiasharestradebelow100"
+   "newspush",
+   "2026-12-09",
+   1796774021.7690678
   ],
   [
    "news",
-   "tumblerridgeshooterschatgptlog"
+   "vancesaysustoldnvidiasjensenhu"
   ],
   [
    "news",
-   "日経平均一時1000円安米ai株急落が波及し半導体中心に売り"
+   "samsungsdsarealbeneficiaryofai"
   ],
   [
    "news",
-   "nvidiasmakeorbreakwednesdaywha"
+   "アドバンテスト株が一時43安nvidia株4日続落で売り波及"
   ],
   [
    "news",
-   "nvidiasharesunderpressureoverd"
+   "nvidiainvestigatesaformertopex"
   ],
   [
    "news",
-   "idcwarnsaiagentgrowthcouldouts"
+   "chatgpttoldtumblerridgeshooter"
   ],
   [
    "news",
-   "jdvancesaysnvidiachiefjensenhu"
+   "nvidiaracestomeetearningsrepor"
   ],
   [
    "news",
-   "usstockmarkettodaynasdaqandsp5"
+   "sp500teslaandnvidialossesexten"
+  ],
+  [
+   "news",
+   "エヌビディアが2日間で13急落ジェンスンフアン氏の復職が訴訟"
   ],
   [
    "news",
@@ -115,20 +195,27 @@
   ],
   [
    "news",
-   "democratsenchrisvanhollenwarns"
-  ],
-  [
-   "newspush",
-   "2026-12-08",
-   1796695709.285624
-  ],
-  [
-   "news",
    "vancesaysnvidiaceohuangisnotun"
   ],
   [
    "news",
-   "bloombergintelligencecutitsneo"
+   "usstockmarkettrendsdecember8te"
+  ],
+  [
+   "news",
+   "nvidiafallsforthefifthconsecut"
+  ],
+  [
+   "news",
+   "nvidiasmakeorbreakwednesdaywha"
+  ],
+  [
+   "news",
+   "warningfornvidiaifwebelievea80"
+  ],
+  [
+   "news",
+   "idcwarnsaiagentgrowthcouldouts"
   ],
   [
    "news",
@@ -136,39 +223,11 @@
   ],
   [
    "news",
-   "jensenhuangnotunderinvestigati"
-  ],
-  [
-   "news",
    "エヌビディアに新たな試練四半期報告書の提出延期内部統制問題が"
   ],
   [
    "news",
-   "ftboothsurveyaipocalypsedelaye"
-  ],
-  [
-   "news",
-   "exclusivenvidiaracestomeetearn"
-  ],
-  [
-   "news",
-   "vanceconfirmsnvidiaceonotunder"
-  ],
-  [
-   "news",
-   "sp500teslaandnvidialossesexten"
-  ],
-  [
-   "news",
-   "openaichiefscientistwarnsofaia"
-  ],
-  [
-   "news",
-   "vancesaysustoldnvidiasjensenhu"
-  ],
-  [
-   "news",
-   "michaelburrywarnsofaispendingb"
+   "tumblerridgeshooterschatgptlog"
   ],
   [
    "news",
@@ -177,18 +236,6 @@
   [
    "news",
    "米国株トレンド12月8日テスラ10急落nvidia4日連続下"
-  ],
-  [
-   "news",
-   "hardtobelievealarmaslawyerstum"
-  ],
-  [
-   "news",
-   "エヌビディアとサプライヤー各社米国の半導体工場建設は労働力と"
-  ],
-  [
-   "news",
-   "bernsteindowngradesmicronandcu"
   ]
  ],
  "avg_fh": null,
