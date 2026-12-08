@@ -489,6 +489,6 @@
   "crash_out": false,
   "crash_why": "5日騰落 +16% / 値幅(ATR) 3.8% / 25日線乖離 +19%",
   "method": "高値更新",
-  "status": "pending"
+  "status": "open"
  }
 ]
