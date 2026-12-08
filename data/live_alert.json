@@ -1,355 +1,144 @@
 {
- "at": "2026-12-07T18:39+09:00",
- "date": "2026-12-07",
+ "at": "2026-12-08T10:33+09:00",
+ "date": "2026-12-08",
  "alerts": [
   {
-   "t": "12:56",
-   "title": "【1日の中の急落】",
-   "body": "□日経半導体ETF 高値3,424（09:00）から-6.4%・前日比+0.4%（基準−5.0%）\n■＝本番（年5〜15回の下げ幅）□＝早め（年20〜30回）。検証103。",
-   "prio": "4"
-  },
-  {
-   "t": "13:00",
+   "t": "10:33",
    "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Frontier AI models threaten core cryptography standards, NSA and tech firms warn - TechGig（14分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "13:00",
-   "title": "【AI株 急落の予兆】",
-   "body": "【ゆっくり下げ】7銘柄の平均がその日の高値（09:00）から-3.2%。検証105：急落日15/15で出た（空振り16/45）",
-   "prio": "5"
-  },
-  {
-   "t": "13:00",
-   "title": "【1日の中の急落】",
-   "body": "□東京エレクトロン 高値8,886（09:00）から-6.2%・前日比-1.7%（基準−6.0%）\n■＝本番（年5〜15回の下げ幅）□＝早め（年20〜30回）。検証103。",
-   "prio": "4"
-  },
-  {
-   "t": "13:03",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Taiex plunges more than 2,000 points amid Nvidia probe, new trading rules - Focus Taiwan（14分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "13:09",
-   "title": "【1日の中の急落】",
-   "body": "□イビデン 高値6,407（09:00）から-8.1%・前日比-3.4%（基準−8.0%）\n■＝本番（年5〜15回の下げ幅）□＝早め（年20〜30回）。検証103。",
-   "prio": "4"
-  },
-  {
-   "t": "13:15",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Nvidia delays quarterly filing as board probes CEO Huang - Big News Network.com（8分前）\n・台湾株一時5%急落、エヌビディアが米規制順守で半導体出荷を再点検－TSMC4%超安 - Bloomberg（8分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "13:28",
-   "title": "【1日の中の急落】",
-   "body": "■日経半導体ETF 高値3,424（09:00）から-7.3%・前日比-0.6%（基準−7.0%）\n■＝本番（年5〜15回の下げ幅）□＝早め（年20〜30回）。検証103。",
-   "prio": "5"
-  },
-  {
-   "t": "13:31",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・相場展望　12月7日号　米国株：米国問題児・エヌビディアに続いて、オープンAIも・・お前もか！　日本株：➀日経平均を牽引する海外投資家は、「現物株で売り継続中」　②日経平均と、連動性が認められるエヌビディア株価に注視 - 財経新聞（10分前）\n・Nvidia reviews some product shipments in Taiwan; stocks briefly plunge 5% - 联合早报（9分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "13:37",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Trump demanded 50% cut of Nvidia China chip sales, Huang testifies - Korea JoongAng Daily（6分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "13:47",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Bitcoin plunges to nearly 3-year low as fears of AI cracking crypto locks shake investors - India Today（7分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "13:50",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・'I'm A Preacher, Your Sins' Warnock SILENCES Nvidia CEO Jensen Huang Counting His Sins In Hearing - Oneindia（16分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "13:53",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Nvidia and Jensen Huang have not broken any US laws, says Attorney General amid ongoing probe - Digit（22分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "13:56",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・OpenAI and Anthropic Say Their AI Models Found Flaws Behind NSA Encryption Warning - The SOFX Report（2分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "13:59",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・OpenAIとAnthropicは、AIによるインターネットセキュリティリスクについて警告を発している。 - Vietnam.vn（3分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "14:12",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・European Commission to Probe Anthropic, OpenAI Over AI Security Breaches - www.marketscreener.com（5分前）\n・AI neoclouds to cut data center spending by 40% through 2030: Bloomberg - Crypto Briefing（1分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "14:21",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Nvidia株の売り圧力でアジア株式市場が下落 - IDNFinancials（1分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "14:24",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・FBI Launches Foreign Agent Probe Into Alice Huang After Nvidia CEO Jensen Huang Acknowledged Affair In Co - Benzinga（7分前）\n・アジア株 台湾急落、エヌビディア懸念波及 韓国LGエネ迅速対応評価で下げ縮小 - みんかぶ FX/為替（14分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "14:37",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・US conducting criminal probe against Alice Huang in Nvidia’s Jensen Huang case: report - The Business Times（6分前）\n・US Attorney General says he sees no evidence Jensen Huang or Nvidia broke criminal law, as smuggling probe continues - dotdotnews（14分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "14:43",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Warner: We're Going To Look Pretty Stupid If We Have Some Kind Of Meltdown Over AI \"Circular Financing\" - RealClearPolitics（5分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "14:50",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Taiwan Joins US Probe Into AI Server Diversion to China - Dainik Jagran MP CG（3分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "14:53",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Taiwan Joins US Investigation Into AI Server Diversion to China After Jensen Huang's Congressional Hearing - Dainik Jagran MP CG（6分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "14:56",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Microsoft CEO Nadella Says Not All Tasks Need Cutting-Edge AI - 조선일보（2分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "14:59",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・台湾株が急落、NvidiaのAI出荷見直しと需要見通し悪化が重荷に - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース（6分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "15:05",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipm - Benzinga（10分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "15:12",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Taiwan Stocks Plunge 5% as Nvidia Reviews Chip Shipments - cwibc.co.id（3分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "15:15",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Nvidia Taiwan Employee Tied to Smuggling of 74 AI Servers to China; U.S., Taiwan Launch Joint Probe - BigGo Finance（10分前）\n・TrendForce cuts 2027 AI server shipment growth forecast to 30% - Telecompaper（1分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "15:18",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Taiwan Stocks Plunge 5.07% as AI Supply-Chain Fears Hit Markets - www.tokenpost.com（8分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "15:21",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・GITEX 2026: UAE AI minister warns speed of adoption will determine economic winners - Gulf News（8分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "t": "15:27",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・+35%, +28%, +18%: Tech sell-off a buying chance before the Fed? 3 AI picks lead - Investing.com（4分前）\n先物・半導体株の動きを確認。",
+   "body": "・US Stock Market Trends (December 8): Tesla Plunges 10%, NVIDIA Falls for Fourth Consecutive Session With Cumulative Dro… - 深潮TechFlow（11分前）\n・OpenAI Chief Scientist Issues Rare Warning: Massive AI Pre-Training Boom Is Imminent – Humanity Must Set a Clear Stopping Point - 36Kr（28分前）\n・Warning for Nvid",
    "prio": "5"
   }
  ],
- "stocks": [],
+ "stocks": [
+  {
+   "n": "アドバンテスト",
+   "px": 26975.0,
+   "fh": -1.1,
+   "fp": -3.0,
+   "hi_t": "09:35"
+  },
+  {
+   "n": "キオクシア",
+   "px": 9651.0,
+   "fh": -3.7,
+   "fp": -6.1,
+   "hi_t": "09:10"
+  },
+  {
+   "n": "イビデン",
+   "px": 5631.0,
+   "fh": -4.0,
+   "fp": -3.6,
+   "hi_t": "09:10"
+  },
+  {
+   "n": "フジクラ",
+   "px": 2309.0,
+   "fh": -2.2,
+   "fp": -1.3,
+   "hi_t": "09:30"
+  },
+  {
+   "n": "東京エレクトロン",
+   "px": 8246.0,
+   "fh": -1.0,
+   "fp": -0.7,
+   "hi_t": "09:30"
+  },
+  {
+   "n": "ソフトバンクG",
+   "px": 3034.0,
+   "fh": -5.8,
+   "fp": -2.6,
+   "hi_t": "09:20"
+  },
+  {
+   "n": "半導体ETF",
+   "px": 3120.0,
+   "fh": -1.0,
+   "fp": -1.6,
+   "hi_t": "09:30"
+  }
+ ],
  "keys": [
   [
    "news",
-   "nvidia株の売り圧力でアジア株式市場が下落idnfina"
+   "jdvancesaysnvidiachiefjensenhu"
   ],
   [
    "news",
-   "gitex2026uaeaiministerwarnsspe"
+   "usstockmarkettrendsdecember8te"
   ],
   [
    "news",
-   "相場展望12月7日号米国株米国問題児エヌビディアに続いてオー"
+   "sp500teslaandnvidialossesexten"
   ],
   [
    "news",
-   "europeancommissiontoprobeanthr"
+   "michaelburrywarnsaispendingcou"
   ],
   [
    "news",
-   "nvidiaandjensenhuanghavenotbro"
-  ],
-  [
-   "B",
-   "2026-12-07"
+   "nvidiaplunges13intwodaysasjens"
   ],
   [
    "news",
-   "congressmissesopportunitytopre"
+   "vanceconfirmsnvidiaceonotunder"
   ],
   [
    "news",
-   "nvidiareviewssomeproductshipme"
+   "hardtobelievealarmaslawyerstum"
   ],
   [
    "news",
-   "nvidiataiwanemployeetiedtosmug"
+   "vancesaysnvidiaceohuangisnotun"
   ],
   [
    "news",
-   "352818techselloffabuyingchance"
+   "openaichiefscientistissuesrare"
   ],
   [
    "news",
-   "nvidiadelaysquarterlyfilingasb"
+   "democratsenchrisvanhollenwarns"
   ],
   [
    "news",
-   "taiwanstocksplunge5asnvidiarev"
+   "usstockmarkettodaynasdaqandsp5"
   ],
   [
    "news",
-   "usconductingcriminalprobeagain"
+   "southkoreasbithumbcutsfollowup"
   ],
   [
    "news",
-   "台湾株が急落nvidiaのai出荷見直しと需要見通し悪化が重"
+   "bloombergintelligencecutitsneo"
   ],
   [
    "news",
-   "openaiとanthropicはaiによるインターネットセ"
+   "エヌビディアが2日間で13急落ジェンスンフアン氏の復職が訴訟"
   ],
   [
    "news",
-   "openaiandanthropicsaytheiraimo"
-  ],
-  [
-   "4062.T",
-   "2026-12-07",
-   "早め"
-  ],
-  [
-   "200A.T",
-   "2026-12-07",
-   "本番"
+   "warningfornvidiaifwebelievea80"
   ],
   [
    "news",
-   "imapreacheryoursinswarnocksile"
+   "アドバンテスト株が一時43安nvidia株4日続落で売り波及"
   ],
   [
-   "200A.T",
-   "2026-12-07",
-   "早め"
-  ],
-  [
-   "news",
-   "microsoftaiceomustafasuleymanw"
+   "newspush",
+   "2026-12-08",
+   1796693597.9199107
   ],
   [
    "news",
-   "fbilaunchesforeignagentprobein"
+   "エヌビディアに新たな試練四半期報告書の提出延期内部統制問題が"
   ],
   [
    "news",
-   "bigtrendscitigroupcutsnvidianv"
-  ],
-  [
-   "news",
-   "aineocloudstocutdatacenterspen"
-  ],
-  [
-   "news",
-   "bitcoinplungestonearly3yearlow"
-  ],
-  [
-   "news",
-   "nvidiaschinachiptroublesdeepen"
-  ],
-  [
-   "news",
-   "taiwanjoinsusinvestigationinto"
-  ],
-  [
-   "news",
-   "taiwanstocksplunge507asaisuppl"
-  ],
-  [
-   "news",
-   "台湾株一時5急落エヌビディアが米規制順守で半導体出荷を再点検"
-  ],
-  [
-   "news",
-   "taiexplungesmorethan2000points"
-  ],
-  [
-   "news",
-   "frontieraimodelsthreatencorecr"
-  ],
-  [
-   "news",
-   "taiwanjoinsusprobeintoaiserver"
-  ],
-  [
-   "news",
-   "trendforcecuts2027aiservergrow"
-  ],
-  [
-   "news",
-   "アジア株台湾急落エヌビディア懸念波及韓国lgエネ迅速対応評価"
-  ],
-  [
-   "news",
-   "usattorneygeneralsaysheseesnoe"
-  ],
-  [
-   "news",
-   "warnerweregoingtolookprettystu"
-  ],
-  [
-   "news",
-   "trendforcecuts2027aiservership"
-  ],
-  [
-   "news",
-   "microsoftceonadellasaysnotallt"
-  ],
-  [
-   "8035.T",
-   "2026-12-07",
-   "早め"
-  ],
-  [
-   "news",
-   "trumpdemanded50cutofnvidiachin"
+   "米国株トレンド12月8日テスラ10急落nvidia4日連続下"
   ]
  ],
- "avg_fh": null,
- "avg_fp": null
+ "avg_fh": -2.7,
+ "avg_fp": -2.7
 }
