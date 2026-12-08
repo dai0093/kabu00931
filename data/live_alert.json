@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T16:19+09:00",
+ "at": "2026-12-08T16:22+09:00",
  "date": "2026-12-08",
  "alerts": [
   {
@@ -19,12 +19,6 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・“Samsung SDS, a Real Beneficiary of AI Security”... Shinsegae Cuts Target Price 19% as Luxury Sales Slow [Stocktopia] - 파이낸셜뉴스（27分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
-  },
-  {
-   "t": "12:12",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・NSA weighs curbs on AI cryptography research amid warnings from firms - 한겨레（5分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
   }
  ],
  "stocks": [],
@@ -32,18 +26,6 @@
   [
    "news",
    "vanceconfirmsnvidiaceonotunder"
-  ],
-  [
-   "news",
-   "nsaweighscurbsonaicryptography"
-  ],
-  [
-   "news",
-   "nvidiareportedlyconsidersdelay"
-  ],
-  [
-   "news",
-   "エヌビディア取締役四半期報告書の提出再延期を検討セマフォーr"
   ],
   [
    "newspush",
@@ -91,14 +73,6 @@
    "usstockmarkettrendsdecember8te"
   ],
   [
-   "news",
-   "nvidiaplunges16infourdaysmarke"
-  ],
-  [
-   "news",
-   "taiwanworkingwithustoinvestiga"
-  ],
-  [
    "newspush",
    "2026-12-08",
    1796695709.285624
@@ -106,10 +80,6 @@
   [
    "news",
    "エヌビディアとサプライヤー各社米国の半導体工場建設は労働力と"
-  ],
-  [
-   "news",
-   "エヌビディア取締役の一部10q提出の再延期を検討9日期限に慎"
   ],
   [
    "news",
@@ -164,15 +134,6 @@
    "democratsenchrisvanhollenwarns"
   ],
   [
-   "news",
-   "agingassetsandtheaibubbledebat"
-  ],
-  [
-   "newspush",
-   "2026-12-08",
-   1796699543.45544
-  ],
-  [
    "newspush",
    "2026-12-08",
    1796697627.1514006
@@ -180,10 +141,6 @@
   [
    "news",
    "jensenhuangnotunderinvestigati"
-  ],
-  [
-   "news",
-   "エヌビディア四半期報告書の提出を延期内部統制に重要な不備pw"
   ],
   [
    "news",
