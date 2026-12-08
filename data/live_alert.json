@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T12:28+09:00",
+ "at": "2026-12-08T12:31+09:00",
  "date": "2026-12-08",
  "alerts": [
   {
@@ -278,6 +278,10 @@
   [
    "news",
    "bernsteindowngradesmicronandcu"
+  ],
+  [
+   "news",
+   "nvidiaboardweighsmoretimeondel"
   ],
   [
    "news",
