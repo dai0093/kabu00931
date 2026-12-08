@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T22:02+09:00",
+ "at": "2026-12-08T22:05+09:00",
  "date": "2026-12-08",
  "alerts": [
   {
@@ -25,113 +25,11 @@
  "keys": [
   [
    "news",
-   "vanceconfirmsnvidiaceonotunder"
-  ],
-  [
-   "newspush",
-   "2026-12-08",
-   1796693597.9199107
-  ],
-  [
-   "news",
-   "samsungsdsarealbeneficiaryofai"
-  ],
-  [
-   "news",
-   "vancesaysnvidiaceohuangisnotun"
-  ],
-  [
-   "news",
-   "tumblerridgeshooterschatgptlog"
-  ],
-  [
-   "news",
-   "nvidiasmakeorbreakwednesdaywha"
-  ],
-  [
-   "news",
-   "bernsteindowngradesmicronandcu"
-  ],
-  [
-   "news",
-   "日経平均一時1000円安米ai株急落が波及し半導体中心に売り"
-  ],
-  [
-   "news",
-   "nvidiaplunges13intwodaysasjens"
-  ],
-  [
-   "news",
-   "aistocksplungewallstreetlosesg"
-  ],
-  [
-   "news",
-   "michaelburrywarnsaispendingcou"
-  ],
-  [
-   "news",
-   "usstockmarkettrendsdecember8te"
-  ],
-  [
-   "newspush",
-   "2026-12-08",
-   1796695709.285624
-  ],
-  [
-   "news",
-   "エヌビディアとサプライヤー各社米国の半導体工場建設は労働力と"
-  ],
-  [
-   "news",
    "nvidiaracestomeetearningsrepor"
   ],
   [
    "news",
-   "openaichiefscientistwarnsofaia"
-  ],
-  [
-   "news",
-   "アドバンテスト株が一時43安nvidia株4日続落で売り波及"
-  ],
-  [
-   "news",
-   "southkoreasbithumbcutsfollowup"
-  ],
-  [
-   "news",
-   "idcwarnsaiagentgrowthcouldouts"
-  ],
-  [
-   "news",
-   "ftboothsurveyaipocalypsedelaye"
-  ],
-  [
-   "news",
-   "米国株トレンド12月8日テスラ10急落nvidia4日連続下"
-  ],
-  [
-   "news",
-   "jdvancesaysnvidiachiefjensenhu"
-  ],
-  [
-   "news",
    "warningfornvidiaifwebelievea80"
-  ],
-  [
-   "news",
-   "nvidiasharesunderpressureoverd"
-  ],
-  [
-   "news",
-   "sp500teslaandnvidialossesexten"
-  ],
-  [
-   "news",
-   "エヌビディアに新たな試練四半期報告書の提出延期内部統制問題が"
-  ],
-  [
-   "news",
-   "democratsenchrisvanhollenwarns"
   ],
   [
    "newspush",
@@ -140,23 +38,7 @@
   ],
   [
    "news",
-   "jensenhuangnotunderinvestigati"
-  ],
-  [
-   "news",
    "asiansharesextendslumpasaijitt"
-  ],
-  [
-   "news",
-   "bloombergintelligencecutitsneo"
-  ],
-  [
-   "news",
-   "exclusivenvidiaracestomeetearn"
-  ],
-  [
-   "news",
-   "vancesaysustoldnvidiasjensenhu"
   ],
   [
    "news",
@@ -164,15 +46,125 @@
   ],
   [
    "news",
-   "usstockmarkettodaynasdaqandsp5"
-  ],
-  [
-   "news",
    "エヌビディアが2日間で13急落ジェンスンフアン氏の復職が訴訟"
   ],
   [
    "news",
-   "hardtobelievealarmaslawyerstum"
+   "samsungsdsarealbeneficiaryofai"
+  ],
+  [
+   "news",
+   "nvidiaplunges13intwodaysasjens"
+  ],
+  [
+   "news",
+   "アドバンテスト株が一時43安nvidia株4日続落で売り波及"
+  ],
+  [
+   "news",
+   "usstockmarkettrendsdecember8te"
+  ],
+  [
+   "news",
+   "michaelburrywarnsaispendingcou"
+  ],
+  [
+   "news",
+   "southkoreasbithumbcutsfollowup"
+  ],
+  [
+   "news",
+   "couldnvidiasharestradebelow100"
+  ],
+  [
+   "news",
+   "tumblerridgeshooterschatgptlog"
+  ],
+  [
+   "news",
+   "日経平均一時1000円安米ai株急落が波及し半導体中心に売り"
+  ],
+  [
+   "news",
+   "nvidiasmakeorbreakwednesdaywha"
+  ],
+  [
+   "news",
+   "nvidiasharesunderpressureoverd"
+  ],
+  [
+   "news",
+   "idcwarnsaiagentgrowthcouldouts"
+  ],
+  [
+   "news",
+   "jdvancesaysnvidiachiefjensenhu"
+  ],
+  [
+   "news",
+   "usstockmarkettodaynasdaqandsp5"
+  ],
+  [
+   "news",
+   "openaichiefscientistissuesrare"
+  ],
+  [
+   "newspush",
+   "2026-12-08",
+   1796693597.9199107
+  ],
+  [
+   "news",
+   "democratsenchrisvanhollenwarns"
+  ],
+  [
+   "newspush",
+   "2026-12-08",
+   1796695709.285624
+  ],
+  [
+   "news",
+   "vancesaysnvidiaceohuangisnotun"
+  ],
+  [
+   "news",
+   "bloombergintelligencecutitsneo"
+  ],
+  [
+   "news",
+   "aistocksplungewallstreetlosesg"
+  ],
+  [
+   "news",
+   "jensenhuangnotunderinvestigati"
+  ],
+  [
+   "news",
+   "エヌビディアに新たな試練四半期報告書の提出延期内部統制問題が"
+  ],
+  [
+   "news",
+   "ftboothsurveyaipocalypsedelaye"
+  ],
+  [
+   "news",
+   "exclusivenvidiaracestomeetearn"
+  ],
+  [
+   "news",
+   "vanceconfirmsnvidiaceonotunder"
+  ],
+  [
+   "news",
+   "sp500teslaandnvidialossesexten"
+  ],
+  [
+   "news",
+   "openaichiefscientistwarnsofaia"
+  ],
+  [
+   "news",
+   "vancesaysustoldnvidiasjensenhu"
   ],
   [
    "news",
@@ -180,15 +172,23 @@
   ],
   [
    "news",
-   "openaichiefscientistissuesrare"
-  ],
-  [
-   "news",
    "everyoneistalkingaboutaicapita"
   ],
   [
    "news",
-   "couldnvidiasharestradebelow100"
+   "米国株トレンド12月8日テスラ10急落nvidia4日連続下"
+  ],
+  [
+   "news",
+   "hardtobelievealarmaslawyerstum"
+  ],
+  [
+   "news",
+   "エヌビディアとサプライヤー各社米国の半導体工場建設は労働力と"
+  ],
+  [
+   "news",
+   "bernsteindowngradesmicronandcu"
   ]
  ],
  "avg_fh": null,
