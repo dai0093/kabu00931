@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T11:05+09:00",
+ "at": "2026-12-08T11:08+09:00",
  "date": "2026-12-08",
  "alerts": [
   {
@@ -7,63 +7,74 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・US Stock Market Trends (December 8): Tesla Plunges 10%, NVIDIA Falls for Fourth Consecutive Session With Cumulative Dro… - 深潮TechFlow（11分前）\n・OpenAI Chief Scientist Issues Rare Warning: Massive AI Pre-Training Boom Is Imminent – Humanity Must Set a Clear Stopping Point - 36Kr（28分前）\n・Warning for Nvid",
    "prio": "5"
+  },
+  {
+   "t": "11:08",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・日経平均、一時1000円安 米AI株急落が波及し半導体中心に売り - BigGo ファイナンス（12分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 27140.0,
-   "fh": -0.5,
-   "fp": -2.4,
-   "hi_t": "09:35"
+   "px": 27295.0,
+   "fh": 0.0,
+   "fp": -1.9,
+   "hi_t": "10:50"
   },
   {
    "n": "キオクシア",
-   "px": 9635.0,
-   "fh": -3.8,
-   "fp": -6.3,
+   "px": 9693.0,
+   "fh": -3.3,
+   "fp": -5.7,
    "hi_t": "09:10"
   },
   {
    "n": "イビデン",
-   "px": 5667.0,
-   "fh": -3.4,
-   "fp": -2.9,
+   "px": 5715.0,
+   "fh": -2.6,
+   "fp": -2.1,
    "hi_t": "09:10"
   },
   {
    "n": "フジクラ",
-   "px": 2321.5,
-   "fh": -1.7,
-   "fp": -0.8,
+   "px": 2337.0,
+   "fh": -1.1,
+   "fp": -0.1,
    "hi_t": "09:30"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8353.0,
-   "fh": -0.1,
-   "fp": 0.6,
-   "hi_t": "10:45"
+   "px": 8400.0,
+   "fh": -0.0,
+   "fp": 1.1,
+   "hi_t": "10:50"
   },
   {
    "n": "ソフトバンクG",
-   "px": 3112.0,
-   "fh": -3.4,
-   "fp": -0.1,
+   "px": 3131.0,
+   "fh": -2.8,
+   "fp": 0.5,
    "hi_t": "09:20"
   },
   {
    "n": "半導体ETF",
-   "px": 3134.0,
-   "fh": -0.6,
-   "fp": -1.1,
-   "hi_t": "09:30"
+   "px": 3153.0,
+   "fh": 0.0,
+   "fp": -0.5,
+   "hi_t": "10:50"
   }
  ],
  "keys": [
   [
    "news",
    "jdvancesaysnvidiachiefjensenhu"
+  ],
+  [
+   "newspush",
+   "2026-12-08",
+   1796695709.285624
   ],
   [
    "news",
@@ -172,9 +183,13 @@
   ],
   [
    "news",
+   "日経平均一時1000円安米ai株急落が波及し半導体中心に売り"
+  ],
+  [
+   "news",
    "エヌビディアとサプライヤー各社米国の半導体工場建設は労働力と"
   ]
  ],
- "avg_fh": -1.9,
- "avg_fp": -1.9
+ "avg_fh": -1.4,
+ "avg_fp": -1.2
 }
