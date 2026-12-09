@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T17:59+09:00",
+ "at": "2026-12-09T18:02+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -38,6 +38,10 @@
   [
    "news",
    "uschargeschineseexecutivewithd"
+  ],
+  [
+   "news",
+   "asianstocksfallonnvidiaconcern"
   ],
   [
    "news",
@@ -416,6 +420,10 @@
   ],
   [
    "news",
+   "apldstockdropsovernightapplied"
+  ],
+  [
+   "news",
    "3chargedbyfederalprosecutorsfo"
   ],
   [
@@ -766,18 +774,6 @@
  ],
  "night": [
   [
-   "Watch Asian Stocks Fall Ahead of Nvidia Filing, Fed Decision - Bloomberg",
-   "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVFR0REN4X3RzUjBoQVVKOUxZeGhHME9zM1BzejNYRXNFSmNjZjU5elVyNGdVcWxaNld6R2tTWWVaSEhWZjIwVm53dllUbkN1SGU3NF9tMmpGR0JTdjRiMVFzMUJYZlUtSl9sVHhEMzd5ZFJqRVhvTlVuSEkxeGdDeVZPeU0tdw?oc=5",
-   3,
-   "12/09 16:28"
-  ],
-  [
-   "Japan’s Nikkei falls 1% as chip-related shares slump; game makers limit losses | Business News - Hindustan Times",
-   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQak93R20zYnk1MHlGVmwwNmVwVjViMTkwNmpaZEVfR21WTzBjRmdPVS1JODNkYjI3TzNJWFdyOUM5bzYtUVdTSlA0ckNxY0JyVHVrbURyZ3N1Z2pKQTFEMFpNWUFmSG5vUDNQNWFJaGE2RFVGcE9Famc3TXhSb1kyNTR5ZkhfSW9MR3JuZlFCV0xqYzRvT1JHNGlIRzNMVEp1bVBYU1JzVXdpaVcyd0FsUnlfeVRlSnFLS1VzdGQ5UVNxZ0lTQUs3cEFkdGRER084WWfSAdcBQVVfeXFMTXpFcktuVlE3S21aMTJGa0EwN2R1NWlSM0NBRkF1MmZnUlB3SjZXdEFWNzlQOGcxcjVTUVZPWHlrR0hWZG1jTUdmMy1ZVXhfMEFORWJHOUlQRkhLRi1DMUtsRFVnT01HeGZTeTRacHRfNDN0aFA0YVFQSkk5Ulk1ZmQ0MHJudndyZHRSWHA4YnFzOWNkNUxqR2tibF9SNkdXVGtvMjc1MkJsLTY3RFRDc3lmQW5odXB3bFp6aWdNTld6THhNX1p0dUs4UzZlbGhKaVktc3RJdGc?oc=5",
-   8,
-   "12/09 16:28"
-  ],
-  [
    "Japanese Stocks Fall Amid Semiconductor Selloff Ahead of Nvidia Results; Oil Gains - www.marketscreener.com",
    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ2hRRzRYU0l6VXppdFd0T3J1MndCZERvMm5HRHZlckRaTi1ROWdRUXhhcHdmQnpvMHNUelVENzdWVWxuZXdBdWhYZlR5ZFdZVXJOZEFGWDZ6QUx3bHE5Y0VTdVpqUGE1eTVleHlPTVpjMzB1UmlkU0h6SWRGam9wNDlPb1o0R0FTTkZONU0tajdvY1dWTVRTUW1lbE1hcFNfSFdlZTlOZ0Fmd1JtQjhQSzl1bkY4aTlZOXlGeW1laWZwOG8tcThlOG1PVUZBem8?oc=5",
    3,
@@ -884,6 +880,18 @@
    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTkMwMjRzMVpVbFpKVUdaVjk0X1N6OFc2dnB4THlOTDdQTmFWTzNHNlFXWk9aTUtOUDl1dXlUQlF3QngxQnBLMTkyMHdXUHhESG9vaEE5dFppdzJTQnFZMFBhTXhEU1NBRi1lc1lORVFJMmUxU016NWRaYzVFcE9OZ19rd09ZUQ?oc=5",
    10,
    "12/09 17:56"
+  ],
+  [
+   "Asian stocks fall on Nvidia concerns ahead of Fed decision - Profit by Pakistan Today",
+   "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTXZQeV9ONm5CN2tlOGNDcU1jWE1UalBCOFBPZl9ZZzV4ZzlFRldtVjF0MTI1dEN0X1pwWGViTEVZalVxdlZuYVpFMHUtOTQ2Q0RfODl5UFJ4ek5nbXRnc3M3dEVsM2ZlOWkzNGRFbTJlSGxScVpwT2NGZm1YOHJuZGxZUzdNSmk1LW5aRnpvM05KcWZVcVJmLUYzdlF6SkJBejJYZXcxS29UenZYT1c3ZE1wbWozSlRpc1E?oc=5",
+   0,
+   "12/09 18:02"
+  ],
+  [
+   "APLD Stock Drops Overnight: Applied Digital Prices $1.49B In Debt To Build Louisiana AI Data Center - TradingView",
+   "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRXpBU2hqZmtPNjZudmdYU2tEQUFTbk1kaEVpdmktc0hVS2ZvX1lWLXRaaWJTS09mSTVXQWRVVUhUVVN3UjlFMktoS1JDcUtmdW9pQUszOXFlUXVCamdRWGdkcUNERENIa2o2dUtTZ3VCR2NWMG9VNk44dmVxZVE2bG5JMXFORnA5LTVlSDNWeHpYdXdkM015Y0FxVzdEeGFjcWZoYXlnNV9KVzZINXQ0NURVbDREUWxBbUFHbElHYmhNdVNVWXhRRFFKU3lBenhyTEZaNkFDVlZLdmVvZXdrMWVXbDRsMTlCRjIzMFJFdw?oc=5",
+   29,
+   "12/09 18:02"
   ]
  ],
  "avg_fh": null,
