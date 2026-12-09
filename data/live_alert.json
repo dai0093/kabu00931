@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T10:01+09:00",
+ "at": "2026-12-09T10:05+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -37,56 +37,62 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Global Debt Hits Record $372 Trillion as AI-Related Borrowing Set to Grow 15% a Year, IIF and KBRA Warn - BigGo Finance（20分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "t": "10:04",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Nvidia: 10-Q Delay Wash Out (NASDAQ:NVDA) - Seeking Alpha（4分前）\n・韓国KOSPI、1.6%急落し5240台…Samsung Electronicsの19兆ウォン買収発表も半導体株の追い風は冷え込む - BigGo ファイナンス（9分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 27280.0,
-   "fh": -0.3,
-   "fp": -2.8,
+   "px": 27225.0,
+   "fh": -0.5,
+   "fp": -3.0,
    "hi_t": "09:40"
   },
   {
    "n": "キオクシア",
-   "px": 9601.0,
-   "fh": -0.8,
-   "fp": -3.5,
+   "px": 9560.0,
+   "fh": -1.2,
+   "fp": -3.9,
    "hi_t": "09:05"
   },
   {
    "n": "イビデン",
-   "px": 5792.0,
-   "fh": -0.4,
-   "fp": -2.2,
-   "hi_t": "09:25"
+   "px": 5784.0,
+   "fh": -0.8,
+   "fp": -2.4,
+   "hi_t": "09:45"
   },
   {
    "n": "フジクラ",
-   "px": 2421.5,
-   "fh": -1.3,
-   "fp": -0.2,
+   "px": 2416.0,
+   "fh": -1.5,
+   "fp": -0.5,
    "hi_t": "09:25"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8314.0,
-   "fh": -1.0,
-   "fp": -5.3,
+   "px": 8282.0,
+   "fh": -1.4,
+   "fp": -5.7,
    "hi_t": "09:05"
   },
   {
    "n": "ソフトバンクG",
-   "px": 3346.0,
-   "fh": -1.9,
-   "fp": -0.6,
+   "px": 3336.0,
+   "fh": -2.2,
+   "fp": -0.9,
    "hi_t": "09:25"
   },
   {
    "n": "半導体ETF",
-   "px": 3147.0,
-   "fh": -0.2,
-   "fp": -2.8,
+   "px": 3140.0,
+   "fh": -0.4,
+   "fp": -3.0,
    "hi_t": "09:40"
   }
  ],
@@ -170,6 +176,10 @@
    "hawkishfedoutlookandsloweraisp"
   ],
   [
+   "news",
+   "韓国kospi16急落し5240台samsungelectr"
+  ],
+  [
    "newspush",
    "2026-12-09",
    1796775964.2508337
@@ -219,6 +229,10 @@
   [
    "news",
    "texastechcontinuespartnershipw"
+  ],
+  [
+   "news",
+   "nvidia10qdelaywashoutnasdaqnvd"
   ],
   [
    "news",
@@ -379,6 +393,11 @@
    "openaichiefscientistissuesrare"
   ],
   [
+   "newspush",
+   "2026-12-09",
+   1796778296.893749
+  ],
+  [
    "news",
    "tumblerridgeshooterschatgptlog"
   ],
@@ -387,6 +406,6 @@
    "米国株トレンド12月8日テスラ10急落nvidia4日連続下"
   ]
  ],
- "avg_fh": -0.8,
- "avg_fp": -2.5
+ "avg_fh": -1.1,
+ "avg_fp": -2.8
 }
