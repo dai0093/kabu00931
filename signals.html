@@ -1064,7 +1064,7 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
  <div class="big" style="color:${fr<1?'#ff6b6b':'#6fdc8c'}">持つ ${Math.round(fr*100)}%・現金 ${Math.round((1-fr)*100)}%</div>
  <div class="row"><span>暴落の合図（10営業日の最大 ${n}本）</span><b>${Math.round(fc*100)}%</b></div>${(t.recent||[]).length?`<div class="note">点灯した日：${t.recent.map(x=>`${x.date.slice(5).replace('-','/')} ${x.sig.join('・')}`).join('／')}</div>`:''}
  <div class="row"><span>月次ルール（前月8資産均等 > +3%で0%）</span><b>${Math.round(fb*100)}%</b></div>
- <div class="note">通知：暴落の合図で持つ割合が変わった時は緊急、それ以外は月が替わった最初の朝に月末リバランス。小さい方を採用。持つ分はFOLIOの配分（${A.from.slice(5).replace('-','/')} 変更分）で東証ETFに分ける。0本100%・1本50%・2本25%・3本以上0%</div>
+ <div class="note">通知：暴落の合図で持つ割合が変わった時は緊急、それ以外は月が替わった最初の朝に月末リバランス。小さい方を採用。持つ分はFOLIOの配分（${A.from.slice(5).replace('-','/')} 変更分）で東証ETFに分ける。0本100%・1本50%・2本25%・3本以上0%。合図は日経1日−2%・−3%、日経5日−5%、SOX前夜−4%、銀行株1日−4%、WTI原油5日+10%（12/9追加）</div>
  <div class="ttl" style="margin-top:12px"><span class="nm" style="font-size:15px">総額に対する振り分け（この通りに入れ替え）</span></div>
  <input id="roboTot" type="number" inputmode="numeric" min="0" step="1000" placeholder="総額（円）例 7000000" value="${tot||''}" style="width:100%;font-size:18px;padding:10px;border-radius:8px;margin-top:10px">
  <div id="roboPlan" style="margin-top:6px"></div>

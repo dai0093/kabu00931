@@ -6,12 +6,13 @@ import pandas as pd, yfinance as yf
 P = os.path.join(os.path.dirname(__file__), "..", "data")
 J = json.load(open(os.path.join(P, "robopro.json"), encoding="utf-8"))
 T = ["VTI", "VEA", "VWO", "IEF", "HYG", "EMB", "VNQ", "GLD"]
-raw = yf.download(T + ["JPY=X", "^N225", "^SOX", "1615.T"], start="2025-11-01", auto_adjust=True, progress=False)["Close"].ffill()
+raw = yf.download(T + ["JPY=X", "^N225", "^SOX", "1615.T", "CL=F"], start="2025-11-01", auto_adjust=True, progress=False)["Close"].ffill()
 Y = raw[T].mul(raw["JPY=X"], axis=0).dropna()
 r = Y.pct_change().fillna(0)
 nk, sox, bk = raw["^N225"], raw["^SOX"], raw["1615.T"]
 sig = pd.DataFrame({"n1": nk.pct_change() <= -0.02, "n3": nk.pct_change() <= -0.03, "n5": nk.pct_change(5) <= -0.05,
-                    "sox": sox.pct_change() <= -0.04, "bk": bk.pct_change() <= -0.04}).reindex(Y.index).fillna(False)
+                    "sox": sox.pct_change() <= -0.04, "bk": bk.pct_change() <= -0.04,
+                    "oil": raw["CL=F"].pct_change(5) >= 0.10})  # 2026-12-09追加：WTI 5日+10%以上（検証 robopro_oil）.reindex(Y.index).fillna(False)
 cnt = sig.sum(axis=1).rolling(10, min_periods=1).max().shift(1).fillna(0)
 frac_c = cnt.map(lambda n: 1.0 if n == 0 else 0.5 if n == 1 else 0.25 if n == 2 else 0.0)
 # 月次ルール：月末の8資産均等（円）＞+3% → 翌月0%
@@ -35,7 +36,7 @@ for k, f in {"A": 1.0, "B": frac_b, "C": frac_c, "D": pd.concat([frac_b, frac_c]
 mo = {}
 for k, f in {"A": 1.0, "B": frac_b, "C": frac_c, "D": pd.concat([frac_b, frac_c], axis=1).min(axis=1)}.items():
     x = (base * f)[S]; mo[k] = {str(p): round(((1 + g).prod() - 1) * 100, 2) for p, g in x.groupby(x.index.to_period("M"))}
-_nm = {"n1": "日経1日≤−2%", "n3": "日経1日≤−3%", "n5": "日経5日≤−5%", "sox": "SOX前夜≤−4%", "bk": "銀行株1日≤−4%"}
+_nm = {"n1": "日経1日≤−2%", "n3": "日経1日≤−3%", "n5": "日経5日≤−5%", "sox": "SOX前夜≤−4%", "bk": "銀行株1日≤−4%", "oil": "WTI 5日+10%以上"}
 _rec = [{"date": str(d.date()), "sig": [_nm[k] for k in sig.columns if sig.loc[d, k]]} for d in sig.index[-11:-1] if sig.loc[d].any()]
 out = {"fixedAt": "2026-12-09", "result": res, "monthly": mo, "today": {"recent": _rec, "cnt10": float(cnt.iloc[-1]), "frac_c": float(frac_c.iloc[-1]), "frac_b": float(frac_b.iloc[-1])},
        "note": "米国ETF円換算で代用・手数料税なし。暴落合図の『金融機関基準』は含まない"}
