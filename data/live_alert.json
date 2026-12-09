@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T15:47+09:00",
+ "at": "2026-12-09T15:51+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -330,6 +330,10 @@
   ],
   [
    "news",
+   "usfuturesfallnasdaqdown1withfe"
+  ],
+  [
+   "news",
    "memorychipsupercyclecracksasna"
   ],
   [
@@ -638,6 +642,10 @@
   [
    "news",
    "韓国kospi16急落し5240台samsungelectr"
+  ],
+  [
+   "news",
+   "spacexsharesfellbelowtheiripop"
   ]
  ],
  "night": [
@@ -658,6 +666,18 @@
    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdk1Pd2NXTjQ3RzZuZlI1bTZVQkxUTGRqcTNVXy02aFMzMi1rMEg5YzhPVThTRWhoQ0hBcDdBeDV3NWx1MllDVkZud1h5RnU4MmRib3MzRjI4T2FCRXhZaHlnMFBzNEdnaDVSS0pqblk2bTc1VUhmQktkSG5KQm9pOHZvVEJqa3dpMmswbi14VnlRQ0dXSmlVRk5Gbkc1aXdJa0k5T2o2ODNMaUhRUDduZlJIdURscWI4d2ktUjBkWXdCWnVUcHUxRXhVcS1ZTUVh?oc=5",
    3,
    "12/09 15:44"
+  ],
+  [
+   "U.S. futures fall, Nasdaq down 1% with Fed rate hike, Nvidia filing in focus - Investing.com India",
+   "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXJxbV9lSEwzd25MME1XVnJNX09QMGw1UnlyU0ZBdnFRTGpYMzFKam9EOTJDYkY0NXJMWndKM05RWlZaVmliLWRpcXBmTy1oM3hOMndzS3lCOTJlYVE2cWJiNTExTHhadUVvQl9vT1FkeU5CaDFCUmQyeU5BZTViMkZsWjhDY3pzeGFJYXV3clI3MlNlSFkyWVk1T2NiY0k3cG1lOWh5VnY0aFMwbzJfOEJRRzNsdE8yY0E?oc=5",
+   7,
+   "12/09 15:51"
+  ],
+  [
+   "SpaceX shares fell below their IPO price as AI revenue surged and heavy spending and valuation drew scrutiny. - Pluang",
+   "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNGl6RGp0X3ZnTFlNVENhUFNpelM1cmxTZTl3bmo1aG10YUJ6V3JWbjhIZU81UHEtNW9VVVlQUWgzR2xZcU5oeTFmTnBtczRmMkVaNzI5LThkRmZZeFpSem1MMlczcEZ5TkJ6REhHZkFNcGxrNWpkbU5TX3UzNGhLVFZB?oc=5",
+   4,
+   "12/09 15:51"
   ]
  ],
  "avg_fh": null,
