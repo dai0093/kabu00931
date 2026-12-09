@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T17:00+09:00",
+ "at": "2026-12-09T17:03+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -585,6 +585,10 @@
    "nvidiaplunges13intwodaysasjens"
   ],
   [
+   "news",
+   "uschargesthreeoverbilliondolla"
+  ],
+  [
    "fut",
    "NQ=F",
    "2026-12-09",
@@ -726,12 +730,6 @@
  ],
  "night": [
   [
-   "SpaceX shares fell below their IPO price as AI revenue surged and heavy spending and valuation drew scrutiny. - Pluang",
-   "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNGl6RGp0X3ZnTFlNVENhUFNpelM1cmxTZTl3bmo1aG10YUJ6V3JWbjhIZU81UHEtNW9VVVlQUWgzR2xZcU5oeTFmTnBtczRmMkVaNzI5LThkRmZZeFpSem1MMlczcEZ5TkJ6REhHZkFNcGxrNWpkbU5TX3UzNGhLVFZB?oc=5",
-   4,
-   "12/09 15:51"
-  ],
-  [
    "Nvidia's $2.5 billion chip smuggling case: US indictment puts Megaspeed under fresh scrutiny - Business Today",
    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQS0s4Q0RzbElvQjEtM2xEYlZkckVUZ0JfMDBXdFQ2aGRuam9jR21IQXB1c2ROY2xtZkJtUlVCN3BFY1VRbmJHMy0yWjVsdmg2azRVbGFMSE1xMXA5TTdUcWJwN2NPSXl2dzVFZUh5dzhRcnVicWdIYlNkdjNBeVVMNDRCQ2U0WU41YzJDN2NFREZDOHVCMncwLTNvYkJIQ2NKN1N0bmk1QUdHSzRZejlmWlNJY3hoX2xFcjcwQ3BUYzZXdVlvOGRhNk5VYVhVeU9HbDVrc3M2eU1tWnFaNVFPa2t3QVUycjBwNkF1eC1Qd9IB9AFBVV95cUxNM2J4MERuWGx2cUFJWWpjUTY0RGxQcHRNQ1VBQTBHSHFwSEZudWY1SzAyODV1MkNNNHBHaGVGRkh4SGVkUmwtUXQzNWxTZ1ktM1lnZ2M0N2VjcGc3UW9VUFhNVEZCakw2ekNmdW8yMVZjNTV5X0JQUFhQYlY5dThwSFRGSXI1cnRRTHNFelJIb21ocjV3bHBzSlRIdlQtdWZBRnFXV0tpODZjVXdqQzlBSUtWOURGMmJtaURCVDIwVnRzM1VoX0dlTlhkajJWTXFweUF3VlJFRGVWQVREQkxseU9wNVJtRFhSQmhlTkV4anQ0Y3ZI?oc=5",
    18,
@@ -844,6 +842,12 @@
    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRFJWOUdZXzBpTlROSEtObFVrVmwyRWhzTjA4UGlMLXRtSVV2cnY2S0cyeGE1V21FazdqUENSeTZ2Q19CUTh3SlVKSFRVUHoyTTFkTG45X2I5M1Zpb1RuLUYtSkZ4eEtfQ2Y3SWR0X21GQTJqQ2JTR0ljcE84MTZDQVZhWmJRUXZQXzFiUTQ5X3Zlbk9haDBxU09DUFVZcVJicVBKWjdYdUdxUFplcDV3OEg3elFUTWhHU3ZIdFl4OFduRG9nYnh2VldmbngyeHo5TDVhSjhxc04xMzJOdTA2YWZxS1U1MnlZMHZNT1VYd0R0ZGlYYU1lUVh3?oc=5",
    2,
    "12/09 16:53"
+  ],
+  [
+   "US charges three over billion-dollar scheme to smuggle Nvidia-powered servers to China, bypass export controls - OpIndia",
+   "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUEtWWDAyZGFjelZCQnVkMWRtZ1RUZllXdGt6U2tkRmZDNGZ3ZURxS3pKRE5MMXRmbUxiM3hZNDQ0Q0dzdHlmSGtDczZNT2xyVXQ0UWh3NFdGMUZFNlM5Y3VseGRYU1ExbDJQSE1taG4xbjNObzlqOTlIZGNlV002LXVXRUx4QnpDbXF6ZlJnbzdMWnhJTGxBaVZ4WEZPbFBIZFcxUGZhQjZkYW0zQ3IwUzBVRXEzdVVQQkdzaThPVnB5QWc3UF9lRWQzTzl3Q1cwRXktWm9TQ2N0OThtWGxzSg?oc=5",
+   3,
+   "12/09 17:03"
   ]
  ],
  "avg_fh": null,
