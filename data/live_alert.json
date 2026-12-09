@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T19:36+09:00",
+ "at": "2026-12-09T19:39+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -504,6 +504,10 @@
    "insightsmemoryspotpriceupdate5"
   ],
   [
+   "news",
+   "nvidiascreditdefaultswapsupove"
+  ],
+  [
    "newspush",
    "2026-12-09",
    1796775964.2508337
@@ -830,12 +834,6 @@
  ],
  "night": [
   [
-   "エヌビディア騒動の数カ月前に“問題”を指摘、空売り投資会社の次の標的は？ - Business Insider Japan",
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2ViZG45N3NPbllMNVJFYk9HTGxrcGVoZ0t0bEZZd1lyaHZnSUpHdHpQQ1hFXzJYMTdsbU1iUGU0dmFtcWNlM0NPcElsSzNGYTZudFVkM3lIdFJtUVFyZmd2YWc5cC13VDFQVHBIcmhhbDk5eGlmdkFqWEE0czR2VDVSQTVGOWRNRWNEZDBCM0J2bFUwVXMxdmh3MXRLVjBONWc?oc=5",
-   10,
-   "12/09 17:40"
-  ],
-  [
    "There's light at the end of the memory price hike tunnel: DDR5 and DDR4 chip prices begin to fall - VideoCardz.com",
    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb3Frd2pmTm9uYWRXRzN5R3l1c25KclZqNDlrYkp6N18zOWNQY3ROUnNLOVoxWENuN3NJN0g0R2tOMXd2d29Ncnh4VVpVaVdOMXcxeTh4WlRwX2hfd2NjTXdEUnVuNlBnTUFzcGZ0VGxGRC1BM2JKRjdRMzZDSC1uXzlhcWFHZFZOaG5jVE9RQ2tMbzFyS1B3anFLd2JoTzZBWGhmdjlFazhiSTJsVUtNTEEwT1J4T2Yyc2FrVTJpWEE?oc=5",
    6,
@@ -948,6 +946,12 @@
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbmpJaXpwbTBvYUtxOGsySndENDhrNExZclc1dGVRNHBCTEVhVUNESlg3UERNOHR1RGF4dmx6RDNVS2RLQjJoQUFQR3c0SkJqdC1DRndwd3JjdjFmaGl0WktDM25NQnBrSmFNb08ydnBmMGxkY2lsT05xaHJMclRzVlZ0OG9uUTN4NS1iN0tibTFZLTNGaFNpRjdzQzJPcDg?oc=5",
    3,
    "12/09 19:36"
+  ],
+  [
+   "Nvidia’s credit default swaps up over 290% this year while S&P weighs AA rating cut - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyU3dJNmFhMG8wWU9VUENvNzlSRzRFbVY3M095b1J4V0VTMXNTZVdTS0RfVGtXRnJHTF8yZkx4TVFwcGFuUVlXVGVXVkhKejhoazlXMHE3QXo3cDlROTA4S1dpdkhlSng5Z2xGUVBOeUhNT3d5cVl1c3JrYw?oc=5",
+   8,
+   "12/09 19:39"
   ]
  ],
  "avg_fh": null,
