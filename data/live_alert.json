@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T21:44+09:00",
+ "at": "2026-12-09T21:48+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -262,6 +262,10 @@
   [
    "news",
    "nvidiaracestomeetearningsrepor"
+  ],
+  [
+   "news",
+   "5starstonexanalystcallsnvidias"
   ],
   [
    "news",
@@ -946,12 +950,6 @@
  ],
  "night": [
   [
-   "Nscale Scraps $1.65B Anyscale Acquisition as Nvidia Credit Backstop Stalls and IPO Slips Into 2027 - AI Weekly",
-   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWFyczV5ak1qVE54dE42V01CTXFkMWtfMS1sM3FPYktfZV9EOWJIT19zcHpMWGFpZ1pmMmZFQnNZVlRyRkJFN1M5LW5qZ0NrbmUyeUxDYld5SkFlSGRQN184eVRHWFc1MEJfVzlsSE1fQ0xRdGw0Y0sxeVJzOUhkZUE4OWl1cXhHMjJIcU0xSkt2bW8wSnNVZW16UHNZTzVteHFLRVd3?oc=5",
-   23,
-   "12/09 20:20"
-  ],
-  [
    "KOSPI Falls 1.27% to 5,260.88 as Chip Stocks Slide - shattered.io",
    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT0VRSXJUZFQ3RkIzNktJTURoUlFCN3FjbkVkMkNLbVdPMWRiSU5YZFlIeWIxUXlOUVh0MXItUnNjX1pLc0FyMUtqZXRqRVpUb3pySmVhWFZWbG5Kczd4N2RfU2JYU0NfT2UzNnMwU2lHNExDNFpQVmdLSEtJMlF5V2luY29oZG81TEE?oc=5",
    3,
@@ -1064,6 +1062,12 @@
    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV1BpNWRENWZmRVp3anFsaDA4TzdBb1BYT0ppcDZ3QWtpYkJmTUdMdEVPWVZvdHNTNDYxcktNQ0kyTk9pVGVUMGtBVV9rY0tSX2dyVWpBNXh6blU5dE1tazFSZjBGQVdiRVdmX0Y0cUh0UTdEZ1FmaE51bnpaaWlfSlZVV2hfeTF5cHZiUzRZbkZDWXVFczgwMFJYendjWEZuZkd5MUk2akkzUkQweFpHNWxZVlk5RjlmUFRFT0VuaW5iUQ?oc=5",
    24,
    "12/09 21:44"
+  ],
+  [
+   "5-Star StoneX Analyst Calls Nvidia’s Delayed 10-Q and Huang Probe “Distractions” as He Backs NVDA Stock to Double to $270 - TipRanks",
+   "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcmdUZWk2RkFpUVJCUmo2clVYVlBMcFRZQ1g2SURPckNoWnhDdzdlbTZNeERtV2dldGsweUF0QzJIMjRQaHpkTzl4N3ZLNmZyRHY3enpCX0JFUHBTTm93MENqWTd0ai1zRm40dlg1Z1dhTXlZTzNOemNPb3kzcHRKZDUtYzE0Qk83MzdmdnpPbEVfSW43MFg0Q0tnM0x2eHpYN2Z3bnhUc0NaWG5TbEhOUmYzUW11b0Vkb2FmZndRMEpKZ0FrZzZ4TlRwdTVHRjQxcDM2djMySmY0S3JhMkpnUQ?oc=5",
+   3,
+   "12/09 21:48"
   ]
  ],
  "avg_fh": null,
