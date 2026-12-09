@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T17:15+09:00",
+ "at": "2026-12-09T17:18+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -34,6 +34,10 @@
   [
    "news",
    "dojchargeschineseceoforconspir"
+  ],
+  [
+   "news",
+   "uschargeschineseexecutivewithd"
   ],
   [
    "news",
@@ -178,6 +182,10 @@
   [
    "news",
    "samsungstockfallsasitsrecord14"
+  ],
+  [
+   "news",
+   "kospitumbles127asforeigninvest"
   ],
   [
    "news",
@@ -734,18 +742,6 @@
  ],
  "night": [
   [
-   "‘Smuggle America’s AI Technology to China and You Will Be Found’: Howard Lutnick Applauds Nvidia Chip Cha - Benzinga",
-   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYzlwOXNjM0VxX3pDc0tsVVJtcFp5RlowZ3lrSGRpc1huTG1sVzFvS1VMNWFGRlVzTWxRbVdCYWFaTDVsdEEtc1pSR0hIQ0pYbldJbGZoWjhPN0QwZm5DSlR6S2hhT3l0X29qNE1JV1g3ZU1ZSkJuOWNhY0dCZjhBa0hpdDZOa0Q3V050VkdDX21vdw?oc=5",
-   5,
-   "12/09 15:57"
-  ],
-  [
-   "NVDA: Nvidia Stock Slips Below $130 as Critical SEC Filing Deadline Arrives - TradingView",
-   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOXo4UlNzQzVtVGNQay1TX0l5RzZvUkdPbWI0VHZBS2Z5bVhROVF2SzVhRG9zRUJ4UEwwMDY0ZlIzUkhucHpNeUF0ZjduMld0RDUyMW9kSl9FMHNnX3ZVbU9UVXpKNTdIYlFYUS1XRUV1ZkluNGdHbXM4aTdtLVlrNkxfckItcmFMVDJ3RlFjRHk0alduNmpQVms1RzJsaFNVc0UyRGlNNlZBWndGd1FfUkZ4cThyTWg5bUNIcjhyUDZBN3lDUUNMMUN2dHdENEIz?oc=5",
-   22,
-   "12/09 16:00"
-  ],
-  [
    "US charges Chinese CEO in Nvidia chip smuggling case linked to Megaspeed - Nation Thailand",
    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLa0Rqd3JPamlqLWZFbUt0NUdPT1ViLVdHTjRwcEUxS0U0VEdmRllvbXlvYUtOYjViSzltWmk4XzJVZm1NWTY1UjVzWmFKbzlWeEFSZzRpd3BaczdkWGtV?oc=5",
    26,
@@ -852,6 +848,18 @@
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxObXdFX3cyTERGMVZwX040dEgtUG4tSEFNeVctMV82SnU2RnA4aDhmcVpsQXZob1FYbXo2VkpsemRUbVNJSHFWTGw2VDhhQzJKYmRrX0QyWFBWT29TV1NfdnRwSHdvZk95ZkwteFJJN0YzbC1RMlY1NGt1VVcwb0ZUbjBhenRsX2tHWXBZMTUtNXlJZWRBeG1BS2RCWXEyNTg?oc=5",
    9,
    "12/09 17:09"
+  ],
+  [
+   "KOSPI Tumbles 1.27% as Foreign Investors Dump Samsung and SK Hynix Ahead of Nvidia Earnings and Fed Decision - International Business Times Australia",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLWVBeHJXUWhSdUdYejNCNWcyN09HVV9PVFlkWDV4Z2RzWVlPaHFXS1RRcXpScjZyNElIWHRyajhvXzIzeFFPbGZBVXhPZmFVMXFjYXFyWUh3NW1LdzlLTk5TX3BMY2tZdmhXcldWQzdzZlNnelIxb0VtUUIyUG5fdldoRnRKVzRRNGtSUA?oc=5",
+   14,
+   "12/09 17:18"
+  ],
+  [
+   "US Charges Chinese Executive With Diverting Nvidia Servers to China for Megaspeed - Technology Org",
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFliTVNfTF91Wi05amVxRUtoUGw3TVdFaG5kNzM1b08zRXd2OUFuRlBWZVRMN3lXc0pNQXVYQ21KamhWUmRUeUN3YWlGazY0d0kxZ3BxUEtzMGZkeGk3YXVOZkJtVWI5WHJYR1cyNUVWZEd2bGJqalVydGVVQ2d3bXVxU0ZxOVdtZUVyQUdIUTN2M1BMOGlj?oc=5",
+   13,
+   "12/09 17:18"
   ]
  ],
  "avg_fh": null,
