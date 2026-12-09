@@ -1,18 +1,32 @@
 {
- "at": "2026-12-09T11:03+09:00",
+ "at": "2026-12-09T11:24+09:00",
  "th": -7.0,
  "hits": [
   {
    "code": "6525",
    "name": "KOKUSAI",
-   "r": -9.0,
-   "price": 5113,
+   "r": -9.6,
+   "price": 5079,
    "prev": 5621,
    "news": [
     {
      "title": "日経平均は456円安でスタート、KOKUSAIや東エレクなどが下落／寄り付き概況(フィスコ) - Yahoo!ファイナンス",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSW1NMEVocDBaYVRIbGZOTnpyQlY4V3MtZGc5RzZfQk8zTXk3d1c5Qnk2X3paMmg4WHcyMGlwQmNiaHlHMS05bFZJQmJybTJOWHpXNkZnZ3hJQ213dEhIdWp3bGN3c3JIb3ctb2ZTVWNTMzRzcXV0cGtiVEdWVVBKOE5FLXM3bkU?oc=5",
      "date": "Wed, 09 Dec 2026 00:32:15 GMT"
+    }
+   ]
+  },
+  {
+   "code": "8035",
+   "name": "東京エレクトロン",
+   "r": -7.5,
+   "price": 8124,
+   "prev": 8783,
+   "news": [
+    {
+     "title": "後場の日経平均は103円安でスタート、ソフトバンクGや東京エレクトロンなどが下落 投稿日時： 2026/12/07 12:55[フィスコ] - みんかぶ",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5qc2p5NGIwUGdremxtZ0FHMGNzWlp6X29aZDhON1RjSXJiR0hURzZLaVVma3hYV0lUTjcySkM5QWdaU1NzS0E?oc=5",
+     "date": "Mon, 07 Dec 2026 03:55:50 GMT"
     }
    ]
   }
