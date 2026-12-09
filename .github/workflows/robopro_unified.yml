@@ -1,5 +1,8 @@
 name: robopro_unified
 on:
+  schedule:
+    - cron: "47 21 * * 0-4"   # 平日 6:47 JST（SOX確定後）
+    - cron: "52 7 * * 1-5"    # 平日 16:52 JST（日経・銀行確定後）
   workflow_dispatch:
   push:
     paths: ["scanner/robopro_unified.py", ".github/workflows/robopro_unified.yml"]

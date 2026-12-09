@@ -138,6 +138,8 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 
 </section>
 <section class="tab" id="tab-crash">
+<div class="panel" id="guard"></div>
+<div class="panel" id="etfguard"></div>
 <div class="panel" id="shock"></div>
 <div class="panel" id="crashcmp"></div>
 <div class="panel" id="fan"></div>
@@ -157,9 +159,6 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 </section>
 <section class="tab" id="tab-alloc">
 <div class="panel" id="robo"></div>
-<div class="panel" style="border-left:4px solid #e8b04b"><div class="ttl"><span class="nm">この下は別の判定です</span></div><div class="note">下の「資産ごとの判定（持たない／持ってよい）」は、資産を単独で持つときの暴落よけの判定です。上の「FOLIO配分＋現金判定」には重ねません。<br>理由（検証済み）：2026年のFOLIO配分に、この判定で「持たない」資産を現金にする操作を重ねると、累積 +8.75% → +3.92%に下がりました（判定が効いた5期間すべてで悪化）。<br>FOLIO配分で運用する場合の現金化は、上の「前月の8資産均等 > +3%」だけで決めます。</div></div>
-<div class="panel" id="etfguard"></div>
-<div class="panel" id="guard"></div>
 <div class="panel" id="fcst" data-fold></div>
 <div class="panel" id="risk" data-fold></div>
 
@@ -1038,9 +1037,9 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
  upd();setInterval(upd,60000)})();
 </script>
 <script>
-/* FOLIO配分＋現金判定（規則は2026-12-09に固定。data/robopro.json）。総額を入れると銘柄ごとの金額と口数を出す */
-(async function(){const el=document.getElementById('robo');if(!el)return;let J;
- try{J=await (await fetch('data/robopro.json?'+Date.now())).json()}catch(e){el.innerHTML='<div class="ttl"><span class="nm">FOLIO配分＋現金判定</span></div><div class="note">データ取得待ち</div>';return}
+/* 配分（一本化 2026-12-09）：持つ割合＝min(月次ルール, 暴落合図)、配分＝FOLIO公表配分、残りは円の現金 */
+(async function(){const el=document.getElementById('robo');if(!el)return;let J,U;
+ try{[J,U]=await Promise.all([fetch('data/robopro.json?'+Date.now()).then(r=>r.json()),fetch('data/robopro_unified.json?'+Date.now()).then(r=>r.json())])}catch(e){el.innerHTML='<div class="note">データ取得待ち</div>';return}
  const FD=[[['1655','iシェアーズ S&P500 米国株 ETF',0.066,1,1]],
  [['1475','iシェアーズ・コア TOPIX ETF',0.066,10,0.21],['486A','NF・欧州株ユーロ・ストックス50ヘッジ無ETF',0.198,1,0.79]],
  [['1658','iシェアーズ・コア MSCI 新興国株 ETF',0.253,1,1]],
@@ -1049,39 +1048,28 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
  [['1566','上場インデックスファンド新興国債券',0.495,1,1]],
  [['1659','iシェアーズ 米国リート ETF',0.216,1,1]],
  [['314A','iシェアーズ ゴールド ETF',0.22,1,1]]];
- const f=v=>v==null?'—':(v>0?'+':'')+v.toFixed(2)+'%',yen=v=>Math.round(v).toLocaleString('ja-JP')+'円',L=J.live||{},th=J.rule.threshold;
- const now=new Date(),cm=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0');
- const H=J.history,last=[...H].filter(h=>h.m<cm&&h.ew!=null).pop();
- const basis=L.basis_month?{m:L.basis_month,ew:L.basis_ew}:last?{m:last.m,ew:last.ew}:null;
- const cash=basis?basis.ew>th:false,A=J.alloc[J.alloc.length-1];
- const nx=new Date(now.getFullYear(),now.getMonth()+1,1),nxs=`${nx.getMonth()+1}月の最初の営業日の朝`;
- const judge=h=>{if(h.ew==null||h.prev_ew==null)return['対象外','#8b98ad'];const c=h.prev_ew>th,ok=c?h.ew<0:h.ew>=0;return[ok?'予測出来た':'予測出来なかった',ok?'#6fdc8c':'#ff6b6b']};
- const J2=H.map(h=>[h,judge(h)]),n=J2.filter(x=>x[1][0]!=='対象外'),hit=n.filter(x=>x[1][0]==='予測出来た').length;
+ const yen=v=>Math.round(v).toLocaleString('ja-JP')+'円',pc=v=>(v>0?'+':'')+v.toFixed(2)+'%',L=J.live||{},A=J.alloc[J.alloc.length-1];
+ const t=U.today,fb=t.frac_b,fc=t.frac_c,fr=Math.min(fb,fc),n=t.cnt10;
  let tot=0;try{tot=+localStorage.getItem('roboTotal')||0}catch(e){}
  function plan(){const box=document.getElementById('roboPlan');if(!box)return;
   if(!tot){box.innerHTML='<div class="note">総額を入れると、銘柄ごとの金額と口数を出します</div>';return}
-  if(cash){box.innerHTML=`<div class="row"><span>円の現金</span><b>${yen(tot)}</b></div><div class="note">今月は全額を現金で持ちます</div>`;return}
-  const sw=A.w.reduce((x,y)=>x+y,0),PJ=(L.px_jp||{});let fee=0,used=0;
-  const rows=J.assets.map((a,i)=>{const w=A.w[i]/sw;if(!w)return'';const amt=tot*w;
-   const parts=FD[i].map(([c,n,f,u,sh])=>{fee+=w*sh*f;const am=amt*sh,p=PJ[c]&&PJ[c].px,lot=p?p*u:null,q=lot?Math.floor(am/lot)*u:null,v=q!=null?q*p:0;used+=v;
-    return`<div class="row" style="align-items:flex-start;border:0;padding:4px 0 4px 10px"><span class="note">${c} ${n}<br>信託報酬 ${f}%${sh<1?`　この資産の${Math.round(sh*100)}%`:''}${p?`<br>${q}口 × ${p.toLocaleString('ja-JP')}円（${u}口単位）`:'<br>価格取得待ち'}</span><b style="white-space:nowrap">${q!=null?yen(v):yen(am)}</b></div>`}).join('');
-   return`<div class="row" style="flex-direction:column;align-items:stretch"><div style="display:flex;justify-content:space-between"><b>${a}　${(w*100).toFixed(1)}%</b><b>${yen(amt)}</b></div>${parts}</div>`}).join('');
-  box.innerHTML=rows+`<div class="row"><span>口数で買った合計</span><b>${yen(used)}</b></div><div class="row"><span>端数（円で残す）</span><b>${yen(tot-used)}</b></div><div class="row"><span>平均の信託報酬</span><b>年 ${fee.toFixed(3)}%</b></div><div class="note">東証ETFは国内株の売買手数料0円の条件で手数料なし。ただし毎月25%を入れ替えるので、売値と買値の差（気配差）が価格の約0.05%を超える銘柄は、投資信託より不利になる。注文前に板の気配差を確認。価格は前営業日の終値（毎朝更新）、売買単位は証券会社の画面で要確認</div>`}
- el.innerHTML=`<div class="ttl"><span class="nm">FOLIO配分＋現金判定（${+cm.slice(5)}月）</span></div>
- <div class="big" style="color:${cash?'#ff6b6b':'#6fdc8c'}">${cash?'100%現金':'FOLIOの配分で持つ'}</div>
- <div class="note">根拠：${basis?`${+basis.m.slice(5)}月の8資産均等 ${f(basis.ew)}（+${th.toFixed(1)}%を${basis.ew>th?'超えた':'超えない'}）`:'前月値なし'}</div>
- <div class="ttl" style="margin-top:12px"><span class="nm" style="font-size:15px">見直しのタイミング</span></div>
- <div class="row"><span>① 現金にするかの判定</span><b>${nxs}</b></div>
- <div class="note">月末の終値が出た翌朝6:41に自動で判定。+3%を超えていれば、その月は全額現金</div>
- <div class="row"><span>② 配分の入れ替え</span><b>FOLIOの変更日</b></div>
- <div class="note">今使っている配分：${A.from.replace(/-/g,'/')} 変更分。FOLIOの変更は月末前後（今年は24〜30日、2/2のみ月初）。レポートが出たら転記するので、変更日から数日以内に入れ替え（1か月遅れると月−0.13%の損：検証済み）</div>
- <div class="ttl" style="margin-top:12px"><span class="nm" style="font-size:15px">総額から金額配分を出す</span></div>
- <input id="roboTot" type="number" min="0" step="1000" inputmode="numeric" placeholder="総額（円）例 7000000" value="${tot||''}" style="width:100%;font-size:18px;padding:10px;border-radius:8px">
- <div id="roboPlan" style="margin-top:8px"></div>
- <div class="ttl" style="margin-top:12px"><span class="nm" style="font-size:15px">これまでの判定　${hit}回 / ${n.length}回 予測出来た</span></div>
- ${L.mtd_ew!=null?`<div class="row"><span>今月の8資産均等（${L.asof}まで）</span><b>${f(L.mtd_ew)}</b></div>`:''}
- ${J2.slice().reverse().map(([h,[t,c]])=>`<div class="row"><span>${+h.m.slice(5)}月　${h.prev_ew!=null&&h.prev_ew>th?'現金':'FOLIO'}　8資産 ${f(h.ew)}</span><b style="color:${c}">${t}</b></div>`).join('')}
- <div class="note" style="margin-top:8px">銘柄：東証上場ETFのみ（為替ヘッジなし）。先進国株式は除く米国のETFがないため、FOLIOのVEAの国別構成（日本約21%）に合わせて、TOPIX 21%＋ユーロ・ストックス50 79%で代用（英国・カナダ・豪州などは入らない）。現金判定の8資産リターンは米国ETFの円換算で計算（11月 −0.62%、FOLIO公表値 −0.64%）。<br>規則（${J.rule.fixedAt}固定）：${J.rule.text}。<br>判定：${J.rule.judge}。<br>注意：${J.rule.caveat}。<br>売買は自分の判断で、自動売買はしません。総額はこの端末にだけ保存します。</div>`;
+  const inv=tot*fr,sw=A.w.reduce((x,y)=>x+y,0),PJ=L.px_jp||{};let used=0;
+  const rows=fr===0?'':J.assets.map((a,i)=>{const w=A.w[i]/sw;if(!w)return'';const amt=inv*w;
+   return FD[i].map(([c,nm,f,u,sh])=>{const am=amt*sh,p=PJ[c]&&PJ[c].px,q=p?Math.floor(am/(p*u))*u:0,v=q*p;used+=v;
+    return`<div class="row" style="align-items:flex-start"><span><b>${c}</b> ${a}${sh<1?`（${Math.round(sh*100)}%分）`:''}<br><span class="note">${nm}・${q}口</span></span><b style="white-space:nowrap">${yen(v)}</b></div>`}).join('')}).join('');
+  box.innerHTML=rows+`<div class="row"><span><b>円の現金</b></span><b>${yen(tot-used)}</b></div><div class="note">価格は前営業日の終値。売買単位は証券会社の画面で確認</div>`}
+ const R=U.result;
+ el.innerHTML=`<div class="ttl"><span class="nm">今日の配分</span></div>
+ <div class="big" style="color:${fr<1?'#ff6b6b':'#6fdc8c'}">持つ ${Math.round(fr*100)}%・現金 ${Math.round((1-fr)*100)}%</div>
+ <div class="row"><span>暴落の合図（10営業日の最大 ${n}本）</span><b>${Math.round(fc*100)}%</b></div>
+ <div class="row"><span>月次ルール（前月8資産均等 > +3%で0%）</span><b>${Math.round(fb*100)}%</b></div>
+ <div class="note">小さい方を採用。持つ分はFOLIOの配分（${A.from.slice(5).replace('-','/')} 変更分）で東証ETFに分ける。0本100%・1本50%・2本25%・3本以上0%</div>
+ <input id="roboTot" type="number" inputmode="numeric" min="0" step="1000" placeholder="総額（円）例 7000000" value="${tot||''}" style="width:100%;font-size:18px;padding:10px;border-radius:8px;margin-top:10px">
+ <div id="roboPlan" style="margin-top:6px"></div>
+ <div class="ttl" style="margin-top:12px"><span class="nm" style="font-size:15px">2026年の検証（日次・後出しなし）</span></div>
+ <div class="row"><span>この配分（合図＋月次）</span><b>${pc(R.D.cum)}・最大下落 ${R.D.mdd}%</b></div>
+ <div class="row"><span>FOLIOの配分だけ</span><b>${pc(R.A.cum)}・最大下落 ${R.A.mdd}%</b></div>
+ <div class="note">暴落よけで最大下落を${(R.A.mdd-R.D.mdd).toFixed(1)}ポイント浅くした代わりに、上昇を${(R.A.cum-R.D.cum).toFixed(1)}ポイント逃した。米国ETFの円換算で代用、手数料・税なし。規則は${U.fixedAt}に固定</div>`;
  const inp=document.getElementById('roboTot');inp.oninput=()=>{tot=+inp.value||0;try{localStorage.setItem('roboTotal',tot)}catch(e){}plan()};plan()})();
 </script>
 <script>
