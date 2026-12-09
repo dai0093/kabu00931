@@ -50,6 +50,17 @@ def main():
                  "asof": str(yen.index[-1].date()),
                  "usdjpy": round(float(raw["JPY=X"].iloc[-1]), 2),
                  "px_usd": {t: round(float(raw[t].iloc[-1]), 2) for t in tick if t != "JPY=X"}}
+    # 東証ETFの終値（配分ツールの口数計算用）
+    jp = ["1655", "1475", "486A", "1658", "1656", "2258", "1566", "1659", "314A"]
+    pxj = {}
+    for c in jp:
+        try:
+            h = yf.Ticker(c + ".T").history(period="10d")["Close"].dropna()
+            if len(h):
+                pxj[c] = {"px": round(float(h.iloc[-1]), 1), "asof": str(h.index[-1].date())}
+        except Exception as e:
+            print("jp", c, e)
+    J["live"]["px_jp"] = pxj
     J["updatedAt"] = now.isoformat(timespec="seconds")
     json.dump(J, open(P, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(J["live"])

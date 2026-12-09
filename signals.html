@@ -1040,14 +1040,14 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
 /* FOLIO配分＋現金判定（規則は2026-12-09に固定。data/robopro.json）。総額を入れると銘柄ごとの金額と口数を出す */
 (async function(){const el=document.getElementById('robo');if(!el)return;let J;
  try{J=await (await fetch('data/robopro.json?'+Date.now())).json()}catch(e){el.innerHTML='<div class="ttl"><span class="nm">FOLIO配分＋現金判定</span></div><div class="note">データ取得待ち</div>';return}
- const FD=[['楽天・全米株式インデックス・ファンド（楽天・VTI）',0.162,''],
- ['楽天・全世界株式（除く米国）インデックス・ファンド（楽天・VXUS）',0.182,'新興国株も含む（米国を除く先進国だけの低コスト投信がないため）'],
- ['eMAXIS Slim 新興国株式インデックス',0.1518,''],
- ['eMAXIS Slim 先進国債券インデックス（除く日本）',0.154,'米国債だけの低コスト投信がないため、先進国国債で代用（米国以外も含む）'],
- ['iシェアーズ ハイイールド債券インデックス・ファンド',0.7585,'信託報酬が高め・NISA対象外の可能性'],
- ['iFree 新興国債券インデックス',0.242,'現地通貨建て（FOLIOはドル建てとみられ、値動きが異なる）'],
- ['iFree 外国REITインデックス',0.341,'米国中心の先進国REIT'],
- ['SBI・iシェアーズ・ゴールドファンド（為替ヘッジなし）',0.1838,'']];
+ const FD=[[['1655','iシェアーズ S&P500 米国株 ETF',0.066,1,1]],
+ [['1475','iシェアーズ・コア TOPIX ETF',0.066,10,0.21],['486A','NF・欧州株ユーロ・ストックス50ヘッジ無ETF',0.198,1,0.79]],
+ [['1658','iシェアーズ・コア MSCI 新興国株 ETF',0.253,1,1]],
+ [['1656','iシェアーズ・コア 米国債7-10年 ETF',0.154,10,1]],
+ [['2258','iシェアーズ 米ドル建てハイイールド社債 ETF（ヘッジなし）',0.209,10,1]],
+ [['1566','上場インデックスファンド新興国債券',0.495,1,1]],
+ [['1659','iシェアーズ 米国リート ETF',0.216,1,1]],
+ [['314A','iシェアーズ ゴールド ETF',0.22,1,1]]];
  const f=v=>v==null?'—':(v>0?'+':'')+v.toFixed(2)+'%',yen=v=>Math.round(v).toLocaleString('ja-JP')+'円',L=J.live||{},th=J.rule.threshold;
  const now=new Date(),cm=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0');
  const H=J.history,last=[...H].filter(h=>h.m<cm&&h.ew!=null).pop();
@@ -1060,10 +1060,12 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
  function plan(){const box=document.getElementById('roboPlan');if(!box)return;
   if(!tot){box.innerHTML='<div class="note">総額を入れると、銘柄ごとの金額と口数を出します</div>';return}
   if(cash){box.innerHTML=`<div class="row"><span>円の現金</span><b>${yen(tot)}</b></div><div class="note">今月は全額を現金で持ちます</div>`;return}
-  const sw=A.w.reduce((x,y)=>x+y,0);let fee=0;
-  const rows=J.assets.map((a,i)=>{const w=A.w[i]/sw;if(!w)return'';const amt=Math.floor(tot*w),F=FD[i];fee+=w*F[1];
-   return`<div class="row" style="align-items:flex-start"><span><b>${a}　${(w*100).toFixed(1)}%</b><br><span class="note">${F[0]}（信託報酬 ${F[1]}%）${F[2]?'<br>※'+F[2]:''}</span></span><b style="white-space:nowrap">${yen(amt)}</b></div>`}).join('');
-  box.innerHTML=rows+`<div class="row"><span>平均の信託報酬（この配分で）</span><b>年 ${fee.toFixed(2)}%</b></div><div class="note">FOLIOの手数料 年1.1%との差：年 ${(1.1-fee).toFixed(2)}%。金額指定（100円以上1円単位）で注文。約定は翌営業日の基準価額、売却代金の受け渡しは5営業日目なので、入れ替えは売りから約1週間かかる</div>`}
+  const sw=A.w.reduce((x,y)=>x+y,0),PJ=(L.px_jp||{});let fee=0,used=0;
+  const rows=J.assets.map((a,i)=>{const w=A.w[i]/sw;if(!w)return'';const amt=tot*w;
+   const parts=FD[i].map(([c,n,f,u,sh])=>{fee+=w*sh*f;const am=amt*sh,p=PJ[c]&&PJ[c].px,lot=p?p*u:null,q=lot?Math.floor(am/lot)*u:null,v=q!=null?q*p:0;used+=v;
+    return`<div class="row" style="align-items:flex-start;border:0;padding:4px 0 4px 10px"><span class="note">${c} ${n}<br>信託報酬 ${f}%${sh<1?`　この資産の${Math.round(sh*100)}%`:''}${p?`<br>${q}口 × ${p.toLocaleString('ja-JP')}円（${u}口単位）`:'<br>価格取得待ち'}</span><b style="white-space:nowrap">${q!=null?yen(v):yen(am)}</b></div>`}).join('');
+   return`<div class="row" style="flex-direction:column;align-items:stretch"><div style="display:flex;justify-content:space-between"><b>${a}　${(w*100).toFixed(1)}%</b><b>${yen(amt)}</b></div>${parts}</div>`}).join('');
+  box.innerHTML=rows+`<div class="row"><span>口数で買った合計</span><b>${yen(used)}</b></div><div class="row"><span>端数（円で残す）</span><b>${yen(tot-used)}</b></div><div class="row"><span>平均の信託報酬</span><b>年 ${fee.toFixed(3)}%</b></div><div class="note">東証ETFは国内株の売買手数料0円の条件で手数料なし。ただし毎月25%を入れ替えるので、売値と買値の差（気配差）が価格の約0.05%を超える銘柄は、投資信託より不利になる。注文前に板の気配差を確認。価格は前営業日の終値（毎朝更新）、売買単位は証券会社の画面で要確認</div>`}
  el.innerHTML=`<div class="ttl"><span class="nm">FOLIO配分＋現金判定（${+cm.slice(5)}月）</span></div>
  <div class="big" style="color:${cash?'#ff6b6b':'#6fdc8c'}">${cash?'100%現金':'FOLIOの配分で持つ'}</div>
  <div class="note">根拠：${basis?`${+basis.m.slice(5)}月の8資産均等 ${f(basis.ew)}（+${th.toFixed(1)}%を${basis.ew>th?'超えた':'超えない'}）`:'前月値なし'}</div>
@@ -1078,7 +1080,7 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
  <div class="ttl" style="margin-top:12px"><span class="nm" style="font-size:15px">これまでの判定　${hit}回 / ${n.length}回 予測出来た</span></div>
  ${L.mtd_ew!=null?`<div class="row"><span>今月の8資産均等（${L.asof}まで）</span><b>${f(L.mtd_ew)}</b></div>`:''}
  ${J2.slice().reverse().map(([h,[t,c]])=>`<div class="row"><span>${+h.m.slice(5)}月　${h.prev_ew!=null&&h.prev_ew>th?'現金':'FOLIO'}　8資産 ${f(h.ew)}</span><b style="color:${c}">${t}</b></div>`).join('')}
- <div class="note" style="margin-top:8px">銘柄：為替ヘッジなしの投資信託。各資産で最も低コストのものを選択（楽天・VTIはFOLIOと同じVTIに投資）。現金判定の8資産リターンは米国ETFの円換算で計算（11月 −0.62%、FOLIO公表値 −0.64%）。<br>規則（${J.rule.fixedAt}固定）：${J.rule.text}。<br>判定：${J.rule.judge}。<br>注意：${J.rule.caveat}。<br>売買は自分の判断で、自動売買はしません。総額はこの端末にだけ保存します。</div>`;
+ <div class="note" style="margin-top:8px">銘柄：東証上場ETFのみ（為替ヘッジなし）。先進国株式は除く米国のETFがないため、FOLIOのVEAの国別構成（日本約21%）に合わせて、TOPIX 21%＋ユーロ・ストックス50 79%で代用（英国・カナダ・豪州などは入らない）。現金判定の8資産リターンは米国ETFの円換算で計算（11月 −0.62%、FOLIO公表値 −0.64%）。<br>規則（${J.rule.fixedAt}固定）：${J.rule.text}。<br>判定：${J.rule.judge}。<br>注意：${J.rule.caveat}。<br>売買は自分の判断で、自動売買はしません。総額はこの端末にだけ保存します。</div>`;
  const inp=document.getElementById('roboTot');inp.oninput=()=>{tot=+inp.value||0;try{localStorage.setItem('roboTotal',tot)}catch(e){}plan()};plan()})();
 </script>
 <script>
