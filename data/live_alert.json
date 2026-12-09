@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T19:21+09:00",
+ "at": "2026-12-09T19:24+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -202,6 +202,10 @@
   [
    "news",
    "keepaclosewatchonthefederalres"
+  ],
+  [
+   "news",
+   "nvidiafacescrisisamidchipsmugg"
   ],
   [
    "news",
@@ -818,12 +822,6 @@
  ],
  "night": [
   [
-   "US Charges Chinese Executive With Diverting Nvidia Servers to China for Megaspeed - Technology Org",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFliTVNfTF91Wi05amVxRUtoUGw3TVdFaG5kNzM1b08zRXd2OUFuRlBWZVRMN3lXc0pNQXVYQ21KamhWUmRUeUN3YWlGazY0d0kxZ3BxUEtzMGZkeGk3YXVOZkJtVWI5WHJYR1cyNUVWZEd2bGJqalVydGVVQ2d3bXVxU0ZxOVdtZUVyQUdIUTN2M1BMOGlj?oc=5",
-   13,
-   "12/09 17:18"
-  ],
-  [
    "Chinese CEO Linked With Chinese Military Charged By US In Fresh NVIDIA Chip Smuggling Case That Also Involves Alice Huang’s Megaspeed - Wccftech",
    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSjlIakl5djdkd1M2QUVoOWFpYjVUbUxCUlhfSFdGVm5IR01QNl96VGp2T1lPaGxQYlRmU2Z2LTRBRjVsajNKc2JrM1pyOFFKRkI0eEtyenJvLTYtWWNRWUVKSTdZYzg2dk5qYWpHWUJKM0gxWnkyWXhVRDVZbFR4cWZleVAwMnhBTUs5Nml5QVpmNFhQeFQwdXFZQkhHaXRBV09FcnlXTmUyMVQ2WFcxWUM3c1E0SmNOYmRLaGd5SGdUOURrNEpzSDRGb1J5anR0Q3JyNWQ4ZTB4cmZJVDh0SzBCb2ZZV1pfOHfSAe8BQVVfeXFMUDFoNlc4OHJzc1c4bDNESFFlc0Y5bHk3Nk8xdm9Qem1Fek53bWdIb2ZheXNhdzhmYi1tMVZ4NUdyMndTckNWNkxGMjJnRENOSjVvbUNvT3d3VXN6OFFHS2MyekhOWklpTGItNE1PdXZIN2l6S3k5VDIzOEUwSTB6MkFLY0FkcF90d0U4eHJKbmlUUGxfTi0zYUpWenhRQnJuUWtjd0NJbnZuTnJvSzZfeTQ4QTM1UlJiV0lPOEtYTkF0QTFzYmFPVXRac2p0dWRqMUJCem1UY0NxT2g1b3ZSb3pUd3AwQUo0bUUwQTJmU0k?oc=5",
    10,
@@ -936,6 +934,12 @@
    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BSGdvcVhzSXFDRWc1c25MVmhQa0d1RWtheVJaRS1GdThVWGpnNlMtZ3FVS0hUZnQ4QVFiU1hXTDREdklfaFpLTENnOF82cUhCUUtEZWYtRjl3eFJ2VVRLWlpBaDJjZw?oc=5",
    5,
    "12/09 19:20"
+  ],
+  [
+   "Nvidia faces crisis amid chip smuggling, security concerns: Axios - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMlFTc2pRRV9kVWpfamFnWElmbHlTSGpqc3RhblVLZFZrckNjbUJqcFJNTjNHaE1hTHV0Wjk3bXlmREdXZ1ZJSko3OTF5YkphQ1FhUGhWeVRVdVNrRnBKREloUzVnaWdjTHVhME1SMVRoelZIN19nOXN0QUl4LWYtcEJMbXBPbElyN0lVdjJnS2JHNGhDNnc?oc=5",
+   2,
+   "12/09 19:24"
   ]
  ],
  "avg_fh": null,
