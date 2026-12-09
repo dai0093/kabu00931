@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T18:02+09:00",
+ "at": "2026-12-09T18:05+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -582,6 +582,10 @@
   ],
   [
    "news",
+   "howdidawarningaboutaisendbitco"
+  ],
+  [
+   "news",
    "エヌビディアに新たな試練四半期報告書の提出延期内部統制問題が"
   ],
   [
@@ -599,6 +603,10 @@
   [
    "news",
    "trendforcesays512gbtlcnandwafe"
+  ],
+  [
+   "news",
+   "uscrackdownwidensoverallegedsm"
   ],
   [
    "news",
@@ -774,18 +782,6 @@
  ],
  "night": [
   [
-   "Japanese Stocks Fall Amid Semiconductor Selloff Ahead of Nvidia Results; Oil Gains - www.marketscreener.com",
-   "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ2hRRzRYU0l6VXppdFd0T3J1MndCZERvMm5HRHZlckRaTi1ROWdRUXhhcHdmQnpvMHNUelVENzdWVWxuZXdBdWhYZlR5ZFdZVXJOZEFGWDZ6QUx3bHE5Y0VTdVpqUGE1eTVleHlPTVpjMzB1UmlkU0h6SWRGam9wNDlPb1o0R0FTTkZONU0tajdvY1dWTVRTUW1lbE1hcFNfSFdlZTlOZ0Fmd1JtQjhQSzl1bkY4aTlZOXlGeW1laWZwOG8tcThlOG1PVUZBem8?oc=5",
-   3,
-   "12/09 16:31"
-  ],
-  [
-   "アドバンテスト反落、NVIDIA5日続落で売り優勢（9日の株式市場） - 日本経済新聞",
-   "https://news.google.com/rss/articles/CBMibEFVX3lxTE51RXJlX3RTeDFEMlR5UE01aHczR2hDUGNidlBITjdVSnZubkJKdUgycFotQWZUZGk2TG5ZbVdWZUd2aEVqbzI2YUlQT3QyLUk2NUhDN0hNaUFvWFRaV1RQV1BpQmJKZkFTcHJCag?oc=5",
-   1,
-   "12/09 16:31"
-  ],
-  [
    "China Executive ‘Worked With Megaspeed’ To Smuggle Nvidia Chips - Silicon UK",
    "https://news.google.com/rss/articles/CBMickFVX3lxTE9uS2FJUkwyTi1lUjd4eEUzcFZKai12MDUwLVkxWTNtTnZQZFZRcUZPUExNZEVfZ09IRllWUzZlVGlCT1FKeXRXTHpDblBXSEFfNnJFbUFNbmY0aUEyYzVZZTNYMndiR2VVRXlsMGVhVEZKdw?oc=5",
    1,
@@ -892,6 +888,18 @@
    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRXpBU2hqZmtPNjZudmdYU2tEQUFTbk1kaEVpdmktc0hVS2ZvX1lWLXRaaWJTS09mSTVXQWRVVUhUVVN3UjlFMktoS1JDcUtmdW9pQUszOXFlUXVCamdRWGdkcUNERENIa2o2dUtTZ3VCR2NWMG9VNk44dmVxZVE2bG5JMXFORnA5LTVlSDNWeHpYdXdkM015Y0FxVzdEeGFjcWZoYXlnNV9KVzZINXQ0NURVbDREUWxBbUFHbElHYmhNdVNVWXhRRFFKU3lBenhyTEZaNkFDVlZLdmVvZXdrMWVXbDRsMTlCRjIzMFJFdw?oc=5",
    29,
    "12/09 18:02"
+  ],
+  [
+   "US crackdown widens over alleged smuggling of Nvidia AI chips to China - The Sun Malaysia",
+   "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT3RTRG9mRFFTUURyY2dvbEZOSUtXTnB5ZmpKVEFlT05wZ2lpQy1idkVMdk1WQW5oemdodDMwQ0c0RmlHdDBBQnZLVjk5alVEMzRtNXhSaGkxVkJrUFZWUXA0STFKZmpnRXp6eHB2REtJOFdFNmJKSjc4aEpIRnRxdDc0VzQ3VGVBU0RnaDhwQ1k4bmMwX1hwTnln?oc=5",
+   2,
+   "12/09 18:05"
+  ],
+  [
+   "How Did A Warning About AI Send Bitcoin Investors Into Panic? - Trade Brains",
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRG1OTHgtM05FNm9INWlKV205V3IwX0JuNGFKazBkelpSbFp5RWJra3JST1NtNXNjS0NRSkNUd3N5T2dYelJIUW45QXdsMWoyakhpdURNb0R3RHRRNFlHVnJaNE04cnFLR09LM1hrYTdmTkJHUDlkdUdDWFFjVlYtdWRER0QtWDdZdW1JdkF3WTJiRnZfWUVuMVZmM0JjRi00?oc=5",
+   3,
+   "12/09 18:05"
   ]
  ],
  "avg_fh": null,
