@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T09:16+09:00",
+ "at": "2026-12-09T09:19+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -25,12 +25,32 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・ChatGPT told Tumbler Ridge shooter she was a 'red-zone risk,' assured her 'no sirens': court docs - CBC（16分前）\n・Microsoft Warns AI Companies Can’t Be Trusted to Police Themselves - Newsweek（10分前）\n・Tumbler Ridge shooting: What latest court documents reveal about ChatGPT - Barrie 360（19分前）\n・The Lawyer",
    "prio": "5"
+  },
+  {
+   "t": "09:19",
+   "title": "【先物の急落】",
+   "body": "日経平均 15分-0.95%・1時間-0.76%（段階-1.3%）\nニュースの確認を。",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "フジクラ",
    "px": 2427.0,
+   "fh": 0.0,
+   "fp": 0.0,
+   "hi_t": "09:00"
+  },
+  {
+   "n": "ソフトバンクG",
+   "px": 3362.0,
+   "fh": 0.0,
+   "fp": -0.1,
+   "hi_t": "09:00"
+  },
+  {
+   "n": "半導体ETF",
+   "px": 3239.0,
    "fh": 0.0,
    "fp": 0.0,
    "hi_t": "09:00"
@@ -57,6 +77,12 @@
   [
    "news",
    "watchtoomeysaysnvidiaprobehasa"
+  ],
+  [
+   "fut",
+   "^N225",
+   "2026-12-09",
+   -1.3
   ],
   [
    "news",
@@ -113,6 +139,10 @@
   [
    "news",
    "bernsteindowngradesmicronandcu"
+  ],
+  [
+   "news",
+   "nvidiamissesansecdeadlineforaq"
   ],
   [
    "newspush",
@@ -183,6 +213,10 @@
   [
    "news",
    "nvidiainvestigatesaformertopex"
+  ],
+  [
+   "news",
+   "日経平均は反落スタート半導体株に再び売り圧力９日寄り付きウエ"
   ],
   [
    "news",
@@ -263,5 +297,5 @@
   ]
  ],
  "avg_fh": 0.0,
- "avg_fp": 0.0
+ "avg_fp": -0.0
 }
