@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T20:04+09:00",
+ "at": "2026-12-09T20:07+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -542,6 +542,10 @@
   ],
   [
    "news",
+   "nvidiaserversmugglingcaseexpan"
+  ],
+  [
+   "news",
    "openaiappointsformerlgexecutiv"
   ],
   [
@@ -862,12 +866,6 @@
  ],
  "night": [
   [
-   "RBC Just Cut Its Oracle Target From $165 to $100. Is the Bad News Priced In? - TIKR.com",
-   "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdGVRWUNUeWk2ZUxxcHJKQ0pFLWZia096alg0b0xMS3hPTV80WEp5c3FmZVRKeUhMV0QyM1ZReERyWVExZjZ2aDByUXJIbi1pVHZ0SGM5Mm5feWV6Vm9vQ0NnX1g0QUpBN0xTT185RGFuX2NHOE1vTThHZ1JDZVhsNXRfT1hUQTlCS0xGd0RJd184T19tR2FVRk93RG1OUzQ?oc=5",
-   3,
-   "12/09 18:09"
-  ],
-  [
    "Nvidia (NVDA) Stock Price & Dec. 9 Delayed 10-Q Filing - theoptimist.news",
    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BZVdOTkU4amZTMFdtdC1ucnRreThFbXd5TGphdnVDTFZJMzNjWDdZWVd6LVF5NXV1Z0dieHZlVjUyRWVfUDlPdlVWZHc2VEU3S2tjRk14bnZPTU1seVloV3B5Y2Z2SkFKY3drZjhiMHM3SUczcTZhWjhB?oc=5",
    4,
@@ -980,6 +978,12 @@
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQS1SdVc1ZTlzUktGWkZ6dlB5LTVxUVpsM0k5TWJqME9SWHpIclRoYXV2endRS09GOWNZdDJYaDVBZ1BlcGUtT3BDd1k1WGhkTmlMNTVJY1VXcEJ1V1RrUEZDQ0VabE1RSF9BNmxRZEd5NzJUaFZJblR1ODg1WmdqdGhUbmN0REhYM1Y1Z01mR0diNTZQZXZFYl9WZHhmMnc?oc=5",
    5,
    "12/09 20:04"
+  ],
+  [
+   "NVIDIA server-smuggling case expands: Megaspeed-linked executive added - Softonic",
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRlJMUjFmNVNaSk5lLXM4OE5UQkhPX3M3dzBTYWRoNE9tc3RFQWZhYUhsOWtRdVFESkdZWEhtd3dPTmwxalBvTkVsVTA0emJwczFqenNCUVZrYjUzMkdQR0lGc3dIUkZ5WnpuREV1M3FPSjJncFBvUHl4N2F4U1BXU2E1eWdUSFB4SEFMRXBWT25aTUEtdllqdjNYUi04NU5FMEg3cg?oc=5",
+   4,
+   "12/09 20:07"
   ]
  ],
  "avg_fh": null,
