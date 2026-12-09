@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T18:05+09:00",
+ "at": "2026-12-09T18:09+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -178,6 +178,10 @@
   [
    "news",
    "usindictschineseceooveralleged"
+  ],
+  [
+   "news",
+   "nvidianvdastockpricedec9delaye"
   ],
   [
    "news",
@@ -498,6 +502,10 @@
   ],
   [
    "news",
+   "usdepartmentofjusticelinksmega"
+  ],
+  [
+   "news",
    "smuggleamericasaitechnologytoc"
   ],
   [
@@ -648,6 +656,10 @@
   ],
   [
    "news",
+   "rbcjustcutitsoracletargetfrom1"
+  ],
+  [
+   "news",
    "nvidia10qdelaywashoutnasdaqnvd"
   ],
   [
@@ -782,24 +794,6 @@
  ],
  "night": [
   [
-   "China Executive ‘Worked With Megaspeed’ To Smuggle Nvidia Chips - Silicon UK",
-   "https://news.google.com/rss/articles/CBMickFVX3lxTE9uS2FJUkwyTi1lUjd4eEUzcFZKai12MDUwLVkxWTNtTnZQZFZRcUZPUExNZEVfZ09IRllWUzZlVGlCT1FKeXRXTHpDblBXSEFfNnJFbUFNbmY0aUEyYzVZZTNYMndiR2VVRXlsMGVhVEZKdw?oc=5",
-   1,
-   "12/09 16:34"
-  ],
-  [
-   "US indicts Chinese CEO Shao for smuggling Nvidia chips via Megaspeed - Inshorts",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYVh3bUdaNVdZRzZFTDR5Q0xHS0gtR1hvZmdnS0V5OUp4ZlVsRXpwY3B2Smp2aW9fdHhGdDFjeG1rakoza1MzSDRSSk9uVVAzZVY2NVg2VUhQc0pPUDV2bWF0MWFjeUxFOUdSdVB1REl3ajJMTWpla0hBMkxMYldHNUx4Y0VycFp6OUtiend1OURVU3N2MmxET2htZmUzVGFfYkF3eHRoWUlBYnowY3Y2Zw?oc=5",
-   8,
-   "12/09 16:38"
-  ],
-  [
-   "Tokyo stocks drop amid Nvidia scandal concerns, Fed decision awaited - 毎日新聞",
-   "https://news.google.com/rss/articles/CBMickFVX3lxTE1NVVg2VFdZUU5kUDZkeEZKaHJneW1fY1VoVkNSNFlaRVBvUlE3ZVpPVlRKZE1qdW85ckF1YWpNVWhsa0tzUWlEN2RpandqWHQ3WXY3RWczY3UwMnpTS2w5dmFkMzdvSzN6eG05M3lGZ0VYZw?oc=5",
-   2,
-   "12/09 16:38"
-  ],
-  [
    "Nvidia chip smuggling case: US charges Chinese executive over alleged AI server shipments to China - Zee Business",
    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2h0WWlPM3M2MHNsZG5Sek9sUk9zMFRhZnB2c0FNQkhZazB3dWZpcTRuQ0xsV2JuOXVRQXVDYjR5MnBBUy1GaG5Cc2JIZEdTZkpQRFpPN2dleE8wVFJKS2REckFwVS1QSFFvNktJMWtSbmxHMHhBdk1rc1o3Y1NockE0MnBxTmV3b0dnbXRwbHF2emRiTGRIMXlONW9OeXd5LTNpeQ?oc=5",
    24,
@@ -900,6 +894,24 @@
    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRG1OTHgtM05FNm9INWlKV205V3IwX0JuNGFKazBkelpSbFp5RWJra3JST1NtNXNjS0NRSkNUd3N5T2dYelJIUW45QXdsMWoyakhpdURNb0R3RHRRNFlHVnJaNE04cnFLR09LM1hrYTdmTkJHUDlkdUdDWFFjVlYtdWRER0QtWDdZdW1JdkF3WTJiRnZfWUVuMVZmM0JjRi00?oc=5",
    3,
    "12/09 18:05"
+  ],
+  [
+   "RBC Just Cut Its Oracle Target From $165 to $100. Is the Bad News Priced In? - TIKR.com",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdGVRWUNUeWk2ZUxxcHJKQ0pFLWZia096alg0b0xMS3hPTV80WEp5c3FmZVRKeUhMV0QyM1ZReERyWVExZjZ2aDByUXJIbi1pVHZ0SGM5Mm5feWV6Vm9vQ0NnX1g0QUpBN0xTT185RGFuX2NHOE1vTThHZ1JDZVhsNXRfT1hUQTlCS0xGd0RJd184T19tR2FVRk93RG1OUzQ?oc=5",
+   3,
+   "12/09 18:09"
+  ],
+  [
+   "Nvidia (NVDA) Stock Price & Dec. 9 Delayed 10-Q Filing - theoptimist.news",
+   "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BZVdOTkU4amZTMFdtdC1ucnRreThFbXd5TGphdnVDTFZJMzNjWDdZWVd6LVF5NXV1Z0dieHZlVjUyRWVfUDlPdlVWZHc2VEU3S2tjRk14bnZPTU1seVloV3B5Y2Z2SkFKY3drZjhiMHM3SUczcTZhWjhB?oc=5",
+   4,
+   "12/09 18:09"
+  ],
+  [
+   "U.S. Department of Justice links Megaspeed to chip smuggling - Techzine Global",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa2dhcVZ4MEVwV01yUnZRbUl3dHRya09GUUgxYmhhSk9HV2dmRnJZejBBN0Rid21aS3FPUlpwWHZRVnFsU3YtOWRPSXh6M3dzNDd2QS1za0JUWk82ZVdsYmc3bUZsZThoYzBZRm1kcXFUVkMtcmpTbGZYbmEyWGRPODdIQnkwTkI0ZWZrN0pQbWV2dUpBMENmYXI5UVpjMnZVaEVhOWF3Q2k1UGUwYzQ3N2tjemh5UQ?oc=5",
+   5,
+   "12/09 18:09"
   ]
  ],
  "avg_fh": null,
