@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T04:03+09:00",
+ "at": "2026-12-10T04:24+09:00",
  "th": -7.0,
  "hits": [
   {
@@ -8,7 +8,18 @@
    "r": -10.2,
    "price": 5048,
    "prev": 5621,
-   "news": []
+   "news": [
+    {
+     "title": "【アナリスト評価】ＫＯＫＵＳＡＩ、レーティング中立に引下げ、目標株価7,800円に引下げ（米系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRWxobmI2bl8xUktvTjh0dmJ0RE9ZZk5aSlR1c085YWFKMlFoa2pZdFJVV25wa1BXSzhaaEE2Y1dXRUV0UHpqdDNncUtmUmppMjJFTmFnbTRhN2tXeVIxeTQtbGxZQ1NoaXU2bjFMc2lCMmMtdmxjd2l1RkI2dllGaEtpSDRZc28?oc=5",
+     "date": "Wed, 09 Dec 2026 05:33:07 GMT"
+    },
+    {
+     "title": "日経平均は456円安でスタート、KOKUSAIや東エレクなどが下落 - ｄメニューニュース",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMEJ2V250U0xqeWhlUnlVeXl2Z1RpenRTYjdiT3ppWDR3TWtCekNneUdtMDlrV1gyczVtSWFzMVlra1RzZGl3NXZSUTM5aXdYWTZNMlRXWjE1d0Z3Y1hNaG9qSUtjVXU5c0l3djR2eXBBMUw3TXF4XzdyX2N4SnZEVzRaa2JsUGvSAYwBQVVfeXFMTkRPWVBUZjZ6SG9felk3VGdWLVdWdjlLQm1zTXR1RjhaUzdNalhiRDl6N3pfSE1wanZBc0FMQnlBRzkwakxVaWI2eWhQOHlteGxVT0JuYUc2VmQzeWN6SGEwLVY0b21UWC1hYklWR0FzcmlueEdQZmxqcVdWbm1md3VIdTduSVgtWjdZSjk?oc=5",
+     "date": "Wed, 09 Dec 2026 00:32:00 GMT"
+    }
+   ]
   },
   {
    "code": "8035",
