@@ -1,55 +1,63 @@
 {
- "at": "2026-12-09T10:33+09:00",
+ "at": "2026-12-09T10:36+09:00",
  "date": "2026-12-09",
- "alerts": [],
+ "alerts": [
+  {
+   "d": "2026-12-09",
+   "t": "10:36",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・日経平均は大幅反落、６万円割れ―ＡＩ・半導体株に売り＝９日前場(ウエルスアドバイザー) - Yahoo!ファイナンス（5分前）\n・NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ’s Move To Subpoena Nvidia In China Chip-Smuggling Probes - Stocktwits（22分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  }
+ ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 26885.0,
-   "fh": -1.8,
-   "fp": -4.2,
+   "px": 26815.0,
+   "fh": -2.0,
+   "fp": -4.5,
    "hi_t": "09:40"
   },
   {
    "n": "キオクシア",
-   "px": 9304.0,
-   "fh": -3.8,
-   "fp": -6.5,
+   "px": 9338.0,
+   "fh": -3.5,
+   "fp": -6.2,
    "hi_t": "09:05"
   },
   {
    "n": "イビデン",
-   "px": 5707.0,
-   "fh": -2.2,
-   "fp": -3.7,
+   "px": 5708.0,
+   "fh": -2.1,
+   "fp": -3.6,
    "hi_t": "09:45"
   },
   {
    "n": "フジクラ",
-   "px": 2372.5,
-   "fh": -3.3,
-   "fp": -2.2,
+   "px": 2377.0,
+   "fh": -3.1,
+   "fp": -2.1,
    "hi_t": "09:25"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8126.0,
-   "fh": -3.3,
-   "fp": -7.4,
+   "px": 8109.0,
+   "fh": -3.5,
+   "fp": -7.6,
    "hi_t": "09:05"
   },
   {
    "n": "ソフトバンクG",
-   "px": 3267.0,
-   "fh": -4.2,
-   "fp": -2.9,
+   "px": 3279.0,
+   "fh": -3.8,
+   "fp": -2.6,
    "hi_t": "09:25"
   },
   {
    "n": "半導体ETF",
-   "px": 3102.0,
-   "fh": -1.6,
-   "fp": -4.2,
+   "px": 3100.0,
+   "fh": -1.7,
+   "fp": -4.3,
    "hi_t": "09:40"
   }
  ],
@@ -113,6 +121,10 @@
   [
    "news",
    "jdvancesaysnvidiachiefjensenhu"
+  ],
+  [
+   "news",
+   "nvdaamdmusmcislideovernightret"
   ],
   [
    "news",
@@ -302,6 +314,11 @@
    "aiadviceandthetransmissionfrom"
   ],
   [
+   "newspush",
+   "2026-12-09",
+   1796780176.382526
+  ],
+  [
    "news",
    "aistocksplungewallstreetlosesg"
   ],
@@ -321,6 +338,10 @@
   [
    "news",
    "justicedepartmenttieschineseex"
+  ],
+  [
+   "news",
+   "日経平均は大幅反落６万円割れａｉ半導体株に売り９日前場ウエル"
   ],
   [
    "news",
@@ -397,6 +418,6 @@
   ]
  ],
  "night": [],
- "avg_fh": -2.9,
+ "avg_fh": -2.8,
  "avg_fp": -4.4
 }
