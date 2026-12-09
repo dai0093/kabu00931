@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T20:23+09:00",
+ "at": "2026-12-09T20:26+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -558,6 +558,10 @@
   ],
   [
    "news",
+   "3chargedforsmugglingnvidiachip"
+  ],
+  [
+   "news",
    "everyoneistalkingaboutaicapita"
   ],
   [
@@ -679,6 +683,10 @@
   [
    "news",
    "kospifalls127to526088aschipsto"
+  ],
+  [
+   "news",
+   "nvidiascreditdefaultswapsriseo"
   ],
   [
    "news",
@@ -804,6 +812,10 @@
   ],
   [
    "news",
+   "uschargeschineseexecutiveovern"
+  ],
+  [
+   "news",
    "chineseceochargedwithsmuggling"
   ],
   [
@@ -873,24 +885,6 @@
   ]
  ],
  "night": [
-  [
-   "Europe’s AI Stocks Lost $15.4B at the Open After Asia’s Drop - FourWeekMBA",
-   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOC12bTNTVWowOVl4ZFBaRVhKdDlvcWFJTkV4Q3c2WWRzTGphZlV0Z0Q5T3ZLRjFhaEZDUmh0b3lieHBlWWdsNEpDdU5JaFdUdk1sVmx1OTFaUllPRUxVQVEwNFhmWUxpbDlsUnVFMnRxOFV3bHFQTGJ4a0Z3UWxnNHkyMWN1ZThKYXBB?oc=5",
-   24,
-   "12/09 18:12"
-  ],
-  [
-   "SK Hynix Faces Twin Tests: Bernstein's Cut Targets a Memory Peak While T. Rowe Price Points to Power - ad-hoc-news.de",
-   "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSXVRN05UZEY0b19lRlZVLUZYaTV0ckhWMjVtbFJhcVdHeXh0OFZncXB0eEFsV09rQnppMC1yTllSdTdMTjM3UERuaGxNOHN4UHc3bU9ScHQyelZaaFNFckU1aFpEME1DV25iZkgyYVZkREZjNEI1TlVHMDBUVGh0d0RKOWVEdEZrSE5OeHR4VTQ4M1dxNzRQWEhrelFEdlN2Y01XOXFWLXVPM0x1T1g3RXVrZGJwT2NKZjZhc0N4S2lONXU4blFTeHIxbXpORWFQMkt6STk1WjZucmR2Rnp2UllPS25LUWhWendWVUtzNHRlanpKTkdpbXpqaGRJNDg?oc=5",
-   9,
-   "12/09 18:52"
-  ],
-  [
-   "Options Rent Collection | NVIDIA's internal control crisis and the 10-Q deadline collide—after five consecutive declines, how should one trade the high volatility? - 富途牛牛",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMUptV1JVTHRBTUx0Q1JDS0JqN21Ya1AyN3MtNWtJQjllcE1fQ0tkdVljWFliRXl1NTNmazlaZUhid3k5ZmhFMkdGc0VJY2V1UUJEejBzOHAzRXlnWHByWDE5eGFPb0ZnN2JyMkxsQVpZa2phWmRxYUFyRDlObXcxMTAwaUpfem1xNVZzUzNlOERuRDlUMjRWcE81cXEzR242a28yeW0zMW9lZjQ?oc=5",
-   14,
-   "12/09 18:56"
-  ],
   [
    "Tech Turmoil Set to Extend as Nvidia’s Delayed 10-Q Raises Accounting Questions - JournalArta",
    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRG5CSlZRSXFVM0U3TnNGSG8wV2VXS0ptemFkM3lKb1pxVXVuR3l3SVdHcEJhS3BRUVlOa0QwR2E4SmVlbmpuaXVKWE1JZ0UzN25SUFROa0lVdGNKS2NWalFpWkp3dHJ2bkZKV2VRZi04Q0dWc2pZX3FrOVFHdjFMZm9YR09leVVXRUpXWHpWS0h4Umd6cUlzSmUwSmdWZm5YX2duVXZsWFQ0Vmw1V3JBTVF1SHBSMW9w?oc=5",
@@ -992,6 +986,24 @@
    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT0VRSXJUZFQ3RkIzNktJTURoUlFCN3FjbkVkMkNLbVdPMWRiSU5YZFlIeWIxUXlOUVh0MXItUnNjX1pLc0FyMUtqZXRqRVpUb3pySmVhWFZWbG5Kczd4N2RfU2JYU0NfT2UzNnMwU2lHNExDNFpQVmdLSEtJMlF5V2luY29oZG81TEE?oc=5",
    3,
    "12/09 20:23"
+  ],
+  [
+   "US charges Chinese executive over Nvidia chip smuggling - ICLG",
+   "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX1lZMGhTQndGejNqd3FVWEQwdXl2OFFkWWJ5WDR5NFVEd2xZdlQyeWhvbVlSNWtoRVNfMWlSRURjeXlCZ2xMNkZDQ3U1TzlBNW4xbW1hNFNRc0VsbTllNWhENkZ6T212eEJBRU5PbzRvbTRqb201dXo2NFUzR3NVcThDNTc?oc=5",
+   8,
+   "12/09 20:26"
+  ],
+  [
+   "3 Charged For Smuggling Nvidia Chips To China. What You Need To Know - December 9 - Modern Ghana",
+   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PMVRMaEw5QkRtelRoeTR5ajJ2dEQzX0g1XzkyS1BFcC0xeERvdnhBQkt6M1g3eUdheGJmT3FpODJsQ3hScFhWRkhaRHFOMURPb0F5Ujd3OV9fa3pvU1c40gFcQVVfeXFMTkREQjgwTWVfcUVkQXBwR3NMbG5hSW5XRDlFM0EzalBadmQtUkhJbHBXTHNkaXVKVzFacHFleE92U2FVbHY3RGtDaVNRRWxCcTdTcVZTLUpuRkp3MGc?oc=5",
+   6,
+   "12/09 20:26"
+  ],
+  [
+   "Nvidia’s credit default swaps rise over 290% as S&P weighs AA rating cut - PrimeXBT",
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWpXNkRPWnpKeDl4bFRHeENIU2FkYkJwbFpodHF0RnpFT3VxeFdFWmV3bG9Xa2p5VFJFMDlfUjFzQThlbzZOWURfbFFYZHc1dzg1d09uZWtENG1NcVlzNlpvb2RhYjZSWjlWNEtxVFQ2aFdQZEF0Z1ZoMUpVell1NTdwZXdBVENlVUx1VHlBcF94czdpa1ZoSDV5TTk?oc=5",
+   24,
+   "12/09 20:26"
   ]
  ],
  "avg_fh": null,
