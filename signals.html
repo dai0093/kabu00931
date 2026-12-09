@@ -1037,25 +1037,42 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
  upd();setInterval(upd,60000)})();
 </script>
 <script>
-/* FOLIO配分＋現金判定（規則は2026-12-09に固定。data/robopro.json） */
+/* FOLIO配分＋現金判定（規則は2026-12-09に固定。data/robopro.json）。総額を入れると銘柄ごとの金額と口数を出す */
 (async function(){const el=document.getElementById('robo');if(!el)return;let J;
  try{J=await (await fetch('data/robopro.json?'+Date.now())).json()}catch(e){el.innerHTML='<div class="ttl"><span class="nm">FOLIO配分＋現金判定</span></div><div class="note">データ取得待ち</div>';return}
- const f=v=>v==null?'—':(v>0?'+':'')+v.toFixed(2)+'%',L=J.live,th=J.rule.threshold;
+ const TK=['VTI','VEA','VWO','AGG','HYG','EMB','VNQ','IAU'];
+ const f=v=>v==null?'—':(v>0?'+':'')+v.toFixed(2)+'%',yen=v=>Math.round(v).toLocaleString('ja-JP')+'円',L=J.live||{},th=J.rule.threshold;
  const now=new Date(),cm=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0');
  const H=J.history,last=[...H].filter(h=>h.m<cm&&h.ew!=null).pop();
- const basis=L&&L.basis_month?{m:L.basis_month,ew:L.basis_ew}:last?{m:last.m,ew:last.ew}:null;
- const cash=basis?basis.ew>th:false;
- const A=J.alloc.filter(a=>a.m<=cm).pop();
+ const basis=L.basis_month?{m:L.basis_month,ew:L.basis_ew}:last?{m:last.m,ew:last.ew}:null;
+ const cash=basis?basis.ew>th:false,A=J.alloc[J.alloc.length-1];
+ const nx=new Date(now.getFullYear(),now.getMonth()+1,1),nxs=`${nx.getMonth()+1}月の最初の営業日の朝`;
  const judge=h=>{if(h.ew==null||h.prev_ew==null)return['対象外','#8b98ad'];const c=h.prev_ew>th,ok=c?h.ew<0:h.ew>=0;return[ok?'予測出来た':'予測出来なかった',ok?'#6fdc8c':'#ff6b6b']};
  const J2=H.map(h=>[h,judge(h)]),n=J2.filter(x=>x[1][0]!=='対象外'),hit=n.filter(x=>x[1][0]==='予測出来た').length;
+ let tot=0;try{tot=+localStorage.getItem('roboTotal')||0}catch(e){}
+ function plan(){const box=document.getElementById('roboPlan');if(!box)return;
+  if(!tot){box.innerHTML='<div class="note">総額を入れると、銘柄ごとの金額と口数を出します</div>';return}
+  if(cash){box.innerHTML=`<div class="row"><span>円の現金</span><b>${yen(tot)}</b></div><div class="note">今月は全額を現金で持ちます</div>`;return}
+  const fx=L.usdjpy,sw=A.w.reduce((x,y)=>x+y,0);let used=0;
+  const rows=J.assets.map((a,i)=>{const w=A.w[i]/sw;if(!w)return'';const amt=tot*w,t=TK[i],p=L.px_usd&&L.px_usd[t]&&fx?L.px_usd[t]*fx:null,q=p?Math.floor(amt/p):null;used+=q!=null?q*p:amt;
+   return`<div class="row" style="align-items:flex-start"><span><b>${a}</b><br><span class="note">${t}　${(w*100).toFixed(1)}%${q!=null?`　${q}口（1口 約${yen(p)}）`:''}</span></span><b>${yen(amt)}</b></div>`}).join('');
+  box.innerHTML=rows+`<div class="row"><span>口数で買った合計（概算）</span><b>${yen(used)}</b></div><div class="row"><span>端数（円で残す）</span><b>${yen(tot-used)}</b></div><div class="note">1口の円換算は ${L.asof||'—'} の終値 × ドル円 ${fx||'—'}円。実際の約定値とは異なります</div>`}
  el.innerHTML=`<div class="ttl"><span class="nm">FOLIO配分＋現金判定（${+cm.slice(5)}月）</span></div>
- <div class="big" style="color:${cash?'#ff6b6b':'#6fdc8c'}">${cash?'100%現金':'FOLIOの配分のまま'}</div>
- <div class="note">根拠：${basis?`${+basis.m.slice(5)}月の8資産均等 ${f(basis.ew)}（閾値 +${th.toFixed(1)}%を${basis.ew>th?'超えた':'超えない'}）`:'前月値なし'}</div>
- ${L&&L.mtd_ew!=null?`<div class="row"><span>今月の8資産均等（${L.asof}まで・ETF）</span><b>${f(L.mtd_ew)}</b></div>`:''}
- ${!cash&&A?`<div class="ttl" style="margin-top:10px"><span class="nm" style="font-size:14px">使う配分（${A.from.slice(5).replace('-','/')} 変更分）</span></div>`+J.assets.map((a,i)=>A.w[i]?`<div class="row"><span>${a}</span><b>${A.w[i].toFixed(1)}%</b></div>`:'').join(''):''}
- <div class="ttl" style="margin-top:12px"><span class="nm" style="font-size:14px">これまでの判定　${hit}回 / ${n.length}回 予測出来た</span></div>
+ <div class="big" style="color:${cash?'#ff6b6b':'#6fdc8c'}">${cash?'100%現金':'FOLIOの配分で持つ'}</div>
+ <div class="note">根拠：${basis?`${+basis.m.slice(5)}月の8資産均等 ${f(basis.ew)}（+${th.toFixed(1)}%を${basis.ew>th?'超えた':'超えない'}）`:'前月値なし'}</div>
+ <div class="ttl" style="margin-top:12px"><span class="nm" style="font-size:15px">見直しのタイミング</span></div>
+ <div class="row"><span>① 現金にするかの判定</span><b>${nxs}</b></div>
+ <div class="note">月末の終値が出た翌朝6:41に自動で判定。+3%を超えていれば、その月は全額現金</div>
+ <div class="row"><span>② 配分の入れ替え</span><b>FOLIOの変更日</b></div>
+ <div class="note">今使っている配分：${A.from.replace(/-/g,'/')} 変更分。FOLIOの変更は月末前後（今年は24〜30日、2/2のみ月初）。レポートが出たら転記するので、変更日から数日以内に入れ替え（1か月遅れると月−0.13%の損：検証済み）</div>
+ <div class="ttl" style="margin-top:12px"><span class="nm" style="font-size:15px">総額から金額配分を出す</span></div>
+ <input id="roboTot" type="number" inputmode="numeric" placeholder="総額（円）例 7000000" value="${tot||''}" style="width:100%;font-size:18px;padding:10px;border-radius:8px">
+ <div id="roboPlan" style="margin-top:8px"></div>
+ <div class="ttl" style="margin-top:12px"><span class="nm" style="font-size:15px">これまでの判定　${hit}回 / ${n.length}回 予測出来た</span></div>
+ ${L.mtd_ew!=null?`<div class="row"><span>今月の8資産均等（${L.asof}まで）</span><b>${f(L.mtd_ew)}</b></div>`:''}
  ${J2.slice().reverse().map(([h,[t,c]])=>`<div class="row"><span>${+h.m.slice(5)}月　${h.prev_ew!=null&&h.prev_ew>th?'現金':'FOLIO'}　8資産 ${f(h.ew)}</span><b style="color:${c}">${t}</b></div>`).join('')}
- <div class="note" style="margin-top:8px">規則（${J.rule.fixedAt}固定）：${J.rule.text}。<br>判定：${J.rule.judge}。<br>注意：${J.rule.caveat}。<br>11月までの値：${J.historySource}。<br>配分はFOLIOの月次レポートから転記（変更があれば更新が必要）。売買は自分の判断で、自動売買はしません。</div>`})();
+ <div class="note" style="margin-top:8px">銘柄：米国ETF。VTI・VEAはFOLIOと同じ銘柄。他の6本（VWO・AGG・HYG・EMB・VNQ・IAU）はFOLIOが銘柄名を公表していないため、規模・流動性・低コストで選んだ代理（6本を含む8本の均等リターンは11月 −0.62%で、FOLIO公表値 −0.64%とほぼ一致）。米国株の口座で円から買う想定。<br>規則（${J.rule.fixedAt}固定）：${J.rule.text}。<br>判定：${J.rule.judge}。<br>注意：${J.rule.caveat}。<br>売買は自分の判断で、自動売買はしません。総額はこの端末にだけ保存します。</div>`;
+ const inp=document.getElementById('roboTot');inp.oninput=()=>{tot=+inp.value||0;try{localStorage.setItem('roboTotal',tot)}catch(e){}plan()};plan()})();
 </script>
 <script>
 /* タブ切り替え（2026-12-09）。通知のリンク（#logic・#exits など）は該当タブを開く */

@@ -47,7 +47,9 @@ def main():
     mtd, parts = ew(me.iloc[-2], yen.iloc[-1]) if str(per[-1]) == cur and len(per) > 1 else (None, None)
     J["live"] = {"month": cur, "basis_month": pe and pe["m"], "basis_ew": pe and pe["ew"],
                  "cash": bool(pe and pe["ew"] > th), "mtd_ew": mtd, "mtd_parts": parts,
-                 "asof": str(yen.index[-1].date())}
+                 "asof": str(yen.index[-1].date()),
+                 "usdjpy": round(float(raw["JPY=X"].iloc[-1]), 2),
+                 "px_usd": {t: round(float(raw[t].iloc[-1]), 2) for t in tick if t != "JPY=X"}}
     J["updatedAt"] = now.isoformat(timespec="seconds")
     json.dump(J, open(P, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(J["live"])
