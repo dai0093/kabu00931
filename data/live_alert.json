@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T19:39+09:00",
+ "at": "2026-12-09T19:42+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -189,6 +189,10 @@
   ],
   [
    "news",
+   "micronsbuybackwindowopensasber"
+  ],
+  [
+   "news",
    "democratsenchrisvanhollenwarns"
   ],
   [
@@ -302,6 +306,10 @@
   [
    "news",
    "chineseaimodelsreachnearly80of"
+  ],
+  [
+   "news",
+   "台湾株式市場米frbとエヌビディア決算待ちで様子見343ポイ"
   ],
   [
    "news",
@@ -834,18 +842,6 @@
  ],
  "night": [
   [
-   "There's light at the end of the memory price hike tunnel: DDR5 and DDR4 chip prices begin to fall - VideoCardz.com",
-   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb3Frd2pmTm9uYWRXRzN5R3l1c25KclZqNDlrYkp6N18zOWNQY3ROUnNLOVoxWENuN3NJN0g0R2tOMXd2d29Ncnh4VVpVaVdOMXcxeTh4WlRwX2hfd2NjTXdEUnVuNlBnTUFzcGZ0VGxGRC1BM2JKRjdRMzZDSC1uXzlhcWFHZFZOaG5jVE9RQ2tMbzFyS1B3anFLd2JoTzZBWGhmdjlFazhiSTJsVUtNTEEwT1J4T2Yyc2FrVTJpWEE?oc=5",
-   6,
-   "12/09 17:47"
-  ],
-  [
-   "Nvidia AI Chip Reaching China Despite Curbs: How Smugglers Are Rerouting Advanced Processors Via Europe - The Daily Jagran",
-   "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZnRfdTcxQ040Q2I1ODRZckI2WEJRbWx5XzBnWjV0d29aR3BaTllxN0FVUE9sOWpISXo4U1BERGsxVHVZZWVCV3FPNjM5d3NTNmxvWDNYdWxnc1RtbW5XOU94UVJrLU55a2RVRmhDZ04wMjBhZ19zUDlJYklhRHRZdzctZE5WV0d4aVhwelQ1cTJqSmNBOTJVMTNfWEFiQ0EweVFfN3J6WV9OcmsySW1fTTBsUTRyMWVwWEVrb3ItbV9tVURsUkoxLWtISU1HSzF2NXBybGxkZEdNTTlXMGdmWmoyRENTd05SYjlNMWV30gH0AUFVX3lxTE5IQUFTaVZaazJJeGZFSWR2bmFmUGJrbUszb2p6ZnhPdlZ6WG5lZlhELTRyU05INzZ3c3gtSXRsRkJ5WkRkT3BXQnhrZnU3TDh6UTd5dkNYYVZ6c2pfa09FTGxvY1BLVzFFcXBfRUx5NkRSMHhhVjk0aWxuNTEzLTJCaTBBRWVDQkxneTZwZW5uckUwYWlqVHVqOUJhX0gya0xwTHlqN1Y3Rm1feEY3dm50eXdzX3J4b29vcWwxTktkMVNDVFJkWFdEVklJS0I3TDJjdVFvTDdRQUtmTWNDLTM5Y0lmR3VEZU9xTFhxSWFGNGE2TkM?oc=5",
-   21,
-   "12/09 17:50"
-  ],
-  [
    "Chinese AI Models Reach Nearly 80% of Token Usage as U.S. Share Falls to 20% - Wisevoter",
    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTkMwMjRzMVpVbFpKVUdaVjk0X1N6OFc2dnB4THlOTDdQTmFWTzNHNlFXWk9aTUtOUDl1dXlUQlF3QngxQnBLMTkyMHdXUHhESG9vaEE5dFppdzJTQnFZMFBhTXhEU1NBRi1lc1lORVFJMmUxU016NWRaYzVFcE9OZ19rd09ZUQ?oc=5",
    10,
@@ -952,6 +948,18 @@
    "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyU3dJNmFhMG8wWU9VUENvNzlSRzRFbVY3M095b1J4V0VTMXNTZVdTS0RfVGtXRnJHTF8yZkx4TVFwcGFuUVlXVGVXVkhKejhoazlXMHE3QXo3cDlROTA4S1dpdkhlSng5Z2xGUVBOeUhNT3d5cVl1c3JrYw?oc=5",
    8,
    "12/09 19:39"
+  ],
+  [
+   "台湾株式市場、米FRBとエヌビディア決算待ちで様子見 343ポイント安、外国人投資家は4日連続売り越しで約357億台湾ドルを引き揚げ - BigGo ファイナンス",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XM21lVFRhdmIyNHdxVllvZnJRdXdPQ0w3bkNfUmQ3MVJ2SU9GM2FXZ0U3NFhTNk9zQ3Zuc0hqVE55ZHlDR0dMSnVxS1dxa3VzMUIzRllBX09sZ1RTWFNNSVN3WVBBUWYwMlFmSjVpSHFwYy1s?oc=5",
+   17,
+   "12/09 19:42"
+  ],
+  [
+   "Micron's Buyback Window Opens as Bernstein Cuts Its Target and a Taiwanese Union Goes on Hunger Stri - ad-hoc-news.de",
+   "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSFdRbHI5d1ZsTW1pMWl0ZlE4ZEVncXEtVWxlV0EtSW9qU0swLVVwNVJHV3ZsVzhSSGpRWFRsM2I2MWVUVlVybGw1UjNWSVBqbWV3cERVeW9kUDNGc3pMMU1xZVVJVzBpMHJnVVRaZEZNc3ljcVlHZi1nOWpabVJGOU5kVVVGRXhrT1ZBZ1FvUUE2RXN4SkVfcUhIR0x1cER4OUFBU0dEZVRwcmU2N3VIV3lKeEZnV253V09UdGFXVHRTQkNQOGFHOG5maEdVX0JGZ19Tc1g0NFpNT2dmeko2cDdLMk5USzJ2Tlc1Z0xJbTBybENMRm84S2tscw?oc=5",
+   9,
+   "12/09 19:42"
   ]
  ],
  "avg_fh": null,
