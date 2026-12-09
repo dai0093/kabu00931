@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T16:34+09:00",
+ "at": "2026-12-09T16:38+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -257,6 +257,10 @@
   ],
   [
    "news",
+   "usindictschineseceoshaoforsmug"
+  ],
+  [
+   "news",
    "japansouthkoreastockscloselowe"
   ],
   [
@@ -341,6 +345,10 @@
   [
    "news",
    "dojunveilschargesinallegednvid"
+  ],
+  [
+   "news",
+   "tokyostocksdropamidnvidiascand"
   ],
   [
    "news",
@@ -706,12 +714,6 @@
  ],
  "night": [
   [
-   "Nvidia halts Super Micro chip sales as US expands China smuggling probe on Huang - FlipItMoney",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU2ZoUE1BUGFZcVZIRmREMVRkZDlydW1TTjhRZGk4UEthSW9iaEpfSTI3QXRSTmd3ME5QZ1BpVGZFUWNHTnUxbGhQNUl0OU45MlpBQlJLdE1vT2ZvM1pZd2gwaUZqekVhc3B3NDhSRmxXWGFtVzNLSFBuRTEtSnp3RlBET2NfZGtadzhEM3F3YVVaY2gyRlhHeXppZGNpb1J4VFMzQUZ5d25HM2s?oc=5",
-   0,
-   "12/09 15:32"
-  ],
-  [
    "Memory chip prices unlikely to fall until 2028 as smartphone, PC shipments seen sliding - 디지털투데이",
    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTzJ1WDFWZUVpRlM5TlVpZWdPQmR6RFRIcWI1MzZneHAxSmJESWY2VjlYYVBTSzBsY1BLWG5NYTkzb2NibjlPMWlqV0VtdXQ2bUhESXNGNVFOYUZkOXMxbFBUWmFiQVNWcjJjeXpYckU0NHVaNFZkclA5N1FmRXdSTmxYLUM5YmhxYllkUGFLbUFHYV85TkJoeTBBbC1tNkdMTm93TWtzdmZ3bWtadnZxbUhmTTdyQTQ1UkktZzZwb3pza2ZHbVVPZjZXWTY?oc=5",
    11,
@@ -818,6 +820,18 @@
    "https://news.google.com/rss/articles/CBMickFVX3lxTE9uS2FJUkwyTi1lUjd4eEUzcFZKai12MDUwLVkxWTNtTnZQZFZRcUZPUExNZEVfZ09IRllWUzZlVGlCT1FKeXRXTHpDblBXSEFfNnJFbUFNbmY0aUEyYzVZZTNYMndiR2VVRXlsMGVhVEZKdw?oc=5",
    1,
    "12/09 16:34"
+  ],
+  [
+   "US indicts Chinese CEO Shao for smuggling Nvidia chips via Megaspeed - Inshorts",
+   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYVh3bUdaNVdZRzZFTDR5Q0xHS0gtR1hvZmdnS0V5OUp4ZlVsRXpwY3B2Smp2aW9fdHhGdDFjeG1rakoza1MzSDRSSk9uVVAzZVY2NVg2VUhQc0pPUDV2bWF0MWFjeUxFOUdSdVB1REl3ajJMTWpla0hBMkxMYldHNUx4Y0VycFp6OUtiend1OURVU3N2MmxET2htZmUzVGFfYkF3eHRoWUlBYnowY3Y2Zw?oc=5",
+   8,
+   "12/09 16:38"
+  ],
+  [
+   "Tokyo stocks drop amid Nvidia scandal concerns, Fed decision awaited - 毎日新聞",
+   "https://news.google.com/rss/articles/CBMickFVX3lxTE1NVVg2VFdZUU5kUDZkeEZKaHJneW1fY1VoVkNSNFlaRVBvUlE3ZVpPVlRKZE1qdW85ckF1YWpNVWhsa0tzUWlEN2RpandqWHQ3WXY3RWczY3UwMnpTS2w5dmFkMzdvSzN6eG05M3lGZ0VYZw?oc=5",
+   2,
+   "12/09 16:38"
   ]
  ],
  "avg_fh": null,
