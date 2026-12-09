@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T21:51+09:00",
+ "at": "2026-12-09T21:54+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -306,6 +306,10 @@
   [
    "news",
    "ジェンスンフアン氏電撃復帰させたnvidia取締役会株主から"
+  ],
+  [
+   "news",
+   "executivechargedwithdivertingn"
   ],
   [
    "news",
@@ -780,6 +784,10 @@
   ],
   [
    "news",
+   "3menindictedforallegedlysmuggl"
+  ],
+  [
+   "news",
    "nowinamericasupremecourtweighs"
   ],
   [
@@ -954,18 +962,6 @@
  ],
  "night": [
   [
-   "US charges Chinese executive over Nvidia chip smuggling - ICLG",
-   "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX1lZMGhTQndGejNqd3FVWEQwdXl2OFFkWWJ5WDR5NFVEd2xZdlQyeWhvbVlSNWtoRVNfMWlSRURjeXlCZ2xMNkZDQ3U1TzlBNW4xbW1hNFNRc0VsbTllNWhENkZ6T212eEJBRU5PbzRvbTRqb201dXo2NFUzR3NVcThDNTc?oc=5",
-   8,
-   "12/09 20:26"
-  ],
-  [
-   "3 Charged For Smuggling Nvidia Chips To China. What You Need To Know - December 9 - Modern Ghana",
-   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PMVRMaEw5QkRtelRoeTR5ajJ2dEQzX0g1XzkyS1BFcC0xeERvdnhBQkt6M1g3eUdheGJmT3FpODJsQ3hScFhWRkhaRHFOMURPb0F5Ujd3OV9fa3pvU1c40gFcQVVfeXFMTkREQjgwTWVfcUVkQXBwR3NMbG5hSW5XRDlFM0EzalBadmQtUkhJbHBXTHNkaXVKVzFacHFleE92U2FVbHY3RGtDaVNRRWxCcTdTcVZTLUpuRkp3MGc?oc=5",
-   6,
-   "12/09 20:26"
-  ],
-  [
    "Nvidia’s credit default swaps rise over 290% as S&P weighs AA rating cut - PrimeXBT",
    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWpXNkRPWnpKeDl4bFRHeENIU2FkYkJwbFpodHF0RnpFT3VxeFdFWmV3bG9Xa2p5VFJFMDlfUjFzQThlbzZOWURfbFFYZHc1dzg1d09uZWtENG1NcVlzNlpvb2RhYjZSWjlWNEtxVFQ2aFdQZEF0Z1ZoMUpVell1NTdwZXdBVENlVUx1VHlBcF94czdpa1ZoSDV5TTk?oc=5",
    24,
@@ -1072,6 +1068,18 @@
    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV2xnaWdySHVZUjNIbnpJc0J3Y2pkeHZabkttRjJYQzlod0lmYmpOX0hraWFGZFJUT0YxT2FxYTBxc213QnVhcExJNW1iRDdzVDlfdTRqb0FpemM3WWRwLUZ1c2RoYlFQWDYzQ2Nic0xiZTFZRHF2U3ZwWTJkYmdfX3NvUEcwV3FsZG94RkE0Q3NpaHlCdFNvUERfZUlBX2Z4T3FDTDQ3emRTS3N1TE1NcDZfenB2RnRJRlhvcDctUnNDcndIVzlkdzhpaGV1Q0RzZHBXcGhiSktyNDh4N01vZkxmUUU5czg?oc=5",
    6,
    "12/09 21:51"
+  ],
+  [
+   "3 men indicted for allegedly smuggling Nvidia technology into China - KVUE",
+   "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU2ZBNmdyc0hSTlFRc3FCREdkU0NsWUlCVlhNUGpqLUJzbHo3cDBCQjJiMTUwVWZXVW85eUV3dDVvbFE5TnE5MFM0QjhOZ1l3OVJaMWstWExCVV9rVHcySFFMSk5UWjdtTGhDdUpHN1h0U3VDMFhhRHlyalVxaTJfMzIzcG9CeER1c2t3S3VMVFc0OFVGREpCWFdPSHdjYm5vNVVLdnVrckRXRUxDdU5qMzcxVjIwYUFVZ1JlNktJTlBLTGJOcE5ZQVFmekJMX0VaelZQU01sX19oR24zZXQ2bzF2OFJHcTY0MkFCVHAwQUVycjQ?oc=5",
+   1,
+   "12/09 21:54"
+  ],
+  [
+   "Executive Charged With Diverting Nvidia Chips to China - WSJ",
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWjIxMXpQT0dma2hHR3FfYlhidlgtUXdDRXk2VnFIRjFONHF3dlhQVVZMdzhWQUJ6WlAtT0xsVnlOeTEtWXNIOUVkUlA1cG01REZTLTB5NU1uMzRtVFNRTzhZQUNUXzBzUjFJUUdrWnVEOU5kTlVVd1ozaDR6VnNoRWJBWHg3NXdVNFBIYjBiOVpIQXVaZDBsWHNmazFLekdHZ253?oc=5",
+   10,
+   "12/09 21:54"
   ]
  ],
  "avg_fh": null,
