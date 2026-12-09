@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T15:28+09:00",
+ "at": "2026-12-09T15:32+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -17,57 +17,7 @@
    "prio": "5"
   }
  ],
- "stocks": [
-  {
-   "n": "アドバンテスト",
-   "px": 26665.0,
-   "fh": -2.6,
-   "fp": -5.0,
-   "hi_t": "09:40"
-  },
-  {
-   "n": "キオクシア",
-   "px": 9376.0,
-   "fh": -3.1,
-   "fp": -5.8,
-   "hi_t": "09:05"
-  },
-  {
-   "n": "イビデン",
-   "px": 5727.0,
-   "fh": -1.8,
-   "fp": -3.3,
-   "hi_t": "09:45"
-  },
-  {
-   "n": "フジクラ",
-   "px": 2382.0,
-   "fh": -2.9,
-   "fp": -1.9,
-   "hi_t": "09:25"
-  },
-  {
-   "n": "東京エレクトロン",
-   "px": 8090.0,
-   "fh": -3.7,
-   "fp": -7.8,
-   "hi_t": "09:05"
-  },
-  {
-   "n": "ソフトバンクG",
-   "px": 3295.0,
-   "fh": -3.4,
-   "fp": -2.1,
-   "hi_t": "09:25"
-  },
-  {
-   "n": "半導体ETF",
-   "px": 3096.0,
-   "fh": -1.8,
-   "fp": -4.4,
-   "hi_t": "09:40"
-  }
- ],
+ "stocks": [],
  "keys": [
   [
    "news",
@@ -481,6 +431,10 @@
   ],
   [
    "news",
+   "nvidiahaltssupermicrochipsales"
+  ],
+  [
+   "news",
    "aistocksplungewallstreetlosesg"
   ],
   [
@@ -678,7 +632,14 @@
    "韓国kospi16急落し5240台samsungelectr"
   ]
  ],
- "night": [],
- "avg_fh": -2.8,
- "avg_fp": -4.3
+ "night": [
+  [
+   "Nvidia halts Super Micro chip sales as US expands China smuggling probe on Huang - FlipItMoney",
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU2ZoUE1BUGFZcVZIRmREMVRkZDlydW1TTjhRZGk4UEthSW9iaEpfSTI3QXRSTmd3ME5QZ1BpVGZFUWNHTnUxbGhQNUl0OU45MlpBQlJLdE1vT2ZvM1pZd2gwaUZqekVhc3B3NDhSRmxXWGFtVzNLSFBuRTEtSnp3RlBET2NfZGtadzhEM3F3YVVaY2gyRlhHeXppZGNpb1J4VFMzQUZ5d25HM2s?oc=5",
+   0,
+   "12/09 15:32"
+  ]
+ ],
+ "avg_fh": null,
+ "avg_fp": null
 }
