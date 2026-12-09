@@ -1,9 +1,9 @@
 {
  "updatedAt": "2026-12-09T12:25:00+09:00",
- "builtAt": "2026-12-09T17:03+09:00",
+ "builtAt": "2026-12-09T22:17+09:00",
  "phase": 2,
  "phaseName": "通り道の予兆",
- "phaseDesc": "信用層に1つ点灯。　※期限切れで判定不能：原油（未点灯と扱わない）　※期限切れのまま点灯・接近を保持：私募信用、HY OAS",
+ "phaseDesc": "信用層に1つ点灯。　※期限切れで判定不能：原油、VIX（未点灯と扱わない）　※期限切れのまま点灯・接近を保持：日米金利、私募信用、HY OAS",
  "counts": {
   "origin": [
    4,
@@ -64,8 +64,7 @@
    ],
    [
     "金融機関株価",
-    "ok",
-    " 代替で補った14銘柄（最新値・ADR）"
+    "ok"
    ]
   ],
   "fund": [
@@ -82,7 +81,7 @@
   "market": [
    [
     "VIX",
-    "ok"
+    "stale"
    ],
    [
     "日経先物",
@@ -95,9 +94,11 @@
   ]
  },
  "unjudged": [
-  "原油"
+  "原油",
+  "VIX"
  ],
  "held": [
+  "日米金利",
   "私募信用",
   "HY OAS"
  ],
@@ -125,18 +126,18 @@
  ],
  "values": {
   "vix": {
-   "value": 21.83,
+   "value": 23.72,
    "unit": "",
-   "observedAt": "2026-12-08",
-   "change": "前日比 -1.43（Yahoo確定終値）",
-   "source": "https://finance.yahoo.com/quote/%5EVIX/"
+   "observedAt": "2026-11-16",
+   "change": "+4.42（約+19%）。25未満で連続日数0日のまま",
+   "source": "https://theweekendspread.substack.com/p/the-close-monday-november-16-2026"
   },
   "us10": {
-   "value": 5.004,
+   "value": 5.14,
    "unit": "%",
-   "observedAt": "2026-12-08",
-   "change": "前日比 +0.000（Yahoo確定終値）",
-   "source": "https://finance.yahoo.com/quote/%5ETNX/"
+   "observedAt": "2026-11-13",
+   "change": "5.14%（+1bp、Trading Economics）／5日 +30bp（11/5 4.84%、FRED）／20日 +4bp（10/15 5.10%、FRED）。5%台が続き点灯域",
+   "source": "https://tradingeconomics.com/united-states/government-bond-yield"
   },
   "jgb10": {
    "value": 2.79,
@@ -189,6 +190,21 @@
   }
  },
  "stale": [
+  {
+   "name": "VIX",
+   "observedAt": "2026-11-16",
+   "freq": "日次"
+  },
+  {
+   "name": "VIX25超の連続日数",
+   "observedAt": "2026-11-27",
+   "freq": "日次"
+  },
+  {
+   "name": "米10年金利",
+   "observedAt": "2026-11-13",
+   "freq": "日次"
+  },
   {
    "name": "日本10年金利",
    "observedAt": "2026-11-20",

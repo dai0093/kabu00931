@@ -1,22 +1,4 @@
 {
- "vix": {
-  "value": 21.83,
-  "observedAt": "2026-12-08",
-  "change": "前日比 -1.43（Yahoo確定終値）",
-  "source": "https://finance.yahoo.com/quote/%5EVIX/"
- },
- "vixd": {
-  "value": 0,
-  "observedAt": "2026-12-08",
-  "change": "VIX25以上の連続日数（確定終値から計算）",
-  "source": "https://finance.yahoo.com/quote/%5EVIX/"
- },
- "us10": {
-  "value": 5.004,
-  "observedAt": "2026-12-08",
-  "change": "前日比 +0.000（Yahoo確定終値）",
-  "source": "https://finance.yahoo.com/quote/%5ETNX/"
- },
  "t10y2y": {
   "value": 0.18,
   "observedAt": "2026-12-08",
@@ -64,5 +46,11 @@
   "change": "私募信用運用会社株（BX・APO・KKR・ARES）5日中央値%（代替・検証46）",
   "source": "https://finance.yahoo.com/quote/BX/"
  },
- "_at": "2026-12-09T17:03+09:00"
+ "frspread_m": {
+  "value": 147.4,
+  "observedAt": "2026-10-28",
+  "change": "仏−独10年 月次平均（ECB）",
+  "source": "https://data.ecb.europa.eu/"
+ },
+ "_at": "2026-12-09T22:17+09:00"
 }
