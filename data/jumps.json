@@ -1,12 +1,12 @@
 {
- "at": "2026-12-09T12:44+09:00",
+ "at": "2026-12-09T13:05+09:00",
  "th": -7.0,
  "hits": [
   {
    "code": "6525",
    "name": "KOKUSAI",
-   "r": -9.7,
-   "price": 5076,
+   "r": -11.1,
+   "price": 4995,
    "prev": 5621,
    "news": [
     {
@@ -19,14 +19,27 @@
   {
    "code": "8035",
    "name": "東京エレクトロン",
-   "r": -8.3,
-   "price": 8058,
+   "r": -8.9,
+   "price": 7999,
    "prev": 8783,
+   "news": []
+  },
+  {
+   "code": "285A",
+   "name": "キオクシア",
+   "r": -7.2,
+   "price": 9222,
+   "prev": 9942,
    "news": [
     {
-     "title": "後場の日経平均は103円安でスタート、ソフトバンクGや東京エレクトロンなどが下落 投稿日時： 2026/12/07 12:55[フィスコ] - みんかぶ",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5qc2p5NGIwUGdremxtZ0FHMGNzWlp6X29aZDhON1RjSXJiR0hURzZLaVVma3hYV0lUTjcySkM5QWdaU1NzS0E?oc=5",
-     "date": "Mon, 07 Dec 2026 03:55:50 GMT"
+     "title": "キオクシア株、一時6%安で1万円割れ｜米メモリー株急落、日経平均は反発 - CRYPTO TIMES",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wTUQwSmUyXzA4WWotQUVVUXl0cF9xQU84OFB6QkFiVTBHUXIwLUdhZUE0RnVfc3FISkxMa21PWTJSd2V3LWRLelJnN1VYUFQ3WkRQTk5qQmZTdmRiejN5Y2k2NHZlWWxyaUQ5TGh1RlJSMjJaMmVpTFJkRTQ?oc=5",
+     "date": "Tue, 08 Dec 2026 09:35:52 GMT"
+    },
+    {
+     "title": "メモリー株急落の舞台裏：バーンスタインが四大メーカーの目標株価を引き下げ、マイクロンは格下げ、NANDに先に警報 - BigGo ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EX0RaOFREYm1zZzdtNlAxMm5YM1BQQnlFN3pad1N1OUxjcmJyZUVnZXVhaHF6QjMzQ0J6Qy0yMHpTbFRxZkFnbDJqejJSS3NtZWE1UldaQThPcVlNZjFIM3Zkc241alh4YnVWUG5oVHdrcnZo?oc=5",
+     "date": "Tue, 08 Dec 2026 01:45:00 GMT"
     }
    ]
   }
