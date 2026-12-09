@@ -5,9 +5,11 @@ from datetime import datetime,timedelta,timezone
 from email.utils import parsedate_to_datetime
 import yfinance as yf
 JST=timezone(timedelta(hours=9));T=os.environ.get("NTFY_TOPIC")
-Q=["OpenAI revenue","OpenAI","オープンAI","Nvidia","エヌビディア","AI bubble","AIバブル","CoreWeave","Anthropic revenue","data center capex","hyperscaler capex cut","Microsoft OpenAI","Oracle OpenAI","AI spending","半導体 急落"]
-NEG=re.compile(r"(?i)miss|below|short of|shortfall|falls short|slow|slump|cut|delay|scrap|cancel|probe|investigat|downgrade|warn|plunge|tumble|sell-?off|bubble|default|layoff|下回|未達|減速|鈍化|急落|暴落|延期|中止|削減|調査|格下げ|警告|下方修正|破綻|売り")
-AIW=re.compile(r"(?i)openai|オープンAI|nvidia|エヌビディア|\bAI\b|ＡＩ|人工知能|chatgpt|gpt-|coreweave|anthropic|data ?center|データセンター|hyperscaler|半導体|semiconductor|chip|oracle|softbank|ソフトバンク|micron|broadcom|tsmc|kioxia|キオクシア|advantest|アドバンテスト")
+Q=["OpenAI revenue","OpenAI","オープンAI","Nvidia","エヌビディア","AI bubble","AIバブル","CoreWeave","Anthropic revenue","data center capex","hyperscaler capex cut","Microsoft OpenAI","Oracle OpenAI","AI spending","半導体 急落","Nvidia indictment","Nvidia China smuggling","Nvidia export","NAND price","memory price","MATCH Act","Kioxia","キオクシア","メモリー 価格"]
+NEG=re.compile(r"(?i)\b(?:miss(?:es|ed)?|below|short of|shortfall|falls short|slow(?:s|ing|down)?|slump\w*|cuts?|delay\w*|scrap\w*|cancel\w*|probe\w*|investigat\w*|downgrade\w*|warns?|warning|plunge\w*|tumbl(?:e|es|ed|ing)|sell-?offs?|bubble|default\w*|layoffs?|indict\w*|charg(?:e|es|ed)|falls?|fell|drops?|dropped|declin\w*|smuggl\w*|peak\w*|oversupply|export curbs?)\b|下回|未達|減速|鈍化|急落|暴落|延期|中止|削減|調査|格下げ|警告|下方修正|破綻|売り")
+AIW=re.compile(r"(?i)openai|オープンAI|nvidia|エヌビディア|\bAI\b|ＡＩ|人工知能|chatgpt|gpt-|coreweave|anthropic|data ?center|データセンター|hyperscaler|半導体|semiconductor|chip|oracle|softbank|ソフトバンク|micron|broadcom|tsmc|kioxia|キオクシア|advantest|アドバンテスト|nand|dram|hbm|memory|メモリー|sandisk|samsung|sk ?hynix")
+MKT=re.compile(r"(?i)\b(?:stocks?|shares?|price target|target price|target|diverting|smuggl\w*|export controls?|revenue|earnings|guidance|capex|spending|investors?|market|SOX|chip ?stocks?|10-Q|SEC|filing|contract prices?|prices?|valuation|debt|credit|bond)\b|株|株価|相場|市場|目標株価|決算|業績|投資|設備投資|価格|指数|先物")
+OFF=re.compile(r"(?i)shoot|shooting|court docs|lawsuit victim|murder|suicide|luxury|security\b.*beneficiary")
 seen=set();last_px={}
 def in_hours():  # 通常の通知：平日8:00〜15:30（寄り付きの1時間前〜大引け）
     n=datetime.now(JST);return n.weekday()<5 and (8*60)<=n.hour*60+n.minute<=(15*60+30)
@@ -17,10 +19,12 @@ try:
         for k in _st.get("keys",[]): seen.add(tuple(k) if isinstance(k,list) else k)
 except Exception: pass
 import subprocess
-ALOG=[]
+ALOG=[];NIGHT=[]
 try:
     _st2=json.load(open('data/live_alert.json'))
-    if _st2.get('date')==str(datetime.now(JST).date()): ALOG.extend(_st2.get('alerts',[]))
+    NIGHT.extend(tuple(x) for x in _st2.get('night',[]))  # 夜間分は日付をまたいで朝まで持ち越す
+    _td=str(datetime.now(JST).date())
+    ALOG.extend(a for a in _st2.get('alerts',[]) if a.get('d')==_td)  # 2026-12-09修正：日付の無い・前日の警報は読み込まない
 except Exception: pass
 def snapshot():
     import pandas as pd
@@ -36,7 +40,10 @@ def snapshot():
         except Exception as e: print(t,e)
     return rows
 def save_state(force=False):
-    st={"at":datetime.now(JST).isoformat(timespec="minutes"),"date":str(datetime.now(JST).date()),"alerts":ALOG[-30:],"stocks":snapshot() if in_hours() else [],"keys":[list(k) for k in seen if isinstance(k,tuple)]}
+    _td=str(datetime.now(JST).date())
+    ALOG[:]=[a for a in ALOG if a.get("d")==_td]  # 2026-12-09修正：日付をまたいだ夜間の実行で前日分が「今日」に混ざっていた
+    for k in [k for k in seen if isinstance(k,tuple) and len(k)>1 and any(isinstance(x,str) and re.fullmatch(r"\d{4}-\d\d-\d\d",x) and x!=_td for x in k)]: seen.discard(k)
+    st={"at":datetime.now(JST).isoformat(timespec="minutes"),"date":str(datetime.now(JST).date()),"alerts":ALOG[-30:],"stocks":snapshot() if in_hours() else [],"keys":[list(k) for k in seen if isinstance(k,tuple)],"night":[list(x) for x in NIGHT[-20:]]}
     st["avg_fh"]=round(sum(r["fh"] for r in st["stocks"])/len(st["stocks"]),1) if st["stocks"] else None
     st["avg_fp"]=round(sum(r["fp"] for r in st["stocks"])/len(st["stocks"]),1) if st["stocks"] else None
     json.dump(st,open("data/live_alert.json","w"),ensure_ascii=False,indent=1)
@@ -47,7 +54,7 @@ def save_state(force=False):
 def push(title,body,prio="5"):
     print("通知",title,body[:120])
     if not in_hours() and prio!="5": return
-    try: ALOG.append({"t":datetime.now(JST).strftime("%H:%M"),"title":title,"body":body.split("判定（持ち高）")[0].strip()[:300],"prio":prio})
+    try: ALOG.append({"d":str(datetime.now(JST).date()),"t":datetime.now(JST).strftime("%H:%M"),"title":title,"body":body.split("判定（持ち高）")[0].strip()[:300],"prio":prio})
     except Exception: pass
     if not T: return
     q=urllib.parse.urlencode({"title":title,"priority":prio,"tags":"rotating_light","click":"https://dai0093.github.io/kabu00931/signals.html"})
@@ -66,7 +73,7 @@ def news():
                 try: age=(datetime.now(timezone.utc)-parsedate_to_datetime(d)).total_seconds()/60
                 except Exception: continue
                 kk=("news",re.sub(r"\W","",t.lower())[:30])
-                if age<=30 and NEG.search(t) and AIW.search(t) and t not in seen and kk not in seen:
+                if age<=30 and NEG.search(t) and AIW.search(t) and MKT.search(t) and not OFF.search(t) and t not in seen and kk not in seen:
                     seen.add(kk)  # 2026-12-04修正：AIと無関係の見出し（米雇用など）を除く
                     seen.add(t);hits.append((t,l,int(age)))
     return hits
@@ -175,7 +182,12 @@ def surge_caution():
 end=time.time()+float(os.environ.get("RUN_SEC","20700"))
 while time.time()<end:
     try:
-        h=news() if in_hours() else []
+        h=news()
+        if h and not in_hours():
+            NIGHT.extend((t,l,a,datetime.now(JST).strftime("%m/%d %H:%M")) for t,l,a in h);h=[]
+        if NIGHT and in_hours():
+            push("【夜間のAIニュース】寝ている間の悪い見出し","\n".join(f"・{ts} {t}" for t,l,a,ts in NIGHT[:8])+"\n寄り付き前に先物・半導体株を確認。")
+            NIGHT.clear()
         # 2026-12-08修正：ニュースの通知は30分に1回・1日4回まで（見出しが少しずつ違うと3分おきに出ていた）
         _nk=[k for k in seen if isinstance(k,tuple) and k[0]=="newspush" and k[1]==str(datetime.now(JST).date())]
         _last=max([k[2] for k in _nk],default=0)
@@ -197,6 +209,6 @@ while time.time()<end:
             if df: push(("【AI株 一斉急落】" if big>=3 else "【1日の中の急落】"),"\n".join(df)+"\n■＝本番（年5〜15回の下げ幅）□＝早め（年20〜30回）。検証103。判定（持ち高）は防御方針Cのまま。","5" if big else "4")
     except Exception as e: print("ループ失敗",e)
     try:
-        if in_hours() or ALOG: save_state()
+        if in_hours() or ALOG or NIGHT: save_state()
     except Exception as e: print("状態保存失敗",e)
     time.sleep(180)

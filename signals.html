@@ -1014,7 +1014,7 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
 (function(){async function upd(){try{const r=await fetch('data/live_alert.json?'+Date.now());if(!r.ok)return;const a=await r.json();const el=document.getElementById('crashbar');if(!el)return;
  const t=new Date(),td=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
  if(a.date!==td){el.style.display='none';return}
- const S=a.stocks||[],big=S.filter(x=>x.fh<=-7).length,al=a.alerts||[],lvl=al.length||big>=3||(a.avg_fh!=null&&a.avg_fh<=-3);
+ const S=a.stocks||[],big=S.filter(x=>x.fh<=-7).length,al=(a.alerts||[]).filter(x=>x.d?x.d===a.date:false).sort((x,y)=>x.t<y.t?-1:1),lvl=al.length||big>=3||(a.avg_fh!=null&&a.avg_fh<=-3);
  if(!lvl){el.style.display='none';return}
  const c=v=>v<=-7?'#ff6b6b':v<=-3?'#f0c060':'#ddd';
  el.style.display='block';el.innerHTML=`<div class="h">⚠ 暴落警報：AI関連株</div><div class="s">7銘柄の平均 その日の高値から <b style="color:${c(a.avg_fh)}">${a.avg_fh}%</b>・前日比 ${a.avg_fp}%（${a.at.slice(11,16)}時点・3分おきに更新）</div>
