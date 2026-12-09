@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T19:58+09:00",
+ "at": "2026-12-09T20:01+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -352,6 +352,10 @@
   [
    "news",
    "nvdaamdmusmcislideovernightret"
+  ],
+  [
+   "news",
+   "samsungskhynixandmicronlose960"
   ],
   [
    "news",
@@ -850,12 +854,6 @@
  ],
  "night": [
   [
-   "APLD Stock Drops Overnight: Applied Digital Prices $1.49B In Debt To Build Louisiana AI Data Center - TradingView",
-   "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRXpBU2hqZmtPNjZudmdYU2tEQUFTbk1kaEVpdmktc0hVS2ZvX1lWLXRaaWJTS09mSTVXQWRVVUhUVVN3UjlFMktoS1JDcUtmdW9pQUszOXFlUXVCamdRWGdkcUNERENIa2o2dUtTZ3VCR2NWMG9VNk44dmVxZVE2bG5JMXFORnA5LTVlSDNWeHpYdXdkM015Y0FxVzdEeGFjcWZoYXlnNV9KVzZINXQ0NURVbDREUWxBbUFHbElHYmhNdVNVWXhRRFFKU3lBenhyTEZaNkFDVlZLdmVvZXdrMWVXbDRsMTlCRjIzMFJFdw?oc=5",
-   29,
-   "12/09 18:02"
-  ],
-  [
    "US crackdown widens over alleged smuggling of Nvidia AI chips to China - The Sun Malaysia",
    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT3RTRG9mRFFTUURyY2dvbEZOSUtXTnB5ZmpKVEFlT05wZ2lpQy1idkVMdk1WQW5oemdodDMwQ0c0RmlHdDBBQnZLVjk5alVEMzRtNXhSaGkxVkJrUFZWUXA0STFKZmpnRXp6eHB2REtJOFdFNmJKSjc4aEpIRnRxdDc0VzQ3VGVBU0RnaDhwQ1k4bmMwX1hwTnln?oc=5",
    2,
@@ -968,6 +966,12 @@
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaFZvMDlHZ1BLbTBoME5rcXJGUnBiZy1FZlBMOVY4eENjTkFHYmIxMHNJenFuakt0V1ZneDFETkNKWXcyaVpxT0Y0dzN4WjRqbmhkODZxZEtONF8xRU0xcW9GOVowQUVsUFhDemlZZ2x3NU5oaEsyRzM3eEFXa01RVzlVM00tRlhjZ1dJUi1nUW1VMmdHMFNlNE9neG9ERnA2VzZLLVRzVk1ucHU0MDdxRnhJWXPSAcIBQVVfeXFMUElfT3R6emtpQU56aE43Z3RTY0tLWkYyVGdIclZaZnVMX2hXUDE3RlZvTlg3OFhEaDNjVlowcjJMQUZodFJ5MmREWWYzNXVLUnpCcmRGTTN0cXVPUWxpVGs1N3VJdFI3YlY2QVVxVWZZOVg5UngtQUFZck1IUmR6aDZRMHBkc0EwV3ZFYVFFSFU4aWxuTUNtYWtwVHBEUXhlWUlLYkFuT3ZCUjFWY2RUTDI5eTk1TEdiMzM1Z3FpNUhKZFE?oc=5",
    6,
    "12/09 19:46"
+  ],
+  [
+   "Samsung, SK Hynix and Micron lose $960 billion, investors fear AI boom is slowing down - India Today",
+   "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWllvN1ctMzBKcGtVOUxJdmxqNUExX1pmTVZBeC12MUtrMjRFdFJwLThEbGRRc2VXUFVQbkRGNC1YTTNsM2NVQzlNWmVLemhITkllSTVab0I0Z1M5LWlXU2JhWFZUMVhqSjktVV9wSFZpaGpPZHotMkpDM2Y2c25xbkVkTUJQMzdyOVEtMTVQN1BIZlJESjdWTmJiV19RMGZlV3BkWDhaaThTSmJDVjBEWHFEbVF6SjNYck13dTFYYS1pcWs1VnhmTXViTDhJR0VadktEQ09vellBQmsxVUdNbmRWd0JNdjFac2fSAeoBQVVfeXFMUFpZbzdXLTMwSnBrVTlMSXZsajVBMV9aZk1WQXgtdjFLazI0RXRScC04RGxkUXNlV1BVUG5ERjQtWE0zbDNjVUM5TVplS3poSE5JZUk1Wm9CNGdTOS1pV1NiYVhWVDFYako5LVVfcEhWaWhqT2R6LTJKQzNmNnNucW5FZE1CUDM3cjlRLTE1UDdQSGZSREo3Vk5iYldfUTBmZVdwZFg4Wmk4U0piQ1YwRFhxRG1RekozWHJNd3UxWGEtaXFrNVZ4Zk11Ykw4SUdFWnZLRENPb3pZQUJrMVVHTW5kVndCTXYxWnNn?oc=5",
+   4,
+   "12/09 20:01"
   ]
  ],
  "avg_fh": null,
