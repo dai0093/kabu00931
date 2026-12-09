@@ -1,0 +1,226 @@
+{
+ "periods": [
+  {
+   "from": "2025-12-29",
+   "to": "2026-02-02",
+   "ok": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "held_pct": 100.0,
+   "folio": -0.64,
+   "folio_filter": -0.64,
+   "ew": 0.49
+  },
+  {
+   "from": "2026-02-02",
+   "to": "2026-03-02",
+   "ok": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "held_pct": 100.0,
+   "folio": 4.33,
+   "folio_filter": 4.33,
+   "ew": 5.15
+  },
+  {
+   "from": "2026-03-02",
+   "to": "2026-03-27",
+   "ok": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "held_pct": 100.0,
+   "folio": -4.99,
+   "folio_filter": -4.99,
+   "ew": -5.29
+  },
+  {
+   "from": "2026-03-27",
+   "to": "2026-04-30",
+   "ok": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "held_pct": 100.0,
+   "folio": 7.61,
+   "folio_filter": 7.61,
+   "ew": 5.71
+  },
+  {
+   "from": "2026-04-30",
+   "to": "2026-05-29",
+   "ok": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "held_pct": 100.0,
+   "folio": 3.43,
+   "folio_filter": 3.43,
+   "ew": 2.34
+  },
+  {
+   "from": "2026-05-29",
+   "to": "2026-06-29",
+   "ok": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "held_pct": 100.0,
+   "folio": -0.01,
+   "folio_filter": -0.01,
+   "ew": 0.12
+  },
+  {
+   "from": "2026-06-29",
+   "to": "2026-07-29",
+   "ok": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "held_pct": 78.9,
+   "folio": 1.09,
+   "folio_filter": 1.08,
+   "ew": 0.86
+  },
+  {
+   "from": "2026-07-29",
+   "to": "2026-08-28",
+   "ok": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "held_pct": 88.0,
+   "folio": 0.87,
+   "folio_filter": -0.48,
+   "ew": 0.61
+  },
+  {
+   "from": "2026-08-28",
+   "to": "2026-09-30",
+   "ok": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "held_pct": 100.0,
+   "folio": -4.46,
+   "folio_filter": -4.46,
+   "ew": -5.13
+  },
+  {
+   "from": "2026-09-30",
+   "to": "2026-10-29",
+   "ok": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "held_pct": 70.1,
+   "folio": 1.54,
+   "folio_filter": 0.96,
+   "ew": 0.17
+  },
+  {
+   "from": "2026-10-29",
+   "to": "2026-11-24",
+   "ok": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "held_pct": 45.3,
+   "folio": -2.28,
+   "folio_filter": -2.67,
+   "ew": -2.97
+  },
+  {
+   "from": "2026-11-24",
+   "to": "2026-12-09",
+   "ok": [
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false
+   ],
+   "held_pct": 16.2,
+   "folio": 2.63,
+   "folio_filter": 0.4,
+   "ew": 2.58
+  }
+ ],
+ "cum": {
+  "folio": 8.75,
+  "folio_filter": 3.92,
+  "ew": 4.05
+ },
+ "note": "円換算・米国ETFで代用。手数料・税は含まない。判定は期間開始前日までのデータ"
+}
