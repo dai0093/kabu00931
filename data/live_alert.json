@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T17:47+09:00",
+ "at": "2026-12-09T17:50+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -632,6 +632,10 @@
   ],
   [
    "news",
+   "nvidiaaichipreachingchinadespi"
+  ],
+  [
+   "news",
    "vanceconfirmsnvidiaceonotunder"
   ],
   [
@@ -758,12 +762,6 @@
  ],
  "night": [
   [
-   "KOSPI falls 1.27% as investors await Fed decision and Nvidia report - Chosunbiz",
-   "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSHlCYzZNLUVhRW5kaGROd3h6Q1p2RlB4VGlIMjl6OElUTnljNmFwN0NreUVEYTI1Y0tRRWF2WGtvUE9RLVRHYU1tYW1Ddzk1ZXdXcGFiQTNJVVZBWlpfcWZRUzlEQ1NGV1NpbEhBTlM4TnYyamJJYUJFYnpheXFxOdIBlAFBVV95cUxQbDd5MF82T2R5SmFBR1lQSHpTRjN3VFRNTnlwVmxvaHczZUE4Sklaek9fUzAtTVVyN2kxdHNFaUp5V0hKRnpZaFdkb3J5NV8xMGFfTmlmeF9uZW00X3h5NjZnLVZmVjgwNXpyc0phdC1Sak9JbzR6a1lrU1A5UGZhd2h2cGU4MVJoNHBGeGxxNDZCRDN4?oc=5",
-   18,
-   "12/09 16:25"
-  ],
-  [
    "Samsung's reported 20% DRAM price hike lands as Bernstein's Micron downgrade rattles memory stocks - Startup Fortune",
    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaUZFU2hSNkdESVJabjhveG54eEFFbFk4Vnc2bS1FalV2YXF6ek80SnR1c2VxZnFzU2w2X19qYkxLNWI0XzFZR1hWTDFoX20tNXBYSFZwMTVkekwyZXV0emhTbTFEa0dTNUNpcm15ajd1RVY3M3dac0Rfc19oeC1CMkJObVJnMW0zTXdpV1V3NjBFUW5JR2NaRUVPNm84WXNEdHU1R1hRaVhoVy1xd0xVRjJvRHdtZ3ZwM3l0NDlrS0w?oc=5",
    7,
@@ -876,6 +874,12 @@
    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb3Frd2pmTm9uYWRXRzN5R3l1c25KclZqNDlrYkp6N18zOWNQY3ROUnNLOVoxWENuN3NJN0g0R2tOMXd2d29Ncnh4VVpVaVdOMXcxeTh4WlRwX2hfd2NjTXdEUnVuNlBnTUFzcGZ0VGxGRC1BM2JKRjdRMzZDSC1uXzlhcWFHZFZOaG5jVE9RQ2tMbzFyS1B3anFLd2JoTzZBWGhmdjlFazhiSTJsVUtNTEEwT1J4T2Yyc2FrVTJpWEE?oc=5",
    6,
    "12/09 17:47"
+  ],
+  [
+   "Nvidia AI Chip Reaching China Despite Curbs: How Smugglers Are Rerouting Advanced Processors Via Europe - The Daily Jagran",
+   "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZnRfdTcxQ040Q2I1ODRZckI2WEJRbWx5XzBnWjV0d29aR3BaTllxN0FVUE9sOWpISXo4U1BERGsxVHVZZWVCV3FPNjM5d3NTNmxvWDNYdWxnc1RtbW5XOU94UVJrLU55a2RVRmhDZ04wMjBhZ19zUDlJYklhRHRZdzctZE5WV0d4aVhwelQ1cTJqSmNBOTJVMTNfWEFiQ0EweVFfN3J6WV9OcmsySW1fTTBsUTRyMWVwWEVrb3ItbV9tVURsUkoxLWtISU1HSzF2NXBybGxkZEdNTTlXMGdmWmoyRENTd05SYjlNMWV30gH0AUFVX3lxTE5IQUFTaVZaazJJeGZFSWR2bmFmUGJrbUszb2p6ZnhPdlZ6WG5lZlhELTRyU05INzZ3c3gtSXRsRkJ5WkRkT3BXQnhrZnU3TDh6UTd5dkNYYVZ6c2pfa09FTGxvY1BLVzFFcXBfRUx5NkRSMHhhVjk0aWxuNTEzLTJCaTBBRWVDQkxneTZwZW5uckUwYWlqVHVqOUJhX0gya0xwTHlqN1Y3Rm1feEY3dm50eXdzX3J4b29vcWwxTktkMVNDVFJkWFdEVklJS0I3TDJjdVFvTDdRQUtmTWNDLTM5Y0lmR3VEZU9xTFhxSWFGNGE2TkM?oc=5",
+   21,
+   "12/09 17:50"
   ]
  ],
  "avg_fh": null,
