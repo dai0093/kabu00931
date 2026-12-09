@@ -1,36 +1,5 @@
 {
- "at": "2026-12-09T09:02+09:00",
+ "at": "2026-12-09T09:22+09:00",
  "th": -7.0,
- "hits": [
-  {
-   "code": "285A",
-   "name": "キオクシア",
-   "r": -98.0,
-   "price": null,
-   "prev": null,
-   "note": "見出しで検知（PTS・特別気配など。値段は未確認）",
-   "news": [
-    {
-     "title": "＜特別気配＞ キオクシア、太陽誘電、アドテストが売り気配 - Moomoo",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wQzY0MngyMkhrM2FFVkdEa0dPR2dNTG9zU0RMX1puWGtMb01YTkRfWWg3WGp5MzdqMEE1c2tEVzFPMExvVTlFeHRDWGdKeUlHQkJlMXgzbXZ4QQ?oc=5",
-     "date": "Tue, 08 Dec 2026 00:03:00 GMT"
-    }
-   ]
-  },
-  {
-   "code": "6976",
-   "name": "太陽誘電",
-   "r": -98.0,
-   "price": null,
-   "prev": null,
-   "note": "見出しで検知（PTS・特別気配など。値段は未確認）",
-   "news": [
-    {
-     "title": "＜特別気配＞ キオクシア、太陽誘電、アドテストが売り気配 - Moomoo",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wQzY0MngyMkhrM2FFVkdEa0dPR2dNTG9zU0RMX1puWGtMb01YTkRfWWg3WGp5MzdqMEE1c2tEVzFPMExvVTlFeHRDWGdKeUlHQkJlMXgzbXZ4QQ?oc=5",
-     "date": "Tue, 08 Dec 2026 00:03:00 GMT"
-    }
-   ]
-  }
- ]
+ "hits": []
 }
