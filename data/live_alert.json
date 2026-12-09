@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T19:27+09:00",
+ "at": "2026-12-09T19:30+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -34,6 +34,10 @@
   [
    "news",
    "dojchargeschineseceoforconspir"
+  ],
+  [
+   "news",
+   "chinesenationalchargedinusover"
   ],
   [
    "news",
@@ -822,12 +826,6 @@
  ],
  "night": [
   [
-   "Chinese CEO Linked With Chinese Military Charged By US In Fresh NVIDIA Chip Smuggling Case That Also Involves Alice Huang’s Megaspeed - Wccftech",
-   "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSjlIakl5djdkd1M2QUVoOWFpYjVUbUxCUlhfSFdGVm5IR01QNl96VGp2T1lPaGxQYlRmU2Z2LTRBRjVsajNKc2JrM1pyOFFKRkI0eEtyenJvLTYtWWNRWUVKSTdZYzg2dk5qYWpHWUJKM0gxWnkyWXhVRDVZbFR4cWZleVAwMnhBTUs5Nml5QVpmNFhQeFQwdXFZQkhHaXRBV09FcnlXTmUyMVQ2WFcxWUM3c1E0SmNOYmRLaGd5SGdUOURrNEpzSDRGb1J5anR0Q3JyNWQ4ZTB4cmZJVDh0SzBCb2ZZV1pfOHfSAe8BQVVfeXFMUDFoNlc4OHJzc1c4bDNESFFlc0Y5bHk3Nk8xdm9Qem1Fek53bWdIb2ZheXNhdzhmYi1tMVZ4NUdyMndTckNWNkxGMjJnRENOSjVvbUNvT3d3VXN6OFFHS2MyekhOWklpTGItNE1PdXZIN2l6S3k5VDIzOEUwSTB6MkFLY0FkcF90d0U4eHJKbmlUUGxfTi0zYUpWenhRQnJuUWtjd0NJbnZuTnJvSzZfeTQ4QTM1UlJiV0lPOEtYTkF0QTFzYmFPVXRac2p0dWRqMUJCem1UY0NxT2g1b3ZSb3pUd3AwQUo0bUUwQTJmU0k?oc=5",
-   10,
-   "12/09 17:37"
-  ],
-  [
    "Watch US Accuses Chinese Executive in Nvidia Chip Smuggling Case - Bloomberg",
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSmJSMkswX3VORTVReWhtZ19oWUp0MUQyQ1FiTVRXMEd0U1lpRncwbzZQdHJjT3pDbGpjUXAtOXcxMk11V1N0QkZLZDlZTUNkdU5Yd3lHMk9uREF4eXZjQ0NHM000V2V1cTRQY1ZaTnVJZVc4c3RMM1BKRjFLcDg5OWNNSVJLaHVz?oc=5",
    4,
@@ -940,6 +938,12 @@
    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMlFTc2pRRV9kVWpfamFnWElmbHlTSGpqc3RhblVLZFZrckNjbUJqcFJNTjNHaE1hTHV0Wjk3bXlmREdXZ1ZJSko3OTF5YkphQ1FhUGhWeVRVdVNrRnBKREloUzVnaWdjTHVhME1SMVRoelZIN19nOXN0QUl4LWYtcEJMbXBPbElyN0lVdjJnS2JHNGhDNnc?oc=5",
    2,
    "12/09 19:24"
+  ],
+  [
+   "Chinese national charged in US over alleged Nvidia chip smuggling - CNA",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVmtNdXFDNThHVzNqODltem56TDFxMEZVcHZTUlQ3bjIwZUhaM250ZS1vNDJJZGR0R0lxWkYyMWdqdFZKQ1JsZ2UtZVcyQ1Uzd0ZISUM2VlZGZk9vaE9nejBTaDMwQlBNV29lNWtiY00wRUM3enBBZDF2WkN5c1FyclhEcE5pLVdNWlBtOUJZM2t2ajNuV3o5cUQ5bVFGc1BuRXJuZ1ZnR3hXTE9oc21FazFn?oc=5",
+   6,
+   "12/09 19:30"
   ]
  ],
  "avg_fh": null,
