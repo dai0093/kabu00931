@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T16:00+09:00",
+ "at": "2026-12-09T16:03+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -645,6 +645,10 @@
   ],
   [
    "news",
+   "nvidiaceojensenhuangmoves26bin"
+  ],
+  [
+   "news",
    "nvidiachipsmugglingprobemegasp"
   ],
   [
@@ -718,6 +722,12 @@
    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLa0Rqd3JPamlqLWZFbUt0NUdPT1ViLVdHTjRwcEUxS0U0VEdmRllvbXlvYUtOYjViSzltWmk4XzJVZm1NWTY1UjVzWmFKbzlWeEFSZzRpd3BaczdkWGtV?oc=5",
    26,
    "12/09 16:00"
+  ],
+  [
+   "Nvidia CEO Jensen Huang moves $26B in shares to trusts to cut estate taxes - FlipItMoney",
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxONHNwTmVaNDhnTmFxRkxETXpJN1lqa2g1Mm9qdDRjWW9LazJNRmllTUVLZFk0WHRLTl84RDN1cWRaOWlEYm8yQ1JzYXhhRnB3OW5yeUE4VFpranlwbXNjOHhqbU9BT0ZCNDdUVmVSRjVwUU4xRk5mUGUzb3hMbGxPTXdzOFlaOTNHSkljZS1hYkxxNTJhczFuQzZtVVlRYjNqaHc?oc=5",
+   2,
+   "12/09 16:03"
   ]
  ],
  "avg_fh": null,
