@@ -1,5 +1,20 @@
 {
- "at": "2026-12-09T10:03+09:00",
+ "at": "2026-12-09T10:23+09:00",
  "th": -7.0,
- "hits": []
+ "hits": [
+  {
+   "code": "6525",
+   "name": "KOKUSAI",
+   "r": -8.4,
+   "price": 5147,
+   "prev": 5621,
+   "news": [
+    {
+     "title": "日経平均は456円安でスタート、KOKUSAIや東エレクなどが下落／寄り付き概況(フィスコ) - Yahoo!ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSW1NMEVocDBaYVRIbGZOTnpyQlY4V3MtZGc5RzZfQk8zTXk3d1c5Qnk2X3paMmg4WHcyMGlwQmNiaHlHMS05bFZJQmJybTJOWHpXNkZnZ3hJQ213dEhIdWp3bGN3c3JIb3ctb2ZTVWNTMzRzcXV0cGtiVEdWVVBKOE5FLXM3bkU?oc=5",
+     "date": "Wed, 09 Dec 2026 00:32:15 GMT"
+    }
+   ]
+  }
+ ]
 }
