@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T17:43+09:00",
+ "at": "2026-12-09T17:47+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -369,6 +369,10 @@
   [
    "news",
    "tokyostocksdropamidnvidiascand"
+  ],
+  [
+   "news",
+   "thereslightattheendofthememory"
   ],
   [
    "news",
@@ -754,12 +758,6 @@
  ],
  "night": [
   [
-   "Japan, South Korea Stocks Close Lower; Kospi Falls 1.27%, Kioxia Drops Over 5%; Citi Cuts South Korea Stock Target - TradingKey",
-   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZnVRQlJST1NfMjZOWGVyYlV0bUc2al8xbi00cU9DZWxVX0ZZMEx6OERLOGpFajBaQmRJUkhpSldJY3djejRoVkJFaE9OVGJwNG1UT0lkT3h2bUFpOVh4TEZHR09ZZjhyV3JKM2pPWVM4b0hOQjAzbGduNzhhTVY4NjdYQ29xZDI3WUlxLWVjd2pXUk9vanFDYThLTnl3R2w4WHBrVF85ZmhnbVM3dGpPSjhkZ0lra0p0WTFXZXlDdktXdEl5b0Q3ZjJIdzZNU2Qxc3k1bnFB?oc=5",
-   3,
-   "12/09 16:06"
-  ],
-  [
    "KOSPI falls 1.27% as investors await Fed decision and Nvidia report - Chosunbiz",
    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSHlCYzZNLUVhRW5kaGROd3h6Q1p2RlB4VGlIMjl6OElUTnljNmFwN0NreUVEYTI1Y0tRRWF2WGtvUE9RLVRHYU1tYW1Ddzk1ZXdXcGFiQTNJVVZBWlpfcWZRUzlEQ1NGV1NpbEhBTlM4TnYyamJJYUJFYnpheXFxOdIBlAFBVV95cUxQbDd5MF82T2R5SmFBR1lQSHpTRjN3VFRNTnlwVmxvaHczZUE4Sklaek9fUzAtTVVyN2kxdHNFaUp5V0hKRnpZaFdkb3J5NV8xMGFfTmlmeF9uZW00X3h5NjZnLVZmVjgwNXpyc0phdC1Sak9JbzR6a1lrU1A5UGZhd2h2cGU4MVJoNHBGeGxxNDZCRDN4?oc=5",
    18,
@@ -872,6 +870,12 @@
    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2ViZG45N3NPbllMNVJFYk9HTGxrcGVoZ0t0bEZZd1lyaHZnSUpHdHpQQ1hFXzJYMTdsbU1iUGU0dmFtcWNlM0NPcElsSzNGYTZudFVkM3lIdFJtUVFyZmd2YWc5cC13VDFQVHBIcmhhbDk5eGlmdkFqWEE0czR2VDVSQTVGOWRNRWNEZDBCM0J2bFUwVXMxdmh3MXRLVjBONWc?oc=5",
    10,
    "12/09 17:40"
+  ],
+  [
+   "There's light at the end of the memory price hike tunnel: DDR5 and DDR4 chip prices begin to fall - VideoCardz.com",
+   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb3Frd2pmTm9uYWRXRzN5R3l1c25KclZqNDlrYkp6N18zOWNQY3ROUnNLOVoxWENuN3NJN0g0R2tOMXd2d29Ncnh4VVpVaVdOMXcxeTh4WlRwX2hfd2NjTXdEUnVuNlBnTUFzcGZ0VGxGRC1BM2JKRjdRMzZDSC1uXzlhcWFHZFZOaG5jVE9RQ2tMbzFyS1B3anFLd2JoTzZBWGhmdjlFazhiSTJsVUtNTEEwT1J4T2Yyc2FrVTJpWEE?oc=5",
+   6,
+   "12/09 17:47"
   ]
  ],
  "avg_fh": null,
