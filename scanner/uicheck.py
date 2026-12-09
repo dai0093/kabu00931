@@ -16,8 +16,7 @@ async def main():
         await pg.evaluate("()=>document.body.classList.add('alltabs')")  # タブ式：全タブを表示してから読む
         body=await pg.inner_text("body")
         sig=await pg.evaluate("()=>{const e=document.getElementById('sigdate');return e?e.innerText:''}")
-        reb=await pg.evaluate("()=>{const e=document.getElementById('reb');return e?e.innerText:''}")
-        etf=await pg.evaluate("()=>{const e=document.getElementById('etfguard');return e?e.innerText:''}")
+        robo=await pg.evaluate("()=>{const e=document.getElementById('robo');return e?e.innerText:''}")
         hdate=await pg.evaluate("()=>{const e=document.getElementById('hdate');return e?e.innerText:''}")
         await b.close()
     for e in errs: P.append("画面のエラー: "+e[:120])
@@ -38,18 +37,11 @@ async def main():
     # 2 事前登録の社債値
     S=L("data/sectors.json") or {};cr=S.get("credit") or {}
     if cr.get("hy20") is not None and f"{cr['hy20']:.2f}%" not in sig: P.append(f"社債20日 {cr['hy20']:.2f}% が②に出ていない")
-    # 3 REIT・国債の判定（①とETF欄）
-    A=L("data/asset_rules.json") or {}
-    for x in A.get("items",[]):
-        if x.get("err"): continue
-        want="持ってよい" if x["ok"] else "持たない"
-        for nm,txt in (("①",reb.split("資産ごとの判定")[-1]),("ETF欄",etf)):
-            m=re.search(re.escape(x["name"])+r"[^\n]*\n(?:[^\n]*\n)?([^\n]*)",txt)
-            seg=txt[txt.find(x["name"]):txt.find(x["name"])+200] if x["name"] in txt else ""
-            if not seg: P.append(f"{nm}に{x['name']}が無い");continue
-            first=[s for s in seg.split("\n")[1:4] if s.startswith(("持ってよい","持たない","判定なし","取得待ち"))]
-            if not first or not first[0].startswith(want): P.append(f"{nm}の{x['name']}：データ={want} 画面={first[0] if first else '見つからず'}")
-    if "判定なし" in reb or "判定なし" in etf: P.append("「判定なし」が残っている")
+    # 3 判定タブ①の持つ割合：防御方針C（defense.json）と月次ルール（robopro_unified.json）の小さい方と一致するか
+    U=L("data/robopro_unified.json") or {}
+    if U.get("today"):
+        want=round(min(float(D.get("target",1.0)) if D else 1.0, float(U["today"].get("frac_b",1.0)))*100)
+        if f"持つ {want}%" not in robo: P.append(f"①の持つ割合：データ={want}% 画面に無い")
     # 4 日付
     t=datetime.now(JST);want=f"{t.month}月{t.day}日"
     if hdate.strip()!=want: P.append(f"見出しの日付 {hdate.strip()}（今日は{want}）")

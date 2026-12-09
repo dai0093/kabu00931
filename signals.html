@@ -129,9 +129,10 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 <div id="crashbar"></div>
 <section class="tab" id="tab-judge">
 <div id="kpi"></div>
+<div class="panel" id="robo"></div>
 <div class="panel" id="sig3"></div>
 <div class="panel notice" id="notice"></div>
-<div class="panel" id="reb"></div>
+
 <div class="panel" id="defn" data-fold></div>
 <div class="panel" id="concl"></div>
 <div class="panel" id="sigdate"></div>
@@ -139,7 +140,6 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 </section>
 <section class="tab" id="tab-crash">
 <div class="panel" id="guard"></div>
-<div class="panel" id="etfguard"></div>
 <div class="panel" id="shock"></div>
 <div class="panel" id="crashcmp"></div>
 <div class="panel" id="fan"></div>
@@ -158,7 +158,6 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 
 </section>
 <section class="tab" id="tab-alloc">
-<div class="panel" id="robo"></div>
 <div class="panel" id="fcst" data-fold></div>
 <div class="panel" id="risk" data-fold></div>
 
@@ -1049,7 +1048,7 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
  [['1659','iシェアーズ 米国リート ETF',0.216,1,1]],
  [['314A','iシェアーズ ゴールド ETF',0.22,1,1]]];
  const yen=v=>Math.round(v).toLocaleString('ja-JP')+'円',pc=v=>(v>0?'+':'')+v.toFixed(2)+'%',L=J.live||{},A=J.alloc[J.alloc.length-1];
- const t=U.today,fb=t.frac_b,fc=t.frac_c,fr=Math.min(fb,fc),n=t.cnt10;
+ const t=U.today,fb=t.frac_b,fc=t.frac_c,fr=Math.min(fb,fc),n=t.max20;
  let tot=0;try{tot=+localStorage.getItem('roboTotal')||0}catch(e){}
  function plan(){const box=document.getElementById('roboPlan');if(!box)return;
   const sw=A.w.reduce((x,y)=>x+y,0),PJ=L.px_jp||{};let used=0,rows='';
@@ -1060,16 +1059,16 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
   box.innerHTML=rows+`<div class="row"><span><b>円の現金</b>${tot?`<br><span class="note">${yen(cash)}</span>`:''}</span><b style="font-size:18px">${((1-fr)*100).toFixed(1)}%</b></div>`+(tot?'<div class="note">口数は前営業日の終値で計算。売買単位は証券会社の画面で確認</div>':'<div class="note">総額を入れると口数と金額も出ます</div>')}
  const R=U.result;
  const E=(U.events||[]).filter(e=>e.kind!=='月末').slice(-1)[0],ed=E&&(Date.now()-new Date(E.at))<10*864e5;
- el.innerHTML=(ed?`<div style="background:${E.kind==='緊急'?'#3a0d12':'#10304e'};border:2px solid ${E.kind==='緊急'?'#ff4d4d':'#4ea3f2'};border-radius:10px;padding:8px 10px;margin-bottom:8px"><b style="color:${E.kind==='緊急'?'#ff6b6b':'#8cc8ff'}">${E.kind==='緊急'?'⚠ 緊急リバランス':'戻しのリバランス'}（${E.at.slice(5,16).replace('T',' ')}）</b><br>持つ割合 ${Math.round(E.from*100)}% → ${Math.round(E.to*100)}%。下の金額に入れ替え</div>`:'')+`<div class="ttl"><span class="nm">今日の配分</span></div>
+ el.innerHTML=(ed?`<div style="background:${E.kind==='緊急'?'#3a0d12':'#10304e'};border:2px solid ${E.kind==='緊急'?'#ff4d4d':'#4ea3f2'};border-radius:10px;padding:8px 10px;margin-bottom:8px"><b style="color:${E.kind==='緊急'?'#ff6b6b':'#8cc8ff'}">${E.kind==='緊急'?'⚠ 緊急リバランス':'戻しのリバランス'}（${E.at.slice(5,16).replace('T',' ')}）</b><br>持つ割合 ${Math.round(E.from*100)}% → ${Math.round(E.to*100)}%。下の金額に入れ替え</div>`:'')+`<div class="ttl"><span class="nm">① 今日の配分（このTool全体の結論）</span></div>
  <div class="big" style="color:${fr<1?'#ff6b6b':'#6fdc8c'}">持つ ${Math.round(fr*100)}%・現金 ${Math.round((1-fr)*100)}%</div>
- <div class="row"><span>暴落の合図（10営業日の最大 ${n}本）</span><b>${Math.round(fc*100)}%</b></div>${(t.recent||[]).length?`<div class="note">点灯した日：${t.recent.map(x=>`${x.date.slice(5).replace('-','/')} ${x.sig.join('・')}`).join('／')}</div>`:''}
+ <div class="row"><span>暴落の合図（防御方針C・20営業日の最大 ${n}本${t.credit_cap?'・社債20日≤−2%':''}）</span><b>${Math.round(fc*100)}%</b></div>${(t.lit_days||[]).length?`<div class="note">点灯した日（本数）：${t.lit_days.map(x=>`${x.date.slice(5).replace('-','/')} ${x.score}本`).join('・')}</div>`:''}
  <div class="row"><span>月次ルール（前月8資産均等 > +3%で0%）</span><b>${Math.round(fb*100)}%</b></div>
- <div class="note">通知：暴落の合図で持つ割合が変わった時は緊急、それ以外は月が替わった最初の朝に月末リバランス。小さい方を採用。持つ分はFOLIOの配分（${A.from.slice(5).replace('-','/')} 変更分）で東証ETFに分ける。0本100%・1本50%・2本25%・3本以上0%。合図は日経1日−2%・−3%、日経5日−5%、SOX前夜−4%、銀行株1日−4%、WTI原油5日+10%（12/9追加）</div>
+ <div class="note">持つ割合は小さい方。中身はFOLIOの配分（${A.from.slice(5).replace('-','/')} 変更分）を東証ETFに分け、残りは円の現金。合図の本数で 0本100%・1本50%・2本25%・3本以上0%（20営業日維持）。持つ割合が変わったら緊急通知、月が替わったら月末通知</div>
  <div class="ttl" style="margin-top:12px"><span class="nm" style="font-size:15px">総額に対する振り分け（この通りに入れ替え）</span></div>
  <input id="roboTot" type="number" inputmode="numeric" min="0" step="1000" placeholder="総額（円）例 7000000" value="${tot||''}" style="width:100%;font-size:18px;padding:10px;border-radius:8px;margin-top:10px">
  <div id="roboPlan" style="margin-top:6px"></div>
  <div class="ttl" style="margin-top:12px"><span class="nm" style="font-size:15px">2026年の検証（日次・後出しなし）</span></div>
- <div class="row"><span>この配分（合図＋月次）</span><b>${pc(R.D.cum)}・最大下落 ${R.D.mdd}%</b></div>
+ <div class="row"><span>この配分（防御方針C＋月次）</span><b>${pc(R.D.cum)}・最大下落 ${R.D.mdd}%</b></div>
  <div class="row"><span>FOLIOの配分だけ</span><b>${pc(R.A.cum)}・最大下落 ${R.A.mdd}%</b></div>
  <div class="note">暴落よけで最大下落を${(R.D.mdd-R.A.mdd).toFixed(1)}ポイント浅くした代わりに、上昇を${(R.A.cum-R.D.cum).toFixed(1)}ポイント逃した。米国ETFの円換算で代用、手数料・税なし。規則は${U.fixedAt}に固定</div>`;
  const inp=document.getElementById('roboTot');inp.oninput=()=>{tot=+inp.value||0;try{localStorage.setItem('roboTotal',tot)}catch(e){}plan()};plan()})();

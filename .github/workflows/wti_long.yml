@@ -1,8 +1,8 @@
-name: robopro_oil
+name: wti_long
 on:
   workflow_dispatch:
   push:
-    paths: ["scanner/robopro_oil.py", ".github/workflows/robopro_oil.yml"]
+    paths: ["scanner/wti_long.py", "scanner/policy_c.py"]
 permissions:
   contents: write
 jobs:
@@ -13,8 +13,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: pip install yfinance pandas
-      - run: python scanner/robopro_oil.py
+      - run: cd scanner && python wti_long.py
       - run: |
           git config user.name "kabu-bot"
           git config user.email "kabu-bot@users.noreply.github.com"
-          git add data/robopro_oil.json && git commit -m "robopro check" && for _i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep 7; done || echo none
+          git add data/wti_long.json && git commit -m "wti long" && for _i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep 7; done || echo none
