@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T09:13+09:00",
+ "at": "2026-12-09T09:16+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -27,7 +27,15 @@
    "prio": "5"
   }
  ],
- "stocks": [],
+ "stocks": [
+  {
+   "n": "フジクラ",
+   "px": 2427.0,
+   "fh": 0.0,
+   "fp": 0.0,
+   "hi_t": "09:00"
+  }
+ ],
  "keys": [
   [
    "news",
@@ -149,6 +157,10 @@
   ],
   [
    "news",
+   "newlypubliclawsuitallegeschatg"
+  ],
+  [
+   "news",
    "southkoreasbithumbcutsfollowup"
   ],
   [
@@ -199,6 +211,10 @@
   ],
   [
    "news",
+   "nowinamericasupremecourtweighs"
+  ],
+  [
+   "news",
    "vancesaysnvidiaceohuangisnotun"
   ],
   [
@@ -246,6 +262,6 @@
    "米国株トレンド12月8日テスラ10急落nvidia4日連続下"
   ]
  ],
- "avg_fh": null,
- "avg_fp": null
+ "avg_fh": 0.0,
+ "avg_fp": 0.0
 }
