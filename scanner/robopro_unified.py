@@ -35,7 +35,9 @@ for k, f in {"A": 1.0, "B": frac_b, "C": frac_c, "D": pd.concat([frac_b, frac_c]
 mo = {}
 for k, f in {"A": 1.0, "B": frac_b, "C": frac_c, "D": pd.concat([frac_b, frac_c], axis=1).min(axis=1)}.items():
     x = (base * f)[S]; mo[k] = {str(p): round(((1 + g).prod() - 1) * 100, 2) for p, g in x.groupby(x.index.to_period("M"))}
-out = {"fixedAt": "2026-12-09", "result": res, "monthly": mo, "today": {"cnt10": float(cnt.iloc[-1]), "frac_c": float(frac_c.iloc[-1]), "frac_b": float(frac_b.iloc[-1])},
+_nm = {"n1": "日経1日≤−2%", "n3": "日経1日≤−3%", "n5": "日経5日≤−5%", "sox": "SOX前夜≤−4%", "bk": "銀行株1日≤−4%"}
+_rec = [{"date": str(d.date()), "sig": [_nm[k] for k in sig.columns if sig.loc[d, k]]} for d in sig.index[-11:-1] if sig.loc[d].any()]
+out = {"fixedAt": "2026-12-09", "result": res, "monthly": mo, "today": {"recent": _rec, "cnt10": float(cnt.iloc[-1]), "frac_c": float(frac_c.iloc[-1]), "frac_b": float(frac_b.iloc[-1])},
        "note": "米国ETF円換算で代用・手数料税なし。暴落合図の『金融機関基準』は含まない"}
 # --- 通知：暴落の合図で持つ割合が変わったら緊急、月が替わったら月末リバランス ---
 fp = os.path.join(P, "robopro_unified.json")

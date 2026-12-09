@@ -1052,19 +1052,20 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
  const t=U.today,fb=t.frac_b,fc=t.frac_c,fr=Math.min(fb,fc),n=t.cnt10;
  let tot=0;try{tot=+localStorage.getItem('roboTotal')||0}catch(e){}
  function plan(){const box=document.getElementById('roboPlan');if(!box)return;
-  if(!tot){box.innerHTML='<div class="note">総額を入れると、銘柄ごとの金額と口数を出します</div>';return}
-  const inv=tot*fr,sw=A.w.reduce((x,y)=>x+y,0),PJ=L.px_jp||{};let used=0;
-  const rows=fr===0?'':J.assets.map((a,i)=>{const w=A.w[i]/sw;if(!w)return'';const amt=inv*w;
-   return FD[i].map(([c,nm,f,u,sh])=>{const am=amt*sh,p=PJ[c]&&PJ[c].px,q=p?Math.floor(am/(p*u))*u:0,v=q*p;used+=v;
-    return`<div class="row" style="align-items:flex-start"><span><b>${c}</b> ${a}${sh<1?`（${Math.round(sh*100)}%分）`:''}<br><span class="note">${nm}・${q}口</span></span><b style="white-space:nowrap">${yen(v)}</b></div>`}).join('')}).join('');
-  box.innerHTML=rows+`<div class="row"><span><b>円の現金</b></span><b>${yen(tot-used)}</b></div><div class="note">価格は前営業日の終値。売買単位は証券会社の画面で確認</div>`}
+  const sw=A.w.reduce((x,y)=>x+y,0),PJ=L.px_jp||{};let used=0,rows='';
+  if(fr>0)J.assets.forEach((a,i)=>{const w=A.w[i]/sw;if(!w)return;FD[i].forEach(([c,nm,f,u,sh])=>{const pct=w*sh*fr*100;if(pct<0.05)return;
+   let tail='';if(tot){const p=PJ[c]&&PJ[c].px,q=p?Math.floor(tot*pct/100/(p*u))*u:0,v=q*p;used+=v;tail=`<br><span class="note">${q}口 ＝ ${yen(v)}</span>`}
+   rows+=`<div class="row" style="align-items:flex-start"><span><b>${c}</b> ${a}${sh<1?`（${sh===0.21?'日本':'欧州'}分）`:''}<br><span class="note">${nm}</span>${tail}</span><b style="white-space:nowrap;font-size:18px">${pct.toFixed(1)}%</b></div>`})});
+  const cash=tot?tot-used:null;
+  box.innerHTML=rows+`<div class="row"><span><b>円の現金</b>${tot?`<br><span class="note">${yen(cash)}</span>`:''}</span><b style="font-size:18px">${((1-fr)*100).toFixed(1)}%</b></div>`+(tot?'<div class="note">口数は前営業日の終値で計算。売買単位は証券会社の画面で確認</div>':'<div class="note">総額を入れると口数と金額も出ます</div>')}
  const R=U.result;
  const E=(U.events||[]).filter(e=>e.kind!=='月末').slice(-1)[0],ed=E&&(Date.now()-new Date(E.at))<10*864e5;
  el.innerHTML=(ed?`<div style="background:${E.kind==='緊急'?'#3a0d12':'#10304e'};border:2px solid ${E.kind==='緊急'?'#ff4d4d':'#4ea3f2'};border-radius:10px;padding:8px 10px;margin-bottom:8px"><b style="color:${E.kind==='緊急'?'#ff6b6b':'#8cc8ff'}">${E.kind==='緊急'?'⚠ 緊急リバランス':'戻しのリバランス'}（${E.at.slice(5,16).replace('T',' ')}）</b><br>持つ割合 ${Math.round(E.from*100)}% → ${Math.round(E.to*100)}%。下の金額に入れ替え</div>`:'')+`<div class="ttl"><span class="nm">今日の配分</span></div>
  <div class="big" style="color:${fr<1?'#ff6b6b':'#6fdc8c'}">持つ ${Math.round(fr*100)}%・現金 ${Math.round((1-fr)*100)}%</div>
- <div class="row"><span>暴落の合図（10営業日の最大 ${n}本）</span><b>${Math.round(fc*100)}%</b></div>
+ <div class="row"><span>暴落の合図（10営業日の最大 ${n}本）</span><b>${Math.round(fc*100)}%</b></div>${(t.recent||[]).length?`<div class="note">点灯した日：${t.recent.map(x=>`${x.date.slice(5).replace('-','/')} ${x.sig.join('・')}`).join('／')}</div>`:''}
  <div class="row"><span>月次ルール（前月8資産均等 > +3%で0%）</span><b>${Math.round(fb*100)}%</b></div>
  <div class="note">通知：暴落の合図で持つ割合が変わった時は緊急、それ以外は月が替わった最初の朝に月末リバランス。小さい方を採用。持つ分はFOLIOの配分（${A.from.slice(5).replace('-','/')} 変更分）で東証ETFに分ける。0本100%・1本50%・2本25%・3本以上0%</div>
+ <div class="ttl" style="margin-top:12px"><span class="nm" style="font-size:15px">総額に対する振り分け（この通りに入れ替え）</span></div>
  <input id="roboTot" type="number" inputmode="numeric" min="0" step="1000" placeholder="総額（円）例 7000000" value="${tot||''}" style="width:100%;font-size:18px;padding:10px;border-radius:8px;margin-top:10px">
  <div id="roboPlan" style="margin-top:6px"></div>
  <div class="ttl" style="margin-top:12px"><span class="nm" style="font-size:15px">2026年の検証（日次・後出しなし）</span></div>
