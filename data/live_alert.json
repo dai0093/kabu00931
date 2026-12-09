@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T16:47+09:00",
+ "at": "2026-12-09T16:50+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -313,6 +313,10 @@
   [
    "news",
    "michaelburrywarnsaispendingcou"
+  ],
+  [
+   "news",
+   "nvidiachipsmugglingcaseuscharg"
   ],
   [
    "news",
@@ -714,12 +718,6 @@
  ],
  "night": [
   [
-   "Memory chip prices unlikely to fall until 2028 as smartphone, PC shipments seen sliding - 디지털투데이",
-   "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTzJ1WDFWZUVpRlM5TlVpZWdPQmR6RFRIcWI1MzZneHAxSmJESWY2VjlYYVBTSzBsY1BLWG5NYTkzb2NibjlPMWlqV0VtdXQ2bUhESXNGNVFOYUZkOXMxbFBUWmFiQVNWcjJjeXpYckU0NHVaNFZkclA5N1FmRXdSTmxYLUM5YmhxYllkUGFLbUFHYV85TkJoeTBBbC1tNkdMTm93TWtzdmZ3bWtadnZxbUhmTTdyQTQ1UkktZzZwb3pza2ZHbVVPZjZXWTY?oc=5",
-   11,
-   "12/09 15:41"
-  ],
-  [
    "​Smugglers Reroute Nvidia AI Chips to China via Europe as US Crackdown Squeezes Southeast Asia Routes: FT Report - Pragativadi",
    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdk1Pd2NXTjQ3RzZuZlI1bTZVQkxUTGRqcTNVXy02aFMzMi1rMEg5YzhPVThTRWhoQ0hBcDdBeDV3NWx1MllDVkZud1h5RnU4MmRib3MzRjI4T2FCRXhZaHlnMFBzNEdnaDVSS0pqblk2bTc1VUhmQktkSG5KQm9pOHZvVEJqa3dpMmswbi14VnlRQ0dXSmlVRk5Gbkc1aXdJa0k5T2o2ODNMaUhRUDduZlJIdURscWI4d2ktUjBkWXdCWnVUcHUxRXhVcS1ZTUVh?oc=5",
    3,
@@ -832,6 +830,12 @@
    "https://news.google.com/rss/articles/CBMickFVX3lxTE1NVVg2VFdZUU5kUDZkeEZKaHJneW1fY1VoVkNSNFlaRVBvUlE3ZVpPVlRKZE1qdW85ckF1YWpNVWhsa0tzUWlEN2RpandqWHQ3WXY3RWczY3UwMnpTS2w5dmFkMzdvSzN6eG05M3lGZ0VYZw?oc=5",
    2,
    "12/09 16:38"
+  ],
+  [
+   "Nvidia chip smuggling case: US charges Chinese executive over alleged AI server shipments to China - Zee Business",
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2h0WWlPM3M2MHNsZG5Sek9sUk9zMFRhZnB2c0FNQkhZazB3dWZpcTRuQ0xsV2JuOXVRQXVDYjR5MnBBUy1GaG5Cc2JIZEdTZkpQRFpPN2dleE8wVFJKS2REckFwVS1QSFFvNktJMWtSbmxHMHhBdk1rc1o3Y1NockE0MnBxTmV3b0dnbXRwbHF2emRiTGRIMXlONW9OeXd5LTNpeQ?oc=5",
+   24,
+   "12/09 16:50"
   ]
  ],
  "avg_fh": null,
