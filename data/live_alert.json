@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T21:41+09:00",
+ "at": "2026-12-09T21:44+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -221,11 +221,19 @@
   ],
   [
    "news",
+   "usaddsmegaspeedassociatetonvid"
+  ],
+  [
+   "news",
    "keepaclosewatchonthefederalres"
   ],
   [
    "news",
    "nvidiafacescrisisamidchipsmugg"
+  ],
+  [
+   "news",
+   "justicedepartmentindictsthreei"
   ],
   [
    "news",
@@ -646,6 +654,10 @@
   ],
   [
    "news",
+   "ismicronnasdaqmugoodvalueat98t"
+  ],
+  [
+   "news",
    "beautifulbossanddummyserversus"
   ],
   [
@@ -934,24 +946,6 @@
  ],
  "night": [
   [
-   "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake. - MarketWatch",
-   "https://news.google.com/rss/articles/CBMingFBVV95cUxPR21EanRnSzZLejV0WXczU0V3MkhQQWcxem8zU0xqeHR4T1hadVBfRjBsTnJ6WTFxbTBBQkRtbDcwSlNxczBzMmFveGZXR1FSTTZjOXV2eWxqTkY1N05DOVY0NWdnbjYtSG5rWWZvakhkNmZOUU9IdWJCVFhDbDZ6aU1xRDJuYnh3b1NjNExYV1h4em5TaF9KNDRzWnJRQQ?oc=5",
-   4,
-   "12/09 20:04"
-  ],
-  [
-   "Who Is Sam Shao? Chinese Businessman Accused in Nvidia Chip Smuggling Scheme - International Business Times, Singapore Edition",
-   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQS1SdVc1ZTlzUktGWkZ6dlB5LTVxUVpsM0k5TWJqME9SWHpIclRoYXV2endRS09GOWNZdDJYaDVBZ1BlcGUtT3BDd1k1WGhkTmlMNTVJY1VXcEJ1V1RrUEZDQ0VabE1RSF9BNmxRZEd5NzJUaFZJblR1ODg1WmdqdGhUbmN0REhYM1Y1Z01mR0diNTZQZXZFYl9WZHhmMnc?oc=5",
-   5,
-   "12/09 20:04"
-  ],
-  [
-   "NVIDIA server-smuggling case expands: Megaspeed-linked executive added - Softonic",
-   "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRlJMUjFmNVNaSk5lLXM4OE5UQkhPX3M3dzBTYWRoNE9tc3RFQWZhYUhsOWtRdVFESkdZWEhtd3dPTmwxalBvTkVsVTA0emJwczFqenNCUVZrYjUzMkdQR0lGc3dIUkZ5WnpuREV1M3FPSjJncFBvUHl4N2F4U1BXU2E1eWdUSFB4SEFMRXBWT25aTUEtdllqdjNYUi04NU5FMEg3cg?oc=5",
-   4,
-   "12/09 20:07"
-  ],
-  [
    "Nscale Scraps $1.65B Anyscale Acquisition as Nvidia Credit Backstop Stalls and IPO Slips Into 2027 - AI Weekly",
    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWFyczV5ak1qVE54dE42V01CTXFkMWtfMS1sM3FPYktfZV9EOWJIT19zcHpMWGFpZ1pmMmZFQnNZVlRyRkJFN1M5LW5qZ0NrbmUyeUxDYld5SkFlSGRQN184eVRHWFc1MEJfVzlsSE1fQ0xRdGw0Y0sxeVJzOUhkZUE4OWl1cXhHMjJIcU0xSkt2bW8wSnNVZW16UHNZTzVteHFLRVd3?oc=5",
    23,
@@ -1052,6 +1046,24 @@
    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTnRzVG5INnM0S1paN29PNXNPZWdFQ2xTTTdjcXRZZGRVZkpsMGtfZWh0TFc0NFAyai1DNEV5RVdvYWJIaUpXQUM5RFJySExJTGNGaFpLZVNpOFdXQlFyemV5VWJlQ283SHktb1REd0M4WmtOYWdVeG5DM0tqUDg2dkJzSmdNYWNGdlhxdkcySEphRUJENjdr?oc=5",
    2,
    "12/09 21:26"
+  ],
+  [
+   "US Adds Megaspeed Associate to Nvidia Chip Smuggling Case - The Defiant",
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMTY2SDd5N3NlNlNrSkxpOUtOVl9IUXRzYTdNT2tlY3hPTGlIWkozT1FlT2swX3U5NkljN1VlNnZ5YXVoT0hhb0FCVnRXVVppcHZBUWluMHB4RjN1cFljRmhrbWVudEt0YllTdXplR1Jua25WeVd6RXFlQkp4ME5SeFlfZ0JqUXZYTklYQXc3SHNSYjQ0MUxiLVlNcnA2anZG?oc=5",
+   0,
+   "12/09 21:44"
+  ],
+  [
+   "Justice Department indicts three individuals for Nvidia chip smuggling scheme - WBIR",
+   "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWEJGMTBLdnAydDVPNFlKdTY4ZHZManRLQ29tNFNOWFd2RWdXSjV0WWJxVGZaZEozM0l3MjZrRnotczdkMDRlQ1dna1ZHT01BejJYRl9jVDhqSnlvTEY3X0o4Zmp2ZEhBMGNoQVRJSHZfTU96UlRHcWwyb043dE1wbmZCS1pWSTZQYW8wcWdfS3lSR3NFUWJadUVwWWdTb19oNnhVa2dPWW1QTXFtVzlBd0J5UFBsUEVnakYzb0xGUm1MbC1xblZURXNWVnRhcDZwNk84SF8ydFV4cWYyT2VLakxpZDhQbVgwdWxjRTU1bw?oc=5",
+   15,
+   "12/09 21:44"
+  ],
+  [
+   "Is Micron (NASDAQ:MU) Good Value at 9.8 Times Earnings Following a 31% Fall From September? - Kalkine",
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV1BpNWRENWZmRVp3anFsaDA4TzdBb1BYT0ppcDZ3QWtpYkJmTUdMdEVPWVZvdHNTNDYxcktNQ0kyTk9pVGVUMGtBVV9rY0tSX2dyVWpBNXh6blU5dE1tazFSZjBGQVdiRVdmX0Y0cUh0UTdEZ1FmaE51bnpaaWlfSlZVV2hfeTF5cHZiUzRZbkZDWXVFczgwMFJYendjWEZuZkd5MUk2akkzUkQweFpHNWxZVlk5RjlmUFRFT0VuaW5iUQ?oc=5",
+   24,
+   "12/09 21:44"
   ]
  ],
  "avg_fh": null,
