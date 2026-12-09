@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T16:50+09:00",
+ "at": "2026-12-09T16:53+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -105,6 +105,10 @@
   ],
   [
    "news",
+   "koreanstocksdipaheadofdelayedn"
+  ],
+  [
+   "news",
    "japansnikkeifalls1aschiprelate"
   ],
   [
@@ -134,6 +138,10 @@
   [
    "news",
    "hawkishfedoutlookandsloweraisp"
+  ],
+  [
+   "news",
+   "usdepartmentofjusticeaccusesch"
   ],
   [
    "news",
@@ -718,18 +726,6 @@
  ],
  "night": [
   [
-   "​Smugglers Reroute Nvidia AI Chips to China via Europe as US Crackdown Squeezes Southeast Asia Routes: FT Report - Pragativadi",
-   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdk1Pd2NXTjQ3RzZuZlI1bTZVQkxUTGRqcTNVXy02aFMzMi1rMEg5YzhPVThTRWhoQ0hBcDdBeDV3NWx1MllDVkZud1h5RnU4MmRib3MzRjI4T2FCRXhZaHlnMFBzNEdnaDVSS0pqblk2bTc1VUhmQktkSG5KQm9pOHZvVEJqa3dpMmswbi14VnlRQ0dXSmlVRk5Gbkc1aXdJa0k5T2o2ODNMaUhRUDduZlJIdURscWI4d2ktUjBkWXdCWnVUcHUxRXhVcS1ZTUVh?oc=5",
-   3,
-   "12/09 15:44"
-  ],
-  [
-   "U.S. futures fall, Nasdaq down 1% with Fed rate hike, Nvidia filing in focus - Investing.com India",
-   "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXJxbV9lSEwzd25MME1XVnJNX09QMGw1UnlyU0ZBdnFRTGpYMzFKam9EOTJDYkY0NXJMWndKM05RWlZaVmliLWRpcXBmTy1oM3hOMndzS3lCOTJlYVE2cWJiNTExTHhadUVvQl9vT1FkeU5CaDFCUmQyeU5BZTViMkZsWjhDY3pzeGFJYXV3clI3MlNlSFkyWVk1T2NiY0k3cG1lOWh5VnY0aFMwbzJfOEJRRzNsdE8yY0E?oc=5",
-   7,
-   "12/09 15:51"
-  ],
-  [
    "SpaceX shares fell below their IPO price as AI revenue surged and heavy spending and valuation drew scrutiny. - Pluang",
    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNGl6RGp0X3ZnTFlNVENhUFNpelM1cmxTZTl3bmo1aG10YUJ6V3JWbjhIZU81UHEtNW9VVVlQUWgzR2xZcU5oeTFmTnBtczRmMkVaNzI5LThkRmZZeFpSem1MMlczcEZ5TkJ6REhHZkFNcGxrNWpkbU5TX3UzNGhLVFZB?oc=5",
    4,
@@ -836,6 +832,18 @@
    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2h0WWlPM3M2MHNsZG5Sek9sUk9zMFRhZnB2c0FNQkhZazB3dWZpcTRuQ0xsV2JuOXVRQXVDYjR5MnBBUy1GaG5Cc2JIZEdTZkpQRFpPN2dleE8wVFJKS2REckFwVS1QSFFvNktJMWtSbmxHMHhBdk1rc1o3Y1NockE0MnBxTmV3b0dnbXRwbHF2emRiTGRIMXlONW9OeXd5LTNpeQ?oc=5",
    24,
    "12/09 16:50"
+  ],
+  [
+   "Korean Stocks Dip Ahead of Delayed Nvidia Earnings and Fed Rate Decision (NVDA) - GuruFocus",
+   "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd0Z1LWVobFBVekpzbXBvYU1GR0tpYXNzYUo3eklKNENqZXg1dWVTTmtvQUg3N1RGQWxhRUo0M3Y0enpUdG92X1NZTFhfZWVZMDJoNlZlUkRlS0ZaRXZYR3JKWjVBYlpFdVBQT2w0WWNaS1ZpUFVTSXltYzNLU1k3R3hXWkxhNjl4VWNlanUybjV1cGpkdWtITjF1UURQc3FhdU1YSVVMOVUxZll6NXlnV3U1UEExdDg?oc=5",
+   1,
+   "12/09 16:53"
+  ],
+  [
+   "US Department of Justice accuses Chinese businessman of smuggling $2.5 billion worth of Nvidia servers to China - صوت الإمارات",
+   "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRFJWOUdZXzBpTlROSEtObFVrVmwyRWhzTjA4UGlMLXRtSVV2cnY2S0cyeGE1V21FazdqUENSeTZ2Q19CUTh3SlVKSFRVUHoyTTFkTG45X2I5M1Zpb1RuLUYtSkZ4eEtfQ2Y3SWR0X21GQTJqQ2JTR0ljcE84MTZDQVZhWmJRUXZQXzFiUTQ5X3Zlbk9haDBxU09DUFVZcVJicVBKWjdYdUdxUFplcDV3OEg3elFUTWhHU3ZIdFl4OFduRG9nYnh2VldmbngyeHo5TDVhSjhxc04xMzJOdTA2YWZxS1U1MnlZMHZNT1VYd0R0ZGlYYU1lUVh3?oc=5",
+   2,
+   "12/09 16:53"
   ]
  ],
  "avg_fh": null,
