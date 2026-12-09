@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T18:49+09:00",
+ "at": "2026-12-09T18:52+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -190,6 +190,10 @@
   [
    "news",
    "samsungstockfallsasitsrecord14"
+  ],
+  [
+   "news",
+   "skhynixfacestwintestsbernstein"
   ],
   [
    "news",
@@ -798,12 +802,6 @@
  ],
  "night": [
   [
-   "Korean Stocks Dip Ahead of Delayed Nvidia Earnings and Fed Rate Decision (NVDA) - GuruFocus",
-   "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd0Z1LWVobFBVekpzbXBvYU1GR0tpYXNzYUo3eklKNENqZXg1dWVTTmtvQUg3N1RGQWxhRUo0M3Y0enpUdG92X1NZTFhfZWVZMDJoNlZlUkRlS0ZaRXZYR3JKWjVBYlpFdVBQT2w0WWNaS1ZpUFVTSXltYzNLU1k3R3hXWkxhNjl4VWNlanUybjV1cGpkdWtITjF1UURQc3FhdU1YSVVMOVUxZll6NXlnV3U1UEExdDg?oc=5",
-   1,
-   "12/09 16:53"
-  ],
-  [
    "US Department of Justice accuses Chinese businessman of smuggling $2.5 billion worth of Nvidia servers to China - صوت الإمارات",
    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRFJWOUdZXzBpTlROSEtObFVrVmwyRWhzTjA4UGlMLXRtSVV2cnY2S0cyeGE1V21FazdqUENSeTZ2Q19CUTh3SlVKSFRVUHoyTTFkTG45X2I5M1Zpb1RuLUYtSkZ4eEtfQ2Y3SWR0X21GQTJqQ2JTR0ljcE84MTZDQVZhWmJRUXZQXzFiUTQ5X3Zlbk9haDBxU09DUFVZcVJicVBKWjdYdUdxUFplcDV3OEg3elFUTWhHU3ZIdFl4OFduRG9nYnh2VldmbngyeHo5TDVhSjhxc04xMzJOdTA2YWZxS1U1MnlZMHZNT1VYd0R0ZGlYYU1lUVh3?oc=5",
    2,
@@ -916,6 +914,12 @@
    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOC12bTNTVWowOVl4ZFBaRVhKdDlvcWFJTkV4Q3c2WWRzTGphZlV0Z0Q5T3ZLRjFhaEZDUmh0b3lieHBlWWdsNEpDdU5JaFdUdk1sVmx1OTFaUllPRUxVQVEwNFhmWUxpbDlsUnVFMnRxOFV3bHFQTGJ4a0Z3UWxnNHkyMWN1ZThKYXBB?oc=5",
    24,
    "12/09 18:12"
+  ],
+  [
+   "SK Hynix Faces Twin Tests: Bernstein's Cut Targets a Memory Peak While T. Rowe Price Points to Power - ad-hoc-news.de",
+   "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSXVRN05UZEY0b19lRlZVLUZYaTV0ckhWMjVtbFJhcVdHeXh0OFZncXB0eEFsV09rQnppMC1yTllSdTdMTjM3UERuaGxNOHN4UHc3bU9ScHQyelZaaFNFckU1aFpEME1DV25iZkgyYVZkREZjNEI1TlVHMDBUVGh0d0RKOWVEdEZrSE5OeHR4VTQ4M1dxNzRQWEhrelFEdlN2Y01XOXFWLXVPM0x1T1g3RXVrZGJwT2NKZjZhc0N4S2lONXU4blFTeHIxbXpORWFQMkt6STk1WjZucmR2Rnp2UllPS25LUWhWendWVUtzNHRlanpKTkdpbXpqaGRJNDg?oc=5",
+   9,
+   "12/09 18:52"
   ]
  ],
  "avg_fh": null,
