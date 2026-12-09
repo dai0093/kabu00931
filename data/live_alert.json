@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T12:33+09:00",
+ "at": "2026-12-09T12:37+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -145,6 +145,10 @@
   [
    "news",
    "microsoftwarnsaicompaniescantb"
+  ],
+  [
+   "news",
+   "chinesemissilepartssuppliermeg"
   ],
   [
    "news",
