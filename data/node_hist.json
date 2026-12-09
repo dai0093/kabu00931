@@ -8,9 +8,9 @@
    "before_start": true
   },
   "日米金利": {
-   "st": "lit",
+   "st": "near",
    "since": "2026-10-12",
-   "lit_since": "2026-12-02",
+   "lit_since": null,
    "before_start": true
   },
   "AI債務": {
@@ -45,6 +45,12 @@
   },
   "欧州ソブリン": {
    "since": "2026-11-10",
+   "lit_since": null,
+   "before_start": false,
+   "st": "near"
+  },
+  "NFCI": {
+   "since": "2026-12-10",
    "lit_since": null,
    "before_start": false,
    "st": "near"
