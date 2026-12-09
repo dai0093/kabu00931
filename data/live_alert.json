@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T09:26+09:00",
+ "at": "2026-12-09T09:29+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -42,75 +42,106 @@
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 26740.0,
-   "fh": -1.0,
-   "fp": -4.7,
+   "px": 26925.0,
+   "fh": -0.3,
+   "fp": -4.1,
    "hi_t": "09:05"
   },
   {
    "n": "キオクシア",
-   "px": 9463.0,
-   "fh": -2.2,
-   "fp": -4.9,
+   "px": 9517.0,
+   "fh": -1.6,
+   "fp": -4.4,
    "hi_t": "09:05"
   },
   {
    "n": "イビデン",
-   "px": 5577.0,
-   "fh": -2.3,
-   "fp": -5.9,
-   "hi_t": "09:05"
-  },
-  {
-   "n": "フジクラ",
-   "px": 2377.5,
-   "fh": -1.5,
-   "fp": -2.0,
-   "hi_t": "09:10"
-  },
-  {
-   "n": "東京エレクトロン",
-   "px": 8309.0,
-   "fh": -1.1,
+   "px": 5611.0,
+   "fh": -1.7,
    "fp": -5.3,
    "hi_t": "09:05"
   },
   {
+   "n": "フジクラ",
+   "px": 2398.0,
+   "fh": -0.6,
+   "fp": -1.2,
+   "hi_t": "09:10"
+  },
+  {
+   "n": "東京エレクトロン",
+   "px": 8287.0,
+   "fh": -1.3,
+   "fp": -5.6,
+   "hi_t": "09:05"
+  },
+  {
    "n": "ソフトバンクG",
-   "px": 3263.0,
-   "fh": -1.4,
-   "fp": -3.1,
+   "px": 3268.0,
+   "fh": -1.2,
+   "fp": -2.9,
    "hi_t": "09:05"
   },
   {
    "n": "半導体ETF",
-   "px": 3111.0,
-   "fh": -1.0,
-   "fp": -3.9,
+   "px": 3124.0,
+   "fh": -0.6,
+   "fp": -3.5,
    "hi_t": "09:05"
   }
  ],
  "keys": [
   [
    "news",
-   "exclusivenvidiaracestomeetearn"
+   "watchtoomeysaysnvidiaprobehasa"
   ],
   [
-   "newspush",
-   "2026-12-08",
-   1796695709.285624
+   "news",
+   "tumblerridgeshootingwhatlatest"
+  ],
+  [
+   "news",
+   "couldnvidiasharestradebelow100"
+  ],
+  [
+   "news",
+   "jdvancesaysnvidiachiefjensenhu"
+  ],
+  [
+   "news",
+   "asiansharesextendslumpasaijitt"
+  ],
+  [
+   "news",
+   "justicedepartmenttieschineseex"
+  ],
+  [
+   "news",
+   "newlypubliclawsuitallegeschatg"
+  ],
+  [
+   "news",
+   "southkoreasbithumbcutsfollowup"
+  ],
+  [
+   "news",
+   "エヌビディアが2日間で13急落ジェンスンフアン氏の復職が訴訟"
+  ],
+  [
+   "news",
+   "vancesaysnvidiaceohuangisnotun"
+  ],
+  [
+   "news",
+   "usstockmarkettrendsdecember8te"
+  ],
+  [
+   "news",
+   "エヌビディアに新たな試練四半期報告書の提出延期内部統制問題が"
   ],
   [
    "news",
    "usstockmarkettodaynasdaqandsp5"
-  ],
-  [
-   "news",
-   "michaelburrywarnsofaispendingb"
-  ],
-  [
-   "news",
-   "watchtoomeysaysnvidiaprobehasa"
   ],
   [
    "fut",
@@ -119,49 +150,9 @@
    -1.3
   ],
   [
-   "news",
-   "vanceconfirmsnvidiaceonotunder"
-  ],
-  [
-   "news",
-   "microsoftwarnsaicompaniescantb"
-  ],
-  [
-   "news",
-   "hardtobelievealarmaslawyerstum"
-  ],
-  [
-   "news",
-   "nvidiasharesunderpressureoverd"
-  ],
-  [
-   "news",
-   "エヌビディアとサプライヤー各社米国の半導体工場建設は労働力と"
-  ],
-  [
    "newspush",
    "2026-12-09",
    1796775964.2508337
-  ],
-  [
-   "news",
-   "jensenhuangnotunderinvestigati"
-  ],
-  [
-   "news",
-   "tumblerridgeshootingwhatlatest"
-  ],
-  [
-   "news",
-   "日経平均一時1000円安米ai株急落が波及し半導体中心に売り"
-  ],
-  [
-   "news",
-   "thelawyerwithunenviabletaskofi"
-  ],
-  [
-   "news",
-   "globaldebthitsrecord372trillio"
   ],
   [
    "news",
@@ -173,11 +164,146 @@
   ],
   [
    "news",
-   "openaichiefscientistwarnsofaia"
+   "bloombergintelligencecutitsneo"
+  ],
+  [
+   "newspush",
+   "2026-12-09",
+   1796774021.7690678
   ],
   [
    "news",
-   "couldnvidiasharestradebelow100"
+   "vancesaysustoldnvidiasjensenhu"
+  ],
+  [
+   "news",
+   "nowinamericasupremecourtweighs"
+  ],
+  [
+   "newspush",
+   "2026-12-08",
+   1796693597.9199107
+  ],
+  [
+   "news",
+   "idcwarnsaiagentgrowthcouldouts"
+  ],
+  [
+   "news",
+   "texastechcontinuespartnershipw"
+  ],
+  [
+   "news",
+   "everyoneistalkingaboutaicapita"
+  ],
+  [
+   "news",
+   "hardtobelievealarmaslawyerstum"
+  ],
+  [
+   "news",
+   "exclusivenvidiaracestomeetearn"
+  ],
+  [
+   "news",
+   "microsoftwarnsaicompaniescantb"
+  ],
+  [
+   "news",
+   "エヌビディアとサプライヤー各社米国の半導体工場建設は労働力と"
+  ],
+  [
+   "news",
+   "日経平均一時1000円安米ai株急落が波及し半導体中心に売り"
+  ],
+  [
+   "news",
+   "thelawyerwithunenviabletaskofi"
+  ],
+  [
+   "news",
+   "3chargedbyfederalprosecutorsfo"
+  ],
+  [
+   "news",
+   "wallstreetdropsasaigrowthworri"
+  ],
+  [
+   "news",
+   "michaelburrywarnsaispendingcou"
+  ],
+  [
+   "news",
+   "nvidiaplunges13intwodaysasjens"
+  ],
+  [
+   "news",
+   "executiveindictedinnvidiaserve"
+  ],
+  [
+   "news",
+   "samsungsdsarealbeneficiaryofai"
+  ],
+  [
+   "news",
+   "日経平均は反落スタート半導体株に再び売り圧力９日寄り付きウエ"
+  ],
+  [
+   "news",
+   "chatgpttoldtumblerridgeshooter"
+  ],
+  [
+   "news",
+   "nvidiaracestomeetearningsrepor"
+  ],
+  [
+   "news",
+   "nvidiafallsforthefifthconsecut"
+  ],
+  [
+   "news",
+   "nvidiasmakeorbreakwednesdaywha"
+  ],
+  [
+   "news",
+   "warningfornvidiaifwebelievea80"
+  ],
+  [
+   "news",
+   "aistocksplungewallstreetlosesg"
+  ],
+  [
+   "newspush",
+   "2026-12-08",
+   1796695709.285624
+  ],
+  [
+   "news",
+   "michaelburrywarnsofaispendingb"
+  ],
+  [
+   "news",
+   "vanceconfirmsnvidiaceonotunder"
+  ],
+  [
+   "news",
+   "nvidiasharesunderpressureoverd"
+  ],
+  [
+   "news",
+   "dojchargestechexecutivewithdiv"
+  ],
+  [
+   "news",
+   "jensenhuangnotunderinvestigati"
+  ],
+  [
+   "news",
+   "globaldebthitsrecord372trillio"
+  ],
+  [
+   "news",
+   "openaichiefscientistwarnsofaia"
   ],
   [
    "news",
@@ -194,60 +320,7 @@
   ],
   [
    "news",
-   "3chargedbyfederalprosecutorsfo"
-  ],
-  [
-   "news",
-   "wallstreetdropsasaigrowthworri"
-  ],
-  [
-   "news",
-   "jdvancesaysnvidiachiefjensenhu"
-  ],
-  [
-   "news",
-   "bloombergintelligencecutitsneo"
-  ],
-  [
-   "news",
-   "michaelburrywarnsaispendingcou"
-  ],
-  [
-   "news",
-   "asiansharesextendslumpasaijitt"
-  ],
-  [
-   "news",
-   "justicedepartmenttieschineseex"
-  ],
-  [
-   "news",
-   "nvidiaplunges13intwodaysasjens"
-  ],
-  [
-   "news",
-   "executiveindictedinnvidiaserve"
-  ],
-  [
-   "news",
-   "newlypubliclawsuitallegeschatg"
-  ],
-  [
-   "news",
-   "southkoreasbithumbcutsfollowup"
-  ],
-  [
-   "newspush",
-   "2026-12-09",
-   1796774021.7690678
-  ],
-  [
-   "news",
-   "vancesaysustoldnvidiasjensenhu"
-  ],
-  [
-   "news",
-   "samsungsdsarealbeneficiaryofai"
+   "breakingnewchargesandinvestiga"
   ],
   [
    "news",
@@ -259,72 +332,11 @@
   ],
   [
    "news",
-   "日経平均は反落スタート半導体株に再び売り圧力９日寄り付きウエ"
-  ],
-  [
-   "news",
-   "chatgpttoldtumblerridgeshooter"
-  ],
-  [
-   "news",
-   "nvidiaracestomeetearningsrepor"
-  ],
-  [
-   "news",
    "sp500teslaandnvidialossesexten"
   ],
   [
    "news",
-   "エヌビディアが2日間で13急落ジェンスンフアン氏の復職が訴訟"
-  ],
-  [
-   "news",
    "openaichiefscientistissuesrare"
-  ],
-  [
-   "newspush",
-   "2026-12-08",
-   1796693597.9199107
-  ],
-  [
-   "news",
-   "nowinamericasupremecourtweighs"
-  ],
-  [
-   "news",
-   "vancesaysnvidiaceohuangisnotun"
-  ],
-  [
-   "news",
-   "usstockmarkettrendsdecember8te"
-  ],
-  [
-   "news",
-   "nvidiafallsforthefifthconsecut"
-  ],
-  [
-   "news",
-   "nvidiasmakeorbreakwednesdaywha"
-  ],
-  [
-   "news",
-   "warningfornvidiaifwebelievea80"
-  ],
-  [
-   "news",
-   "idcwarnsaiagentgrowthcouldouts"
-  ],
-  [
-   "news",
-   "aistocksplungewallstreetlosesg"
-  ],
-  [
-   "news",
-   "texastechcontinuespartnershipw"
-  ],
-  [
-   "news",
-   "エヌビディアに新たな試練四半期報告書の提出延期内部統制問題が"
   ],
   [
    "news",
@@ -332,13 +344,9 @@
   ],
   [
    "news",
-   "everyoneistalkingaboutaicapita"
-  ],
-  [
-   "news",
    "米国株トレンド12月8日テスラ10急落nvidia4日連続下"
   ]
  ],
- "avg_fh": -1.5,
- "avg_fp": -4.3
+ "avg_fh": -1.0,
+ "avg_fp": -3.9
 }
