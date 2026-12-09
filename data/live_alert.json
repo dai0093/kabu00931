@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T20:01+09:00",
+ "at": "2026-12-09T20:04+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -142,6 +142,10 @@
   [
    "news",
    "trioindictedoverchipsmugglingt"
+  ],
+  [
+   "news",
+   "nvidiasdelayed10qisduetodayher"
   ],
   [
    "news",
@@ -748,6 +752,10 @@
   ],
   [
    "news",
+   "whoissamshaochinesebusinessman"
+  ],
+  [
+   "news",
    "thelawyerwithunenviabletaskofi"
   ],
   [
@@ -853,18 +861,6 @@
   ]
  ],
  "night": [
-  [
-   "US crackdown widens over alleged smuggling of Nvidia AI chips to China - The Sun Malaysia",
-   "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT3RTRG9mRFFTUURyY2dvbEZOSUtXTnB5ZmpKVEFlT05wZ2lpQy1idkVMdk1WQW5oemdodDMwQ0c0RmlHdDBBQnZLVjk5alVEMzRtNXhSaGkxVkJrUFZWUXA0STFKZmpnRXp6eHB2REtJOFdFNmJKSjc4aEpIRnRxdDc0VzQ3VGVBU0RnaDhwQ1k4bmMwX1hwTnln?oc=5",
-   2,
-   "12/09 18:05"
-  ],
-  [
-   "How Did A Warning About AI Send Bitcoin Investors Into Panic? - Trade Brains",
-   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRG1OTHgtM05FNm9INWlKV205V3IwX0JuNGFKazBkelpSbFp5RWJra3JST1NtNXNjS0NRSkNUd3N5T2dYelJIUW45QXdsMWoyakhpdURNb0R3RHRRNFlHVnJaNE04cnFLR09LM1hrYTdmTkJHUDlkdUdDWFFjVlYtdWRER0QtWDdZdW1JdkF3WTJiRnZfWUVuMVZmM0JjRi00?oc=5",
-   3,
-   "12/09 18:05"
-  ],
   [
    "RBC Just Cut Its Oracle Target From $165 to $100. Is the Bad News Priced In? - TIKR.com",
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdGVRWUNUeWk2ZUxxcHJKQ0pFLWZia096alg0b0xMS3hPTV80WEp5c3FmZVRKeUhMV0QyM1ZReERyWVExZjZ2aDByUXJIbi1pVHZ0SGM5Mm5feWV6Vm9vQ0NnX1g0QUpBN0xTT185RGFuX2NHOE1vTThHZ1JDZVhsNXRfT1hUQTlCS0xGd0RJd184T19tR2FVRk93RG1OUzQ?oc=5",
@@ -972,6 +968,18 @@
    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWllvN1ctMzBKcGtVOUxJdmxqNUExX1pmTVZBeC12MUtrMjRFdFJwLThEbGRRc2VXUFVQbkRGNC1YTTNsM2NVQzlNWmVLemhITkllSTVab0I0Z1M5LWlXU2JhWFZUMVhqSjktVV9wSFZpaGpPZHotMkpDM2Y2c25xbkVkTUJQMzdyOVEtMTVQN1BIZlJESjdWTmJiV19RMGZlV3BkWDhaaThTSmJDVjBEWHFEbVF6SjNYck13dTFYYS1pcWs1VnhmTXViTDhJR0VadktEQ09vellBQmsxVUdNbmRWd0JNdjFac2fSAeoBQVVfeXFMUFpZbzdXLTMwSnBrVTlMSXZsajVBMV9aZk1WQXgtdjFLazI0RXRScC04RGxkUXNlV1BVUG5ERjQtWE0zbDNjVUM5TVplS3poSE5JZUk1Wm9CNGdTOS1pV1NiYVhWVDFYako5LVVfcEhWaWhqT2R6LTJKQzNmNnNucW5FZE1CUDM3cjlRLTE1UDdQSGZSREo3Vk5iYldfUTBmZVdwZFg4Wmk4U0piQ1YwRFhxRG1RekozWHJNd3UxWGEtaXFrNVZ4Zk11Ykw4SUdFWnZLRENPb3pZQUJrMVVHTW5kVndCTXYxWnNn?oc=5",
    4,
    "12/09 20:01"
+  ],
+  [
+   "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake. - MarketWatch",
+   "https://news.google.com/rss/articles/CBMingFBVV95cUxPR21EanRnSzZLejV0WXczU0V3MkhQQWcxem8zU0xqeHR4T1hadVBfRjBsTnJ6WTFxbTBBQkRtbDcwSlNxczBzMmFveGZXR1FSTTZjOXV2eWxqTkY1N05DOVY0NWdnbjYtSG5rWWZvakhkNmZOUU9IdWJCVFhDbDZ6aU1xRDJuYnh3b1NjNExYV1h4em5TaF9KNDRzWnJRQQ?oc=5",
+   4,
+   "12/09 20:04"
+  ],
+  [
+   "Who Is Sam Shao? Chinese Businessman Accused in Nvidia Chip Smuggling Scheme - International Business Times, Singapore Edition",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQS1SdVc1ZTlzUktGWkZ6dlB5LTVxUVpsM0k5TWJqME9SWHpIclRoYXV2endRS09GOWNZdDJYaDVBZ1BlcGUtT3BDd1k1WGhkTmlMNTVJY1VXcEJ1V1RrUEZDQ0VabE1RSF9BNmxRZEd5NzJUaFZJblR1ODg1WmdqdGhUbmN0REhYM1Y1Z01mR0diNTZQZXZFYl9WZHhmMnc?oc=5",
+   5,
+   "12/09 20:04"
   ]
  ],
  "avg_fh": null,
