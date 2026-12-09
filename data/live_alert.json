@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T20:36+09:00",
+ "at": "2026-12-09T20:39+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -90,6 +90,10 @@
   [
    "news",
    "spacexsharesfellbelowtheiripop"
+  ],
+  [
+   "news",
+   "indictmentsandusintelligencein"
   ],
   [
    "news",
@@ -886,12 +890,6 @@
  ],
  "night": [
   [
-   "Tech Turmoil Set to Extend as Nvidia’s Delayed 10-Q Raises Accounting Questions - JournalArta",
-   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRG5CSlZRSXFVM0U3TnNGSG8wV2VXS0ptemFkM3lKb1pxVXVuR3l3SVdHcEJhS3BRUVlOa0QwR2E4SmVlbmpuaXVKWE1JZ0UzN25SUFROa0lVdGNKS2NWalFpWkp3dHJ2bkZKV2VRZi04Q0dWc2pZX3FrOVFHdjFMZm9YR09leVVXRUpXWHpWS0h4Umd6cUlzSmUwSmdWZm5YX2duVXZsWFQ0Vmw1V3JBTVF1SHBSMW9w?oc=5",
-   3,
-   "12/09 19:08"
-  ],
-  [
    "キオクシア株5.7%安の9377円、自社株買い前を下回った理由は？ - CRYPTO TIMES",
    "https://news.google.com/rss/articles/CBMicEFVX3lxTE56RUdKTXRpM3FPMG1ocFBfUkhDVzZaTmstT0FITzlVazRSaHdzZmd5UW9veDhkSDRJNE9aUUJGcjg4aDY5RkwyTmo5VlEwRnVMOElTdzF2YmF4UEZDdE5Nck1Lb1lmS0lkbXZTd1VQMU8?oc=5",
    4,
@@ -1004,6 +1002,12 @@
    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWpXNkRPWnpKeDl4bFRHeENIU2FkYkJwbFpodHF0RnpFT3VxeFdFWmV3bG9Xa2p5VFJFMDlfUjFzQThlbzZOWURfbFFYZHc1dzg1d09uZWtENG1NcVlzNlpvb2RhYjZSWjlWNEtxVFQ2aFdQZEF0Z1ZoMUpVell1NTdwZXdBVENlVUx1VHlBcF94czdpa1ZoSDV5TTk?oc=5",
    24,
    "12/09 20:26"
+  ],
+  [
+   "Indictments and U.S. intelligence investigation pressure Nvidia as it rushes to meet 10-Q deadline - Fortune",
+   "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb3JfZlgxR2FCb2hvc3NkNENZNnZiLVpUZHVOMVB5T1d3NXF4M2V0dGNGaDVHLTdjUVhzMVlYam9fem1ialFhUllmakVLQzJpZDZ1Nm4yMDBabkhDNXdHZnRKMmF3WFBsUl9BX0pyTkJQMHNGc3JNNVRHTkRPdmlkQWQxTWNKUi1PX29zOHo1VUlKNHdGTjU0cC01dw?oc=5",
+   6,
+   "12/09 20:39"
   ]
  ],
  "avg_fh": null,
