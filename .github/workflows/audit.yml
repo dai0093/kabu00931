@@ -4,6 +4,8 @@ on:
     workflows: [finwatch]
     types: [completed]
   workflow_dispatch:
+  push:
+    paths: ["scanner/audit.py"]
 permissions:
   contents: write
 concurrency:

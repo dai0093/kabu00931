@@ -32,7 +32,12 @@ for k,v in {"日経1日≤-2%":r1<=-2,"日経1日≤-3%":r1<=-3,"日経5日≤-5
 b=D.get("bottom",{})
 _u=pd.Timestamp(D["updatedAt"]).tz_convert("Asia/Tokyo") if pd.Timestamp(D["updatedAt"]).tzinfo else pd.Timestamp(D["updatedAt"])
 if _u.weekday()<5 and 9<=_u.hour and (_u.hour*60+_u.minute)<15*60+40: OKS.append("底打ち欄：取引時間中の値のため照合しない（"+str(_u)[:16]+"）")
-else: chk("底打ち欄の日経(最新終値のはず)",b.get("close"),float(c.iloc[-1]),1.0)
+else:
+    # 同じ日付どうしで照合（2026-12-09修正：底打ち欄は当日終値、日次データは前日までのことがあり誤検知していた）
+    _d=pd.Timestamp(str(D.get("asOf",""))[:10]) if D.get("asOf") else c.index[-1]
+    if _d in c.index: chk(f"底打ち欄の日経（{_d.date()}終値）",b.get("close"),float(c.loc[_d]),1.0)
+    elif _d in nk.index: chk(f"底打ち欄の日経（{_d.date()}終値・Yahoo）",b.get("close"),float(nk.loc[_d]),1.0)
+    else: OKS.append(f"底打ち欄：{_d.date()}の終値が照合元に未反映のため次回照合")
 # 高値
 chk("終値の高値",float(c.max()),float(nk.max()),1.0)
 # 社債など
