@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T22:03+09:00",
+ "at": "2026-12-09T22:07+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -90,6 +90,10 @@
   [
    "news",
    "usstockmarkettodaynasdaqandsp5"
+  ],
+  [
+   "news",
+   "uschipsmugglingcaserenewsscrut"
   ],
   [
    "news",
@@ -336,6 +340,10 @@
   [
    "news",
    "dojcaserenewsfocusonwhatnvidia"
+  ],
+  [
+   "news",
+   "analystsseerisingoddsofnvidiac"
   ],
   [
    "news",
@@ -855,6 +863,10 @@
   ],
   [
    "news",
+   "singaporestemasekplanstoaddaie"
+  ],
+  [
+   "news",
    "executivelinkedtomegaspeedchar"
   ],
   [
@@ -919,6 +931,10 @@
   ],
   [
    "news",
+   "micronstockmuforecaststifelcut"
+  ],
+  [
+   "news",
    "howdidawarningaboutaisendbitco"
   ],
   [
@@ -969,30 +985,6 @@
   ]
  ],
  "night": [
-  [
-   "DOJ accuses businessman of working with Megaspeed to smuggle Nvidia chips into China - NPR",
-   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdmFKdjNXSHg1dWFveWk4cGNyelNyN3AtOTlJd3VOcW9zWWZQU3hyMHVvRG1qeFVWR29haWh4VndCa2I4dDNYSG9WcFlGSkh5cVZmY2RNaFB4cnJBeTFGa05saWdlRk5JV0c2SDR4LWszRkJwX09yanVrTlBZMjJuT2RBVUVoT3dSZDI2Z21hUnRCVDhFckxqQzlLRXpGejZPbXNJZ2F2UF94c1RRa2dpZjl1SmloR3BibDBYZFduWmZpSlJVWHNsRQ?oc=5",
-   6,
-   "12/09 20:48"
-  ],
-  [
-   "Former FBI deputy director on new indictments in Nvidia chip smuggling case - NPR",
-   "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM0lfZHJzT25xMHdWS1BMaXRQLWlCRlJUX2sxY1phXzdRckhXczlRdG1OQk1vYzdqQmVpRWV0TWJsckJObUtvUWkyUV9JekdJVzRoWElCeVNfVWhiUW5HMnpZOE9scEhtN1ktYUllRXBMVGthek5TWVY0M2otMVhPc1FOWmNGM3lwZDZUZ0V0V0RDSEYzSzVCZGlPbThVLVk3ZWdFQUVaMGx6WXVhUUFkWk1UOVRoV0JMWU93Qw?oc=5",
-   6,
-   "12/09 20:48"
-  ],
-  [
-   "Three men charged with allegedly diverting Nvidia AI chips to China - WHAS11",
-   "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeXFOUWRpaEVwTDZSQzJ2SzZTc0pfUFV4XzhUUndGbzd5V2JDU0VXUjFyc1BoeEpjMG91M0RiYVNSczhaSHVKVjdqa0hsS1lKWV9BZm43eXV4YkVyTGROSy0zUGQ0SExWNnhBUjU4cGMtSnE2Tzd6QmV1RHFyaXZ4TkFDUDdiOXUtdGFWRnFiRHdubFZMTm1JNkVZSV9EUThDd0c3QlR4SndIMjdkQU5pR3ZMMFdsUTVpdS1TcEd3Ukdfbk1TWm5uTTRtaUVQRFpSd3JZZHMtZVVMV0ZkbVhCbDhR?oc=5",
-   3,
-   "12/09 21:04"
-  ],
-  [
-   "Micron Shares Fall 2.44% in Premarket Trading as Analysts Cut Price Forecasts - Wisevoter",
-   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdEpVZmhRREUwa05kTjNXVjVsSmFFYTBya1V3T1luSU5qU0NSdVJfX2YtUzl4YjU4dEtFYWZ5VzhXcWtRM1oybl9GcE04N2NUWGN2WEd2b2xnMGlBWmpHMXh0dzkxQUhoVm9EX1dfUWlCYTNjcjJMRXREaG8zdzdQUnFENWZTQzAyRVdv?oc=5",
-   4,
-   "12/09 21:04"
-  ],
   [
    "Multiple Megaspeed employees at heart of Nvidia chip smuggling scandal report to Chinese intelligence, report claims — Trump repeatedly spoke of Jensen Huang’s ‘woman problems’ rather than national security - Tom's Hardware",
    "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOVEJtczMzX1hzV0FtOXQyZGVzY0J2c1ZBd3BTUWdLV1g5UVhDX29yMWl4QnNTSDgxd0NQMXVGUXl4bzhZUEltMlcwY3FWMEhCbG1MSlN1SV91WmMyM3F5Q2tKZ2w3WjRGcURYZHlaaUkxSlJhRlNyejlua1phWkI0RFJqQTRfa3Y5NzRrTzE3Y1h1MkJyYTBZYWx6YTBqcmFvdlVydkd0YW55QnVXMndzZGp0cVZibG9aNVVyOWowWVdwNFlxcllfeWF5OWlpaTBQcWhHeEN1VmxGMmhLaGV6a21QMnR1Q2piOWstS1NBSUtXY2dBT2ZLamdsOWwwckZWd09OSjRycWsxYlJxMUJ6VGphZ1hmT282VFd2TG5zM240OUZJa2FUNFZpVzZEQnRTNzRud2tzYVVadGN2b0EtWWhfSENNZVJUVFdYSUVCY19QTWxlNnQzNkl0MGhYY1ZzaUJKMHMyRTlPZw?oc=5",
@@ -1088,6 +1080,30 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ETFJrNkJIbEp2TjFsWHZLTVY5WnBaRkRUWHYzcGJjRGwxS2VQUHk0NFFQRVY1VVNYWFJ4Ukd5SHFid08xcENKcDltT1FPWjl1ZHF2MnI5SlNzbmFyMWctUGZxQV9hMkVQN0Y4MXJ3cC1ndndEamc?oc=5",
    25,
    "12/09 22:00"
+  ],
+  [
+   "Analysts see rising odds of Nvidia credit downgrade as governance crisis deepens - Quartz",
+   "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ncTJUZ3RmcmRlZFB1SlFmMFE1bUN4bVpjQlVocUc4QTFMMDdqUU03d3Y1emRXY3BLVXBCV1lGVklBYVNiTlVWLWozN2dOWk92a2VkTGsxeUNpYllzdmVmWjZkSGJNclVDeW9YeDR1ZW1RbXlQS09j?oc=5",
+   7,
+   "12/09 22:06"
+  ],
+  [
+   "US chip smuggling case renews scrutiny of Nvidia's China dealings - Business Standard",
+   "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUt0QzNORWszTEM1WDVLWE9ZV2FrMDFLcFNmcmVEX2dua1JmN1dSR2Z4S1I0UXdpWnp2ODJvMVVweGhxelBqYU1DUWQ2dldQMVRSdmFwNlRiNF95dmpsQzlHYVF1UV9hTlhPU3dCTWY5cC10S0d6YmRHYlY1SUNpVm1Rby1PVFpIT29vOVlmaTdZREhoQTRwaXVCbnEwSEN0Y2NMMUJic3l4SzBYTk91dE82MjBXNkRSNWxTVmpmcVJrcVJZQUtrbnhR0gHPAUFVX3lxTFBPV1M0WW02R1Q4ZWtNa1hkbEgxTUZrUVNnWGxXWS1mYW5hUm9rTE1HRDFqZjVoc25mTHgwNHlxRXp2dzVrOXFYWThYTU9kNkdNbVJOMTBTZVVUc0VNRWlGR1p6QkF1RHNvVTdPRTFTSHVyVHVQMlRVUkNMVDY4X1Z0ZUFzdnMwLUduU292cmQ5dHlKX085a0FOMkdUbkt3NnJZYzhvTXFSNDRkdFZQOG9VbHVuZDhUbVEzcllkdGtyVl9pUVkxV1llT3EzY0pSbw?oc=5",
+   6,
+   "12/09 22:06"
+  ],
+  [
+   "Singapore’s Temasek Plans to Add AI Exposure After Stock Selloff - Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2U4clU0TkNfNzNnMEVwZWlFdnlyYVlrQXVXN0FyaVlFdzk4UV9WajdZZXRFODA4ZzNEZEhyOFFhREZDVXJqamloV2ZrYnEwQVMwVURpSDU2VUhvdlhoSXotOFNMYXVhTG5nWWRrSHlHMllRSFlCelhvNk1GZzNYeHZ1ZlRvTG1qeUxjYzctdm1Dd3o2bkllNmJuWWFyLUpqRGctZ2Fadm12VE1Bc0lmZ0xBOXh1RFNGdmt5VmFPbTM5RmlWMnBhbzJ5ZVBKbDlfanJ3MQ?oc=5",
+   8,
+   "12/09 22:06"
+  ],
+  [
+   "Micron Stock (MU) Forecast: Stifel Cuts Price Target by 33%+ Ahead of Q1 Earnings but Stays Bullish - TipRanks",
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElGem0yZlBrSDJvQ0R5MC03bmJwWU9oTmt6dGxRYjl0SnpzYkJrdGQ1ZW14ZFRtTjBOYl9pZ1lnc2NHRlE2dWl5Zm9YRkVBR1ZlT2xXRHNBdVpEYk1wdXNoZ1I0NC1ZTjEwVTNFVmd1NFVpTFdyYVhNWkllN1VOU3VJbEJ3VjEyNkV2bWZjZmMzaUZfdTd0VENjRTFpUDB2eUt1dmlHaDJXNl9raFByN1Y2QmJtT083ZFZIdUVnQnhYUQ?oc=5",
+   6,
+   "12/09 22:06"
   ]
  ],
  "avg_fh": null,
