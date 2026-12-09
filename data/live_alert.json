@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T16:31+09:00",
+ "at": "2026-12-09T16:34+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -226,6 +226,10 @@
   [
    "news",
    "アドバンテスト反落nvidia5日続落で売り優勢9日の株式市"
+  ],
+  [
+   "news",
+   "chinaexecutiveworkedwithmegasp"
   ],
   [
    "news",
@@ -808,6 +812,12 @@
    "https://news.google.com/rss/articles/CBMibEFVX3lxTE51RXJlX3RTeDFEMlR5UE01aHczR2hDUGNidlBITjdVSnZubkJKdUgycFotQWZUZGk2TG5ZbVdWZUd2aEVqbzI2YUlQT3QyLUk2NUhDN0hNaUFvWFRaV1RQV1BpQmJKZkFTcHJCag?oc=5",
    1,
    "12/09 16:31"
+  ],
+  [
+   "China Executive ‘Worked With Megaspeed’ To Smuggle Nvidia Chips - Silicon UK",
+   "https://news.google.com/rss/articles/CBMickFVX3lxTE9uS2FJUkwyTi1lUjd4eEUzcFZKai12MDUwLVkxWTNtTnZQZFZRcUZPUExNZEVfZ09IRllWUzZlVGlCT1FKeXRXTHpDblBXSEFfNnJFbUFNbmY0aUEyYzVZZTNYMndiR2VVRXlsMGVhVEZKdw?oc=5",
+   1,
+   "12/09 16:34"
   ]
  ],
  "avg_fh": null,
