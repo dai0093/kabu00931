@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T19:17+09:00",
+ "at": "2026-12-09T19:21+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -258,6 +258,10 @@
   [
    "news",
    "chinaexecutiveworkedwithmegasp"
+  ],
+  [
+   "news",
+   "ジェンスンフアン氏電撃復帰させたnvidia取締役会株主から"
   ],
   [
    "news",
@@ -814,12 +818,6 @@
  ],
  "night": [
   [
-   "KOSPI Tumbles 1.27% as Foreign Investors Dump Samsung and SK Hynix Ahead of Nvidia Earnings and Fed Decision - International Business Times Australia",
-   "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLWVBeHJXUWhSdUdYejNCNWcyN09HVV9PVFlkWDV4Z2RzWVlPaHFXS1RRcXpScjZyNElIWHRyajhvXzIzeFFPbGZBVXhPZmFVMXFjYXFyWUh3NW1LdzlLTk5TX3BMY2tZdmhXcldWQzdzZlNnelIxb0VtUUIyUG5fdldoRnRKVzRRNGtSUA?oc=5",
-   14,
-   "12/09 17:18"
-  ],
-  [
    "US Charges Chinese Executive With Diverting Nvidia Servers to China for Megaspeed - Technology Org",
    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFliTVNfTF91Wi05amVxRUtoUGw3TVdFaG5kNzM1b08zRXd2OUFuRlBWZVRMN3lXc0pNQXVYQ21KamhWUmRUeUN3YWlGazY0d0kxZ3BxUEtzMGZkeGk3YXVOZkJtVWI5WHJYR1cyNUVWZEd2bGJqalVydGVVQ2d3bXVxU0ZxOVdtZUVyQUdIUTN2M1BMOGlj?oc=5",
    13,
@@ -932,6 +930,12 @@
    "https://news.google.com/rss/articles/CBMicEFVX3lxTE56RUdKTXRpM3FPMG1ocFBfUkhDVzZaTmstT0FITzlVazRSaHdzZmd5UW9veDhkSDRJNE9aUUJGcjg4aDY5RkwyTmo5VlEwRnVMOElTdzF2YmF4UEZDdE5Nck1Lb1lmS0lkbXZTd1VQMU8?oc=5",
    4,
    "12/09 19:14"
+  ],
+  [
+   "ジェンスン・フアン氏電撃復帰させたNVIDIA取締役会、株主から提訴される―「虚偽を把握しながら調査前に復帰させた」と株主側が主張 - Game*Spark",
+   "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BSGdvcVhzSXFDRWc1c25MVmhQa0d1RWtheVJaRS1GdThVWGpnNlMtZ3FVS0hUZnQ4QVFiU1hXTDREdklfaFpLTENnOF82cUhCUUtEZWYtRjl3eFJ2VVRLWlpBaDJjZw?oc=5",
+   5,
+   "12/09 19:20"
   ]
  ],
  "avg_fh": null,
