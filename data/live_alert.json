@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T20:17+09:00",
+ "at": "2026-12-09T20:20+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -824,6 +824,10 @@
   ],
   [
    "news",
+   "nscalescraps165banyscaleacquis"
+  ],
+  [
+   "news",
    "megaspeedbombshelluschargeschi"
   ],
   [
@@ -865,12 +869,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia (NVDA) Stock Price & Dec. 9 Delayed 10-Q Filing - theoptimist.news",
-   "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BZVdOTkU4amZTMFdtdC1ucnRreThFbXd5TGphdnVDTFZJMzNjWDdZWVd6LVF5NXV1Z0dieHZlVjUyRWVfUDlPdlVWZHc2VEU3S2tjRk14bnZPTU1seVloV3B5Y2Z2SkFKY3drZjhiMHM3SUczcTZhWjhB?oc=5",
-   4,
-   "12/09 18:09"
-  ],
   [
    "U.S. Department of Justice links Megaspeed to chip smuggling - Techzine Global",
    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa2dhcVZ4MEVwV01yUnZRbUl3dHRya09GUUgxYmhhSk9HV2dmRnJZejBBN0Rid21aS3FPUlpwWHZRVnFsU3YtOWRPSXh6M3dzNDd2QS1za0JUWk82ZVdsYmc3bUZsZThoYzBZRm1kcXFUVkMtcmpTbGZYbmEyWGRPODdIQnkwTkI0ZWZrN0pQbWV2dUpBMENmYXI5UVpjMnZVaEVhOWF3Q2k1UGUwYzQ3N2tjemh5UQ?oc=5",
@@ -984,6 +982,12 @@
    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRlJMUjFmNVNaSk5lLXM4OE5UQkhPX3M3dzBTYWRoNE9tc3RFQWZhYUhsOWtRdVFESkdZWEhtd3dPTmwxalBvTkVsVTA0emJwczFqenNCUVZrYjUzMkdQR0lGc3dIUkZ5WnpuREV1M3FPSjJncFBvUHl4N2F4U1BXU2E1eWdUSFB4SEFMRXBWT25aTUEtdllqdjNYUi04NU5FMEg3cg?oc=5",
    4,
    "12/09 20:07"
+  ],
+  [
+   "Nscale Scraps $1.65B Anyscale Acquisition as Nvidia Credit Backstop Stalls and IPO Slips Into 2027 - AI Weekly",
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWFyczV5ak1qVE54dE42V01CTXFkMWtfMS1sM3FPYktfZV9EOWJIT19zcHpMWGFpZ1pmMmZFQnNZVlRyRkJFN1M5LW5qZ0NrbmUyeUxDYld5SkFlSGRQN184eVRHWFc1MEJfVzlsSE1fQ0xRdGw0Y0sxeVJzOUhkZUE4OWl1cXhHMjJIcU0xSkt2bW8wSnNVZW16UHNZTzVteHFLRVd3?oc=5",
+   23,
+   "12/09 20:20"
   ]
  ],
  "avg_fh": null,
