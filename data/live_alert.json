@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T21:04+09:00",
+ "at": "2026-12-09T21:07+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -94,6 +94,10 @@
   [
    "news",
    "indictmentsandusintelligencein"
+  ],
+  [
+   "news",
+   "countdowntonvidias10qfilingthe"
   ],
   [
    "news",
@@ -371,6 +375,10 @@
   ],
   [
    "news",
+   "aistocksfallaheadoffedfomcdeci"
+  ],
+  [
+   "news",
    "usstockmarkettodaynasdaqandsp5"
   ],
   [
@@ -547,6 +555,10 @@
    "newspush",
    "2026-12-09",
    1796775964.2508337
+  ],
+  [
+   "news",
+   "multiplemegaspeedemployeesathe"
   ],
   [
    "news",
@@ -906,24 +918,6 @@
  ],
  "night": [
   [
-   "US Tech Stocks Fall Ahead of Fed Decision and Nvidia Filing Deadline - Dawan Africa",
-   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbmpJaXpwbTBvYUtxOGsySndENDhrNExZclc1dGVRNHBCTEVhVUNESlg3UERNOHR1RGF4dmx6RDNVS2RLQjJoQUFQR3c0SkJqdC1DRndwd3JjdjFmaGl0WktDM25NQnBrSmFNb08ydnBmMGxkY2lsT05xaHJMclRzVlZ0OG9uUTN4NS1iN0tibTFZLTNGaFNpRjdzQzJPcDg?oc=5",
-   3,
-   "12/09 19:36"
-  ],
-  [
-   "Nvidia’s credit default swaps up over 290% this year while S&P weighs AA rating cut - Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyU3dJNmFhMG8wWU9VUENvNzlSRzRFbVY3M095b1J4V0VTMXNTZVdTS0RfVGtXRnJHTF8yZkx4TVFwcGFuUVlXVGVXVkhKejhoazlXMHE3QXo3cDlROTA4S1dpdkhlSng5Z2xGUVBOeUhNT3d5cVl1c3JrYw?oc=5",
-   8,
-   "12/09 19:39"
-  ],
-  [
-   "台湾株式市場、米FRBとエヌビディア決算待ちで様子見 343ポイント安、外国人投資家は4日連続売り越しで約357億台湾ドルを引き揚げ - BigGo ファイナンス",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XM21lVFRhdmIyNHdxVllvZnJRdXdPQ0w3bkNfUmQ3MVJ2SU9GM2FXZ0U3NFhTNk9zQ3Zuc0hqVE55ZHlDR0dMSnVxS1dxa3VzMUIzRllBX09sZ1RTWFNNSVN3WVBBUWYwMlFmSjVpSHFwYy1s?oc=5",
-   17,
-   "12/09 19:42"
-  ],
-  [
    "Micron's Buyback Window Opens as Bernstein Cuts Its Target and a Taiwanese Union Goes on Hunger Stri - ad-hoc-news.de",
    "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSFdRbHI5d1ZsTW1pMWl0ZlE4ZEVncXEtVWxlV0EtSW9qU0swLVVwNVJHV3ZsVzhSSGpRWFRsM2I2MWVUVlVybGw1UjNWSVBqbWV3cERVeW9kUDNGc3pMMU1xZVVJVzBpMHJnVVRaZEZNc3ljcVlHZi1nOWpabVJGOU5kVVVGRXhrT1ZBZ1FvUUE2RXN4SkVfcUhIR0x1cER4OUFBU0dEZVRwcmU2N3VIV3lKeEZnV253V09UdGFXVHRTQkNQOGFHOG5maEdVX0JGZ19Tc1g0NFpNT2dmeko2cDdLMk5USzJ2Tlc1Z0xJbTBybENMRm84S2tscw?oc=5",
    9,
@@ -1024,6 +1018,24 @@
    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdEpVZmhRREUwa05kTjNXVjVsSmFFYTBya1V3T1luSU5qU0NSdVJfX2YtUzl4YjU4dEtFYWZ5VzhXcWtRM1oybl9GcE04N2NUWGN2WEd2b2xnMGlBWmpHMXh0dzkxQUhoVm9EX1dfUWlCYTNjcjJMRXREaG8zdzdQUnFENWZTQzAyRVdv?oc=5",
    4,
    "12/09 21:04"
+  ],
+  [
+   "Multiple Megaspeed employees at heart of Nvidia chip smuggling scandal report to Chinese intelligence, report claims — Trump repeatedly spoke of Jensen Huang’s ‘woman problems’ rather than national security - Tom's Hardware",
+   "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOVEJtczMzX1hzV0FtOXQyZGVzY0J2c1ZBd3BTUWdLV1g5UVhDX29yMWl4QnNTSDgxd0NQMXVGUXl4bzhZUEltMlcwY3FWMEhCbG1MSlN1SV91WmMyM3F5Q2tKZ2w3WjRGcURYZHlaaUkxSlJhRlNyejlua1phWkI0RFJqQTRfa3Y5NzRrTzE3Y1h1MkJyYTBZYWx6YTBqcmFvdlVydkd0YW55QnVXMndzZGp0cVZibG9aNVVyOWowWVdwNFlxcllfeWF5OWlpaTBQcWhHeEN1VmxGMmhLaGV6a21QMnR1Q2piOWstS1NBSUtXY2dBT2ZLamdsOWwwckZWd09OSjRycWsxYlJxMUJ6VGphZ1hmT282VFd2TG5zM240OUZJa2FUNFZpVzZEQnRTNzRud2tzYVVadGN2b0EtWWhfSENNZVJUVFdYSUVCY19QTWxlNnQzNkl0MGhYY1ZzaUJKMHMyRTlPZw?oc=5",
+   7,
+   "12/09 21:07"
+  ],
+  [
+   "Countdown to NVIDIA's 10-Q filing: The company faces compliance risks if it misses the deadline again. - 富途牛牛",
+   "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX0x1M05zM0JTTVAwNXhLcDZXOEpXWnR5UGp5VXQyQWljV1k0eTRJLWY1RlhZREtST1JzY0ZhM2ZHajZ1WUVpeUcxNUdRakVTeTlOVmVZYUppakY4TmpqUHY0TVI2MVhTMUlfTHRwcTBnMGFvcjFTSDJfa2h1U010dUpBX1pqT1owdUtDMmk0dzNNeDVvc2c3eXNB?oc=5",
+   0,
+   "12/09 21:07"
+  ],
+  [
+   "AI Stocks Fall Ahead of Fed FOMC Decision; SanDisk Drops Over 3%, SpaceX Falls More Than 2%, Nvidia Drops Nearly 1% - TradingKey",
+   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdlhkcFdLMThXc0dhdHpUdFBNUVhiXzJ5Sm04VFZLTnNNckViUTZMTC1KT00ybHI4d3haWlNFVUI5N1BndWM5SlJfaXZTZjE0NnVWSEl1RFNRMkc1T09aVmpNdHdDbnhoT0NmZWdnM2ZCaDNhem1HLWY4dVVRLTR0dFNmNTVvcnNSOHlzdUhUU3ptdXFMRHEycnNWR2lOZGpDZ24xdmJvNjg2ZkdRd1lPVkhtanZjaHF6cWJTM3pHaw?oc=5",
+   3,
+   "12/09 21:07"
   ]
  ],
  "avg_fh": null,
