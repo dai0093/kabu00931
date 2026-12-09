@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T17:06+09:00",
+ "at": "2026-12-09T17:09+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -482,6 +482,10 @@
   ],
   [
    "news",
+   "nvidianvdastockpriceprediction"
+  ],
+  [
+   "news",
    "warningfornvidiaifwebelievea80"
   ],
   [
@@ -730,12 +734,6 @@
  ],
  "night": [
   [
-   "Nvidia's $2.5 billion chip smuggling case: US indictment puts Megaspeed under fresh scrutiny - Business Today",
-   "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQS0s4Q0RzbElvQjEtM2xEYlZkckVUZ0JfMDBXdFQ2aGRuam9jR21IQXB1c2ROY2xtZkJtUlVCN3BFY1VRbmJHMy0yWjVsdmg2azRVbGFMSE1xMXA5TTdUcWJwN2NPSXl2dzVFZUh5dzhRcnVicWdIYlNkdjNBeVVMNDRCQ2U0WU41YzJDN2NFREZDOHVCMncwLTNvYkJIQ2NKN1N0bmk1QUdHSzRZejlmWlNJY3hoX2xFcjcwQ3BUYzZXdVlvOGRhNk5VYVhVeU9HbDVrc3M2eU1tWnFaNVFPa2t3QVUycjBwNkF1eC1Qd9IB9AFBVV95cUxNM2J4MERuWGx2cUFJWWpjUTY0RGxQcHRNQ1VBQTBHSHFwSEZudWY1SzAyODV1MkNNNHBHaGVGRkh4SGVkUmwtUXQzNWxTZ1ktM1lnZ2M0N2VjcGc3UW9VUFhNVEZCakw2ekNmdW8yMVZjNTV5X0JQUFhQYlY5dThwSFRGSXI1cnRRTHNFelJIb21ocjV3bHBzSlRIdlQtdWZBRnFXV0tpODZjVXdqQzlBSUtWOURGMmJtaURCVDIwVnRzM1VoX0dlTlhkajJWTXFweUF3VlJFRGVWQVREQkxseU9wNVJtRFhSQmhlTkV4anQ0Y3ZI?oc=5",
-   18,
-   "12/09 15:54"
-  ],
-  [
    "‘Smuggle America’s AI Technology to China and You Will Be Found’: Howard Lutnick Applauds Nvidia Chip Cha - Benzinga",
    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYzlwOXNjM0VxX3pDc0tsVVJtcFp5RlowZ3lrSGRpc1huTG1sVzFvS1VMNWFGRlVzTWxRbVdCYWFaTDVsdEEtc1pSR0hIQ0pYbldJbGZoWjhPN0QwZm5DSlR6S2hhT3l0X29qNE1JV1g3ZU1ZSkJuOWNhY0dCZjhBa0hpdDZOa0Q3V050VkdDX21vdw?oc=5",
    5,
@@ -848,6 +846,12 @@
    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUEtWWDAyZGFjelZCQnVkMWRtZ1RUZllXdGt6U2tkRmZDNGZ3ZURxS3pKRE5MMXRmbUxiM3hZNDQ0Q0dzdHlmSGtDczZNT2xyVXQ0UWh3NFdGMUZFNlM5Y3VseGRYU1ExbDJQSE1taG4xbjNObzlqOTlIZGNlV002LXVXRUx4QnpDbXF6ZlJnbzdMWnhJTGxBaVZ4WEZPbFBIZFcxUGZhQjZkYW0zQ3IwUzBVRXEzdVVQQkdzaThPVnB5QWc3UF9lRWQzTzl3Q1cwRXktWm9TQ2N0OThtWGxzSg?oc=5",
    3,
    "12/09 17:03"
+  ],
+  [
+   "NVIDIA (NVDA) Stock Price Prediction: $129.14 tests lower Bollinger support as filing-delay headlines keep pressure on the tape - Blockchain News",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxObXdFX3cyTERGMVZwX040dEgtUG4tSEFNeVctMV82SnU2RnA4aDhmcVpsQXZob1FYbXo2VkpsemRUbVNJSHFWTGw2VDhhQzJKYmRrX0QyWFBWT29TV1NfdnRwSHdvZk95ZkwteFJJN0YzbC1RMlY1NGt1VVcwb0ZUbjBhenRsX2tHWXBZMTUtNXlJZWRBeG1BS2RCWXEyNTg?oc=5",
+   9,
+   "12/09 17:09"
   ]
  ],
  "avg_fh": null,
