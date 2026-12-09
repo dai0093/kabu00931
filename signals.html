@@ -98,12 +98,22 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 </style>
 <style>
 #crashbar{display:none;margin:8px 0 10px;border-radius:12px;background:#3a0d12;border:2px solid #ff4d4d;box-shadow:0 0 18px #ff4d4d55;padding:10px 12px}
-#crashbar .h{font-size:20px;font-weight:900;color:#ff6b6b}
+#crashbar .h{font-size:17px;font-weight:900;color:#ff6b6b}
 #crashbar .s{font-size:13px;color:#ffd0d0;margin:2px 0 6px}
 #crashbar .st{display:grid;grid-template-columns:1fr auto auto;gap:2px 10px;font-size:14px;font-variant-numeric:tabular-nums}
 #crashbar .st b{text-align:right}
 #crashbar .al{margin-top:8px;font-size:13px;border-top:1px solid #ff4d4d55;padding-top:6px}
 #crashbar .al div{margin:3px 0}
+</style>
+<style>
+/* タブ（2026-12-09） */
+#tabs{position:sticky;top:0;z-index:30;display:flex;gap:2px;overflow-x:auto;background:var(--bg);margin:0 -4px 8px;padding:6px 4px 0;border-bottom:1px solid #ffffff22}
+#tabs button{flex:1 0 auto;min-width:58px;padding:10px 8px;font-size:15px;font-weight:800;background:none;border:0;border-bottom:3px solid transparent;color:var(--sub);border-radius:0}
+#tabs button.on{color:var(--ink,#fff);border-bottom-color:#e8b04b}
+.tab{display:none}.tab.on,body.alltabs .tab{display:block}
+@media (min-width:700px){main{max-width:1100px}.tab.on{columns:2;column-gap:14px}.tab.on>*{break-inside:avoid}#tab-judge.on,#tab-logic.on,#tab-hold.on{columns:1}#tabs{justify-content:center}#tabs button{flex:0 0 auto;min-width:110px}}
+#robo .row{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid #ffffff14}
+#robo .big{font-size:26px;font-weight:900;margin:4px 0}
 </style>
 </head>
 <body>
@@ -114,38 +124,51 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
  <div class="upd">最終更新<br><span id="hupd">--</span></div>
 </div>
 
-<div id="ver" style="font-size:13px;text-align:right;margin:4px"><a href="#etfguard">▼ ETFでの守り方・資産ごとの判定へ</a>　<span style="font-size:11px;color:#8b98ad">画面の版 11-28</span></div>
-<div id="v2nav" style="position:sticky;top:0;z-index:20;display:flex;gap:6px;overflow-x:auto;padding:8px 0;background:var(--bg)">
- <a href="#kpi" class="v2b">要点</a> <a href="#reb" class="v2b">①持つ割合</a><a href="#sigdate" class="v2b">②暴落の合図と日付</a><a href="#shock" class="v2b">③過去ショック</a><a href="#spill" class="v2b">④AI関連の波及</a><a href="#detail" class="v2b">詳細</a></div>
-<style>.v2b{flex:none;padding:7px 11px;border-radius:16px;background:var(--panel2);color:var(--fg);text-decoration:none;font-size:13px;font-weight:700;border:1px solid #ffffff22}</style>
+<div style="font-size:11px;color:#8b98ad;text-align:right;margin:2px 4px">画面の版 12-09（タブ式）</div>
+<nav id="tabs"><button data-t="judge">判定</button><button data-t="crash">暴落</button><button data-t="ai">AI波及</button><button data-t="alloc">配分</button><button data-t="logic">ロジック</button><button data-t="hold">保有</button></nav>
 <div id="crashbar"></div>
+<section class="tab" id="tab-judge">
 <div id="kpi"></div>
+<div class="panel" id="sig3"></div>
+<div class="panel notice" id="notice"></div>
 <div class="panel" id="reb"></div>
+<div class="panel" id="defn" data-fold></div>
+<div class="panel" id="concl"></div>
 <div class="panel" id="sigdate"></div>
+
+</section>
+<section class="tab" id="tab-crash">
 <div class="panel" id="shock"></div>
 <div class="panel" id="crashcmp"></div>
 <div class="panel" id="fan"></div>
 <div class="panel" id="stkfan"></div>
+<div class="panel" id="half" data-fold></div>
+<div class="panel" id="trk" data-fold></div>
+<div class="panel" id="rtop" data-fold></div>
+
+</section>
+<section class="tab" id="tab-ai">
 <div class="panel" id="spill"></div>
 <div class="panel" id="aic"></div>
-<h2 id="detail">詳細（これまでの欄）</h2>
-<div class="panel" id="sig3"></div>
-<div class="panel" id="rtop" data-fold></div>
 <div class="panel alert" id="jmp" style="display:none"></div>
-<div class="panel" id="half" data-fold></div>
-<div class="panel" id="etfguard"></div>
-
-<div class="panel" id="concl"></div>
-<div class="panel" id="trk" data-fold></div>
-<div class="panel" id="lock" style="display:none"></div>
-<div class="panel notice" id="notice"></div>
-<div class="panel" id="guard"></div>
-<div class="panel" id="defn" data-fold></div>
 <div class="panel" id="assets" data-fold></div>
 <div class="panel" id="finw" data-fold></div>
+
+</section>
+<section class="tab" id="tab-alloc">
+<div class="panel" id="robo"></div>
+<div class="panel" id="etfguard"></div>
+<div class="panel" id="guard"></div>
 <div class="panel" id="fcst" data-fold></div>
 <div class="panel" id="risk" data-fold></div>
-<h2 id="logic">ロジックツリー（市場リスクダッシュボード）</h2><div class="panel" id="lt"></div>
+
+</section>
+<section class="tab" id="tab-logic">
+<h2 id="logicH">ロジックツリー（市場リスクダッシュボード）</h2><div class="panel" id="lt"></div>
+
+</section>
+<section class="tab" id="tab-hold">
+<div class="panel" id="lock" style="display:none"></div>
 
 <div class="grid">
  <div class="panel" style="margin:0">
@@ -186,6 +209,16 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 5. 売った代金はETFに戻し、ETFの口数を更新<br><br>
 記録はこのスマホのブラウザ内だけに保存されます。<br><br>保有銘柄のデータは暗号化して配信しています。<button style="margin-top:8px" onclick="lockNow()">この端末のパスフレーズを消す</button>
 </div>
+<h2>使い方</h2>
+<div class="panel note">
+1. 普段は資金を日経225ETF（1321）で持つ<br>
+2. 買い候補が来たら、表示額だけETFを売り、翌朝に指値で買う<br>
+3. 約定したら「買った」を押す<br>
+4. 赤枠の「売り」が出たら翌朝の寄りで売り、「売った」を押す<br>
+5. 売った代金はETFに戻し、ETFの口数を更新<br><br>
+記録はこのスマホのブラウザ内だけに保存されます。<br><br>保有銘柄のデータは暗号化して配信しています。<button style="margin-top:8px" onclick="lockNow()">この端末のパスフレーズを消す</button>
+</div>
+</section>
 </main>
 <script>
 const CAP=7000000,K='kabu00931_book';
@@ -990,26 +1023,6 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
 </script>
 <script>Promise.all([fetch('data/uicheck.json?'+Date.now()).then(r=>r.json()).catch(()=>null),fetch('data/audit.json?'+Date.now()).then(r=>r.json()).catch(()=>null)]).then(([x,y])=>({ok:(!x||x.ok)&&(!y||y.ok),at:((y&&y.at)||(x&&x.at)||''),problems:[...((x&&x.problems)||[]),...((y&&y.problems)||[])]})).then(u=>{if(!u||u.ok)return;const d=document.createElement('div');d.style.cssText='background:#ff5555;color:#fff;padding:10px;margin:6px;border-radius:8px;font-size:14px';d.innerHTML='<b>⚠ 自動点検で表示とデータの食い違いを検知（'+u.at.slice(5,16).replace('T',' ')+'）</b><br>'+u.problems.map(x=>'・'+x.replace(/</g,'&lt;')).join('<br>')+'<br>この欄の値は信用せず、修正を待ってください';document.body.prepend(d)}).catch(()=>{})</script>
 <script>
-/* 開いた画面では欄を並べる。閉じたら1列に戻す */
-(function(){
- const A=['reb','sigdate'],B=['shock','crashcmp','fan','stkfan'],W=['spill','aic'];
- function wide(){const m=document.querySelector('main');if(document.getElementById('fold2'))return;
-  const f=document.createElement('div');f.id='fold2';const ca=document.createElement('div'),cb=document.createElement('div');f.append(ca,cb);
-  const first=document.getElementById('reb');first.before(f);
-  const take=(id,col)=>{const e=document.getElementById(id);if(!e)return;let n=e.nextElementSibling;col.append(e);
-    while(n&&(n.classList.contains('card'))){const nx=n.nextElementSibling;col.append(n);n=nx}};
-  A.forEach(i=>take(i,ca));B.forEach(i=>take(i,cb));
-  const w=document.createElement('div');w.id='foldW';f.after(w);W.forEach(i=>take(i,w));
-  const d=document.getElementById('detail');if(d){const D=document.createElement('div');D.id='foldD';d.after(D);let n=D.nextElementSibling;while(n&&n.tagName!=='SCRIPT'){const nx=n.nextElementSibling;if(n.tagName!=='H2'||true)D.append(n);n=nx}}}
- function narrow(){const f=document.getElementById('fold2');if(!f)return;const kids=[...f.querySelectorAll(':scope>div>*')];
-  kids.forEach(k=>f.before(k));f.remove();const w=document.getElementById('foldW');if(w){[...w.children].forEach(k=>w.before(k));w.remove()}
-  const D=document.getElementById('foldD');if(D){[...D.children].forEach(k=>D.before(k));D.remove()}}
- function lay(){innerWidth>=700?wide():narrow()}
- window.foldLayout=lay;let t;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(lay,200)});
- setTimeout(lay,2500);setTimeout(lay,7000);
-})();
-</script>
-<script>
 /* 暴落警報（3分おきの監視の結果。data/live_alert.json） */
 (function(){async function upd(){try{const r=await fetch('data/live_alert.json?'+Date.now());if(!r.ok)return;const a=await r.json();const el=document.getElementById('crashbar');if(!el)return;
  const t=new Date(),td=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
@@ -1017,11 +1030,45 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
  const S=a.stocks||[],big=S.filter(x=>x.fh<=-7).length,al=(a.alerts||[]).filter(x=>x.d?x.d===a.date:(x.t<=String(a.at||'').slice(11,16))).sort((x,y)=>x.t<y.t?-1:1),lvl=al.length||big>=3||(a.avg_fh!=null&&a.avg_fh<=-3);
  if(!lvl){el.style.display='none';return}
  const c=v=>v<=-7?'#ff6b6b':v<=-3?'#f0c060':'#ddd';
- el.style.display='block';el.innerHTML=`<div class="h">⚠ 暴落警報：AI関連株</div><div class="s">7銘柄の平均 その日の高値から <b style="color:${c(a.avg_fh)}">${a.avg_fh}%</b>・前日比 ${a.avg_fp}%（${a.at.slice(11,16)}時点・3分おきに更新）</div>
- <div class="st"><span style="color:#ffb0b0">銘柄</span><span style="color:#ffb0b0">高値から</span><span style="color:#ffb0b0">前日比</span>${S.map(x=>`<span>${x.n}</span><b style="color:${c(x.fh)}">${x.fh}%</b><b>${x.fp}%</b>`).join('')}</div>
+ el.style.display='block';el.innerHTML=`<div class="h">⚠ 暴落警報：AI関連株</div><div class="s">7銘柄の平均 その日の高値から <b style="color:${c(a.avg_fh)}">${a.avg_fh==null?'取得中':a.avg_fh+'%'}</b>・前日比 ${a.avg_fp==null?'取得中':a.avg_fp+'%'}（${a.at.slice(11,16)}時点・3分おきに更新）</div>
+ <details><summary style="font-size:13px;color:#ffd0d0;cursor:pointer">銘柄と今日の警報${al.length?`（${al.length}件）`:''}を開く</summary><div class="st"><span style="color:#ffb0b0">銘柄</span><span style="color:#ffb0b0">高値から</span><span style="color:#ffb0b0">前日比</span>${S.map(x=>`<span>${x.n}</span><b style="color:${c(x.fh)}">${x.fh}%</b><b>${x.fp}%</b>`).join('')}</div>
  ${al.length?`<div class="al"><b>今日の警報（${al.length}件）</b>${al.slice().reverse().map(x=>`<div><b>${x.t}</b> ${x.title.replace(/</g,'&lt;')}<br><span style="color:#ffd0d0">${x.body.replace(/</g,'&lt;').replace(/\n/g,'<br>')}</span></div>`).join('')}</div>`:''}
- <div class="s" style="margin-top:6px">知らせるだけの警報です（検証104・105）。持ち高の判定は防御方針Cのまま。</div>`}catch(e){}}
+ <div class="s" style="margin-top:6px">知らせるだけの警報です（検証104・105）。持ち高の判定は防御方針Cのまま。</div></details>`}catch(e){}}
  upd();setInterval(upd,60000)})();
+</script>
+<script>
+/* FOLIO配分＋現金判定（規則は2026-12-09に固定。data/robopro.json） */
+(async function(){const el=document.getElementById('robo');if(!el)return;let J;
+ try{J=await (await fetch('data/robopro.json?'+Date.now())).json()}catch(e){el.innerHTML='<div class="ttl"><span class="nm">FOLIO配分＋現金判定</span></div><div class="note">データ取得待ち</div>';return}
+ const f=v=>v==null?'—':(v>0?'+':'')+v.toFixed(2)+'%',L=J.live,th=J.rule.threshold;
+ const now=new Date(),cm=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0');
+ const H=J.history,last=[...H].filter(h=>h.m<cm&&h.ew!=null).pop();
+ const basis=L&&L.basis_month?{m:L.basis_month,ew:L.basis_ew}:last?{m:last.m,ew:last.ew}:null;
+ const cash=basis?basis.ew>th:false;
+ const A=J.alloc.filter(a=>a.m<=cm).pop();
+ const judge=h=>{if(h.ew==null||h.prev_ew==null)return['対象外','#8b98ad'];const c=h.prev_ew>th,ok=c?h.ew<0:h.ew>=0;return[ok?'予測出来た':'予測出来なかった',ok?'#6fdc8c':'#ff6b6b']};
+ const J2=H.map(h=>[h,judge(h)]),n=J2.filter(x=>x[1][0]!=='対象外'),hit=n.filter(x=>x[1][0]==='予測出来た').length;
+ el.innerHTML=`<div class="ttl"><span class="nm">FOLIO配分＋現金判定（${+cm.slice(5)}月）</span></div>
+ <div class="big" style="color:${cash?'#ff6b6b':'#6fdc8c'}">${cash?'100%現金':'FOLIOの配分のまま'}</div>
+ <div class="note">根拠：${basis?`${+basis.m.slice(5)}月の8資産均等 ${f(basis.ew)}（閾値 +${th.toFixed(1)}%を${basis.ew>th?'超えた':'超えない'}）`:'前月値なし'}</div>
+ ${L&&L.mtd_ew!=null?`<div class="row"><span>今月の8資産均等（${L.asof}まで・ETF）</span><b>${f(L.mtd_ew)}</b></div>`:''}
+ ${!cash&&A?`<div class="ttl" style="margin-top:10px"><span class="nm" style="font-size:14px">使う配分（${A.from.slice(5).replace('-','/')} 変更分）</span></div>`+J.assets.map((a,i)=>A.w[i]?`<div class="row"><span>${a}</span><b>${A.w[i].toFixed(1)}%</b></div>`:'').join(''):''}
+ <div class="ttl" style="margin-top:12px"><span class="nm" style="font-size:14px">これまでの判定　${hit}回 / ${n.length}回 予測出来た</span></div>
+ ${J2.slice().reverse().map(([h,[t,c]])=>`<div class="row"><span>${+h.m.slice(5)}月　${h.prev_ew!=null&&h.prev_ew>th?'現金':'FOLIO'}　8資産 ${f(h.ew)}</span><b style="color:${c}">${t}</b></div>`).join('')}
+ <div class="note" style="margin-top:8px">規則（${J.rule.fixedAt}固定）：${J.rule.text}。<br>判定：${J.rule.judge}。<br>注意：${J.rule.caveat}。<br>11月までの値：${J.historySource}。<br>配分はFOLIOの月次レポートから転記（変更があれば更新が必要）。売買は自分の判断で、自動売買はしません。</div>`})();
+</script>
+<script>
+/* タブ切り替え（2026-12-09）。通知のリンク（#logic・#exits など）は該当タブを開く */
+(function(){const B=[...document.querySelectorAll('#tabs button')];
+ function show(k,keep){B.forEach(b=>b.classList.toggle('on',b.dataset.t===k));document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.id==='tab-'+k));
+  try{localStorage.setItem('tab',k)}catch(e){}if(!keep)scrollTo(0,0);try{window.drawCharts&&typeof CH!=='undefined'&&drawCharts()}catch(e){}}
+ function byHash(){const h=decodeURIComponent(location.hash.slice(1));if(!h)return false;const k={logic:'logic',exits:'hold'}[h];
+  const el=document.getElementById(h);const t=k||(el&&el.closest('.tab')&&el.closest('.tab').id.slice(4));if(!t)return false;show(t,1);
+  if(el&&!k)setTimeout(()=>el.scrollIntoView(),300);return true}
+ B.forEach(b=>b.onclick=()=>show(b.dataset.t));
+ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const el=document.getElementById(a.getAttribute('href').slice(1));const t=el&&el.closest('.tab');if(t){e.preventDefault();show(t.id.slice(4),1);setTimeout(()=>el.scrollIntoView(),50)}});
+ addEventListener('hashchange',byHash);
+ if(!byHash()){let k='judge';try{k=localStorage.getItem('tab')||k}catch(e){}if(!document.getElementById('tab-'+k))k='judge';show(k,1)}})();
 </script>
 </body>
 </html>

@@ -13,6 +13,7 @@ async def main():
         b=await p.chromium.launch(**({"executable_path":os.environ["CHROME"],"args":["--no-sandbox"]} if os.environ.get("CHROME") else {}));pg=await b.new_page(viewport={"width":400,"height":900})
         errs=[];pg.on("pageerror",lambda e:errs.append(str(e)))
         await pg.goto("http://localhost:8765/signals.html");await pg.wait_for_timeout(8000)
+        await pg.evaluate("()=>document.body.classList.add('alltabs')")  # タブ式：全タブを表示してから読む
         body=await pg.inner_text("body")
         sig=await pg.evaluate("()=>{const e=document.getElementById('sigdate');return e?e.innerText:''}")
         reb=await pg.evaluate("()=>{const e=document.getElementById('reb');return e?e.innerText:''}")

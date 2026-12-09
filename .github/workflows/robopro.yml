@@ -1,0 +1,23 @@
+name: robopro
+on:
+  schedule:
+    - cron: "41 21 * * 1-5"   # 平日 6:41 JST（米国の終値確定後）
+  workflow_dispatch:
+  push:
+    paths: ["scanner/robopro.py", ".github/workflows/robopro.yml"]
+permissions:
+  contents: write
+concurrency: ${{ github.workflow }}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install yfinance pandas
+      - run: python scanner/robopro.py
+      - run: |
+          git config user.name "kabu-bot"
+          git config user.email "kabu-bot@users.noreply.github.com"
+          git add data/robopro.json && git commit -m "robopro $(date +%F)" && for _i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep $((RANDOM%10+5)); done || echo "no change"
