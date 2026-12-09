@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T21:01+09:00",
+ "at": "2026-12-09T21:04+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -234,6 +234,10 @@
   [
    "news",
    "japansnikkeifallsaschiprelated"
+  ],
+  [
+   "news",
+   "micronsharesfall244inpremarket"
   ],
   [
    "news",
@@ -501,6 +505,10 @@
   [
    "news",
    "taiwanstockmarkets39000pointba"
+  ],
+  [
+   "news",
+   "threemenchargedwithallegedlydi"
   ],
   [
    "news",
@@ -898,18 +906,6 @@
  ],
  "night": [
   [
-   "Nvidia faces crisis amid chip smuggling, security concerns: Axios - Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMlFTc2pRRV9kVWpfamFnWElmbHlTSGpqc3RhblVLZFZrckNjbUJqcFJNTjNHaE1hTHV0Wjk3bXlmREdXZ1ZJSko3OTF5YkphQ1FhUGhWeVRVdVNrRnBKREloUzVnaWdjTHVhME1SMVRoelZIN19nOXN0QUl4LWYtcEJMbXBPbElyN0lVdjJnS2JHNGhDNnc?oc=5",
-   2,
-   "12/09 19:24"
-  ],
-  [
-   "Chinese national charged in US over alleged Nvidia chip smuggling - CNA",
-   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVmtNdXFDNThHVzNqODltem56TDFxMEZVcHZTUlQ3bjIwZUhaM250ZS1vNDJJZGR0R0lxWkYyMWdqdFZKQ1JsZ2UtZVcyQ1Uzd0ZISUM2VlZGZk9vaE9nejBTaDMwQlBNV29lNWtiY00wRUM3enBBZDF2WkN5c1FyclhEcE5pLVdNWlBtOUJZM2t2ajNuV3o5cUQ5bVFGc1BuRXJuZ1ZnR3hXTE9oc21FazFn?oc=5",
-   6,
-   "12/09 19:30"
-  ],
-  [
    "US Tech Stocks Fall Ahead of Fed Decision and Nvidia Filing Deadline - Dawan Africa",
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbmpJaXpwbTBvYUtxOGsySndENDhrNExZclc1dGVRNHBCTEVhVUNESlg3UERNOHR1RGF4dmx6RDNVS2RLQjJoQUFQR3c0SkJqdC1DRndwd3JjdjFmaGl0WktDM25NQnBrSmFNb08ydnBmMGxkY2lsT05xaHJMclRzVlZ0OG9uUTN4NS1iN0tibTFZLTNGaFNpRjdzQzJPcDg?oc=5",
    3,
@@ -1016,6 +1012,18 @@
    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM0lfZHJzT25xMHdWS1BMaXRQLWlCRlJUX2sxY1phXzdRckhXczlRdG1OQk1vYzdqQmVpRWV0TWJsckJObUtvUWkyUV9JekdJVzRoWElCeVNfVWhiUW5HMnpZOE9scEhtN1ktYUllRXBMVGthek5TWVY0M2otMVhPc1FOWmNGM3lwZDZUZ0V0V0RDSEYzSzVCZGlPbThVLVk3ZWdFQUVaMGx6WXVhUUFkWk1UOVRoV0JMWU93Qw?oc=5",
    6,
    "12/09 20:48"
+  ],
+  [
+   "Three men charged with allegedly diverting Nvidia AI chips to China - WHAS11",
+   "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeXFOUWRpaEVwTDZSQzJ2SzZTc0pfUFV4XzhUUndGbzd5V2JDU0VXUjFyc1BoeEpjMG91M0RiYVNSczhaSHVKVjdqa0hsS1lKWV9BZm43eXV4YkVyTGROSy0zUGQ0SExWNnhBUjU4cGMtSnE2Tzd6QmV1RHFyaXZ4TkFDUDdiOXUtdGFWRnFiRHdubFZMTm1JNkVZSV9EUThDd0c3QlR4SndIMjdkQU5pR3ZMMFdsUTVpdS1TcEd3Ukdfbk1TWm5uTTRtaUVQRFpSd3JZZHMtZVVMV0ZkbVhCbDhR?oc=5",
+   3,
+   "12/09 21:04"
+  ],
+  [
+   "Micron Shares Fall 2.44% in Premarket Trading as Analysts Cut Price Forecasts - Wisevoter",
+   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdEpVZmhRREUwa05kTjNXVjVsSmFFYTBya1V3T1luSU5qU0NSdVJfX2YtUzl4YjU4dEtFYWZ5VzhXcWtRM1oybl9GcE04N2NUWGN2WEd2b2xnMGlBWmpHMXh0dzkxQUhoVm9EX1dfUWlCYTNjcjJMRXREaG8zdzdQUnFENWZTQzAyRVdv?oc=5",
+   4,
+   "12/09 21:04"
   ]
  ],
  "avg_fh": null,
