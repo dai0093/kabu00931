@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T16:03+09:00",
+ "at": "2026-12-09T16:06+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -19,6 +19,10 @@
  ],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "japansouthkoreastockscloselowe"
+  ],
   [
    "news",
    "newlypubliclawsuitallegeschatg"
@@ -625,6 +629,10 @@
   ],
   [
    "news",
+   "japansnikkeifallsaschiprelated"
+  ],
+  [
+   "news",
    "3chargedwithallegedlydiverting"
   ],
   [
@@ -728,6 +736,18 @@
    "https://news.google.com/rss/articles/CBMiogFBVV95cUxONHNwTmVaNDhnTmFxRkxETXpJN1lqa2g1Mm9qdDRjWW9LazJNRmllTUVLZFk0WHRLTl84RDN1cWRaOWlEYm8yQ1JzYXhhRnB3OW5yeUE4VFpranlwbXNjOHhqbU9BT0ZCNDdUVmVSRjVwUU4xRk5mUGUzb3hMbGxPTXdzOFlaOTNHSkljZS1hYkxxNTJhczFuQzZtVVlRYjNqaHc?oc=5",
    2,
    "12/09 16:03"
+  ],
+  [
+   "Japan's Nikkei falls as chip-related shares slump; game makers limit losses - Business Recorder",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUs5Q2I5dTNWWkd0Z2tpbGdRYVlGekZocXhwNjlvRGVkRVduaXMtdFA2SHhrUDFzMXJFTkx1RHdGdVRobmdNZTdhN3piZm9nMnhSXzlHXzNhXzFNUmdSbXItZ1FDOGM3VzlfYUhNLWtERzhKTmozcVRhdml1ci1JNmdzRGU2Yy1BdHo2cDhTamZsNF92MFMyU2RUbjlMV3RtUG5EUnFaZ1hxM2dhN0hFLVVrb9IBVkFVX3lxTE5QYjVoRkRqbGhUNTJGQVlyRC11U00tYzhhcHVEYk1kWHF6YTc3LUFYVzRKTXdUdlFEczJNZ0NBZlgtbW5JdlA2WGRvSDdNY3AzeG42XzZn?oc=5",
+   5,
+   "12/09 16:06"
+  ],
+  [
+   "Japan, South Korea Stocks Close Lower; Kospi Falls 1.27%, Kioxia Drops Over 5%; Citi Cuts South Korea Stock Target - TradingKey",
+   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZnVRQlJST1NfMjZOWGVyYlV0bUc2al8xbi00cU9DZWxVX0ZZMEx6OERLOGpFajBaQmRJUkhpSldJY3djejRoVkJFaE9OVGJwNG1UT0lkT3h2bUFpOVh4TEZHR09ZZjhyV3JKM2pPWVM4b0hOQjAzbGduNzhhTVY4NjdYQ29xZDI3WUlxLWVjd2pXUk9vanFDYThLTnl3R2w4WHBrVF85ZmhnbVM3dGpPSjhkZ0lra0p0WTFXZXlDdktXdEl5b0Q3ZjJIdzZNU2Qxc3k1bnFB?oc=5",
+   3,
+   "12/09 16:06"
   ]
  ],
  "avg_fh": null,
