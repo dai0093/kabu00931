@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T19:42+09:00",
+ "at": "2026-12-09T19:46+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -289,6 +289,10 @@
   ],
   [
    "news",
+   "taiwanstocksfall343pointsonfed"
+  ],
+  [
+   "news",
    "chatgptgeneratedgraphicandviol"
   ],
   [
@@ -322,6 +326,10 @@
   [
    "news",
    "nvidiaceojensenhuangmoves26bin"
+  ],
+  [
+   "news",
+   "uscrackdownpushesnvidiachipsmu"
   ],
   [
    "news",
@@ -842,18 +850,6 @@
  ],
  "night": [
   [
-   "Chinese AI Models Reach Nearly 80% of Token Usage as U.S. Share Falls to 20% - Wisevoter",
-   "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTkMwMjRzMVpVbFpKVUdaVjk0X1N6OFc2dnB4THlOTDdQTmFWTzNHNlFXWk9aTUtOUDl1dXlUQlF3QngxQnBLMTkyMHdXUHhESG9vaEE5dFppdzJTQnFZMFBhTXhEU1NBRi1lc1lORVFJMmUxU016NWRaYzVFcE9OZ19rd09ZUQ?oc=5",
-   10,
-   "12/09 17:56"
-  ],
-  [
-   "Asian stocks fall on Nvidia concerns ahead of Fed decision - Profit by Pakistan Today",
-   "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTXZQeV9ONm5CN2tlOGNDcU1jWE1UalBCOFBPZl9ZZzV4ZzlFRldtVjF0MTI1dEN0X1pwWGViTEVZalVxdlZuYVpFMHUtOTQ2Q0RfODl5UFJ4ek5nbXRnc3M3dEVsM2ZlOWkzNGRFbTJlSGxScVpwT2NGZm1YOHJuZGxZUzdNSmk1LW5aRnpvM05KcWZVcVJmLUYzdlF6SkJBejJYZXcxS29UenZYT1c3ZE1wbWozSlRpc1E?oc=5",
-   0,
-   "12/09 18:02"
-  ],
-  [
    "APLD Stock Drops Overnight: Applied Digital Prices $1.49B In Debt To Build Louisiana AI Data Center - TradingView",
    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRXpBU2hqZmtPNjZudmdYU2tEQUFTbk1kaEVpdmktc0hVS2ZvX1lWLXRaaWJTS09mSTVXQWRVVUhUVVN3UjlFMktoS1JDcUtmdW9pQUszOXFlUXVCamdRWGdkcUNERENIa2o2dUtTZ3VCR2NWMG9VNk44dmVxZVE2bG5JMXFORnA5LTVlSDNWeHpYdXdkM015Y0FxVzdEeGFjcWZoYXlnNV9KVzZINXQ0NURVbDREUWxBbUFHbElHYmhNdVNVWXhRRFFKU3lBenhyTEZaNkFDVlZLdmVvZXdrMWVXbDRsMTlCRjIzMFJFdw?oc=5",
    29,
@@ -960,6 +956,18 @@
    "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSFdRbHI5d1ZsTW1pMWl0ZlE4ZEVncXEtVWxlV0EtSW9qU0swLVVwNVJHV3ZsVzhSSGpRWFRsM2I2MWVUVlVybGw1UjNWSVBqbWV3cERVeW9kUDNGc3pMMU1xZVVJVzBpMHJnVVRaZEZNc3ljcVlHZi1nOWpabVJGOU5kVVVGRXhrT1ZBZ1FvUUE2RXN4SkVfcUhIR0x1cER4OUFBU0dEZVRwcmU2N3VIV3lKeEZnV253V09UdGFXVHRTQkNQOGFHOG5maEdVX0JGZ19Tc1g0NFpNT2dmeko2cDdLMk5USzJ2Tlc1Z0xJbTBybENMRm84S2tscw?oc=5",
    9,
    "12/09 19:42"
+  ],
+  [
+   "Taiwan Stocks Fall 343 Points on Fed, Nvidia Earnings Caution as Foreign Investors Sell for Fourth Straight Day, Withdrawing NT$35.7 Billion - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TdXppc2N0WkFkV0NjbnJaNkd2eXFMeE1UZ1pYd3N5NGV3LWVNU2ZuYTZsNHBZdFpVUGdyQV96dndxUUJoSlNvVVkzYXh0emtuQWVqZ1hhSUpsd2lfNzRjXzJpNkptWXJBT2FPc3Q3REIwMlpGSVE?oc=5",
+   17,
+   "12/09 19:46"
+  ],
+  [
+   "US Crackdown Pushes Nvidia Chip Smugglers To Reroute Supplies To China Via Europe: Report - Outlook India",
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaFZvMDlHZ1BLbTBoME5rcXJGUnBiZy1FZlBMOVY4eENjTkFHYmIxMHNJenFuakt0V1ZneDFETkNKWXcyaVpxT0Y0dzN4WjRqbmhkODZxZEtONF8xRU0xcW9GOVowQUVsUFhDemlZZ2x3NU5oaEsyRzM3eEFXa01RVzlVM00tRlhjZ1dJUi1nUW1VMmdHMFNlNE9neG9ERnA2VzZLLVRzVk1ucHU0MDdxRnhJWXPSAcIBQVVfeXFMUElfT3R6emtpQU56aE43Z3RTY0tLWkYyVGdIclZaZnVMX2hXUDE3RlZvTlg3OFhEaDNjVlowcjJMQUZodFJ5MmREWWYzNXVLUnpCcmRGTTN0cXVPUWxpVGs1N3VJdFI3YlY2QVVxVWZZOVg5UngtQUFZck1IUmR6aDZRMHBkc0EwV3ZFYVFFSFU4aWxuTUNtYWtwVHBEUXhlWUlLYkFuT3ZCUjFWY2RUTDI5eTk1TEdiMzM1Z3FpNUhKZFE?oc=5",
+   6,
+   "12/09 19:46"
   ]
  ],
  "avg_fh": null,
