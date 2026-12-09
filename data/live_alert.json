@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T15:57+09:00",
+ "at": "2026-12-09T16:00+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -593,6 +593,10 @@
   ],
   [
    "news",
+   "nvdanvidiastockslipsbelow130as"
+  ],
+  [
+   "news",
    "uschargeschineseexecutiveinnvi"
   ],
   [
@@ -626,6 +630,10 @@
   [
    "news",
    "roundszeroesinoncommercedepart"
+  ],
+  [
+   "news",
+   "uschargeschineseceoinnvidiachi"
   ],
   [
    "news",
@@ -698,6 +706,18 @@
    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYzlwOXNjM0VxX3pDc0tsVVJtcFp5RlowZ3lrSGRpc1huTG1sVzFvS1VMNWFGRlVzTWxRbVdCYWFaTDVsdEEtc1pSR0hIQ0pYbldJbGZoWjhPN0QwZm5DSlR6S2hhT3l0X29qNE1JV1g3ZU1ZSkJuOWNhY0dCZjhBa0hpdDZOa0Q3V050VkdDX21vdw?oc=5",
    5,
    "12/09 15:57"
+  ],
+  [
+   "NVDA: Nvidia Stock Slips Below $130 as Critical SEC Filing Deadline Arrives - TradingView",
+   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOXo4UlNzQzVtVGNQay1TX0l5RzZvUkdPbWI0VHZBS2Z5bVhROVF2SzVhRG9zRUJ4UEwwMDY0ZlIzUkhucHpNeUF0ZjduMld0RDUyMW9kSl9FMHNnX3ZVbU9UVXpKNTdIYlFYUS1XRUV1ZkluNGdHbXM4aTdtLVlrNkxfckItcmFMVDJ3RlFjRHk0alduNmpQVms1RzJsaFNVc0UyRGlNNlZBWndGd1FfUkZ4cThyTWg5bUNIcjhyUDZBN3lDUUNMMUN2dHdENEIz?oc=5",
+   22,
+   "12/09 16:00"
+  ],
+  [
+   "US charges Chinese CEO in Nvidia chip smuggling case linked to Megaspeed - Nation Thailand",
+   "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLa0Rqd3JPamlqLWZFbUt0NUdPT1ViLVdHTjRwcEUxS0U0VEdmRllvbXlvYUtOYjViSzltWmk4XzJVZm1NWTY1UjVzWmFKbzlWeEFSZzRpd3BaczdkWGtV?oc=5",
+   26,
+   "12/09 16:00"
   ]
  ],
  "avg_fh": null,
