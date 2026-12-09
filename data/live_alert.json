@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T21:48+09:00",
+ "at": "2026-12-09T21:51+09:00",
  "date": "2026-12-09",
  "alerts": [
   {
@@ -298,6 +298,10 @@
   [
    "news",
    "chinaexecutiveworkedwithmegasp"
+  ],
+  [
+   "news",
+   "supermicronvidiaserversmugglin"
   ],
   [
    "news",
@@ -950,12 +954,6 @@
  ],
  "night": [
   [
-   "KOSPI Falls 1.27% to 5,260.88 as Chip Stocks Slide - shattered.io",
-   "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT0VRSXJUZFQ3RkIzNktJTURoUlFCN3FjbkVkMkNLbVdPMWRiSU5YZFlIeWIxUXlOUVh0MXItUnNjX1pLc0FyMUtqZXRqRVpUb3pySmVhWFZWbG5Kczd4N2RfU2JYU0NfT2UzNnMwU2lHNExDNFpQVmdLSEtJMlF5V2luY29oZG81TEE?oc=5",
-   3,
-   "12/09 20:23"
-  ],
-  [
    "US charges Chinese executive over Nvidia chip smuggling - ICLG",
    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX1lZMGhTQndGejNqd3FVWEQwdXl2OFFkWWJ5WDR5NFVEd2xZdlQyeWhvbVlSNWtoRVNfMWlSRURjeXlCZ2xMNkZDQ3U1TzlBNW4xbW1hNFNRc0VsbTllNWhENkZ6T212eEJBRU5PbzRvbTRqb201dXo2NFUzR3NVcThDNTc?oc=5",
    8,
@@ -1068,6 +1066,12 @@
    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcmdUZWk2RkFpUVJCUmo2clVYVlBMcFRZQ1g2SURPckNoWnhDdzdlbTZNeERtV2dldGsweUF0QzJIMjRQaHpkTzl4N3ZLNmZyRHY3enpCX0JFUHBTTm93MENqWTd0ai1zRm40dlg1Z1dhTXlZTzNOemNPb3kzcHRKZDUtYzE0Qk83MzdmdnpPbEVfSW43MFg0Q0tnM0x2eHpYN2Z3bnhUc0NaWG5TbEhOUmYzUW11b0Vkb2FmZndRMEpKZ0FrZzZ4TlRwdTVHRjQxcDM2djMySmY0S3JhMkpnUQ?oc=5",
    3,
    "12/09 21:48"
+  ],
+  [
+   "Supermicro Nvidia Server Smuggling Case: Wally Liaw Kept Filling Blocked Megaspeed Orders, DOJ Says - Tech Times",
+   "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV2xnaWdySHVZUjNIbnpJc0J3Y2pkeHZabkttRjJYQzlod0lmYmpOX0hraWFGZFJUT0YxT2FxYTBxc213QnVhcExJNW1iRDdzVDlfdTRqb0FpemM3WWRwLUZ1c2RoYlFQWDYzQ2Nic0xiZTFZRHF2U3ZwWTJkYmdfX3NvUEcwV3FsZG94RkE0Q3NpaHlCdFNvUERfZUlBX2Z4T3FDTDQ3emRTS3N1TE1NcDZfenB2RnRJRlhvcDctUnNDcndIVzlkdzhpaGV1Q0RzZHBXcGhiSktyNDh4N01vZkxmUUU5czg?oc=5",
+   6,
+   "12/09 21:51"
   ]
  ],
  "avg_fh": null,
