@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T17:20+09:00",
+ "at": "2026-12-10T17:24+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -116,6 +116,10 @@
   [
    "news",
    "nvidiasdelayed10qrevealssecdoj"
+  ],
+  [
+   "news",
+   "southkoreasventureinvestmenthi"
   ],
   [
    "news",
@@ -366,6 +370,12 @@
    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQVhuanZxRDZVNHAxY3BoTXdOMmxjaFR5SWplNGRQS2kzWEFNS3h0NnJ6UFg0TkJQeHE4MFpvbmVLV1l1Q0padmt0RWlTTFF1WktOc2xFWEpwd0NjYlVoUTYwN3pBa2pVaExnSlNaU2p3RmhhQUVNZE5qMHVZVVgtNkw0MWwwOURxemJSeEQxWTI2NFRFTlRxRmREWlpwY0RYeThjaTJxcm9lMUlsWGppZHNXSmQxenZRZ2oyRmZTRmN5RDBlZG9tQ2lpUDktc2RtQkVaMVZRQXBhSTc1MzhxVEVCTV8?oc=5",
    18,
    "12/10 17:20"
+  ],
+  [
+   "South Korea's Venture Investment Hits 12.5 Trillion Won, but 'Pre-A' Rounds Vanish as AI Bubble Fears Trigger Flight to Proven Revenue - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE14QXJ6RVdxSVFxejQyLUY3dTFxUHZPMFdYRXBDTDk4T3UwU2FpcUFwRUlwTnV5MlI4V1RmbmVqbFFVUTB1RV80NWZMQ3NKQU9fT1JKTTZGVHp6SXE3bHplaUFkVVpDQUxrVFhNa2JmeWZRd045VVE?oc=5",
+   18,
+   "12/10 17:24"
   ]
  ],
  "avg_fh": null,
