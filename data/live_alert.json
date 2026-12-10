@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T00:12+09:00",
+ "at": "2026-12-11T00:16+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -376,6 +376,10 @@
   ],
   [
    "news",
+   "dojchargesthreeexecutivesinall"
+  ],
+  [
+   "news",
    "rosenblattsecuritiescutsnvidia"
   ],
   [
@@ -549,12 +553,6 @@
  ],
  "night": [
   [
-   "DRAM Prices to Rise and NAND Flash to Fall in 2027: How Can Domestic Manufacturers Seize the “Once-in-Thirty-Years Opportunity” After the End of Broad-Based Price Increases? - Moomoo",
-   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNzRfQWhnbXhEeS1aNWY1YTBhaDlyYVlqWTZvSVk1R0Y3ZENMM2hQQ3FOSVA5UTl1OWsxZ184TDhFOU95aFRuYlBia0k4X0s5X1dhYVlFTlBib1B3R3BkX0tVWXU0YV83TkVjb0tubF9rTnJsVURDX2hOYTJSYmZwYWZ4NFVDWWpEeWtRYlpNak9KcGM?oc=5",
-   5,
-   "12/10 23:19"
-  ],
-  [
    "Jensen Huang's $1 salary & other details from Nvidia's delayed 10-Q filing - Yahoo Finance UK",
    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSHRIbFVyR3hwdE1uTlRFazRKc2dFb1htUWtLSl9GVEE4X1doNmJjbnZoNllzNW14akFhSGlONjZqRVZHV0lqd2psWWNRVDdJTC1uQ3VReHh3TWpRZUNVMGdRbUFMYkgtQzM3ODlSdmV3S1JYNGVBemlfamc5c2hDMzVURnNEU3RPOW53Y0RoTHo1X3BrWmo5QmNNVkd4bVBoVTZGTFJmd18tdkdTaDJhSENKYVlKQlhLeUQyLQ?oc=5",
    13,
@@ -667,6 +665,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZbktKRHU2Q3F1alo4RGRjQ3U5NWFIVW02dTUwVE5ibXllTkRyODFHelhyTldIREs3MnVkckRVelpvbkVPeW5Pd01ObjYySWxlZmtIOVZMY1hKZ1ZaUXp0SEFzQkZzN1BOQ1l0MmVMWEJGMDJUNEE?oc=5",
    17,
    "12/11 00:12"
+  ],
+  [
+   "DOJ charges three executives in alleged $2.5 billion Nvidia chip smuggling scheme linked to China - El Cronista",
+   "https://news.google.com/rss/articles/CBMiygFBVV95cUxONV91a3JYUVRJMVYycG8xZXFHVlp0aUFOU2k2TnRaN2VIQkp4QTVPWXl1NHVpZk12Nmk2QkFCZVJqT09vNDAyNlRBSUtsZFR5SmxpOFhITHljR3BVQjVmc3pfTXZvRElJQjRaZFpuWm5HOUlyVndBTHAzVDhRaEUwZ0hZYjBTT0V5UjA0WFdqUExuWUpjdk5faEJ5Q3gyWWk1a3lGcDhmUGxjWVRyZDFxTGN6X1Jyc0xxMjFITklaZWd6SlFlWExfcGF3?oc=5",
+   6,
+   "12/11 00:15"
   ]
  ],
  "avg_fh": null,
