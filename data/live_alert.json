@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T16:49+09:00",
+ "at": "2026-12-10T16:52+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -191,6 +191,10 @@
   ],
   [
    "news",
+   "aichiprevenuesurges245whilenan"
+  ],
+  [
+   "news",
    "futuresfallasnvidiafiles10qcpi"
   ],
   [
@@ -316,6 +320,12 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBobE9GTjdFVU5zdi1kb0haaDFfNGRuRmJsLUNRandTbkR2SkgzVDNhNHhVVy1fcFdvQ1ppUWFvME8tUkd5SWdud19WWEZtTFB6RmhFZUNxVzFZWFh0ZC1xN3lLX1piQ083XzFlYTlHYkk4Q0JT?oc=5",
    14,
    "12/10 16:49"
+  ],
+  [
+   "AI Chip Revenue Surges 245% While NAND Spot Prices Plunge 20%: The Semiconductor Supercycle's Diverging Temperatures - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IYlctTkkxR3hOanFjcURRckg0WUl1WjBwSF9mTU5uU1dSZmVGNkEydDlqemQ5OUJPUDRfVG50ZTROYy1IS3pxZGRKTDdNUFJnTlNLY2xtZXNRZVdJV0RGWTJ4ZVFiNi03UjFqR1EyUFpIQWFwYUE?oc=5",
+   17,
+   "12/10 16:52"
   ]
  ],
  "avg_fh": null,
