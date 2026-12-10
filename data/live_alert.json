@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T00:00+09:00",
+ "at": "2026-12-11T00:03+09:00",
  "date": "2026-12-11",
  "alerts": [],
  "stocks": [],
@@ -107,6 +107,10 @@
   [
    "news",
    "nvidiafacessecdojcommerceandst"
+  ],
+  [
+   "news",
+   "megaspeeddeniesemployingexecut"
   ],
   [
    "news",
@@ -523,12 +527,6 @@
  ],
  "night": [
   [
-   "TSMC Dropped 12% in a Month. Chip Stocks Were Pricing “Almost No Forward Earnings Growth,” per Morgan Stanley’s Mike Wilson - TIKR.com",
-   "https://news.google.com/rss/articles/CBMinwJBVV95cUxNSVRIR1diNnBETWJOVG9iSS1VTGRrbGFZZWNPM2NuZll3dW96SVZXZnJqLTZ3SGpMUnNDekhhTjZ2ZlNzZERmSVBiTG5aT0xfWWFwcFVRbVJqZ0FkLUhRLWxOYTBpT3Q0dmo1cFFPZGoxbE9LVUhlV1l1MFpKejVsVjFmQUcxV0pkUGRmZXJHMnk3UHhrUERBZ3UtdThuVmVqN3I4TjViU2Z0akg5YVFTeDl1WUJGdXZGbGN4LUF5bnRHTXhMTm54bGpHQlIyR01FNVg5WjZSbXVzQ1RjdklJOFFVcHV4Q3V6amdfc29XVlRNSlFtdlg2SWFnb0FXdXRPdDYyOV84WUNHdkdKVjg2WHplWmRXWVhFODlOcWpfQQ?oc=5",
-   15,
-   "12/10 23:00"
-  ],
-  [
    "Edward Dowd: Fed policy error as curve prices slowdown, supply shock, AI credit stress - Traders Union",
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQUpvc0lId2dlM184M0N2QmlpYTZ3TUxlNnF3WFRTTW9EcDc1QzFpM0VUUTdDdk9KWWx1bURabzNQeWd5bUpqRU80bklTcnBXRjhfbkVCc3p6Q3FoLTBNQl9jTlVqbUM0SllZV1puVkttRVRYM1B2LTRtVndzeVpnYWMyNGJuYURD?oc=5",
    15,
@@ -641,6 +639,12 @@
    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Wc1hLRWdRSDZ0R1B0VGZUQjJFdHlNanBoVGUxdGNLQ0ZqX08tQ0YxM3FaSUQwV0FXYnFwLW5aWnZsTG1Bb2JxWXBadDFDSHRYaW1oWXVIRFlkX0x6aG8tRWY0Y1hKU1ZGTjBONHl3?oc=5",
    19,
    "12/11 00:00"
+  ],
+  [
+   "Megaspeed Denies Employing Executive Charged in Chip Smuggling Case - BeritaJejaring.co.id",
+   "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BZjVjXzhGSXNlWmlUdExaZDRsekk1WnFBTVR4d0JiT3NER3pxUWpHbTREYzVMNTVQUGcwNTNoYWdjTks2OWRIYzhKRGRfelZMR3J6YzRjdWVCcHBqakFJbGVxeENHUUxsWDBZakpUMFZJTnVqTWpn?oc=5",
+   12,
+   "12/11 00:03"
   ]
  ],
  "avg_fh": null,
