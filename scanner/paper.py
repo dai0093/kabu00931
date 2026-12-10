@@ -6,7 +6,7 @@ import yfinance as yf
 from core import CAPITAL, MAX_POSITIONS
 
 SLIP, ETF_FEE, TAX, FILL = 0.001, 0.0005, 0.20315, 0.998
-START = "2026-10-09"   # 試運転の開始日（この日の終値判定から）
+START = "2026-12-11"   # 試運転の開始日（2026-12-11に記録を削除し、①の持つ割合に一本化した規則で1からやり直し）
 
 # 検証6の後半（2024-01〜2026-10、未使用期間）の成績：比較の目安
 EXPECT = {"win_rate": 35.2, "pf": 1.76, "trades_per_year": round(162 / 2.77, 1),

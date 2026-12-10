@@ -789,7 +789,7 @@ function render(){
    <div class="note"><a href="${safeUrl(LT.source)}" rel="noopener noreferrer" style="color:var(--dn)">市場リスクダッシュボードで詳細を見る</a></div>`}
  // 試運転
  const P=PP,pe=document.getElementById('paper');
- if(!P||!P.curve||!P.curve.length){pe.innerHTML='<div class="empty">試運転のデータはまだありません</div>'}else{
+ if(!P||!P.trades||!P.trades.length){pe.innerHTML=`<div class="empty">${P&&P.start?P.start+' から1からやり直し中。まだ取引はありません':'試運転のデータはまだありません'}</div>`}else{
   const L=P.curve[P.curve.length-1],own=L.value-CAP,nk=L.nikkei-CAP,E=P.expect;
   const wr=P.closed?P.hit/P.closed*100:null;
   const tk=P.trades.filter(t=>t.taken),op=tk.filter(t=>t.status==='保有中'),ev=op.reduce((a,t)=>a+(t.last-t.buy)*t.shares,0),sk=P.trades.filter(t=>t.taken===false&&t.status!=='不成立'&&t.status!=='待ち').length;
