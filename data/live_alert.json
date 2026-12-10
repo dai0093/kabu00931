@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T16:39+09:00",
+ "at": "2026-12-10T16:43+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -208,6 +208,10 @@
   ],
   [
    "news",
+   "nvidiaquarterlyresults10qfilin"
+  ],
+  [
+   "news",
    "ssdはまもなく値下がりramは様子見nand価格が20急落"
   ],
   [
@@ -286,6 +290,12 @@
    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuOUJ5b2s3b1hTSk9BaHk3Q1gwTHJuZnlDNzF5b01XeXFldGNiQ1FKN2xUV1BMaFVpWjltU214ekRfa2kxX1hmRUlTeFBIYy1JWkE?oc=5",
    3,
    "12/10 16:33"
+  ],
+  [
+   "Nvidia Quarterly Results: 10-Q Filing Delayed, Internal Controls Inadequate - Basic Tutorials",
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ0ZzQTFLVUV1R3NmeXBlLWJYcGhURzA2eWsxTWdENkp4LThkcjRXdmFYMVRHUkRvRDJJREEtUzM4SmVIMDhWcUx0RDAtLVg1dGQ3bmpQRFg0TEpzOXp2S1l4bER5NjhvSGNSLU4zZjhuVi0xbXBfZDRDckNzMExibE1PdnhKenk1QlF6TVFma292d3BRNEhCaDVkZmtUUWN3cUJPS3FlRndvV28?oc=5",
+   5,
+   "12/10 16:43"
   ]
  ],
  "avg_fh": null,
