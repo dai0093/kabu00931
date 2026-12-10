@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T00:22+09:00",
+ "at": "2026-12-11T00:25+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -296,6 +296,10 @@
   ],
   [
    "news",
+   "ddr5chippricesfallforfiveweeks"
+  ],
+  [
+   "news",
    "coreweavesharesfell3afternvidi"
   ],
   [
@@ -569,12 +573,6 @@
  ],
  "night": [
   [
-   "CoreWeave shares fell 3% after NVIDIA warned ne... - Pluang",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxORlJXbXNCMDQ3QWw5ZVp0WkJzajJYVWJ3NHJXT0ZYdEhOQ0N2emtTOEtxLUY2ZHpFdmxvbkxPM281bEFVOUt0Z1B0djRrbHhqVTlYQnVHdldSU3NZZVFTRl9LcjJ6bTJsLWVZR1l1YlZyNFR0OWdpa21IX2xiU0U2NDI3SG1zbHc?oc=5",
-   2,
-   "12/10 23:38"
-  ],
-  [
    "CoreWeave Stock Falls as AI Infrastructure Debt Concerns Mount After Fed Rate Hike - Wisevoter",
    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdGJKWngxdmFoZFlLQkdBNjAzODZjcm54RU9Cak44TjFIdVJ2M1FsemV2cWtralAybEp3ekF0S2ZSOFBVMHl3WGN3MFBqVWs5VHU4RHdTVDMxUW5GRFlDZGRXbGh5UzhUOTJMTWNENFNrUG42N0R5T2R6eHFva1dqYjZVV1oyZG9kSDR1aDZxYw?oc=5",
    6,
@@ -687,6 +685,12 @@
    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mUUhpUmROSmJmODhpSVUwckU3ZUExTW9ac0V2NXBtM252M2libTd0ODVrWFNkbE82VFQxQTc2TnJzQ2dYaWpENEkxRDlObUdOZnRGWWN1QkU0WUVRQ2F3SFFBazA1UWd1WTQwT09HUFNmMnpzX1NZTg?oc=5",
    12,
    "12/11 00:22"
+  ],
+  [
+   "DDR5 chip prices fall for five weeks in a row, but don't get your hopes up - Notebookcheck",
+   "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeEZaWjE5Q3RlWG5uY3M4LTZSZW1lZ2tmSUVlTmFGRHdWamtWTS14NVlta1R5cHlzZUZ0M3hyNlhUcmJMWl9lZFFsdlFyMkRfMmVQNEJ3Q0YxbkpNYnRFa25tSkNGMjVBMndyamFXTGlsYkpuU3RDaFFpdUdoRmxsTjhLOURja0VIYUUyLXdJLU5qcGxFLUNDT3VBcklNZ21YUmZ5MVhQUG5fNzN3c1cyMXQyWldYQWR5Q1E?oc=5",
+   5,
+   "12/11 00:25"
   ]
  ],
  "avg_fh": null,
