@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T16:52+09:00",
+ "at": "2026-12-10T16:55+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -116,6 +116,10 @@
   [
    "news",
    "watchnvidiafilesdelayed10qrepo"
+  ],
+  [
+   "news",
+   "mywarningabouttheaivaluationth"
   ],
   [
    "news",
@@ -326,6 +330,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IYlctTkkxR3hOanFjcURRckg0WUl1WjBwSF9mTU5uU1dSZmVGNkEydDlqemQ5OUJPUDRfVG50ZTROYy1IS3pxZGRKTDdNUFJnTlNLY2xtZXNRZVdJV0RGWTJ4ZVFiNi03UjFqR1EyUFpIQWFwYUE?oc=5",
    17,
    "12/10 16:52"
+  ],
+  [
+   "My Warning About the AI Valuation Threat from China Already Confirmed - MishTalk",
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWUdyb3hrNlJ4eWJZbWpOMjBxcnlNejdZRUJxMUQ2X1QzQTJKM21GMU55SWpPSXZZM3ZuYXN1SENQa3ZuWDhjYnpQRDJaUE01UUVYOVY0UjJZZjBhb2JtSHdKaTVKdjZxMUdORHFISTBoMXJPQjJ2SWdIVUxwWGdoZjBtdmdzSGJRemtrQmplNi1sTWFrTWdlUlFGZmJ3R2JBVGFj?oc=5",
+   4,
+   "12/10 16:55"
   ]
  ],
  "avg_fh": null,
