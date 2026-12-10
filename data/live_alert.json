@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T16:43+09:00",
+ "at": "2026-12-10T16:46+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -50,6 +50,10 @@
   [
    "news",
    "micronfaceslimitedmemoryoversu"
+  ],
+  [
+   "news",
+   "usagenciesinvestigatenvidiaand"
   ],
   [
    "newspush",
@@ -296,6 +300,12 @@
    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ0ZzQTFLVUV1R3NmeXBlLWJYcGhURzA2eWsxTWdENkp4LThkcjRXdmFYMVRHUkRvRDJJREEtUzM4SmVIMDhWcUx0RDAtLVg1dGQ3bmpQRFg0TEpzOXp2S1l4bER5NjhvSGNSLU4zZjhuVi0xbXBfZDRDckNzMExibE1PdnhKenk1QlF6TVFma292d3BRNEhCaDVkZmtUUWN3cUJPS3FlRndvV28?oc=5",
    5,
    "12/10 16:43"
+  ],
+  [
+   "US Agencies Investigate Nvidia and Megaspeed, Filing Reveals - Tempo.co English",
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVlMxU2VxV3VaYTYwRUhYMGliVUxEYnV4SjlUSURWMU5ZTXJ6bDQ1Rjc1MC1xOGx4SWxJZjRNNVhFT2VhTFJfUThWU2ZPR0s2cW9MTUxSSnY2cEdSZ2x2TmZxZ19Sa3MwMjVFaUwzTEg4MkotMUZRbVp5RnpfZ0FucEhsUmFfVG40clV3U0IzaXI3YU9DRUhN?oc=5",
+   10,
+   "12/10 16:46"
   ]
  ],
  "avg_fh": null,
