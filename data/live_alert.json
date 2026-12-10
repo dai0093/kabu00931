@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T23:38+09:00",
+ "at": "2026-12-10T23:41+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -397,6 +397,10 @@
   ],
   [
    "news",
+   "nvidiafaceschipdiversionprobea"
+  ],
+  [
+   "news",
    "nvidiasmugglingwhistleblowercl"
   ],
   [
@@ -554,12 +558,6 @@
  ],
  "night": [
   [
-   "Palantir alums hit $1.35B valuation betting on what AI coding tools miss - TechCrunch",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWhYRkUwRVYweHRpbk1uVlNCb3luZ1dnRUYwU0c2OG00RUlJNHdqTGJKM2o2UzJ4bzlzcmdwMU9PMllGN1pISW1UZDgzOW5KWVI0Y2lfNmdwZldiRGdHRy1RaUdqLVEyS1dIcG1vVmszUjYyOURYU2hUdzJqeHhrSkluNHlBU0N3RERoeEVmZHpOZ2ZUaHFWcGQwS2loaTRyOVZETjJ2V1dBdw?oc=5",
-   4,
-   "12/10 22:04"
-  ],
-  [
    "Here are Thursday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Target, Five Below, Pfizer & more - CNBC",
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM1dNLXRkYWY2TGszbkpxYTBBRDRGeTUyMzhqd2I1cllGS3hBWTdaWGhVUE5ITl9xbmhuOVFVdVZTNzVpeTFzX2c5SVhjRlpCWnRSLXl1SlZYQW5aUkN0RXlCdGt0RGp5Y2ROcWtHNzlxT0FSU0RBYU9maGkzSVpUZG5abTJ3NjAxYVM3X1NR?oc=5",
    1,
@@ -672,6 +670,12 @@
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObVhnb3B5bVBLODRjdDJwRk5zT0dNYnZteVlmRFh1WDdiOXQ3REVnUVJDeDVudDJYZ0I4ZzFsel9aYk5jcTFaY3ZnbDlzeG9Zc2RqTTZUUGhfSHVfYmRTYVZUV3hyWTVycFZuOWluSGVWb0o2TnZaMjlyTDFyNmlLT2pwNm1Zcm9Q?oc=5",
    5,
    "12/10 23:38"
+  ],
+  [
+   "Nvidia Faces Chip Diversion Probe as China Black Market Prices Surge - Limapagi",
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfZzY4TU1NZm1GbEJFOVhRN3U0cjZ1UlUxYVlzYUxvdWl6X1ZMMzBFMi10V3ZRa1NaOGI0ME9MNTdRSU5nN1JGdVVZNWE0T1ByTFdOOGUzUVVqUVFpN2J0c2F0NHMtM3VnVkVMSQ?oc=5",
+   25,
+   "12/10 23:41"
   ]
  ],
  "avg_fh": null,
