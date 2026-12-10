@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T23:35+09:00",
+ "at": "2026-12-10T23:38+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -307,6 +307,10 @@
   ],
   [
    "news",
+   "coreweavesharesfell3afternvidi"
+  ],
+  [
+   "news",
    "marketchatterchineseexecutivec"
   ],
   [
@@ -333,6 +337,10 @@
   [
    "news",
    "nvidianvdastockpriceprediction"
+  ],
+  [
+   "news",
+   "hedgefundexposuretoglobalaisto"
   ],
   [
    "news",
@@ -505,6 +513,10 @@
   ],
   [
    "news",
+   "coreweavestockfallsasaiinfrast"
+  ],
+  [
+   "news",
    "nvidiachippricessurgeinchinabl"
   ],
   [
@@ -541,24 +553,6 @@
   ]
  ],
  "night": [
-  [
-   "Cramer Warns Data Center Stocks Face Power and Financing Hurdles as AI Buildout Slows - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LYVFBSWRfdE1EekQ1NlVIcmxlcUpmVjVJZ3RUTjllWXBSVlNVdXNyMkNubHRrR01BV3VOQmR3TlFwdjhsT3ZRMDhuQWJSN0pfTVJKZ0xNUTlZdDZMSm1fVkJwTzlaZVpaOC0zOTdxUTZpRWgyaEE?oc=5",
-   8,
-   "12/10 22:04"
-  ],
-  [
-   "Oracle’s default insurance costs top $400,000 as AI spending tests its credit rating - JournalArta",
-   "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdGE4UjhaMW9xZVFGRmF4MVdNWGhJSVZBc2JPSmw2UHFwOEFKYWF0dFNVbk5xLXV4cDh5b3JOTkI5NW9LMzBfYzhqYmplRjZtVHlxRDAtTGExY2N0Y0lWZ2swWkNlRnA5RWVDMERCbTc1enFWUk5sYVdTVkw2OEtMbHR1eVJKUlFOS2NxYnhJWDl4ZFU2NDhhT1h5aERaVkFSTFh4VXlyZm14T0VselJCV2oxWWxoQzd0bzh1Nw?oc=5",
-   9,
-   "12/10 22:04"
-  ],
-  [
-   "Micron slips as memory market shares fall and chip stocks weaken - JournalArta",
-   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWlyZkdzRzV4Ul9VTk9ka0VPemthekQ2TUd3QnB5Z2hhdUFjblFjUENVYmhUY2tsYVViUFFuMlgzc003UHhWb2d0NERQa2dJR3U2YzJVb3RYRERWQkttNENkWUhXcFNiVUMtckk2UkV4RGl1cktsQ2lhY1l0ZUhjekJ4Y2dGQ1BlbzFfWkJYRmYzTnJ0T1RMZDNtUnIyQloyOGJTSExR?oc=5",
-   7,
-   "12/10 22:04"
-  ],
   [
    "Palantir alums hit $1.35B valuation betting on what AI coding tools miss - TechCrunch",
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWhYRkUwRVYweHRpbk1uVlNCb3luZ1dnRUYwU0c2OG00RUlJNHdqTGJKM2o2UzJ4bzlzcmdwMU9PMllGN1pISW1UZDgzOW5KWVI0Y2lfNmdwZldiRGdHRy1RaUdqLVEyS1dIcG1vVmszUjYyOURYU2hUdzJqeHhrSkluNHlBU0N3RERoeEVmZHpOZ2ZUaHFWcGQwS2loaTRyOVZETjJ2V1dBdw?oc=5",
@@ -660,6 +654,24 @@
    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PcWx3R0czWTczZC1tOURVNFR2OGhTVTFZeUtmWjYxSXBJZzVUdExDVTZVeXZELWg5cGszNUhQZlRnZ0NHelVKWndYQzBKZXN5MWpwYlN4WW05cTF4Q1E?oc=5",
    21,
    "12/10 23:28"
+  ],
+  [
+   "CoreWeave shares fell 3% after NVIDIA warned ne... - Pluang",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxORlJXbXNCMDQ3QWw5ZVp0WkJzajJYVWJ3NHJXT0ZYdEhOQ0N2emtTOEtxLUY2ZHpFdmxvbkxPM281bEFVOUt0Z1B0djRrbHhqVTlYQnVHdldSU3NZZVFTRl9LcjJ6bTJsLWVZR1l1YlZyNFR0OWdpa21IX2xiU0U2NDI3SG1zbHc?oc=5",
+   2,
+   "12/10 23:38"
+  ],
+  [
+   "CoreWeave Stock Falls as AI Infrastructure Debt Concerns Mount After Fed Rate Hike - Wisevoter",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdGJKWngxdmFoZFlLQkdBNjAzODZjcm54RU9Cak44TjFIdVJ2M1FsemV2cWtralAybEp3ekF0S2ZSOFBVMHl3WGN3MFBqVWs5VHU4RHdTVDMxUW5GRFlDZGRXbGh5UzhUOTJMTWNENFNrUG42N0R5T2R6eHFva1dqYjZVV1oyZG9kSDR1aDZxYw?oc=5",
+   6,
+   "12/10 23:38"
+  ],
+  [
+   "Hedge fund exposure to global AI stocks falls to lowest since August 2025 - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObVhnb3B5bVBLODRjdDJwRk5zT0dNYnZteVlmRFh1WDdiOXQ3REVnUVJDeDVudDJYZ0I4ZzFsel9aYk5jcTFaY3ZnbDlzeG9Zc2RqTTZUUGhfSHVfYmRTYVZUV3hyWTVycFZuOWluSGVWb0o2TnZaMjlyTDFyNmlLT2pwNm1Zcm9Q?oc=5",
+   5,
+   "12/10 23:38"
   ]
  ],
  "avg_fh": null,
