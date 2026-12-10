@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T23:47+09:00",
+ "at": "2026-12-10T23:50+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -356,6 +356,10 @@
   ],
   [
    "news",
+   "micronstockwasdowngradedon2028"
+  ],
+  [
+   "news",
    "nvidiasjensenhuangpayslashedto"
   ],
   [
@@ -365,6 +369,10 @@
   [
    "news",
    "nvidiasdelayed10qreportapositi"
+  ],
+  [
+   "news",
+   "megaspeeddeniestiestoexecutive"
   ],
   [
    "news",
@@ -562,18 +570,6 @@
  ],
  "night": [
   [
-   "Tech Stocks May Rebound Before Another 2027 Selloff, Warns BCA's Peter Berezin — AI CapEx Bust Risks Trig - Benzinga",
-   "https://news.google.com/rss/articles/CBMiggJBVV95cUxQVTdpcDB4d0UtRk1weGxZTndZSkx3NEVkbEoxVlR6LTlqazlINHg0R3ZzNGo4cHpMNEp4OUxXMlpRQWhsbXM5ZEx5WU1nSXFwSEhIajN2Y3E0TEprOFByc3hKQkNnZ0R1S2RBVHRKdmd1bEFYR2J4aFlRM0hZb1hPV1dxejE3WGZ1blpTNXZPdVBvV0R4T05Yai1vOUktblhIRlE1eGhrTEhwRFdmc2F6eTBDV3UwaVlzTHl6RnlZNmlsbkwza3RvS3BrVDFwcmhVTmp1aW5wVU5jeG9HZ0VpZWl4TVRJcTNwNG9sZnNhQlJFWDFOUk93Z3dIYjRKRVNPZnc?oc=5",
-   6,
-   "12/10 22:10"
-  ],
-  [
-   "Nvidia's Late 10-Q Is In The Clear, but Federal Probes Keep the Stock Cheap. Here's the $950B Risk Nvidia Investors Should Watch Now. - Barchart.com",
-   "https://news.google.com/rss/articles/CBMigwJBVV95cUxQY0NwMXhVaklhek43bW93bTdCN1kwZjFtQXd6Q1lIMjBGZXdHdVRubGtYLUEwdnVna1NucmV2NEgzRTd1bnUwWWZDbmwyeHBUeXhlWGt2dU1tejktQXpycHVZa2dBem9sTG9sVmJiZFNzeXkxY3lLR3RjSld3SFE3eFJjQzJNSjNmOHlaMWs1TWNRdURWRklsS1A3dEtWZnhFTTRhRW0yU0wwekc4Sk1QbjJyRDdYMjJ4VERiS3FKYzU1SUJlaXQtN2hyZDctOTNWYUhWMzlHRmszUW0xbmNCbjZ4LTJkT0l2UmRDRG9iT25YUFBSUDVCRElUeHQzSTV3T0RB?oc=5",
-   12,
-   "12/10 22:23"
-  ],
-  [
    "Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns — former sales director was fired because of subpar performance, company claims - Tom's Hardware",
    "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNN0Q5Wk5lRlI3S1N0MEJaeDM2dmY2RE5sQ2NEc3BjZFBwM0p4d2NGTUNwQ3VtcG10dVJxb05QeDgwTmJXM2VoQ0NLaExCaVEzQnk5SlFQa1U5MXlBVGtCYUdWdEswbU5zUnZuOUhKdjNTYlptRXVhNVZZOUJZdXd6X3kyek16LTUtdDA3NjNlUlVWSXdoZWdISU01VVpHNW1RNXVzbnhaSUJNNjFtYkJfbHA1RFNtZ1FkVlNrcm1zdkp1anVCS0k5OVRSdkQ3RVBUZko0WEZoMXc3QS1sMURFTXk5ZTlXS0FPcGxmVGN0NTg2bzJRcEVqemlRc2gwd29keHpQbXN3Y2RhcHUwMHh4NlZ5aGR3ejJyVTRIMUxGVFZTWHRoSW15RFlwOHBEVlFTMVRuamRDbHc3VXVZNi0tUGlFZ0FSZ1FOVEx4aEw0VFJmOHBMby1Udk9kZWg?oc=5",
    3,
@@ -680,6 +676,18 @@
    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWTNGY2NhY25ib3dFaTNTOEJfZWM1WVN4YUZZQ0lxX3ROaEZVN2pYbzlPWVNiREFRekFkZTRNVkxOQ0JUM2IzQzA3c3NBQlpKVmVkYkpNTzNTMmZLRkxzZVBMU08tNG1KS2Q3SmNPbWZwTUNRd3hoV1h6cmJDNWtfeGFGMzhyRGRJYkRQWTd4LXYyekJzdkQ5QlROQUIwV19fa0ltWHNTLTg2ZERhWTZSSU1oUWxYSm9NTHdFaQ?oc=5",
    4,
    "12/10 23:47"
+  ],
+  [
+   "Megaspeed Denies Ties to Executive Charged in Chip Smuggling Case - cwibc.co.id",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xbUpMdkZsX2V5Z1BPb0o3UDhId2FMT2tuM2VGZWVHdXZwNlVBNlZjVktlWFUySTJZQ0oyRlVXV1h5N0FuT1dILThiSUtZWWZhREFaa0owYmFNcDBNUlFsaFB2dF9Pa0doRkhN?oc=5",
+   2,
+   "12/10 23:50"
+  ],
+  [
+   "Micron Stock Was Downgraded On 2028 Memory Outlook: Boom Or Bust? (NASDAQ:MU) - Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOGRBUHp3THUzSmZKUXdaVFFKZkt0NlpHb25PWl92aHhDaHd2bzlQc0YzYjZEZUM1azc4OUs4UEZMdFgySmVkcDhLR2xjcHB3dnNSZXBLNGlCUkwxa2l0UHZVem9JRmw2T0ppOXJXUG5McHVSb0NCUW5CR3Y0VGt3bllHVXVrTmJfN0VzUmdSR2dEQlhJQmJacUJHT1oxMFVfTE5UUUxvdw?oc=5",
+   5,
+   "12/10 23:50"
   ]
  ],
  "avg_fh": null,
