@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T13:01+09:00",
+ "at": "2026-12-10T13:05+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -15,56 +15,63 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Futures Fall As Nvidia Files 10-Q; CPI Inflation Due - Investor's Business Daily（26分前）\n・Nvidia files delayed 10-Q; CEO Jensen Huang’s base salary reduced to $1 - Investing.com Australia（29分前）\n・Nvidia flags probes, lawsuits, possible export penalties in delayed filing - شبكة تواصل الإخبارية（23分前）\n・N",
    "prio": "5"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "13:05",
+   "title": "【AI株 急落の予兆】",
+   "body": "【ゆっくり下げ】7銘柄の平均がその日の高値（09:10）から-3.0%。検証105：急落日15/15で出た（空振り16/45）",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 27120.0,
-   "fh": -4.2,
-   "fp": 1.8,
+   "px": 27065.0,
+   "fh": -4.4,
+   "fp": 1.6,
    "hi_t": "09:05"
   },
   {
    "n": "キオクシア",
-   "px": 9627.0,
-   "fh": -4.9,
-   "fp": 3.2,
+   "px": 9611.0,
+   "fh": -5.1,
+   "fp": 3.0,
    "hi_t": "09:10"
   },
   {
    "n": "イビデン",
-   "px": 5943.0,
-   "fh": -4.9,
-   "fp": 3.9,
+   "px": 5902.0,
+   "fh": -5.6,
+   "fp": 3.1,
    "hi_t": "09:10"
   },
   {
    "n": "フジクラ",
-   "px": 2421.0,
-   "fh": -2.2,
-   "fp": 1.7,
+   "px": 2414.5,
+   "fh": -2.4,
+   "fp": 1.4,
    "hi_t": "09:05"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8101.0,
-   "fh": -3.2,
-   "fp": 0.2,
+   "px": 8089.0,
+   "fh": -3.3,
+   "fp": 0.1,
    "hi_t": "09:05"
   },
   {
    "n": "ソフトバンクG",
-   "px": 3527.0,
-   "fh": -2.9,
-   "fp": 7.3,
+   "px": 3522.0,
+   "fh": -3.1,
+   "fp": 7.2,
    "hi_t": "09:15"
   },
   {
    "n": "半導体ETF",
-   "px": 3132.0,
-   "fh": -2.6,
-   "fp": 1.3,
+   "px": 3127.0,
+   "fh": -2.8,
+   "fp": 1.2,
    "hi_t": "09:05"
   }
  ],
@@ -90,6 +97,10 @@
    "usstockfuturesturnsharplylower"
   ],
   [
+   "B",
+   "2026-12-10"
+  ],
+  [
    "news",
    "jensenhuangtakesa1paycutasnvid"
   ],
@@ -112,6 +123,6 @@
   ]
  ],
  "night": [],
- "avg_fh": -3.6,
- "avg_fp": 2.8
+ "avg_fh": -3.8,
+ "avg_fp": 2.5
 }
