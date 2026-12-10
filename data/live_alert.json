@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T18:04+09:00",
+ "at": "2026-12-10T18:08+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -120,6 +120,10 @@
   [
    "news",
    "nvidiasdelayed10qrevealssecdoj"
+  ],
+  [
+   "news",
+   "newchipsmugglingindictmentreve"
   ],
   [
    "news",
@@ -290,12 +294,6 @@
  ],
  "night": [
   [
-   "Apple Adds the Most Market Value of Top 25 Companies in 2026, While Nvidia Posts the Largest Decline - Wisevoter",
-   "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM3E4X3daVHZvem5lb016c1NHLUFRTW9RbTdIOHFuWWJFakpvRkhJcERTclptNWVGZk9WSWRhUkFwbkpEYWdtMEt1Nndvc05ldjlUUXQ3c3FpMUVIVnhnVlBpYVdCQTNKeTg3SUtEZnMweHR1ZkRYSDdUYk5KeWlZa2Q4TDFWUmV6dTVuZXFXQmNjN0k?oc=5",
-   7,
-   "12/10 15:55"
-  ],
-  [
    "Takeaways from Nvidia's delayed quarterly filing and CEO pay cut - Awani International",
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVXdjbzc5SGUzb3dhOWctTzhRbGd1Wl9kQ0toNmVzUHAzLWEwam1zd19hdFEzNUtXc0cwOVFYZVU4eWs3ZHYxY3VvVWhQNW1INDVqbEROT2VBS0FleUhCMDJyaHc3Y19VSnYzQkstUW4tX2pYeThtM1BKNGFha0VxMFVYZlQzMVh3cURRSmFOZ09IbWxKTGgxX01vTFhnUThnN1ZvUlFFYWZwNmZXcXc?oc=5",
    2,
@@ -408,6 +406,12 @@
    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWjVHUXFMa2VYN0JaYlpzTktqT2VmYjFLZm5fMUxWbzV6MGhhclZ2UFpodS1WMzBqT01NbjhnNi1EMW1VTGdwdVF3YUVWNFQzMzY1NU9rN292aG5Ia1FCcXpBMWJOaGxtUElJWDRvZERwTFplY3UzOVBpcGNqY2V1bU9FVlFVMUpUbk9ScVlFcmZRUWxUSUYwMzVsaXRvZDl1WkpMaGF6eHlPREVXclFaNVNIXzJ3REQ3emg3Ti1iVm5YOC1Wc3Q1dURhakxhdw?oc=5",
    3,
    "12/10 17:58"
+  ],
+  [
+   "New Chip Smuggling Indictment Reveals Increasingly Complex Web of Deception - dominotheory.com",
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxORTNTeGlGSWpJT1E4WlBOQUNVQS1xM2pwalhKUmxwTnIzaHg5WFFMcFcxRVlvRU5SQXJxNmpua2U1TmZwZEhkRWRhTElNSU1JQU8zbFJIa2JybFpEUXRlZERpUHRka29hTzQ4dnU0LXo3ZVRMeG5tc1ZoZGtod3ROa1JEV29EOVh2UXNLZkpsUXdfRWRSX01NM0Nqb1A0QjFxemE4?oc=5",
+   1,
+   "12/10 18:08"
   ]
  ],
  "avg_fh": null,
