@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T18:36+09:00",
+ "at": "2026-12-10T18:39+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -79,6 +79,10 @@
   [
    "news",
    "nvidiafilesdelayed10qrevealing"
+  ],
+  [
+   "news",
+   "bloombergcutsaiinfrastructures"
   ],
   [
    "newspush",
@@ -314,12 +318,6 @@
  ],
  "night": [
   [
-   "Nvidia Quarterly Results: 10-Q Filing Delayed, Internal Controls Inadequate - Basic Tutorials",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ0ZzQTFLVUV1R3NmeXBlLWJYcGhURzA2eWsxTWdENkp4LThkcjRXdmFYMVRHUkRvRDJJREEtUzM4SmVIMDhWcUx0RDAtLVg1dGQ3bmpQRFg0TEpzOXp2S1l4bER5NjhvSGNSLU4zZjhuVi0xbXBfZDRDckNzMExibE1PdnhKenk1QlF6TVFma292d3BRNEhCaDVkZmtUUWN3cUJPS3FlRndvV28?oc=5",
-   5,
-   "12/10 16:43"
-  ],
-  [
    "US Agencies Investigate Nvidia and Megaspeed, Filing Reveals - Tempo.co English",
    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVlMxU2VxV3VaYTYwRUhYMGliVUxEYnV4SjlUSURWMU5ZTXJ6bDQ1Rjc1MC1xOGx4SWxJZjRNNVhFT2VhTFJfUThWU2ZPR0s2cW9MTUxSSnY2cEdSZ2x2TmZxZ19Sa3MwMjVFaUwzTEg4MkotMUZRbVp5RnpfZ0FucEhsUmFfVG40clV3U0IzaXI3YU9DRUhN?oc=5",
    10,
@@ -432,6 +430,12 @@
    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOckxFVjhqSThEUEpuNVdwaUhqamZha2w4Q2E4TG1rRUdyV2Q5ajRCRzQ4eExuMjA5dF9MX1AyQk81ak5ocW9GcVVGVllObW9ZeFFYZkdYTTY0UGh6cV9HNEU2a2hra3VJUE1mZ21YVEdwcDVHdFpHV1ZqbVpZZ0pDTGFDQmdidVpIMVdzX2lxb195dGR4OXhoUXlzbXp6SjVhYk5NRWNpZG1DV2VPN2Z2Z05qMXJpY0hZ?oc=5",
    5,
    "12/10 18:36"
+  ],
+  [
+   "Bloomberg Cuts AI Infrastructure Spending Forecast by 40 Percent - Demokratis.co.id",
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTE02TWduRGpkaTRDakYzbUJuNXh6RS1Rckk3RVNFampySVJ5MTlrdFNGekc3TlhNMVhTcy1PQXhJWlNEWmtxYmhZTnRxdjhDSTRROENiVjZTclBfR2puRWQ5Tms1WDhiTEdIbUVXWDhwNi0?oc=5",
+   6,
+   "12/10 18:39"
   ]
  ],
  "avg_fh": null,
