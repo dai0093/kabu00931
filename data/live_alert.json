@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T20:49+09:00",
+ "at": "2026-12-10T20:52+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -139,6 +139,10 @@
   [
    "news",
    "nvidiasdelayedfilingrevealsmou"
+  ],
+  [
+   "news",
+   "samsungtodowngradestorageofgal"
   ],
   [
    "news",
@@ -390,12 +394,6 @@
  ],
  "night": [
   [
-   "Nvidia cuts Jensen Huang’s annual salary to $1, CEO forfeits $189 million in stock - Newsband",
-   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOckxFVjhqSThEUEpuNVdwaUhqamZha2w4Q2E4TG1rRUdyV2Q5ajRCRzQ4eExuMjA5dF9MX1AyQk81ak5ocW9GcVVGVllObW9ZeFFYZkdYTTY0UGh6cV9HNEU2a2hra3VJUE1mZ21YVEdwcDVHdFpHV1ZqbVpZZ0pDTGFDQmdidVpIMVdzX2lxb195dGR4OXhoUXlzbXp6SjVhYk5NRWNpZG1DV2VPN2Z2Z05qMXJpY0hZ?oc=5",
-   5,
-   "12/10 18:36"
-  ],
-  [
    "Bloomberg Cuts AI Infrastructure Spending Forecast by 40 Percent - Demokratis.co.id",
    "https://news.google.com/rss/articles/CBMicEFVX3lxTE02TWduRGpkaTRDakYzbUJuNXh6RS1Rckk3RVNFampySVJ5MTlrdFNGekc3TlhNMVhTcy1PQXhJWlNEWmtxYmhZTnRxdjhDSTRROENiVjZTclBfR2puRWQ5Tms1WDhiTEdIbUVXWDhwNi0?oc=5",
    6,
@@ -508,6 +506,12 @@
    "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5",
    13,
    "12/10 20:43"
+  ],
+  [
+   "Samsung to Downgrade Storage of Galaxy S27 from 256GB to Lower Price - TelecomTalk",
+   "https://news.google.com/rss/articles/CBMib0FVX3lxTE83MExiMzlQVUF1MktYRDU4WVdKZ1JHQWRad000aEpRTEw0ZGh0S2ZUWjRydTJBQWxFWEpSTWw1Yk9FV3FYaGs4S1R0SUpPTmNwVlRReTFSZy1UY1pXNUNfU1l2ODdJc0VNVDZfZWFWVQ?oc=5",
+   3,
+   "12/10 20:52"
   ]
  ],
  "avg_fh": null,
