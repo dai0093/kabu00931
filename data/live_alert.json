@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T15:46+09:00",
+ "at": "2026-12-10T15:49+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -140,6 +140,10 @@
   ],
   [
    "news",
+   "jensenhuangfacesfreshusscrutin"
+  ],
+  [
+   "news",
    "crwvirennbisdipasnvidiawarnsne"
   ],
   [
@@ -185,6 +189,10 @@
   ],
   [
    "news",
+   "nvdanvidiasubmitsdelayedsecfil"
+  ],
+  [
+   "news",
    "affordablessdpricescouldbehere"
   ],
   [
@@ -196,7 +204,20 @@
    "nvidiasdelayed10qrevealslawsui"
   ]
  ],
- "night": [],
+ "night": [
+  [
+   "NVDA: Nvidia Submits Delayed SEC Filing, Cuts Jensen Huang's Salary to $1 a Year - TradingView",
+   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSWN2R1NLZkpxTFNNMHlTdUdSWWhlOU9zcWlMY1VyR1l6UnRlZ28wSmJPdjR6Z1BOVHE0eG5BMHRaMUptUjdCTjcza1M5aHBtU2kybTFGTk90S3d1T080aGpLMXNsWndEMENGaXBqQnZfd3EzaVBLamtEUWg0VHZLd0I1UFRndmJhUkx5WXM0eEVuOTdBVmxaRGlSMF85UDlkNUJaMmlmS2psVjU5V2ZhRTJNZWlmZFNPeWZ2TGFOUjlVcWFaT3o3MmVjRU1sV1dJN0doRVl3?oc=5",
+   17,
+   "12/10 15:49"
+  ],
+  [
+   "Jensen Huang faces fresh US scrutiny over alleged China spy links and Nvidia chip smuggling - Open Magazine",
+   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUlJPemYyaEk1WHoyd0xReWtYSjVER3Jqb21qS2NKTkZDdHU0QzZCekNXdnJOa21waXF0RDg2UFhlaTRmNTJnY0M1dXVucDRUODdJc3JJVEtlVlAtVGZNLXZFTXhYR3ZFbkl3azRORXpzSFRISGxPQ2p4V2NKQU5KVXpuakNDSWgzc19lS2FUdlBfMUlQcElsUlhEUDVIdWR5UVU1Y1VvdFpuX2hEVEJMZkJDMDJtajNxQ2Z2TDJrcWIwRXM?oc=5",
+   4,
+   "12/10 15:49"
+  ]
+ ],
  "avg_fh": null,
  "avg_fp": null
 }
