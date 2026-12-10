@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T18:33+09:00",
+ "at": "2026-12-10T18:36+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -75,6 +75,10 @@
   [
    "news",
    "nvidiastockwillslidebelowpostj"
+  ],
+  [
+   "news",
+   "nvidiafilesdelayed10qrevealing"
   ],
   [
    "newspush",
@@ -184,6 +188,10 @@
   [
    "news",
    "jensenhuangsalarynvidiaceotake"
+  ],
+  [
+   "news",
+   "nvidiacutsjensenhuangsannualsa"
   ],
   [
    "news",
@@ -306,18 +314,6 @@
  ],
  "night": [
   [
-   "Nvidia discloses SEC, DOJ and Commerce investigations in delayed filing - Daily Voice Of Asia",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMllJNmhnMWJaMGtxUU8zTUJvNWZVSndsY2x3QkF6NjFLakFQX20tQUQ4bEhCRzVqUGVvQnhSYkpoTlkwSTBIR3R3RmJsa20tYnFKcWFJSXA5bkpXeVllMEIxOF9xUkdRd012LVZ5a1JrVVc4R0hwbXhSWm15LVVOLThfX0lXbWZqQmpocHlab0ZaSVJyUzI0U2tHQWF0Q0pVcXBwVkhLbDBBdw?oc=5",
-   1,
-   "12/10 16:30"
-  ],
-  [
-   "SSDはまもなく値下がり、RAMは様子見？ NAND価格が20%急落もDDR5は小幅下落 - Gadget Gate",
-   "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuOUJ5b2s3b1hTSk9BaHk3Q1gwTHJuZnlDNzF5b01XeXFldGNiQ1FKN2xUV1BMaFVpWjltU214ekRfa2kxX1hmRUlTeFBIYy1JWkE?oc=5",
-   3,
-   "12/10 16:33"
-  ],
-  [
    "Nvidia Quarterly Results: 10-Q Filing Delayed, Internal Controls Inadequate - Basic Tutorials",
    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ0ZzQTFLVUV1R3NmeXBlLWJYcGhURzA2eWsxTWdENkp4LThkcjRXdmFYMVRHUkRvRDJJREEtUzM4SmVIMDhWcUx0RDAtLVg1dGQ3bmpQRFg0TEpzOXp2S1l4bER5NjhvSGNSLU4zZjhuVi0xbXBfZDRDckNzMExibE1PdnhKenk1QlF6TVFma292d3BRNEhCaDVkZmtUUWN3cUJPS3FlRndvV28?oc=5",
    5,
@@ -424,6 +420,18 @@
    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUVRMUExEUXJ6bVAxaWltS1p6VlpFMmxqRTJCcUk1alpoWFk5ZEJVVlhRZ3dJTi1RZVZHNldBVklkbU0ySXdHUXJjS0lBOTc3YWF0Z1FaMzBXVkFremVWWjYyemtMVzZjYWw5T3J1WmdLeWtDLWt6R3VKS0w4RzZ4NkhUZng2d2U3RUREZktSUGNPS3ZCd1Zpb0hB0gGfAUFVX3lxTE4tejlXbzRpZUUwbWhEai1VN2YtYUJjQXltUlFnSmE2WF9KX21CemZPOVk1MjRFMkNuTUlEcGFWZVB1OU9QQzFheFBWcDFoTlVzemFUN1Bkd2dJMFlUSVRCbTNVVXJ2a3h1Zlc5STY5bml4TDlZUGlyTzJ5VnREWlVYUm13SEpPczFlZVVZeWlHck9kckVQTm9peDhONFpFcw?oc=5",
    8,
    "12/10 18:33"
+  ],
+  [
+   "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1 - Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRHNIaUcwd2ZVNjdoZnozSHJIbWRmRHBLX0FmVXJBY1M1TXpZMHNvbGZzSjI3cGEzc0Y5WmF2blZTbTgxMlQzbklvRkF5VXdWQlZzU2xOYm9SMnlRT1BvSDY4YUJ0eHdSdVVFYXlrLVR5QURiSnlsdVR0bnpmdlV3aEFfakNLMFBMN0ZzTUFMMzI5dmNOUzA3UEhNMFhLc1p0djZyam1LYWZ5NjJRMWxPREtVcnlrY1o2Rng2eFVNMUxSc0JJb3AtcHVLUUF6WFdIdm54b3IzbU1XT2ZUV0x6Q252ajU2Qlc0S0htTnZEbFpjOWxheU1LcGYxTzhfWGhuUzRMekFmdG4?oc=5",
+   8,
+   "12/10 18:36"
+  ],
+  [
+   "Nvidia cuts Jensen Huang’s annual salary to $1, CEO forfeits $189 million in stock - Newsband",
+   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOckxFVjhqSThEUEpuNVdwaUhqamZha2w4Q2E4TG1rRUdyV2Q5ajRCRzQ4eExuMjA5dF9MX1AyQk81ak5ocW9GcVVGVllObW9ZeFFYZkdYTTY0UGh6cV9HNEU2a2hra3VJUE1mZ21YVEdwcDVHdFpHV1ZqbVpZZ0pDTGFDQmdidVpIMVdzX2lxb195dGR4OXhoUXlzbXp6SjVhYk5NRWNpZG1DV2VPN2Z2Z05qMXJpY0hZ?oc=5",
+   5,
+   "12/10 18:36"
   ]
  ],
  "avg_fh": null,
