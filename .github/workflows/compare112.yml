@@ -1,0 +1,13 @@
+name: compare112
+on: {push: {branches: [ytd], paths: ["scanner/compare112.py"]}}
+permissions: {contents: write}
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install yfinance pandas
+      - run: python scanner/compare112.py | tee data/compare112_run.txt
+      - run: git config user.name kabu-bot; git config user.email kabu-bot@users.noreply.github.com; git add data/compare112_run.txt; git commit -m ytd; git push
