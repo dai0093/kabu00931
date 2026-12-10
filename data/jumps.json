@@ -1,5 +1,36 @@
 {
- "at": "2026-12-10T09:03+09:00",
+ "at": "2026-12-10T09:23+09:00",
  "th": -7.0,
- "hits": []
+ "hits": [
+  {
+   "code": "285A",
+   "name": "キオクシア",
+   "r": -99.0,
+   "price": null,
+   "prev": 9377,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "キオクシアHD株が一段安 「フラッシュメモリー価格が下落」報道 - 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SdUNCSVI5QXZHNlJBbFVadS1LdUVuTTZYZGFEUlNEUllnUDNVdk5vVnNRN2Z2TU9yMWdGeDliZ2ZRSHhOLWZodVc3ZXJKUi1jSUFGTU9WeDBzSDhPLWNCS0pmZHVpZDNFMnJKYg?oc=5",
+     "date": "Wed, 09 Dec 2026 05:26:37 GMT"
+    }
+   ]
+  },
+  {
+   "code": "4062",
+   "name": "イビデン",
+   "r": -99.0,
+   "price": null,
+   "prev": 5728,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "アドバンテスト株一時4.9%安 NVIDIAが5日続落、イビデンも安い - 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KeFpPODdZWndlQ0JEYW5ROXFKQmZkQU1HUE9TcjZ3YVpkQWJtWTg2bjB1UldUY0laNk8yTnlyemJmV05rMElrbTNCX1FJMnhRcmU3WHNrMlJvUjZ1RFFFX3VkUTlfVHM5c2VNaA?oc=5",
+     "date": "Wed, 09 Dec 2026 01:54:16 GMT"
+    }
+   ]
+  }
+ ]
 }
