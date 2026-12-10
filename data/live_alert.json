@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T00:59+09:00",
+ "at": "2026-12-11T01:03+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -263,6 +263,10 @@
   [
    "news",
    "nvidiadisclosesinternalweaknes"
+  ],
+  [
+   "news",
+   "coreweavenebiusandotherneoclou"
   ],
   [
    "news",
@@ -589,12 +593,6 @@
  ],
  "night": [
   [
-   "Megaspeed Denies Ties to Executive Charged in Chip Smuggling Case - cwibc.co.id",
-   "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xbUpMdkZsX2V5Z1BPb0o3UDhId2FMT2tuM2VGZWVHdXZwNlVBNlZjVktlWFUySTJZQ0oyRlVXV1h5N0FuT1dILThiSUtZWWZhREFaa0owYmFNcDBNUlFsaFB2dF9Pa0doRkhN?oc=5",
-   2,
-   "12/10 23:50"
-  ],
-  [
    "Micron Stock Was Downgraded On 2028 Memory Outlook: Boom Or Bust? (NASDAQ:MU) - Seeking Alpha",
    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOGRBUHp3THUzSmZKUXdaVFFKZkt0NlpHb25PWl92aHhDaHd2bzlQc0YzYjZEZUM1azc4OUs4UEZMdFgySmVkcDhLR2xjcHB3dnNSZXBLNGlCUkwxa2l0UHZVem9JRmw2T0ppOXJXUG5McHVSb0NCUW5CR3Y0VGt3bllHVXVrTmJfN0VzUmdSR2dEQlhJQmJacUJHT1oxMFVfTE5UUUxvdw?oc=5",
    5,
@@ -707,6 +705,12 @@
    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT1djaDB5Vzk2ODZEOFFDRFYxWS1CNVRIVXFQU1lhSk9KQ3RHcGtjcVBrOFBYd1FPR3pqek5BU0VjamhGNVcwR0pVN0MxYWxWNkJMR1ZJS3lIdWpDeC1Mazd5MWl3WEM2LWlBU1dqYkJPVUZYZElINFdSNThBSElPSFJKTlJuWHJGekhCb3JoTl9GelFsekN2NExKQ0xSUTBaemc?oc=5",
    9,
    "12/11 00:56"
+  ],
+  [
+   "CoreWeave, Nebius, and Other Neocloud Stocks Drop on Nscale’s Data-Center Pause - Barron's",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdmRZWFpwQUtQeHc5VXFPV2dDQ2Z1anNSdkZHVFR6WUNOX19mc1JxLUtBZC01OEhNM1dHNElXdkJiMzk2bVVmNFVITjM4d1RobTNob0RtanBMVkNDV1dzS0xDUjVFdC1vX0hCMk1zRjhPaXZtc05iTlZ5RlA3UzVReGxraF9oYUhEbkdKWHNLbw?oc=5",
+   4,
+   "12/11 01:03"
   ]
  ],
  "avg_fh": null,
