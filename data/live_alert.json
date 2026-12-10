@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T17:17+09:00",
+ "at": "2026-12-10T17:20+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -92,6 +92,10 @@
   [
    "news",
    "nvidiafilingfedratehikeremovet"
+  ],
+  [
+   "news",
+   "nvidianasdaqnvdafilesdelayedqu"
   ],
   [
    "news",
@@ -356,6 +360,12 @@
    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcGc3ZUpWWmNXTnVCOFYyX01pRGZlb0prVHFabUlXbDVxYlo3TWFrV054b3ZKQ3J2WnNBUmlPTUhUbzZsbkRCWDQ3ZW51QUp3aExvS19BOWFGcER6QkpzaTE3aXlmTnh6cEFaOXMyWmktVy0tN1g0UW8tSGp2aTllMHNSMkpncDZIcWRqUU5VcC0yU05NZmc?oc=5",
    6,
    "12/10 17:17"
+  ],
+  [
+   "NVIDIA (NASDAQ:NVDA) Files Delayed Quarterly Report as Investors Weigh Growth and Control Disclosures - Kalkine",
+   "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQVhuanZxRDZVNHAxY3BoTXdOMmxjaFR5SWplNGRQS2kzWEFNS3h0NnJ6UFg0TkJQeHE4MFpvbmVLV1l1Q0padmt0RWlTTFF1WktOc2xFWEpwd0NjYlVoUTYwN3pBa2pVaExnSlNaU2p3RmhhQUVNZE5qMHVZVVgtNkw0MWwwOURxemJSeEQxWTI2NFRFTlRxRmREWlpwY0RYeThjaTJxcm9lMUlsWGppZHNXSmQxenZRZ2oyRmZTRmN5RDBlZG9tQ2lpUDktc2RtQkVaMVZRQXBhSTc1MzhxVEVCTV8?oc=5",
+   18,
+   "12/10 17:20"
   ]
  ],
  "avg_fh": null,
