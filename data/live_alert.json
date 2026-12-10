@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T20:27+09:00",
+ "at": "2026-12-10T20:30+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -207,6 +207,10 @@
   ],
   [
    "news",
+   "marketchatterchineseexecutivec"
+  ],
+  [
+   "news",
    "southkoreasventureinvestmenthi"
   ],
   [
@@ -374,12 +378,6 @@
  ],
  "night": [
   [
-   "Nvidia briefly drops 7% after hours as filing restates Huang's exit - MLQ.ai",
-   "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbkNpWTZxX3Zqdl92c1p2MkV1R0ZONm1Hc09CMWdxTUhReFZ2YjVoS2dqNEZfZGNseE5fRDlTcVVodlFNTlkyVzk2UFdRR2JMNkxOeXdlSkFLTTFBbUxMRFdNWU1RRmJzdUhrRjhtZDREazNRNXo5Y3R1TmNtLVpwOVpURTJlUEtaeXB1b2x1Zw?oc=5",
-   4,
-   "12/10 18:26"
-  ],
-  [
    "What we're learning about Nvidia chip smuggling, including new criminal charges - Texas Public Radio | TPR",
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbjVkcFVRVVZic2FpTHJ4Qy1qa1VjdWVUQzM3eHlQRlVGbVBGQnBhNGFILWFvQ25zNUk1QjdhQnRzNGdUNXEyaXVVQkZHLTdqOEZzc1pNTVNzblE1ak9EZmstdjRMZ2Jlc2owaV95RVdZelpFZUdyQ1NRdFFsNVVTUG1uMXViTzJmM3F2SS1yTGVmS1dhQTJ6d0QxR2ZNM19rcG1Zd1dXYVBKR2Vx?oc=5",
    3,
@@ -492,6 +490,12 @@
    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa3VkTkFkR01rN2lnWWZKS1RNT05fd0FscDd4cXlxNl9WMndiSGlxWXBMQmtUYWR1Zm0tVXNrOV9YQ3pUS1k5SUlFN2hwRUdmTWxVMjFiR2EyMjRUckxmNlRlY29nTER0S0hQYkN5RDFpb3k1MnNPZjhGaFRGV1BOcE1FTDJmOURJdGo0SU00Z0c3WW1PNk1sNVhpalNQa2tfdXk2SkJ4ZnprV0k?oc=5",
    5,
    "12/10 20:24"
+  ],
+  [
+   "Market Chatter: Chinese Executive Charged in US for Illegal Nvidia Servers Shipment to China - Moomoo",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTJGWnVKei1TRFB4ZHJvS3VZYkQ2UTI0NVRmc2MxT3I5aVVvWG5jVUlyeGtSWVZZQlhKSElyU0JsdUVCUjFtUFBCTHI1QXpLRUs0SGpBXzVUaUUtRUk0M2VibjdjRW1mX2pUS2Q4RjlYSmZZM1Q1aVJ1OFRESl9idkFDLXRWY0NLVEIzY3N6NzhyVUtyS1l1T0l4Q0RPTmdrVUlpb29VZGxESTRNN0E?oc=5",
+   4,
+   "12/10 20:30"
   ]
  ],
  "avg_fh": null,
