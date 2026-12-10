@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T17:27+09:00",
+ "at": "2026-12-10T17:30+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -108,6 +108,10 @@
   [
    "news",
    "affordablessdpricescouldbehere"
+  ],
+  [
+   "news",
+   "nvidiaputsjensenhuangona1salar"
   ],
   [
    "news",
@@ -376,6 +380,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE14QXJ6RVdxSVFxejQyLUY3dTFxUHZPMFdYRXBDTDk4T3UwU2FpcUFwRUlwTnV5MlI4V1RmbmVqbFFVUTB1RV80NWZMQ3NKQU9fT1JKTTZGVHp6SXE3bHplaUFkVVpDQUxrVFhNa2JmeWZRd045VVE?oc=5",
    18,
    "12/10 17:24"
+  ],
+  [
+   "Nvidia Puts Jensen Huang on a $1 Salary as Delayed Filing Lists Mounting Legal Risks - Technology Org",
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQTJuVEZ1TVFqT21RcWdpT2JONTZVMlUyZWpqZlFZOTBFbGVNSWM1NWI2Q2Y2di1wdmp3Z1VfdTE2NjJyV0dYWUVJOUU2ODZjNVlWTTlKcnpaQzJ0SVd5OTFYSzJZTlNaQVlMQ0NUM2tNT3RaVFowanFzRkV4ZG5yRy1WVFNSS3BHVUJtSF9qaVdCdnI2cGd4dVRRbUVBeWlaS3J1bg?oc=5",
+   4,
+   "12/10 17:30"
   ]
  ],
  "avg_fh": null,
