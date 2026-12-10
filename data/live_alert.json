@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T23:16+09:00",
+ "at": "2026-12-10T23:19+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -119,6 +119,10 @@
   [
    "news",
    "coreweaveandnebiusstocksarefal"
+  ],
+  [
+   "news",
+   "drampricestoriseandnandflashto"
   ],
   [
    "news",
@@ -267,6 +271,10 @@
   [
    "news",
    "nvidiafilesdelayed10qceojensen"
+  ],
+  [
+   "news",
+   "usexportcurbspushnvidiab300bla"
   ],
   [
    "news",
@@ -518,18 +526,6 @@
  ],
  "night": [
   [
-   "Nvidia CEO Jensen Huang faces classified US hearing over China chip smuggling probe | World News - Hindustan Times",
-   "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOWpHeHZPdVVtbmR0RTVQNTJCNEpaTkhsdFZlR0R2V3dibDdoYVN0TlVYR3I5X3VoX3BQMnRyNXpkMWk0eTlqa29yYXhCWFVabmpNMndtNHZlb0RDUmhNTDBPU0F1aHdnT1hjM1pqSHIyWUp0VVNqNzZvWFlpRm9XVktRUVpCY2NkM2RpdTVjeWFaZXRzQXFveG1qUnFiWTNLQnFNQTUwRGh5WkZaYkxCc1JvSUg4Ti1Uc2xlMG5SYTNTQmRNd1lwM0o4TWU1aVFRTGdlalhpajk3X3RMLWZB0gHkAUFVX3lxTE5OZ1lQMXI0cm05MVNtMUEtU0xXZnVyQ1RMSllsX040aEtjQ0lKTHRFaWxHbGh2X2lwRml5TVp4ZUZzRXpRZWlrd0RFb21BQlpDNkRpb0FFQm5YLV93NEh1UTg2d19WSXFNVUJ3UFgxLW1OVE9wM2pYVTVSM0hWZXFrNjRvYVVkcDFfOUxtaWl2T2NCWDRkd3o1WUFfaFZBd1pEbVp0TmJkTnJ0MjR0bDBFYVB2VWNSZVk2c0l6Z3YyRVRqTVkxdG5iSEVyUC1HVHZkMHljYlNSRjNlSWd1VDFNZGtBdA?oc=5",
-   12,
-   "12/10 21:48"
-  ],
-  [
-   "Nvidia maintains reported results as delayed SEC filing adds legal and compliance risks - Traders Union",
-   "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWszMlNYT05RZEJTbjNYSjZWYnh2ZUF3Q1VhLU16eUdVVXhlQUx0MXFqT3lJd0owUEpJbHdESTF6dUZIQ1pscXltaWY5ZkxOTkNyU1dqNEZBcGNGVWw4dnV3dDJMdnItMy1STjlNSXpfR1JDY3pTNU9oZ25mTi1QdjhtSkN5WnhMNk9ZdmVFZmpSMFlSNlRVejhpT0VjOElLNFYxcQ?oc=5",
-   7,
-   "12/10 21:52"
-  ],
-  [
    "NVIDIA CEO to face fresh questioning over China chip-smuggling probe - NewsBytes",
    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQU9zSkt5b05DaG1vM0EzbEJrVTZNdk1Wbk45SWR5TERMQjVyMmRPZWRQUFhsdl80LXFsTHAzRjJITklhUXZtenUySElMc2ZreTMxWkZzZEZvZ2wyZjlvMU5zc0ZFMzBoOWJoOVBJaE1WWlNZMmxiYmFEel9Tdk4wcWNTdVB1WnZrVGR6UzVmLVRKTHRVYVlHbElpalk4SlY5NXNHNnFvT3dNNFNYYUNKbTJ2cks5N2Y3SjZQLUtrZw?oc=5",
    2,
@@ -636,6 +632,18 @@
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQUpvc0lId2dlM184M0N2QmlpYTZ3TUxlNnF3WFRTTW9EcDc1QzFpM0VUUTdDdk9KWWx1bURabzNQeWd5bUpqRU80bklTcnBXRjhfbkVCc3p6Q3FoLTBNQl9jTlVqbUM0SllZV1puVkttRVRYM1B2LTRtVndzeVpnYWMyNGJuYURD?oc=5",
    15,
    "12/10 23:07"
+  ],
+  [
+   "US Export Curbs Push Nvidia B300 Black Market Prices Up 30% - Demokratis.co.id",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YNmQ0TDhFalVXckU0MlM0M1ZqUlBwRlMwUzBUWVh0QVpOQ2JrUUpvSzhXLUd5RzB3SzRmZU1fQThtTllJd1E2UlBXQWR2ejFNWVRPaFB1aThZcjdQMVctSEpDMlc4R29CdkFj?oc=5",
+   8,
+   "12/10 23:19"
+  ],
+  [
+   "DRAM Prices to Rise and NAND Flash to Fall in 2027: How Can Domestic Manufacturers Seize the “Once-in-Thirty-Years Opportunity” After the End of Broad-Based Price Increases? - Moomoo",
+   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNzRfQWhnbXhEeS1aNWY1YTBhaDlyYVlqWTZvSVk1R0Y3ZENMM2hQQ3FOSVA5UTl1OWsxZ184TDhFOU95aFRuYlBia0k4X0s5X1dhYVlFTlBib1B3R3BkX0tVWXU0YV83TkVjb0tubF9rTnJsVURDX2hOYTJSYmZwYWZ4NFVDWWpEeWtRYlpNak9KcGM?oc=5",
+   5,
+   "12/10 23:19"
   ]
  ],
  "avg_fh": null,
