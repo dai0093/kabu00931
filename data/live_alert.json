@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T23:50+09:00",
+ "at": "2026-12-10T23:54+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -246,6 +246,14 @@
   ],
   [
    "news",
+   "megaspeeddeniestiestochinesech"
+  ],
+  [
+   "news",
+   "amdstockfallsover2inpremarketa"
+  ],
+  [
+   "news",
    "nvidiastocknvdagainsanewbullin"
   ],
   [
@@ -402,6 +410,10 @@
   [
    "news",
    "thefedhikesagainseestwomorein2"
+  ],
+  [
+   "news",
+   "nvidiastockanalysistradesbelow"
   ],
   [
    "news",
@@ -570,24 +582,6 @@
  ],
  "night": [
   [
-   "Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns — former sales director was fired because of subpar performance, company claims - Tom's Hardware",
-   "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNN0Q5Wk5lRlI3S1N0MEJaeDM2dmY2RE5sQ2NEc3BjZFBwM0p4d2NGTUNwQ3VtcG10dVJxb05QeDgwTmJXM2VoQ0NLaExCaVEzQnk5SlFQa1U5MXlBVGtCYUdWdEswbU5zUnZuOUhKdjNTYlptRXVhNVZZOUJZdXd6X3kyek16LTUtdDA3NjNlUlVWSXdoZWdISU01VVpHNW1RNXVzbnhaSUJNNjFtYkJfbHA1RFNtZ1FkVlNrcm1zdkp1anVCS0k5OVRSdkQ3RVBUZko0WEZoMXc3QS1sMURFTXk5ZTlXS0FPcGxmVGN0NTg2bzJRcEVqemlRc2gwd29keHpQbXN3Y2RhcHUwMHh4NlZ5aGR3ejJyVTRIMUxGVFZTWHRoSW15RFlwOHBEVlFTMVRuamRDbHc3VXVZNi0tUGlFZ0FSZ1FOVEx4aEw0VFJmOHBMby1Udk9kZWg?oc=5",
-   3,
-   "12/10 22:26"
-  ],
-  [
-   "RBC Just Cut Its Micron Target From $1,500 to $1,000. It Still Sees 35% Upside - TIKR.com",
-   "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUpHSVptaEstaUktQlRkTkZYX2lSQ3JWZlZzLU5IUjZ1Wjd1aEF6anA0OVdjVDNPT0NqN0EzMTc2WnR4Tm5KUThHOXJCalcweEJrX29talhCVE5va0NJa1VibmRxalVTLTJaakdLbkd0dDRMOGFrS0RjMGNyeHV0el9NWk5UZkxpaWZqS2JJR1d2V25mekt0RDJHaXdYa0Jq?oc=5",
-   17,
-   "12/10 22:32"
-  ],
-  [
-   "TSMC: What A 50% Nvidia Cut Would Really Do To The Stock (NYSE:TSM) - Seeking Alpha",
-   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY3NHNGZrbm1BVkxsVEVpcHZMeWZRa0hiMUs3dWVXUWdnSzNmX3pRMHVPX3ZieWxRYXpLMTduR0ttSmlEVFFnZzJYOGFNUGgtR3JlU1VwZ3h6XzNOSWdGMDJHSHgtX2U0a0pyaDdhT280N3Rob044NmFjR3pLNmZ5d3hQN1BxY1NqX2wwZDFsOExNRExMOUU2VzQwT3BfQjNDM3prbnRR?oc=5",
-   5,
-   "12/10 22:35"
-  ],
-  [
    "Chinese AI Giant DeepSeek Targets $250B IPO Valuation, Well Below Anthropic $1.5T - CoinCodex",
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM01KV0NqN2dKNU5jdEtPYTIyaVNwMkREVVNHNTRfQTlraTg0WTlEcm13SUowOVd0Z0RiOG55Ui0tcF9QREN1bnliX21JUEcwYnFJd2c3VXhxQnJvc1ZPNFVYY3lxU1pvbGQ5b1liOHBWbUNYU0duV0dFSFFuWDRSUkIyeFJsTHI4am14VmR4Q1RKeFNEZWlVMXN2OWRyNHhuUGw4UGhYY2FmeWlBdEYzMnFUSHM?oc=5",
    11,
@@ -688,6 +682,24 @@
    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOGRBUHp3THUzSmZKUXdaVFFKZkt0NlpHb25PWl92aHhDaHd2bzlQc0YzYjZEZUM1azc4OUs4UEZMdFgySmVkcDhLR2xjcHB3dnNSZXBLNGlCUkwxa2l0UHZVem9JRmw2T0ppOXJXUG5McHVSb0NCUW5CR3Y0VGt3bllHVXVrTmJfN0VzUmdSR2dEQlhJQmJacUJHT1oxMFVfTE5UUUxvdw?oc=5",
    5,
    "12/10 23:50"
+  ],
+  [
+   "NVIDIA stock Analysis trades below pivot $131.99 - The Cryptonomist",
+   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOVNsMXZJN2pXM0dJbFFuRTRNT3hCSGFIUi1pbk5EUFZKZDdCVU15Mkh5R0tOVEFaVFptOWtZeEJHMmFnV3JHWlZJVFBHZkpJWmwzR0VFUE5zQmQ4RjkzUUNMcWktZERxRHg2NUFaSHNVR0FfWHRRREtHZjUtbGpQOVVFUWltWGVuM1ZZ?oc=5",
+   7,
+   "12/10 23:54"
+  ],
+  [
+   "Megaspeed Denies Ties to Chinese Chip Smuggling Defendant - Demokratis.co.id",
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UczlBZU8wZFdmakRLVGlxeGJXVjFQMFNZc1pabnMwUF91azdYenkzNzZXVEFXOGcxLWNGa0YtdUJtVF80OGRiOGFZdnJJXzdaLTk2QnB3UjBvV0FWd3V5czJhVDhOVUI0Z25BR0JUQ0o?oc=5",
+   13,
+   "12/10 23:54"
+  ],
+  [
+   "AMD Stock Falls Over 2% in Premarket as Lawmakers Advance China Chip Export Restrictions - Wisevoter",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRkQ2VVRvckNwVjdkaThqMnhPYkhuUXEwWTI5YWg4Y19rNmJyb3BTQVJRZGFSWlE2QWNxNm5BeUVqLVpTSmg1TzNMQ3BEZGJwbGtJRzR6SnJKN0hhNlhnbGxNWUFlNHZua2RpSFRaUGozTi1oVWVRcnNieGI0WTV3SFJrelhubWxw?oc=5",
+   9,
+   "12/10 23:54"
   ]
  ],
  "avg_fh": null,
