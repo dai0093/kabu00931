@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T00:44+09:00",
+ "at": "2026-12-11T00:47+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -23,6 +23,10 @@
   [
    "news",
    "nvidiasdelayed10qrevealssecdoj"
+  ],
+  [
+   "news",
+   "mostusstocksfallfollowingthela"
   ],
   [
    "news",
@@ -577,12 +581,6 @@
  ],
  "night": [
   [
-   "Hedge fund exposure to global AI stocks falls to lowest since August 2025 - Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObVhnb3B5bVBLODRjdDJwRk5zT0dNYnZteVlmRFh1WDdiOXQ3REVnUVJDeDVudDJYZ0I4ZzFsel9aYk5jcTFaY3ZnbDlzeG9Zc2RqTTZUUGhfSHVfYmRTYVZUV3hyWTVycFZuOWluSGVWb0o2TnZaMjlyTDFyNmlLT2pwNm1Zcm9Q?oc=5",
-   5,
-   "12/10 23:38"
-  ],
-  [
    "Nvidia Faces Chip Diversion Probe as China Black Market Prices Surge - Limapagi",
    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfZzY4TU1NZm1GbEJFOVhRN3U0cjZ1UlUxYVlzYUxvdWl6X1ZMMzBFMi10V3ZRa1NaOGI0ME9MNTdRSU5nN1JGdVVZNWE0T1ByTFdOOGUzUVVqUVFpN2J0c2F0NHMtM3VnVkVMSQ?oc=5",
    25,
@@ -695,6 +693,12 @@
    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTVhMSmNVT0UwQl8xSWJmam10YktobG5TVmV6cmNfTWR0SnNHbGFGa0dLamdseHp4V3pQeFIyVTRBbjN5ZjhORkFOWjVUcE9mTnZTdkpBM2lQbzV5VXBHd0VmS3E1VlBUWDJSUU9LY05teGE1bWxxSDFtc0g0N2t6QWRIS2cwcE5GZnBlaElySU8wTXIzUjEwN29PY2xSUWs4NzhCeUpqdmhyUTcybnZpaE5uQkVVX1VhUjFfUkQyajUzd25fX1FuV1F3?oc=5",
    3,
    "12/11 00:44"
+  ],
+  [
+   "Most US stocks fall following the latest inflation update, but Broadcom helps keep losses in check - Rocky Mount Telegram",
+   "https://news.google.com/rss/articles/CBMilgJBVV95cUxOQnpGQ2UyeS1yWEdGaFY3cGVsNEt0aXJ0VDBUTHpzRzVPMWxNaDctSmFCZnZRbzhtaGZ0UEs2VXpzclJrZHY2NkdIRmJqMGhwOWwweV9GeS1sekpEUXYxaUl4NllFOTZWNVhDYWhnbDJBenFkMWxmdkFyY0FSZmpzRTFUeUYzUDJab19sVjM5emxmQjcyR1dnR3RhX1FSUExLSWpuWERSNWt2X0Itb3FBMDgxX2JfVGktMTN4ZzdvTDVLTGFXZDBFWXEyZm04VXBRYWt4aEs0Tmh0MzdPUlEtbnE2eHpkckhEYUNrb0oyZDdfajBHRGprQ3VoV0k2VV9ma2hBNndPYlMxa1V4ZGhtdjVhc2w0dw?oc=5",
+   24,
+   "12/11 00:47"
   ]
  ],
  "avg_fh": null,
