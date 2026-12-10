@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T16:30+09:00",
+ "at": "2026-12-10T16:33+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -208,6 +208,10 @@
   ],
   [
    "news",
+   "ssdはまもなく値下がりramは様子見nand価格が20急落"
+  ],
+  [
+   "news",
    "nvidiashareslittlechangedinasi"
   ],
   [
@@ -276,6 +280,12 @@
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMllJNmhnMWJaMGtxUU8zTUJvNWZVSndsY2x3QkF6NjFLakFQX20tQUQ4bEhCRzVqUGVvQnhSYkpoTlkwSTBIR3R3RmJsa20tYnFKcWFJSXA5bkpXeVllMEIxOF9xUkdRd012LVZ5a1JrVVc4R0hwbXhSWm15LVVOLThfX0lXbWZqQmpocHlab0ZaSVJyUzI0U2tHQWF0Q0pVcXBwVkhLbDBBdw?oc=5",
    1,
    "12/10 16:30"
+  ],
+  [
+   "SSDはまもなく値下がり、RAMは様子見？ NAND価格が20%急落もDDR5は小幅下落 - Gadget Gate",
+   "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuOUJ5b2s3b1hTSk9BaHk3Q1gwTHJuZnlDNzF5b01XeXFldGNiQ1FKN2xUV1BMaFVpWjltU214ekRfa2kxX1hmRUlTeFBIYy1JWkE?oc=5",
+   3,
+   "12/10 16:33"
   ]
  ],
  "avg_fh": null,
