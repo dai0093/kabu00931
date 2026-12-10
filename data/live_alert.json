@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T01:40+09:00",
+ "at": "2026-12-11T01:43+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -416,7 +416,15 @@
   ],
   [
    "news",
+   "hasnvidiareachedpeaknegativity"
+  ],
+  [
+   "news",
    "キオクシア一時8高から一転失速nand価格急落とnscale"
+  ],
+  [
+   "news",
+   "nvidiasharesfall35afterdelayed"
   ],
   [
    "news",
@@ -621,18 +629,6 @@
  ],
  "night": [
   [
-   "Most of Wall Street falls, but gains for Broadcom and other AI stocks keep the losses in check - The Globe and Mail",
-   "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNW95V2xYclNaWldXMW5tRVNiZWZsU2prb1hWcUExcXNhWGJmTjZ4RjdpWlc0azFKTE9MeGhSLUxZWU5rQXFUTGxHU1V6YVRyOVJQZWdTaTJnSnRiS2dfX1puYzFzTlJwY0ZKQkdwYXBjc2ZLNzNiX2psNHRKSUI3Mm83cXBsX3V1U21QLXJIQkRmbDczak5nbGFLb0x6bEdoTkdKRXhrRld0bS04UGloc00yYl9CeWpJYV9weEFYM012aXdpWjhzSzk0eC1VbVY3Q2FRZW1hUEJ6YUpaUWFaTHkzSXpnTk10X29SeF9fb2ljMWtqUjQ0OFJYcVVEajBjWldlZWhXd3ZXQQ?oc=5",
-   13,
-   "12/11 00:06"
-  ],
-  [
-   "US Stocks Open Lower: Nasdaq Falls 0.67%, Philadelphia Semiconductor Index Drops 0.7%, Nvidia Down 1.53% - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZbktKRHU2Q3F1alo4RGRjQ3U5NWFIVW02dTUwVE5ibXllTkRyODFHelhyTldIREs3MnVkckRVelpvbkVPeW5Pd01ObjYySWxlZmtIOVZMY1hKZ1ZaUXp0SEFzQkZzN1BOQ1l0MmVMWEJGMDJUNEE?oc=5",
-   17,
-   "12/11 00:12"
-  ],
-  [
    "DOJ charges three executives in alleged $2.5 billion Nvidia chip smuggling scheme linked to China - El Cronista",
    "https://news.google.com/rss/articles/CBMiygFBVV95cUxONV91a3JYUVRJMVYycG8xZXFHVlp0aUFOU2k2TnRaN2VIQkp4QTVPWXl1NHVpZk12Nmk2QkFCZVJqT09vNDAyNlRBSUtsZFR5SmxpOFhITHljR3BVQjVmc3pfTXZvRElJQjRaZFpuWm5HOUlyVndBTHAzVDhRaEUwZ0hZYjBTT0V5UjA0WFdqUExuWUpjdk5faEJ5Q3gyWWk1a3lGcDhmUGxjWVRyZDFxTGN6X1Jyc0xxMjFITklaZWd6SlFlWExfcGF3?oc=5",
    6,
@@ -739,6 +735,18 @@
    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEdURG9CbDFfSDduU1VISjY2TE9NZTBETGxqemRDc3A4VHU2OGhGMFlXS3d0MGlYVk5KNzdIdTRzbmFTVmtsOERIY0x1RkpDRER1d3VxUHpTQ3JjTDVVUHZMOHZpRzV1dkhqWTFNQk9yVnl3Wnoyb1ZmQVBhcmZUX19vTjFvWHczYWswUkhpS3NCU29uVkN0eUVPZ0dqd3o0MldZb1VMWWZQaGdxVmx6Y3hmM2JaaU1SeFFPYng1TFprd19DaFhvVDVQWEpTRkhtM1E?oc=5",
    18,
    "12/11 01:25"
+  ],
+  [
+   "Has Nvidia reached ‘peak negativity’? Wall Street is divided as 10-Q lays bare the mounting risks. - MarketWatch",
+   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVzlJYVJRaDBuYTNMc2FONWROQlFCbkkzckdQZDEyNHBnMjBCOVA3WDg2TVd0UDM0Vm44ODlYN3I5YkYxSzNxV3B6MFRwX3E3REg5YlBzbElrRTdhWFROLV9jZS1uVnY1U3FDSjVJNGNOV3Nrc0dQUnRIdVh0Z2REUW9ySEhwVnpUMlRsNVBONFFDeUV4OEJZakRMZWZ6V2ZFeWV1VXlZT0FNNzVfUXNIcm1XaGtYbkR2U0ctWFBTVFpublRaQzRjaTJsNWtxelY0VG1J?oc=5",
+   4,
+   "12/11 01:43"
+  ],
+  [
+   "Nvidia Shares Fall 3.5% After Delayed Filing Flags Control Risks - www.tokenpost.com",
+   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0VjJjUWlPbU5wRWlISElwYXhWbkp4TVFvVzdabDBmQTVadUhaaVJTSGxpWFRnV2dXcW5SNXFTdTl2c0I2TEtuSC1wbUJVdVdnYU5OeENrdk8?oc=5",
+   20,
+   "12/11 01:43"
   ]
  ],
  "avg_fh": null,
