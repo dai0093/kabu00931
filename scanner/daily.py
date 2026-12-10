@@ -91,6 +91,14 @@ risk["weak"] = weak
 blocked = []
 if risk.get("off"):
     blocked, today = today, []
+# 検証111（2026-12-11）：Toolの結論①「持つ割合」が0%の日は新規の買いなし。株もFOLIO配分も同じ1つの数字で決める
+try: _fr = float(json.load(open("data/robopro_unified.json", encoding="utf-8"))["today"]["frac"])
+except Exception:
+    try: _fr = float(json.load(open("data/defense.json", encoding="utf-8"))["target"])
+    except Exception: _fr = None
+risk["hold_frac"] = _fr
+if _fr == 0 and today:
+    blocked, today = blocked + today, []
 
 # 2) 過去候補の追跡と売り判定
 hist_path = "data/history.json"
