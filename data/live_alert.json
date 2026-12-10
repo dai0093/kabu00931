@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T00:09+09:00",
+ "at": "2026-12-11T00:12+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -183,6 +183,10 @@
   [
    "news",
    "nvidiaflagsnewrisksindelayed10"
+  ],
+  [
+   "news",
+   "usstocksopenlowernasdaqfalls06"
   ],
   [
    "news",
@@ -545,12 +549,6 @@
  ],
  "night": [
   [
-   "US Export Curbs Push Nvidia B300 Black Market Prices Up 30% - Demokratis.co.id",
-   "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YNmQ0TDhFalVXckU0MlM0M1ZqUlBwRlMwUzBUWVh0QVpOQ2JrUUpvSzhXLUd5RzB3SzRmZU1fQThtTllJd1E2UlBXQWR2ejFNWVRPaFB1aThZcjdQMVctSEpDMlc4R29CdkFj?oc=5",
-   8,
-   "12/10 23:19"
-  ],
-  [
    "DRAM Prices to Rise and NAND Flash to Fall in 2027: How Can Domestic Manufacturers Seize the “Once-in-Thirty-Years Opportunity” After the End of Broad-Based Price Increases? - Moomoo",
    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNzRfQWhnbXhEeS1aNWY1YTBhaDlyYVlqWTZvSVk1R0Y3ZENMM2hQQ3FOSVA5UTl1OWsxZ184TDhFOU95aFRuYlBia0k4X0s5X1dhYVlFTlBib1B3R3BkX0tVWXU0YV83TkVjb0tubF9rTnJsVURDX2hOYTJSYmZwYWZ4NFVDWWpEeWtRYlpNak9KcGM?oc=5",
    5,
@@ -663,6 +661,12 @@
    "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNW95V2xYclNaWldXMW5tRVNiZWZsU2prb1hWcUExcXNhWGJmTjZ4RjdpWlc0azFKTE9MeGhSLUxZWU5rQXFUTGxHU1V6YVRyOVJQZWdTaTJnSnRiS2dfX1puYzFzTlJwY0ZKQkdwYXBjc2ZLNzNiX2psNHRKSUI3Mm83cXBsX3V1U21QLXJIQkRmbDczak5nbGFLb0x6bEdoTkdKRXhrRld0bS04UGloc00yYl9CeWpJYV9weEFYM012aXdpWjhzSzk0eC1VbVY3Q2FRZW1hUEJ6YUpaUWFaTHkzSXpnTk10X29SeF9fb2ljMWtqUjQ0OFJYcVVEajBjWldlZWhXd3ZXQQ?oc=5",
    13,
    "12/11 00:06"
+  ],
+  [
+   "US Stocks Open Lower: Nasdaq Falls 0.67%, Philadelphia Semiconductor Index Drops 0.7%, Nvidia Down 1.53% - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZbktKRHU2Q3F1alo4RGRjQ3U5NWFIVW02dTUwVE5ibXllTkRyODFHelhyTldIREs3MnVkckRVelpvbkVPeW5Pd01ObjYySWxlZmtIOVZMY1hKZ1ZaUXp0SEFzQkZzN1BOQ1l0MmVMWEJGMDJUNEE?oc=5",
+   17,
+   "12/11 00:12"
   ]
  ],
  "avg_fh": null,
