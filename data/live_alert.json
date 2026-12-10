@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T21:52+09:00",
+ "at": "2026-12-10T21:55+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -321,6 +321,10 @@
   ],
   [
    "news",
+   "rosenblattsecuritiescutsnvidia"
+  ],
+  [
+   "news",
    "elonmuskwarnsaidebtcrisisisalr"
   ],
   [
@@ -450,12 +454,6 @@
  ],
  "night": [
   [
-   "Neocloud stocks fall after Nscale delays $45 billion Anthropic campus - JournalArta",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa3VkTkFkR01rN2lnWWZKS1RNT05fd0FscDd4cXlxNl9WMndiSGlxWXBMQmtUYWR1Zm0tVXNrOV9YQ3pUS1k5SUlFN2hwRUdmTWxVMjFiR2EyMjRUckxmNlRlY29nTER0S0hQYkN5RDFpb3k1MnNPZjhGaFRGV1BOcE1FTDJmOURJdGo0SU00Z0c3WW1PNk1sNVhpalNQa2tfdXk2SkJ4ZnprV0k?oc=5",
-   5,
-   "12/10 20:24"
-  ],
-  [
    "Market Chatter: Chinese Executive Charged in US for Illegal Nvidia Servers Shipment to China - Moomoo",
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTJGWnVKei1TRFB4ZHJvS3VZYkQ2UTI0NVRmc2MxT3I5aVVvWG5jVUlyeGtSWVZZQlhKSElyU0JsdUVCUjFtUFBCTHI1QXpLRUs0SGpBXzVUaUUtRUk0M2VibjdjRW1mX2pUS2Q4RjlYSmZZM1Q1aVJ1OFRESl9idkFDLXRWY0NLVEIzY3N6NzhyVUtyS1l1T0l4Q0RPTmdrVUlpb29VZGxESTRNN0E?oc=5",
    4,
@@ -568,6 +566,12 @@
    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQU9zSkt5b05DaG1vM0EzbEJrVTZNdk1Wbk45SWR5TERMQjVyMmRPZWRQUFhsdl80LXFsTHAzRjJITklhUXZtenUySElMc2ZreTMxWkZzZEZvZ2wyZjlvMU5zc0ZFMzBoOWJoOVBJaE1WWlNZMmxiYmFEel9Tdk4wcWNTdVB1WnZrVGR6UzVmLVRKTHRVYVlHbElpalk4SlY5NXNHNnFvT3dNNFNYYUNKbTJ2cks5N2Y3SjZQLUtrZw?oc=5",
    2,
    "12/10 21:52"
+  ],
+  [
+   "Rosenblatt Securities cuts Nvidia price target to $250 from $300 - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hUmZUbTV4Q1pBckVaSjNEdFRvSGNnYmlNTVQtcFQ5NWlmWXgxVkh3TlM5eGVTZHhzaF9ldENDWXpwQzk1Vy15cEpvb1Q4VDFjWjd6WFBqUVNCaGZCc2NTeHVlUXRDRU01Z29jZFZYSGlkMFlMTWc?oc=5",
+   23,
+   "12/10 21:55"
   ]
  ],
  "avg_fh": null,
