@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T21:14+09:00",
+ "at": "2026-12-10T21:17+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -107,6 +107,10 @@
   [
    "news",
    "bloombergcutsaiinfrastructures"
+  ],
+  [
+   "news",
+   "coreweaveandnebiusstocksarefal"
   ],
   [
    "news",
@@ -414,12 +418,6 @@
  ],
  "night": [
   [
-   "Nvidia CEO Jensen Huang cuts annual salary to $1, gives up bonuses and stock awards until 2028 - Education Times",
-   "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcnBLaHJrYVhOWHlKblNsdzZ2SlZrLVp4QmlaYk9rSWVheE9KNXMzX0VtbjYzYnhvMTBZWGNDampLNmo3cTFMT2Y5RDZITWNhZFN4Z2R1Y0ZRbS1qdzM3LUF0bGt1VzRxejF5M203U3dkdklTUHBldnVPRFR3a180MFRjcDlhZ0wzM01mODVQMVplUlVwWWpVdGZTdnYtY3FUU0NmMUVsZDhjZUxkTGxvUkJsMC1qX0ZzSk1jRHdpaURWRW9mZTFHWDVaVlBibV9DdnZHYXc5a1BkV0I1MGhkeC15UDBJQUZwZ1E?oc=5",
-   23,
-   "12/10 19:59"
-  ],
-  [
    "Nvidia Stock (NVDA) Gains a New Bull in Canaccord as “Risk/Reward Skews Positively” After Recent Selloff - TipRanks",
    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV3ZhT1p6X0JWcmRuMEN1a3ZmRE1rU083azhHZjBndS1USG5rQnUtRHZqWUtudkpwS2pIakUzcmVLRFNodlJDRzBsQ0FUdDFNb1hhMVBLaEt2TkllLTJNNE9MVWlKcnBZTDd0NkFVZDgyMFJFVTVzT3ZwdDc1aEZic2w3SGQ5X0lMakRURE1BVXVOZ3p1OXhkSlZCZ2pFMEVZek5ibC1qdlVTYW1UcWVHRlItZkJRNGN5NDhZdGhVdVY0dWhtQ2FsZlNB?oc=5",
    29,
@@ -532,6 +530,12 @@
    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUZ1BlY0JTRUs3SUVETF9WMDdnVm5uRVF1SFg5X3c0RGRiT25zNHZxTVlVbElPOUZfMDZZUDlhQWIxU2V4QmJyZnRYNzYyZWNN?oc=5",
    5,
    "12/10 21:14"
+  ],
+  [
+   "CoreWeave and Nebius Stocks Are Falling on Nvidia’s New Warning. Who Still Owns These Neocloud Players? - TipRanks",
+   "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb01QYTVGOEtPU3VqSTVIanRuMXZMM1RGeC1Cc2ZGdDh6eXkxRHVnS0g5NExCN0VMRHQzYlVkZFRyVlp5akxET0ZuZzNXTEhMTTBoUFRfTERSYkcxVEg0TkMyWDJpT0VOeHhGdTUtcFo5QlVObVdKcHJ5YjNaa3E0VVdLYTcwcWdoRE12V0NzSThQWjhSYnB6RXU1YXF6Q2ItVm5RYS1XV3hnaWs3Xy13SGVpQ085bmtLLWFHN0hqWElrMFRKcFowZ2Jn?oc=5",
+   1,
+   "12/10 21:17"
   ]
  ],
  "avg_fh": null,
