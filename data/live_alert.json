@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T14:54+09:00",
+ "at": "2026-12-10T14:58+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -36,56 +36,63 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Billionaire Ray Dalio Trimmed Nvidia During the Sell-Off. Here's the AI Stock His Firm Bought Instead. - The Motley Fool（6分前）\n・Nvidia's delayed filing reveals mounting crisis, Huang's $1 pay, $118B fortune - FlipItMoney（2分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "14:57",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Jensen Huang salary: Nvidia CEO takes Rs 13.90 crore pay cut, forfeits Rs 1752 crore stocks, know his current salary - News24Online（17分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 27005.0,
-   "fh": -4.6,
-   "fp": 1.4,
+   "px": 26970.0,
+   "fh": -4.7,
+   "fp": 1.2,
    "hi_t": "09:05"
   },
   {
    "n": "キオクシア",
-   "px": 9564.0,
-   "fh": -5.5,
+   "px": 9560.0,
+   "fh": -5.6,
    "fp": 2.5,
    "hi_t": "09:10"
   },
   {
    "n": "イビデン",
-   "px": 5894.0,
-   "fh": -5.7,
-   "fp": 3.0,
+   "px": 5883.0,
+   "fh": -5.9,
+   "fp": 2.8,
    "hi_t": "09:10"
   },
   {
    "n": "フジクラ",
-   "px": 2403.0,
+   "px": 2402.0,
    "fh": -2.9,
    "fp": 0.9,
    "hi_t": "09:05"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8073.0,
-   "fh": -3.5,
-   "fp": -0.1,
+   "px": 8061.0,
+   "fh": -3.7,
+   "fp": -0.3,
    "hi_t": "09:05"
   },
   {
    "n": "ソフトバンクG",
-   "px": 3486.0,
-   "fh": -4.1,
-   "fp": 6.1,
+   "px": 3475.0,
+   "fh": -4.4,
+   "fp": 5.8,
    "hi_t": "09:15"
   },
   {
    "n": "半導体ETF",
-   "px": 3116.0,
-   "fh": -3.1,
-   "fp": 0.8,
+   "px": 3112.0,
+   "fh": -3.2,
+   "fp": 0.7,
    "hi_t": "09:05"
   }
  ],
@@ -114,6 +121,15 @@
   [
    "news",
    "nvidiaceojensenhuangssalarycut"
+  ],
+  [
+   "news",
+   "jensenhuangsalarynvidiaceotake"
+  ],
+  [
+   "newspush",
+   "2026-12-10",
+   1796882275.7322545
   ],
   [
    "news",
@@ -223,6 +239,6 @@
   ]
  ],
  "night": [],
- "avg_fh": -4.2,
- "avg_fp": 2.1
+ "avg_fh": -4.3,
+ "avg_fp": 1.9
 }
