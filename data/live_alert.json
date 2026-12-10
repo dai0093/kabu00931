@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T20:58+09:00",
+ "at": "2026-12-10T21:02+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -166,6 +166,10 @@
   ],
   [
    "news",
+   "nvidiafilesitsdelayed10qawards"
+  ],
+  [
+   "news",
    "nvidiacutsjensenhuangsbasesala"
   ],
   [
@@ -270,6 +274,10 @@
   [
    "news",
    "キオクシア一時8高から一転失速nand価格急落とnscale"
+  ],
+  [
+   "news",
+   "thefedhikesagainseestwomorein2"
   ],
   [
    "news",
@@ -394,18 +402,6 @@
  ],
  "night": [
   [
-   "Bloomberg Cuts AI Infrastructure Spending Forecast by 40 Percent - Demokratis.co.id",
-   "https://news.google.com/rss/articles/CBMicEFVX3lxTE02TWduRGpkaTRDakYzbUJuNXh6RS1Rckk3RVNFampySVJ5MTlrdFNGekc3TlhNMVhTcy1PQXhJWlNEWmtxYmhZTnRxdjhDSTRROENiVjZTclBfR2puRWQ5Tms1WDhiTEdIbUVXWDhwNi0?oc=5",
-   6,
-   "12/10 18:39"
-  ],
-  [
-   "Adobe shares fall as weak revenue outlook deepens AI growth concerns - JournalArta",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaEI3Y2E4eldrdmxuY21MajUwMElpd1pGdXVvMUFfV2RzSDE4NnJXZmc0VV90Tjl5U3pqb0J5VHlaeDFvSzNoNWpaVGdDME44Z3JPY2ZxTncyRkJRRHFvOEN6ZUFEN3AybkpsYVpkYXlSUlpJWDMwREpfRk1TV3cxZXpnc3BIbXRMemY4UXllcWFOWDFHZ0k3UGhGcURLODRoS1BIaU1qX1RlQWM?oc=5",
-   13,
-   "12/10 19:59"
-  ],
-  [
    "Nvidia's Jensen Huang pay slashed to $1 amid SEC investigation - InvestmentNews",
    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYnBzbERmTHJGQ3lfSmJZaVd2SU9mSFA0TWNTd2Rhbk1EQjBMVS0zYVd6TmtkRjl1WEZvRDhyU0dNc0g3c2JtRWd4ZkQyUTRZN1paVVdGN0U5cW9PeWFCYkJoTmlUbXd4Rk9RS0FtM0FCbTdZRHRNa1A3LXZqN1NFOUdpRFlseEZZYWhLOU9ta245YjZ0dWJCZ21tbk1QTkxwRk1yM21Sc096cjQ?oc=5",
    9,
@@ -512,6 +508,18 @@
    "https://news.google.com/rss/articles/CBMib0FVX3lxTE83MExiMzlQVUF1MktYRDU4WVdKZ1JHQWRad000aEpRTEw0ZGh0S2ZUWjRydTJBQWxFWEpSTWw1Yk9FV3FYaGs4S1R0SUpPTmNwVlRReTFSZy1UY1pXNUNfU1l2ODdJc0VNVDZfZWFWVQ?oc=5",
    3,
    "12/10 20:52"
+  ],
+  [
+   "Nvidia Files Its Delayed 10-Q, Awards CFO $15 Million Retention Bonus - WSJ",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnNVamZyLWVMOWI4VmQ0ZDY1djZQSGVxX2lQM01sZ3lEQzE0aDZyWDJDQkgwN3A3anBJZmI1WEdlWUM2UENMM2NiNG5yYnNMTHBfYTBTWk9GZXVqY3RVcjlNUXVwVy1mNE5ENTAwbXVobUt2TlJ2NXZ2UHlhalA3MXQwRElTQ3MxMXR2RXRWUUdiXzJUdzMzeHk1X3NacnJCSnlySWh4eC1LNjZo?oc=5",
+   3,
+   "12/10 21:02"
+  ],
+  [
+   "The Fed Hikes Again, Sees Two More In 2027; Nvidia Filing Shows Huang's Salary Cut To $1; Nov. CPI Report - Benzinga",
+   "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUndMNDlYdXlvRzNvVmR1cWJ5Y3d0aS16TlRXaGkxejRmZ3dZYzhpUEJaRkNWU195MDRBaC1LVmxteHVDV01wd1dpam5wdFdmSkdSNjRfRHVUU1I0YlpmbEpfbHB4UE05bGE2MnlzRGtNbDNjcFU3Mlc1WjdUN091NjhxMmt6ajZYaXRwaFhQNjBDNzg1MDhRanhBNlJLN3VQSlZNbVN2dEUtQkxZaGpfRE9vZG43ZkhyRlhOWEhxZnBEanBfUkdWWjk3QnM5bVlqVjBSZkhZdFBkd0JtSFZsbnhBczZtRHht?oc=5",
+   4,
+   "12/10 21:02"
   ]
  ],
  "avg_fh": null,
