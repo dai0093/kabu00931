@@ -131,162 +131,169 @@
    "date": "2026-11-06",
    "value": 6042646,
    "value_def": 5869051,
-   "target": 0.0,
+   "target": 1.0,
    "nikkei": 5824106
   },
   {
    "date": "2026-11-09",
    "value": 6200666,
-   "value_def": 5869051,
-   "target": 0.0,
+   "value_def": 5951851,
+   "target": 1.0,
    "nikkei": 5960061
   },
   {
    "date": "2026-11-10",
    "value": 6212345,
-   "value_def": 5869051,
-   "target": 0.0,
+   "value_def": 6134985,
+   "target": 1.0,
    "nikkei": 6130833
   },
   {
    "date": "2026-11-11",
    "value": 6269200,
-   "value_def": 5869051,
-   "target": 0.0,
+   "value_def": 6218759,
+   "target": 1.0,
    "nikkei": 6210842
   },
   {
    "date": "2026-11-12",
    "value": 6249895,
-   "value_def": 5869051,
-   "target": 0.0,
+   "value_def": 6172001,
+   "target": 1.0,
    "nikkei": 6167316
   },
   {
    "date": "2026-11-13",
    "value": 6303460,
-   "value_def": 5869051,
-   "target": 0.0,
+   "value_def": 6199277,
+   "target": 1.0,
    "nikkei": 6200069
   },
   {
    "date": "2026-11-16",
    "value": 6264626,
-   "value_def": 5869051,
-   "target": 0.0,
+   "value_def": 6063874,
+   "target": 0.5,
    "nikkei": 6049957
   },
   {
    "date": "2026-11-17",
    "value": 6228482,
-   "value_def": 5869051,
-   "target": 0.0,
+   "value_def": 6023936,
+   "target": 0.5,
    "nikkei": 5968673
   },
   {
    "date": "2026-11-18",
    "value": 6192751,
-   "value_def": 5869051,
-   "target": 0.0,
+   "value_def": 6030310,
+   "target": 0.5,
    "nikkei": 5985288
   },
   {
    "date": "2026-11-19",
    "value": 6232923,
-   "value_def": 5869051,
-   "target": 0.0,
+   "value_def": 6050391,
+   "target": 0.5,
    "nikkei": 6027871
   },
   {
    "date": "2026-11-20",
    "value": 6049001,
-   "value_def": 5869051,
+   "value_def": 5902475,
    "target": 0.0,
    "nikkei": 5722892
   },
   {
    "date": "2026-11-24",
    "value": 6202109,
-   "value_def": 5869051,
+   "value_def": 5902475,
    "target": 0.0,
    "nikkei": 5946790
   },
   {
    "date": "2026-11-25",
    "value": 6238207,
-   "value_def": 5869051,
+   "value_def": 5902475,
    "target": 0.0,
    "nikkei": 5781197
   },
   {
    "date": "2026-11-26",
    "value": 6224015,
-   "value_def": 5869051,
+   "value_def": 5902475,
    "target": 0.0,
    "nikkei": 5830635
   },
   {
    "date": "2026-11-27",
    "value": 6281814,
-   "value_def": 5869051,
+   "value_def": 5902475,
    "target": 0.0,
    "nikkei": 5953531
   },
   {
    "date": "2026-11-30",
    "value": 6310836,
-   "value_def": 5869051,
+   "value_def": 5902475,
    "target": 0.0,
    "nikkei": 6091404
   },
   {
    "date": "2026-12-01",
    "value": 6297797,
-   "value_def": 5869051,
+   "value_def": 5902475,
    "target": 0.0,
    "nikkei": 6120315
   },
   {
    "date": "2026-12-02",
    "value": 6309073,
-   "value_def": 5869051,
+   "value_def": 5902475,
    "target": 0.0,
    "nikkei": 6148391
   },
   {
    "date": "2026-12-03",
    "value": 6432398,
-   "value_def": 5869051,
+   "value_def": 5902475,
    "target": 0.0,
    "nikkei": 6247480
   },
   {
    "date": "2026-12-04",
    "value": 6314002,
-   "value_def": 5869051,
+   "value_def": 5902475,
    "target": 0.0,
    "nikkei": 6078625
   },
   {
    "date": "2026-12-07",
    "value": 6343136,
-   "value_def": 5869051,
+   "value_def": 5902475,
    "target": 0.0,
    "nikkei": 6046037
   },
   {
    "date": "2026-12-08",
    "value": 6310832,
-   "value_def": 5869051,
+   "value_def": 5902475,
    "target": 0.0,
    "nikkei": 6085480
   },
   {
    "date": "2026-12-09",
    "value": 6264001,
-   "value_def": 5869051,
+   "value_def": 5902475,
    "target": 0.0,
    "nikkei": 6018823
+  },
+  {
+   "date": "2026-12-10",
+   "value": 6283691,
+   "value_def": 5902475,
+   "target": 0.0,
+   "nikkei": 6065373
   }
  ],
  "trades": [
@@ -468,7 +475,7 @@
    "status": "保有中",
    "buy": 6657.650999999999,
    "entry_date": "2026-11-02",
-   "last": 7224.0,
+   "last": 7207.0,
    "taken": true
   },
   {
@@ -545,7 +552,7 @@
    "status": "保有中",
    "buy": 3894.8909999999996,
    "entry_date": "2026-11-06",
-   "last": 4216.0,
+   "last": 4222.0,
    "taken": false
   },
   {
@@ -558,7 +565,7 @@
    "status": "保有中",
    "buy": 4303.299,
    "entry_date": "2026-11-13",
-   "last": 4350.0,
+   "last": 4393.0,
    "taken": true
   },
   {
@@ -571,7 +578,7 @@
    "status": "保有中",
    "buy": 8246.238,
    "entry_date": "2026-12-07",
-   "last": 8456.0,
+   "last": 8370.0,
    "taken": true
   },
   {
@@ -584,7 +591,7 @@
    "status": "保有中",
    "buy": 8595.587,
    "entry_date": "2026-12-08",
-   "last": 8456.0,
+   "last": 8370.0,
    "taken": false
   }
  ],
