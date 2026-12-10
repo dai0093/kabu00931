@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T00:53+09:00",
+ "at": "2026-12-11T00:56+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -91,6 +91,10 @@
   [
    "news",
    "constellationenergysinks12inam"
+  ],
+  [
+   "news",
+   "keytakeawaysfromnvidiasdelayed"
   ],
   [
    "news",
@@ -585,12 +589,6 @@
  ],
  "night": [
   [
-   "Constellation Energy Sinks 12% in a Month as the AI Sell-Off Drags Power Stocks. Time to Load Up? - TIKR.com",
-   "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWTNGY2NhY25ib3dFaTNTOEJfZWM1WVN4YUZZQ0lxX3ROaEZVN2pYbzlPWVNiREFRekFkZTRNVkxOQ0JUM2IzQzA3c3NBQlpKVmVkYkpNTzNTMmZLRkxzZVBMU08tNG1KS2Q3SmNPbWZwTUNRd3hoV1h6cmJDNWtfeGFGMzhyRGRJYkRQWTd4LXYyekJzdkQ5QlROQUIwV19fa0ltWHNTLTg2ZERhWTZSSU1oUWxYSm9NTHdFaQ?oc=5",
-   4,
-   "12/10 23:47"
-  ],
-  [
    "Megaspeed Denies Ties to Executive Charged in Chip Smuggling Case - cwibc.co.id",
    "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xbUpMdkZsX2V5Z1BPb0o3UDhId2FMT2tuM2VGZWVHdXZwNlVBNlZjVktlWFUySTJZQ0oyRlVXV1h5N0FuT1dILThiSUtZWWZhREFaa0owYmFNcDBNUlFsaFB2dF9Pa0doRkhN?oc=5",
    2,
@@ -703,6 +701,12 @@
    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OV0VuV2ZpWWdWSm1XSTBVX1g0Ty1VSXRGZnM4QW9zd1VRTS1QbkVScGtmdm1oZDRRUEVodXRuaUNDNEFOZkVQZnpPdHJtYjNxYUZlNg?oc=5",
    6,
    "12/11 00:53"
+  ],
+  [
+   "Key takeaways from Nvidia's delayed 10-Q SEC filing - Yahoo! Finance Canada",
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT1djaDB5Vzk2ODZEOFFDRFYxWS1CNVRIVXFQU1lhSk9KQ3RHcGtjcVBrOFBYd1FPR3pqek5BU0VjamhGNVcwR0pVN0MxYWxWNkJMR1ZJS3lIdWpDeC1Mazd5MWl3WEM2LWlBU1dqYkJPVUZYZElINFdSNThBSElPSFJKTlJuWHJGekhCb3JoTl9GelFsekN2NExKQ0xSUTBaemc?oc=5",
+   9,
+   "12/11 00:56"
   ]
  ],
  "avg_fh": null,
