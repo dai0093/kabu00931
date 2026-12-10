@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T22:01+09:00",
+ "at": "2026-12-10T22:04+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -154,6 +154,10 @@
   ],
   [
    "news",
+   "cramerwarnsdatacenterstocksfac"
+  ],
+  [
+   "news",
    "nvidiasdelayedfilingrevealsmou"
   ],
   [
@@ -167,6 +171,10 @@
   [
    "news",
    "fitchwarnsthedebtbehindtheaibo"
+  ],
+  [
+   "news",
+   "クラマー氏ai構築の減速でデータセンター株は電力と資金調達の"
   ],
   [
    "B",
@@ -210,6 +218,10 @@
   ],
   [
    "news",
+   "micronslipsasmemorymarketshare"
+  ],
+  [
+   "news",
    "usstockswallstfuturesslipasnvi"
   ],
   [
@@ -240,6 +252,10 @@
    "newspush",
    "2026-12-10",
    1796874915.249998
+  ],
+  [
+   "news",
+   "nvidiacutshuangsstockcompensat"
   ],
   [
    "news",
@@ -277,6 +293,10 @@
   [
    "news",
    "nvidianvdastockpriceprediction"
+  ],
+  [
+   "news",
+   "palantiralumshit135bvaluationb"
   ],
   [
    "news",
@@ -358,6 +378,10 @@
   [
    "news",
    "nvidiaceotofacefreshquestionin"
+  ],
+  [
+   "news",
+   "oraclesdefaultinsurancecoststo"
   ],
   [
    "news",
@@ -454,42 +478,6 @@
  ],
  "night": [
   [
-   "Market Chatter: Chinese Executive Charged in US for Illegal Nvidia Servers Shipment to China - Moomoo",
-   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTJGWnVKei1TRFB4ZHJvS3VZYkQ2UTI0NVRmc2MxT3I5aVVvWG5jVUlyeGtSWVZZQlhKSElyU0JsdUVCUjFtUFBCTHI1QXpLRUs0SGpBXzVUaUUtRUk0M2VibjdjRW1mX2pUS2Q4RjlYSmZZM1Q1aVJ1OFRESl9idkFDLXRWY0NLVEIzY3N6NzhyVUtyS1l1T0l4Q0RPTmdrVUlpb29VZGxESTRNN0E?oc=5",
-   4,
-   "12/10 20:30"
-  ],
-  [
-   "Nvidia faces SEC, DOJ, Commerce and state probes, its 10-Q shows - The Next Web",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWXYyUm5pd1NoVGY4Q2lyaGg2dEd3cFYzMzdlVEhVcTFCSVotcGNQd1pfR25HYUxVdVY4a2U2YVJsZkdWWUhCVXBSYi1ZaGxTM3B2djFTWkZrNDhwNFdGbXRHYld6bFlSNzVlVXRoZUl3aHVnNEliYnRBcGh0OVNRazhrN19keW5FZHZRX1ViQlU?oc=5",
-   0,
-   "12/10 20:33"
-  ],
-  [
-   "CoreWeave, Oracle and Nebius Stocks Fall as Nscale Delays $45 Billion Anthropic Project - GuruFocus",
-   "https://news.google.com/rss/articles/CBMizwJBVV95cUxQM21lY05xam9ha2V2ZEVsVEh6T0pSN2lsVUM4M3hTbkNHWVROcy15eWFPcEI3T00tOTVZUVo5OUlQOHhxLVNtZmVWTHdObGpfWEFVOFg1b2JUM056aGRMaEk2S042WEN1cEJSbUd2bG0ySnljVU8zWnZ1OGNUb2xvWFJpcGYzMFJvNHJBSl9PRGVqWFZBWE01VVI1TUpyZk5wa0dYRGlvYTBoNXJFWk5UelZ5ZGU5VjkwcktvSHg2UUpZeTk3djV2SDkxNXVCdy1hN2k2SF9WUC1zZVFkWnAzeXhscHZFS2lLdXd1M2Vjakg4a3l4bTZJT2FLWFpYc1BwRlp3V1ZWdl9kdF9PZ1NUMk03YkE2Yk0teU52TWRWRGV3TFdFZHJ2Sjk4LUplRjBPOUtBbDFITHhOaW1QXzdmS2xrR29LZHFjcnpiZTY5TQ?oc=5",
-   2,
-   "12/10 20:37"
-  ],
-  [
-   "Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap - Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5",
-   13,
-   "12/10 20:43"
-  ],
-  [
-   "Samsung to Downgrade Storage of Galaxy S27 from 256GB to Lower Price - TelecomTalk",
-   "https://news.google.com/rss/articles/CBMib0FVX3lxTE83MExiMzlQVUF1MktYRDU4WVdKZ1JHQWRad000aEpRTEw0ZGh0S2ZUWjRydTJBQWxFWEpSTWw1Yk9FV3FYaGs4S1R0SUpPTmNwVlRReTFSZy1UY1pXNUNfU1l2ODdJc0VNVDZfZWFWVQ?oc=5",
-   3,
-   "12/10 20:52"
-  ],
-  [
-   "Nvidia Files Its Delayed 10-Q, Awards CFO $15 Million Retention Bonus - WSJ",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnNVamZyLWVMOWI4VmQ0ZDY1djZQSGVxX2lQM01sZ3lEQzE0aDZyWDJDQkgwN3A3anBJZmI1WEdlWUM2UENMM2NiNG5yYnNMTHBfYTBTWk9GZXVqY3RVcjlNUXVwVy1mNE5ENTAwbXVobUt2TlJ2NXZ2UHlhalA3MXQwRElTQ3MxMXR2RXRWUUdiXzJUdzMzeHk1X3NacnJCSnlySWh4eC1LNjZo?oc=5",
-   3,
-   "12/10 21:02"
-  ],
-  [
    "The Fed Hikes Again, Sees Two More In 2027; Nvidia Filing Shows Huang's Salary Cut To $1; Nov. CPI Report - Benzinga",
    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUndMNDlYdXlvRzNvVmR1cWJ5Y3d0aS16TlRXaGkxejRmZ3dZYzhpUEJaRkNWU195MDRBaC1LVmxteHVDV01wd1dpam5wdFdmSkdSNjRfRHVUU1I0YlpmbEpfbHB4UE05bGE2MnlzRGtNbDNjcFU3Mlc1WjdUN091NjhxMmt6ajZYaXRwaFhQNjBDNzg1MDhRanhBNlJLN3VQSlZNbVN2dEUtQkxZaGpfRE9vZG43ZkhyRlhOWEhxZnBEanBfUkdWWjk3QnM5bVlqVjBSZkhZdFBkd0JtSFZsbnhBczZtRHht?oc=5",
    4,
@@ -572,6 +560,42 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hUmZUbTV4Q1pBckVaSjNEdFRvSGNnYmlNTVQtcFQ5NWlmWXgxVkh3TlM5eGVTZHhzaF9ldENDWXpwQzk1Vy15cEpvb1Q4VDFjWjd6WFBqUVNCaGZCc2NTeHVlUXRDRU01Z29jZFZYSGlkMFlMTWc?oc=5",
    23,
    "12/10 21:55"
+  ],
+  [
+   "NVIDIA Cuts Huang’s Stock Compensation by $189 Million and Slashes His Salary to $1 - Root-Nation.com",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGkwZ0ZTUXBDSkl6X0c1RGNScnd3dlppYkVEWU9Xdi03REZMU2Z5azIzTUNBV3FEMzZyZVRtT3JGcm1Vbk01MzgxaGRtZVVyRzNaNm03anF5cUFGMU5IZGpWWFIwUVFXelZtY2docFBKM3RmSHV3NTg2Zl9UaE0yaDVLdnhtM0pDckVEX3Zn?oc=5",
+   4,
+   "12/10 22:04"
+  ],
+  [
+   "クラマー氏、AI構築の減速でデータセンター株は電力と資金調達の壁に直面と警告 - BigGo ファイナンス",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iR3VuX25SRVUxRGg4c1Q0UDR6V2hXSVI5d0hnTmstUHpfS1Vmank5VjFvNmNGdlZnY0xTRHZIWUdiN05zeUpvcVRWdk5TVHo1ZldHUGU1eXJpczFkVlRaNG5ZQmJOcU1sdnZpbGV2ZU5hNFpG?oc=5",
+   8,
+   "12/10 22:04"
+  ],
+  [
+   "Cramer Warns Data Center Stocks Face Power and Financing Hurdles as AI Buildout Slows - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LYVFBSWRfdE1EekQ1NlVIcmxlcUpmVjVJZ3RUTjllWXBSVlNVdXNyMkNubHRrR01BV3VOQmR3TlFwdjhsT3ZRMDhuQWJSN0pfTVJKZ0xNUTlZdDZMSm1fVkJwTzlaZVpaOC0zOTdxUTZpRWgyaEE?oc=5",
+   8,
+   "12/10 22:04"
+  ],
+  [
+   "Oracle’s default insurance costs top $400,000 as AI spending tests its credit rating - JournalArta",
+   "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdGE4UjhaMW9xZVFGRmF4MVdNWGhJSVZBc2JPSmw2UHFwOEFKYWF0dFNVbk5xLXV4cDh5b3JOTkI5NW9LMzBfYzhqYmplRjZtVHlxRDAtTGExY2N0Y0lWZ2swWkNlRnA5RWVDMERCbTc1enFWUk5sYVdTVkw2OEtMbHR1eVJKUlFOS2NxYnhJWDl4ZFU2NDhhT1h5aERaVkFSTFh4VXlyZm14T0VselJCV2oxWWxoQzd0bzh1Nw?oc=5",
+   9,
+   "12/10 22:04"
+  ],
+  [
+   "Micron slips as memory market shares fall and chip stocks weaken - JournalArta",
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWlyZkdzRzV4Ul9VTk9ka0VPemthekQ2TUd3QnB5Z2hhdUFjblFjUENVYmhUY2tsYVViUFFuMlgzc003UHhWb2d0NERQa2dJR3U2YzJVb3RYRERWQkttNENkWUhXcFNiVUMtckk2UkV4RGl1cktsQ2lhY1l0ZUhjekJ4Y2dGQ1BlbzFfWkJYRmYzTnJ0T1RMZDNtUnIyQloyOGJTSExR?oc=5",
+   7,
+   "12/10 22:04"
+  ],
+  [
+   "Palantir alums hit $1.35B valuation betting on what AI coding tools miss - TechCrunch",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWhYRkUwRVYweHRpbk1uVlNCb3luZ1dnRUYwU0c2OG00RUlJNHdqTGJKM2o2UzJ4bzlzcmdwMU9PMllGN1pISW1UZDgzOW5KWVI0Y2lfNmdwZldiRGdHRy1RaUdqLVEyS1dIcG1vVmszUjYyOURYU2hUdzJqeHhrSkluNHlBU0N3RERoeEVmZHpOZ2ZUaHFWcGQwS2loaTRyOVZETjJ2V1dBdw?oc=5",
+   4,
+   "12/10 22:04"
   ]
  ],
  "avg_fh": null,
