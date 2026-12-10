@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T21:39+09:00",
+ "at": "2026-12-10T21:42+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -301,6 +301,10 @@
   ],
   [
    "news",
+   "coreweaveandnebiusstocksdropbl"
+  ],
+  [
+   "news",
    "キオクシア一時8高から一転失速nand価格急落とnscale"
   ],
   [
@@ -430,12 +434,6 @@
  ],
  "night": [
   [
-   "【NISA】成長投資枠「残り100万円」！ 夫は“S&P500”推しですが、NVIDIAは「243→138ドル」に急落…「AI株はオワコン」と言われる今、本当に「S&P500で枠を使い切る」は得ですか？ - ライブドアニュース",
-   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BS0NKV1F5ZkQxUjYwZGFIOVl2dHV4bGNSRDdVcmJMcVp3a2hwc1RSZFUwT3NuWl9tcDFuQ2lkRlVRNW5EZXdNOVhycl9UWW1UcnFWaDNDNXd1THlWNnBn?oc=5",
-   21,
-   "12/10 20:02"
-  ],
-  [
    "Nvidia, Micron and Sandisk: Which Stock Has the Most Upside After the Latest Selloff? Wall Street Weighs In - NewsBreak: Local News & Alerts",
    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdlBGZUp2YTJEU1JwN25fcnk3LXNlQVdNSTFSaUdDcFFoU1pBaWg5SEVVNHdEalVKS19IOXdvOXY1WElJYVN6Nlc4eWR1LVRPVGhST2Q2eHhUTVBCakNsRnpmWmJZV096dE1QTi1saEwzTkhPS3NzREU4aURtZm94Q0lST1pBWDlLMXdndnk4YjdILU43WG1Ta3N3UnR5MTFPS3R3cV92QmJidXZRQzl1MWl3LUtKR2FwSC12SWpWQnllSktpa2tYbXRRS0dSRnNuYWhuSmJLcTRJNDA1VVRncGpQaFY5X2F4dWtyVGRabTUzYzJyRFE?oc=5",
    5,
@@ -548,6 +546,12 @@
    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZENEWm93aHJNTFF4M1lpZEc1SWFKMjNsYWdOQTg3Rnl0c25DZjNqdThNVTd0ejZGbGJrNnQwQXZLTzM1Z0xkM19hSjJ4WS1oQldIZ01nbEFITlBfMHRBVmJ0cTBhNnlBdmtmYlBrVGNzVV96bTJkY01lTFBGQXhaRU55MWYzRmdBVU5IbkdBMWkwZC12WFh4dGNHb2xsS0FQN292UzVjeEtRVEFldE1kSWRhSQ?oc=5",
    0,
    "12/10 21:36"
+  ],
+  [
+   "CoreWeave and Nebius Stocks Drop. Blame Musk—and This Little-Known British Neocloud. - Barron's",
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdzZ2OWRGQjBqbFNuN3d6d25XY1JMc21JSGhaN1RKY0lYNFJzRkh1S3hGYXNoc09iMGpHT0dxNU9sOUtnWTRTeHJQRmdHT1d3UjBaRWtMOWFsQnFfMVE0Q0FoZ3ptajF4S0U0Vko0RjRWbjZyVktvcWQyLV9XbnNQb2RySQ?oc=5",
+   3,
+   "12/10 21:42"
   ]
  ],
  "avg_fh": null,
