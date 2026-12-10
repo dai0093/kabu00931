@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T21:11+09:00",
+ "at": "2026-12-10T21:14+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -90,11 +90,19 @@
   ],
   [
    "news",
+   "nvidiachipsmugglingrowaccusedc"
+  ],
+  [
+   "news",
    "aichiprevenuesurges245whilenan"
   ],
   [
    "news",
    "whatwerelearningaboutnvidiachi"
+  ],
+  [
+   "news",
+   "chineseexecutivedenieswrongdoi"
   ],
   [
    "news",
@@ -151,6 +159,10 @@
   [
    "B",
    "2026-12-10"
+  ],
+  [
+   "news",
+   "temasekplanstoaddaiexposureaft"
   ],
   [
    "news",
@@ -402,24 +414,6 @@
  ],
  "night": [
   [
-   "Nvidia's Jensen Huang pay slashed to $1 amid SEC investigation - InvestmentNews",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYnBzbERmTHJGQ3lfSmJZaVd2SU9mSFA0TWNTd2Rhbk1EQjBMVS0zYVd6TmtkRjl1WEZvRDhyU0dNc0g3c2JtRWd4ZkQyUTRZN1paVVdGN0U5cW9PeWFCYkJoTmlUbXd4Rk9RS0FtM0FCbTdZRHRNa1A3LXZqN1NFOUdpRFlseEZZYWhLOU9ta245YjZ0dWJCZ21tbk1QTkxwRk1yM21Sc096cjQ?oc=5",
-   9,
-   "12/10 19:59"
-  ],
-  [
-   "Nvidia discloses subpoena over Megaspeed and warns chip smuggling scandal may include 'one customer' in Taiwan - Fortune",
-   "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWThrMWQtT19YUFgtelpnR3BFWmxsZVJGYjJ4VlEwaWdoMUNzX2xJR0xtbWZlNzlrTDhvQjBxa3BPRG1qMjg4UzhuLXJ3Qm5sUUVYeVNRTDR1a2RvT1VUQzA2Z0YxYzh6S0NENXJUVWJhemhacHpUTlo3RzZpWWxtQkpWVQ?oc=5",
-   24,
-   "12/10 19:59"
-  ],
-  [
-   "Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg - Investing.com",
-   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ1A3SFB3N0FCUXR5ak5YNzlJam1LejhUcGVzak5IdUR1OGVWamVEb3NsZFV4VWZrX201dHNjQzlJRmdHR2lRZEFDcFZ0X3VQdmJHMVN6cGdadm1ZNVk5bTJLcWJXZERUeTA4WWgxaFJsUnhsSXhTV1VyazdCcFBlSGVFRVRkZFZGdUZMTUJPSWV1VFpBd01YRmJCVG1saGhieC12TFhBd1llWktzQVRUa1gyMlVzQ0pRSTZjRFM0c3EwQ0xmMUJIeUcxLWJkaVND?oc=5",
-   12,
-   "12/10 19:59"
-  ],
-  [
    "Nvidia CEO Jensen Huang cuts annual salary to $1, gives up bonuses and stock awards until 2028 - Education Times",
    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcnBLaHJrYVhOWHlKblNsdzZ2SlZrLVp4QmlaYk9rSWVheE9KNXMzX0VtbjYzYnhvMTBZWGNDampLNmo3cTFMT2Y5RDZITWNhZFN4Z2R1Y0ZRbS1qdzM3LUF0bGt1VzRxejF5M203U3dkdklTUHBldnVPRFR3a180MFRjcDlhZ0wzM01mODVQMVplUlVwWWpVdGZTdnYtY3FUU0NmMUVsZDhjZUxkTGxvUkJsMC1qX0ZzSk1jRHdpaURWRW9mZTFHWDVaVlBibV9DdnZHYXc5a1BkV0I1MGhkeC15UDBJQUZwZ1E?oc=5",
    23,
@@ -520,6 +514,24 @@
    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUndMNDlYdXlvRzNvVmR1cWJ5Y3d0aS16TlRXaGkxejRmZ3dZYzhpUEJaRkNWU195MDRBaC1LVmxteHVDV01wd1dpam5wdFdmSkdSNjRfRHVUU1I0YlpmbEpfbHB4UE05bGE2MnlzRGtNbDNjcFU3Mlc1WjdUN091NjhxMmt6ajZYaXRwaFhQNjBDNzg1MDhRanhBNlJLN3VQSlZNbVN2dEUtQkxZaGpfRE9vZG43ZkhyRlhOWEhxZnBEanBfUkdWWjk3QnM5bVlqVjBSZkhZdFBkd0JtSFZsbnhBczZtRHht?oc=5",
    4,
    "12/10 21:02"
+  ],
+  [
+   "Nvidia chip smuggling row: Accused Chinese executive says firm operating normally despite US charges - The Times of India",
+   "https://news.google.com/rss/articles/CBMikwJBVV95cUxNTzlNcjVTYmRqZ3lTZ1pBMW4xcFAtaXNrRDJ4OUlHT0NYem9jYjg4SVU1ZjVNSzVFejZyVzNSRndXTVRWb1hZOWp6UzhuZmZLaTRwcGVqNExtdEd6TDFJb3pOS1RXLVVRT3VWUVJMLUNlLTFHbkxlQkpmSHJCTHozRHNvSHFmQjlnQnRGOFpPNDV6a2s0Um1wc3d1QkJaZHZKanB4TFBOc2QxY3RJbGlubTlBdG1MOW90ZUpIcXIxdEZLYnc0S3RmLUtHWmx0ZjJOeTJDellCYXBxUmtKNEdBX1oxYmpvNlRzQUlDTHJCaVRvbGx1NmtEYW15cmpsd09sNjdRSi1CTjNUSnFIaFJ2WldEWdIBmAJBVV95cUxNZXVObktNSUVnUUpZSmpDNkNKaWhwRjY0MTFMOFpoM3l4cUVwT3p1RjVJSVl5YnBKcE5FbW5jdWV5N2VFWnJ6TGg1WUxIWEFCWXUyQVNWck4zeFlKWnJMM0UxbC1QeXJmUGRfcjRlZEJDRG9oYXMyeENCNW83SzdfUk9qSUd1Q3JqM0ktYlVaRHpEY3lfQ1ZNeEswamt1TmZYT1dybGY5eHlVYzR1SVQ2bEJ4Vjg5b2tCTUxpc1E4RUlnVFdPX081US1VS2pIdkV2dGVlRzdCVjkyMVZmUERtUS1oaUdpcTVQckR0QnNrcXJWaHlKMjdKcjZKMDN0V0U2bkhjNDJKdW41d3haUFJHOTZJUnlqTTNQ?oc=5",
+   7,
+   "12/10 21:14"
+  ],
+  [
+   "Chinese executive denies wrongdoing as US investigates alleged Nvidia chip smuggling - HUM News English",
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcTh4bngySjlxRzFWQmNlOElEM2wzbkdRSks1V3pRQm9rSnJtYkJRRUdicDJPcExJQjg1ajJEc0h4YUs3X2sxenAxaEpWR0JRSXBta3lta1VxRDdYNVJtaGhsWjF6bEZDQkw5VnNEZlBPX2prVFZ2eWtyQWlUTVZHLU1raWZHVjFPbGtPVVFmV0hXNkE2eW1jNks4ckg1MTZ6R2dfeXJxWlA3TXZXVGtFdnotbDhCdmsxN3dST29YYzBVdw?oc=5",
+   6,
+   "12/10 21:14"
+  ],
+  [
+   "Temasek plans to add AI exposure after stock sell-off - The Edge Malaysia",
+   "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUZ1BlY0JTRUs3SUVETF9WMDdnVm5uRVF1SFg5X3c0RGRiT25zNHZxTVlVbElPOUZfMDZZUDlhQWIxU2V4QmJyZnRYNzYyZWNN?oc=5",
+   5,
+   "12/10 21:14"
   ]
  ],
  "avg_fh": null,
