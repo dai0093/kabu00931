@@ -51,12 +51,12 @@ for c, d in fr.items():
         b, sl, k, why, gap = s
         pool.append({"date": t, "code": c, "vr": float(d.Volume.iloc[i] / d.vol20.iloc[i]), "shares": p["shares"], "cost": p["entry"] * p["shares"],
                      "buy": b, "sell": sl, "exit_date": d.index[k], "why": why, "gap": gap, "pnl": (sl - b) * p["shares"],
-                     "A": float(fc.asof(t)) < 1, "B": bool(nk25.asof(t)), "C": float(ab.asof(t)) < .5})
+                     "A": float(fc.asof(t)) < 1, "B": bool(nk25.asof(t)), "C": float(ab.asof(t)) < .5, "Z": float(fc.asof(t)) == 0})
 pool.sort(key=lambda t: (t["date"], -t["vr"]))
 def take(skip=None):
     tr, op = [], []
     for t in pool:
-        if skip and t[skip]: continue
+        if skip and any(t[k] for k in skip): continue
         op = [o for o in op if o["exit_date"] > t["date"]]
         if len(op) >= MAX_POSITIONS or sum(o["buy"] * o["shares"] for o in op) + t["cost"] > CAPITAL or any(o["code"] == t["code"] for o in op): continue
         op.append(t); tr.append(t)
@@ -87,4 +87,8 @@ L = [t for t in T if t["pnl"] <= 0]; G = [t for t in L if t["gap"]]
 print(f"損失{len(L)}回のうち損切り値を飛び越えた{len(G)}回、その損失合計{sum(t['pnl'] for t in G):+,.0f}円（損失全体{sum(t['pnl'] for t in L):+,.0f}円）")
 print("\n試運転期間（2026-10-09〜）の再現："); [print(" ", t["date"].date(), t["code"], t["why"], f"{t['pnl']:+,.0f}", "A" if t["A"] else "-", "B" if t["B"] else "-", "C" if t["C"] else "-") for t in T if t["date"] >= pd.Timestamp("2026-10-09")]
 print("直近の広がり", round(float(ab.iloc[-1]) * 100), "% 日経<25日線", bool(nk25.iloc[-1]), "持つ割合", float(fc.iloc[-1]))
-json.dump(res, open("data/compare111.json", "w"), ensure_ascii=False)
+print("\n追加の確認（結果を見た後に足した組み合わせ・参考）")
+for k, nm in (("Z", "持つ割合0%で停止"), ("BZ", "日経<25日線 または 持つ割合0%で停止")):
+    tt = take(k); print(" ", nm, st(tt)); [print("   ", y, st([t for t in tt if t["date"].year == y])) for y in sorted({t["date"].year for t in tt})]
+print("  停止なし（再掲）", st(T))
+json.dump({k: bool(v) for k, v in res.items()}, open("data/compare111.json", "w"), ensure_ascii=False)
