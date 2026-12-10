@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T17:14+09:00",
+ "at": "2026-12-10T17:17+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -236,6 +236,10 @@
   ],
   [
    "news",
+   "nvidianvdastockpriceprediction"
+  ],
+  [
+   "news",
    "nvidiashareslittlechangedinasi"
   ],
   [
@@ -346,6 +350,12 @@
    "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wYUZ4b1Z4YjRub05mODFNMTB5UDVJOWh3X2tSUlRNdGVsM3M2ZUJOYkhTSG9ZZFdwRnVnaW9qLVZweDBuWDQ5UFZaTjQ0QkdKWHA4RlVsWDBLai13M2RFVmF3TmpiODA0dlRGb0kzbw?oc=5",
    3,
    "12/10 17:08"
+  ],
+  [
+   "NVIDIA (NVDA) Stock Price Prediction: Delayed 10-Q, legal scrutiny, and $130.61 pivot after a 44% slide - Blockchain News",
+   "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcGc3ZUpWWmNXTnVCOFYyX01pRGZlb0prVHFabUlXbDVxYlo3TWFrV054b3ZKQ3J2WnNBUmlPTUhUbzZsbkRCWDQ3ZW51QUp3aExvS19BOWFGcER6QkpzaTE3aXlmTnh6cEFaOXMyWmktVy0tN1g0UW8tSGp2aTllMHNSMkpncDZIcWRqUU5VcC0yU05NZmc?oc=5",
+   6,
+   "12/10 17:17"
   ]
  ],
  "avg_fh": null,
