@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T15:49+09:00",
+ "at": "2026-12-10T15:52+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -183,6 +183,10 @@
    "nvidiafilesdelayed10qceojensen"
   ],
   [
+   "news",
+   "fitchwarnsofrisingriskofspread"
+  ],
+  [
    "newspush",
    "2026-12-10",
    1796874915.249998
@@ -216,6 +220,12 @@
    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUlJPemYyaEk1WHoyd0xReWtYSjVER3Jqb21qS2NKTkZDdHU0QzZCekNXdnJOa21waXF0RDg2UFhlaTRmNTJnY0M1dXVucDRUODdJc3JJVEtlVlAtVGZNLXZFTXhYR3ZFbkl3azRORXpzSFRISGxPQ2p4V2NKQU5KVXpuakNDSWgzc19lS2FUdlBfMUlQcElsUlhEUDVIdWR5UVU1Y1VvdFpuX2hEVEJMZkJDMDJtajNxQ2Z2TDJrcWIwRXM?oc=5",
    4,
    "12/10 15:49"
+  ],
+  [
+   "Fitch Warns of Rising Risk of Spreading Financial Losses Amid AI Debt Surge - news.sbs.co.kr",
+   "https://news.google.com/rss/articles/CBMibkFVX3lxTE00TG9uUUR1Tms3XzdDcmlIMWw2NklKRC14bm9mVlEyTjBXenoycURqUUsxVXg4LVBMU3V1bnRYY3FPcHZXUGNjV3VFbGx0d0xmVmNic0JLZHM2QXVseTdQUU11OUxyWHhyLTNWNXhn?oc=5",
+   16,
+   "12/10 15:52"
   ]
  ],
  "avg_fh": null,
