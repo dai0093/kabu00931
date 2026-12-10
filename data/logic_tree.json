@@ -1,9 +1,9 @@
 {
  "updatedAt": "2026-12-10T12:14:00+09:00",
- "builtAt": "2026-12-11T03:57+09:00",
- "phase": 2,
- "phaseName": "通り道の予兆",
- "phaseDesc": "信用層に1つ点灯。　※期限切れで判定不能：原油（未点灯と扱わない）　※期限切れのまま点灯・接近を保持：私募信用、HY OAS",
+ "builtAt": "2026-12-11T06:58+09:00",
+ "phase": 5,
+ "phaseName": "強制売却",
+ "phaseDesc": "資金調達が詰まり市場も崩れています。　※期限切れで判定不能：原油（未点灯と扱わない）　※期限切れのまま点灯・接近を保持：私募信用、HY OAS",
  "counts": {
   "origin": [
    3,
@@ -14,11 +14,11 @@
    5
   ],
   "fund": [
-   0,
+   1,
    2
   ],
   "market": [
-   1,
+   2,
    3
   ]
  },
@@ -64,15 +64,15 @@
    ],
    [
     "金融機関株価",
-    "ok",
-    "未更新の群あり（日本、日本その他：前日までの値で判定） 代替で補った12銘柄（最新値・ADR）"
+    "near",
+    " 代替で補った1銘柄（最新値・ADR）"
    ]
   ],
   "fund": [
    [
     "NFCI",
-    "near",
-    "代替：金融ストレス合成 1.0（≥1.5点灯・≥1.0接近、検証46で予測出来た）"
+    "lit",
+    "代替：金融ストレス合成 1.82（≥1.5点灯・≥1.0接近、検証46で予測出来た）"
    ],
    [
     "生保",
@@ -82,11 +82,11 @@
   "market": [
    [
     "VIX",
-    "ok"
+    "near"
    ],
    [
     "日経先物",
-    "ok"
+    "lit"
    ],
    [
     "SOX下落",
@@ -125,17 +125,17 @@
  ],
  "values": {
   "vix": {
-   "value": 20.73,
+   "value": 26.23,
    "unit": "",
-   "observedAt": "2026-12-09",
-   "change": "前日比 -1.10（Yahoo確定終値）",
+   "observedAt": "2026-12-10",
+   "change": "前日比 +5.50（Yahoo確定終値）",
    "source": "https://finance.yahoo.com/quote/%5EVIX/"
   },
   "us10": {
-   "value": 4.937,
+   "value": 4.929,
    "unit": "%",
-   "observedAt": "2026-12-09",
-   "change": "前日比 -0.067（Yahoo確定終値）",
+   "observedAt": "2026-12-10",
+   "change": "前日比 -0.008（Yahoo確定終値）",
    "source": "https://finance.yahoo.com/quote/%5ETNX/"
   },
   "jgb10": {
@@ -167,9 +167,9 @@
    "source": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
   },
   "t10y2y": {
-   "value": 0.14,
+   "value": 0.15,
    "unit": "%",
-   "observedAt": "2026-12-09",
+   "observedAt": "2026-12-10",
    "change": "財務省の利回り曲線（10年−2年）",
    "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
   },
@@ -370,31 +370,31 @@
  "source": "https://claude.ai/artifact/KJPgY7LSb8DMsdXt2A1Gst",
  "byAsset": {
   "日経平均": {
-   "phase": 2,
+   "phase": 5,
    "lit": {
     "起点": 3,
     "信用": 1,
-    "資金": 0,
-    "市場": 1
+    "資金": 1,
+    "市場": 2
    },
    "items": 15
   },
   "200A（半導体）": {
-   "phase": 2,
+   "phase": 5,
    "lit": {
     "起点": 2,
     "信用": 1,
-    "資金": 0,
-    "市場": 1
+    "資金": 1,
+    "市場": 2
    },
    "items": 11
   },
   "SOXL": {
-   "phase": 2,
+   "phase": 4,
    "lit": {
     "起点": 1,
     "信用": 1,
-    "資金": 0,
+    "資金": 1,
     "市場": 1
    },
    "items": 7
