@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T21:45+09:00",
+ "at": "2026-12-10T21:48+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -159,6 +159,10 @@
   [
    "news",
    "samsungtodowngradestorageofgal"
+  ],
+  [
+   "news",
+   "dowjonesfuturesfallafternvidia"
   ],
   [
    "news",
@@ -393,6 +397,10 @@
   ],
   [
    "news",
+   "nvidiaceojensenhuangfacesclass"
+  ],
+  [
+   "news",
    "jensenhuangsscandalcostshimupt"
   ],
   [
@@ -433,18 +441,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia, Micron and Sandisk: Which Stock Has the Most Upside After the Latest Selloff? Wall Street Weighs In - NewsBreak: Local News & Alerts",
-   "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdlBGZUp2YTJEU1JwN25fcnk3LXNlQVdNSTFSaUdDcFFoU1pBaWg5SEVVNHdEalVKS19IOXdvOXY1WElJYVN6Nlc4eWR1LVRPVGhST2Q2eHhUTVBCakNsRnpmWmJZV096dE1QTi1saEwzTkhPS3NzREU4aURtZm94Q0lST1pBWDlLMXdndnk4YjdILU43WG1Ta3N3UnR5MTFPS3R3cV92QmJidXZRQzl1MWl3LUtKR2FwSC12SWpWQnllSktpa2tYbXRRS0dSRnNuYWhuSmJLcTRJNDA1VVRncGpQaFY5X2F4dWtyVGRabTUzYzJyRFE?oc=5",
-   5,
-   "12/10 20:05"
-  ],
-  [
-   "Nvidia just put a giant warning label on its own stock - Yahoo! Finance Canada",
-   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaUZKU1pIQm52RmQwOVd3Qk9HdDY1dGVIeHhhTm1qRGlEWnVESktWdHREVDJXZlhWOHV1bzZJd2FrTmk0aDhwWTBOT1ZfcGEzS2dDVmpwT2ZVQ0xMNktQQmpIRFNwcVFYTEFqX0pEWndZR0VHOWxSQkJmWUFxcnNFYktPVHdGWjRIN3ZEeHozWGs2Mm9IUkVIWmlCSHRDVkhDQ1REUThR?oc=5",
-   3,
-   "12/10 20:08"
-  ],
   [
    "Nvidia Flags New Risks in Delayed 10-Q: Here’s What Analysts Are Saying - TipRanks",
    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLUFTRXh5enhLUUYxdnZwZ1BCbzluZTRla0NrblFpX0lEUGtJbFdHZkdQb2RydEhWNlFaUjRCNDVwX1hxVzJCVXprNjRtUEtKbFJTYlF2ZlAzMm85Z0plS2lyNzJaTjdkUllJdWhMbEw3dVJDZlBmd1RxX2ZTMmNJNmtOU3pybWpxd2xFUGF4V2NMUFhkVEs3c0s1cF9heDNP?oc=5",
@@ -552,6 +548,18 @@
    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdzZ2OWRGQjBqbFNuN3d6d25XY1JMc21JSGhaN1RKY0lYNFJzRkh1S3hGYXNoc09iMGpHT0dxNU9sOUtnWTRTeHJQRmdHT1d3UjBaRWtMOWFsQnFfMVE0Q0FoZ3ptajF4S0U0Vko0RjRWbjZyVktvcWQyLV9XbnNQb2RySQ?oc=5",
    3,
    "12/10 21:42"
+  ],
+  [
+   "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due - Investor's Business Daily",
+   "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
+   7,
+   "12/10 21:48"
+  ],
+  [
+   "Nvidia CEO Jensen Huang faces classified US hearing over China chip smuggling probe | World News - Hindustan Times",
+   "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOWpHeHZPdVVtbmR0RTVQNTJCNEpaTkhsdFZlR0R2V3dibDdoYVN0TlVYR3I5X3VoX3BQMnRyNXpkMWk0eTlqa29yYXhCWFVabmpNMndtNHZlb0RDUmhNTDBPU0F1aHdnT1hjM1pqSHIyWUp0VVNqNzZvWFlpRm9XVktRUVpCY2NkM2RpdTVjeWFaZXRzQXFveG1qUnFiWTNLQnFNQTUwRGh5WkZaYkxCc1JvSUg4Ti1Uc2xlMG5SYTNTQmRNd1lwM0o4TWU1aVFRTGdlalhpajk3X3RMLWZB0gHkAUFVX3lxTE5OZ1lQMXI0cm05MVNtMUEtU0xXZnVyQ1RMSllsX040aEtjQ0lKTHRFaWxHbGh2X2lwRml5TVp4ZUZzRXpRZWlrd0RFb21BQlpDNkRpb0FFQm5YLV93NEh1UTg2d19WSXFNVUJ3UFgxLW1OVE9wM2pYVTVSM0hWZXFrNjRvYVVkcDFfOUxtaWl2T2NCWDRkd3o1WUFfaFZBd1pEbVp0TmJkTnJ0MjR0bDBFYVB2VWNSZVk2c0l6Z3YyRVRqTVkxdG5iSEVyUC1HVHZkMHljYlNSRjNlSWd1VDFNZGtBdA?oc=5",
+   12,
+   "12/10 21:48"
   ]
  ],
  "avg_fh": null,
