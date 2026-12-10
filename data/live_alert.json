@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T23:22+09:00",
+ "at": "2026-12-10T23:25+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -311,6 +311,10 @@
   ],
   [
    "news",
+   "thefbisaicyberattackwarninghas"
+  ],
+  [
+   "news",
    "nvidiajustputagiantwarninglabe"
   ],
   [
@@ -534,12 +538,6 @@
  ],
  "night": [
   [
-   "NVIDIA Cuts Huang’s Stock Compensation by $189 Million and Slashes His Salary to $1 - Root-Nation.com",
-   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGkwZ0ZTUXBDSkl6X0c1RGNScnd3dlppYkVEWU9Xdi03REZMU2Z5azIzTUNBV3FEMzZyZVRtT3JGcm1Vbk01MzgxaGRtZVVyRzNaNm03anF5cUFGMU5IZGpWWFIwUVFXelZtY2docFBKM3RmSHV3NTg2Zl9UaE0yaDVLdnhtM0pDckVEX3Zn?oc=5",
-   4,
-   "12/10 22:04"
-  ],
-  [
    "クラマー氏、AI構築の減速でデータセンター株は電力と資金調達の壁に直面と警告 - BigGo ファイナンス",
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iR3VuX25SRVUxRGg4c1Q0UDR6V2hXSVI5d0hnTmstUHpfS1Vmank5VjFvNmNGdlZnY0xTRHZIWUdiN05zeUpvcVRWdk5TVHo1ZldHUGU1eXJpczFkVlRaNG5ZQmJOcU1sdnZpbGV2ZU5hNFpG?oc=5",
    8,
@@ -652,6 +650,12 @@
    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcUR6UURWcUN5TzNRbFNDTmtyWnFDbXNXY1ZKZTJEbHJpeS1GYUFaZUpoRWhxS2hTNlVWMkQ2M3NZbVg5UlM2bU5XdjV2MVRjb0tPS1BNTXVFVmNVcXc3bms4akI1TTNyaGlTbHZEdUd6aGtlb05MdTN1R2FtYU5OZmRjc3M?oc=5",
    3,
    "12/10 23:22"
+  ],
+  [
+   "The FBI’s AI Cyberattack Warning Has Bigger Implications for Investors - InvestorPlace",
+   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZlIxQkFPNmo3RlBBRmpJUEVRd1dCR2trd2FjY25iWHh4Yl81b1QzTzBOUTg1NTZjYXRZMS1pbjVrSklxUGg0TlB4RVhBQVFOazRianhjR2tTY3NMdm1vSlgxQk94NXRQazNVZzhQcFpBUjg2djRjNWxydC1sTkhFMUF4VFZxbVJHTFVvQ0RreFNkbUthQ0VjNERXYXRhalRIVEtxS3RlMDlldlkxdUhCZWdhalZlcjU2cDUzQXlZWnIwbFk?oc=5",
+   10,
+   "12/10 23:25"
   ]
  ],
  "avg_fh": null,
