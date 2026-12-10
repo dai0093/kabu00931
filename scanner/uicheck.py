@@ -19,7 +19,7 @@ async def main():
         sig=await pg.evaluate("()=>{const e=document.getElementById('sigdate');return e?e.innerText:''}")
         robo=await pg.evaluate("()=>{const e=document.getElementById('robo');return e?e.innerText:''}")
         hdate=await pg.evaluate("()=>{const e=document.getElementById('hdate');return e?e.innerText:''}")
-        olt=await pg.evaluate("()=>{const e=document.getElementById('olines');return e?e.textContent:''}")  # 折りたたみの中も読む
+        olt=await pg.evaluate("()=>{return [...document.querySelectorAll('#olines .row b')].map(e=>e.textContent).join(' ')}")  # 大きく出る値だけ（折りたたみの中も読む）
         await b.close()
     for e in errs: P.append("画面のエラー: "+e[:120])
     for w in ("undefined","NaN","[object Object]","Invalid Date"):
