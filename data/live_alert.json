@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T21:23+09:00",
+ "at": "2026-12-10T21:27+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -202,6 +202,10 @@
   ],
   [
    "news",
+   "usstockswallstfuturesslipasnvi"
+  ],
+  [
+   "news",
    "aidebtboomraisesriskoffinancia"
   ],
   [
@@ -273,6 +277,10 @@
   [
    "news",
    "futuresfallasnvidiafiles10qcpi"
+  ],
+  [
+   "news",
+   "nvidiasdelayed10qreportapositi"
   ],
   [
    "news",
@@ -418,18 +426,6 @@
  ],
  "night": [
   [
-   "Nvidia Stock (NVDA) Gains a New Bull in Canaccord as “Risk/Reward Skews Positively” After Recent Selloff - TipRanks",
-   "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV3ZhT1p6X0JWcmRuMEN1a3ZmRE1rU083azhHZjBndS1USG5rQnUtRHZqWUtudkpwS2pIakUzcmVLRFNodlJDRzBsQ0FUdDFNb1hhMVBLaEt2TkllLTJNNE9MVWlKcnBZTDd0NkFVZDgyMFJFVTVzT3ZwdDc1aEZic2w3SGQ5X0lMakRURE1BVXVOZ3p1OXhkSlZCZ2pFMEVZek5ibC1qdlVTYW1UcWVHRlItZkJRNGN5NDhZdGhVdVY0dWhtQ2FsZlNB?oc=5",
-   29,
-   "12/10 19:59"
-  ],
-  [
-   "Nvidia’s delayed 10-Q filing reveals investigations by three federal agencies - The Cryptonomist",
-   "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KdnRGd1c3cFZIRDBhUjhpczMzX251ZWJ2ajFoYVI2RkZXTUV3c1FySmlyWWV6XzI5clJOblBnTk1DOENyTHExeFg3bnFoWksyeTFQb0dUaG4xMnJ5SnpYM0xfbE1ULURMcTJ4dFNSZGY0Nzg?oc=5",
-   27,
-   "12/10 19:59"
-  ],
-  [
    "Morgan Stanley Says 'Buy the Drop' on 8 AI Stocks Sitting in Most Retirement Portfolios - FinanceBuzz",
    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FNkNqN2oyb0VIa0ZpemlONnVyTUtwWUotUFh3bGduSXd6WVV1VTdsd3g2X3VCRml0Vy0wUlJBSU5IZzBTeVRZclNFbVNIMUl3QWVkY0RmSWY0ci0xQVJYQlFqQk9mRGdS?oc=5",
    29,
@@ -536,6 +532,18 @@
    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb01QYTVGOEtPU3VqSTVIanRuMXZMM1RGeC1Cc2ZGdDh6eXkxRHVnS0g5NExCN0VMRHQzYlVkZFRyVlp5akxET0ZuZzNXTEhMTTBoUFRfTERSYkcxVEg0TkMyWDJpT0VOeHhGdTUtcFo5QlVObVdKcHJ5YjNaa3E0VVdLYTcwcWdoRE12V0NzSThQWjhSYnB6RXU1YXF6Q2ItVm5RYS1XV3hnaWs3Xy13SGVpQ085bmtLLWFHN0hqWElrMFRKcFowZ2Jn?oc=5",
    1,
    "12/10 21:17"
+  ],
+  [
+   "Nvidia's delayed 10-Q report 'a positive, but not a clearing event', says Deepwater's Gene Munster - CNBC",
+   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVVZ5LWduVEUxcUVrOFdFcHliZGZZQThscjJrczczUExyR1V4SU14SUdTSkptUWFYOW55bUVnZkZZYXJyNk1ubXBKaTd1ZWpfcVNLYlNwTEhmQTlicHB1VWwxM0NiUFpZbUlSUWR6enJHWm15WW5kWmtrbHM3aGJTOVVDNkxXTHhvcHpjdERUcnozZ0trajRRelU0bTRYWGUzLVp3US1EcUJDT0kyX2NMaUZDWnZkc0F1LTBEZk5fai1peWhQWmhhRFUtVjZxY2lK?oc=5",
+   7,
+   "12/10 21:26"
+  ],
+  [
+   "US STOCKS-Wall St futures slip as Nvidia warning, hawkish Fed sap sentiment - Devdiscourse",
+   "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbHduRmFFMWVBeUVORF9jcGpqM1I3RUs2Y3Q3NWY4ZU9OU3RudmcyMkliQWlTdGJJUWJ3YV83YnpSU3dKU1FjbFpwN1FweEFvcFMweUhhRHdubll0MENNaHpxbEliTVRXSFd0cjhqS1FPVHhSckFqcmlmZXhraXMzbUdsQ28tcnBDRkhGc2luNm5KYVAxb0xaVGhJbzZQYlVvTXF6V0wxdVFBeFpUS1FDUjFOOTJqSGdfY0MwdS04THEtZW96Q21lZXJVOUdfUdIB0wFBVV95cUxNS3c4a2M2bDh0dUdRUGJxblZraW10bHVNcmhaYklOdEpDNWRHbUxqR2t0dS1lenE3anFvQ0RvM3g2TGdHTzF5YlFnQWNCeXZocHNyaG1abkRuLTFaaDRsUHZMNU9PR2ltWDlzckpjbkVQZFpabGZYMUlPRHpNN1pWQWtUb3o5aHFaYjRWNmVFQl9JZThGRVFTb19KcmJzWEJhZko1alVFME9nM2dNbjk2MjBOU3EyWXhJVkdzdXl0QUgxSWV1eEJvcE5BeENTUUlvdFdz?oc=5",
+   10,
+   "12/10 21:26"
   ]
  ],
  "avg_fh": null,
