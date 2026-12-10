@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T19:59+09:00",
+ "at": "2026-12-10T20:02+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -139,6 +139,10 @@
   [
    "news",
    "fitchwarnsofrisingriskofspread"
+  ],
+  [
+   "news",
+   "nisa成長投資枠残り100万円夫はsp500推しですがnv"
   ],
   [
    "news",
@@ -350,12 +354,6 @@
  ],
  "night": [
   [
-   "Nvidia Puts Jensen Huang on a $1 Salary as Delayed Filing Lists Mounting Legal Risks - Technology Org",
-   "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQTJuVEZ1TVFqT21RcWdpT2JONTZVMlUyZWpqZlFZOTBFbGVNSWM1NWI2Q2Y2di1wdmp3Z1VfdTE2NjJyV0dYWUVJOUU2ODZjNVlWTTlKcnpaQzJ0SVd5OTFYSzJZTlNaQVlMQ0NUM2tNT3RaVFowanFzRkV4ZG5yRy1WVFNSS3BHVUJtSF9qaVdCdnI2cGd4dVRRbUVBeWlaS3J1bg?oc=5",
-   4,
-   "12/10 17:30"
-  ],
-  [
    "Jensen Huang’s Scandal Costs Him Up To $189 Million In Nvidia Stock Awards—And Cuts His Salary To $1 - Forbes",
    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVjI3S0lmQ2RBcVNyckRlMU1xSzJvRzA1QTgxeTdZTmdmY0xFb1dSdTZwY295aktydlI5YXNwNy1PQjBaemwwWnFaUXdJSWx5MVNmYjNlWHpUQk9RRm1FYmRkVklOZDZQM2hrODhoM2I5dXdyZTcydnp3M0ZSc2pTMzh1OURmaUxWVTEyOHNZTnlyNUNHSVk3SndoZ1ZWY2tsUkFWN2pLTnAtTDh6NmNpSmdQV3BUcnd0WHB3QlM4OVl0dGMtdmdWUGczd1RFTHpVOG83aXZ2anhzNjhIbkRfSjNCMzVWZw?oc=5",
    10,
@@ -468,6 +466,12 @@
    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FNkNqN2oyb0VIa0ZpemlONnVyTUtwWUotUFh3bGduSXd6WVV1VTdsd3g2X3VCRml0Vy0wUlJBSU5IZzBTeVRZclNFbVNIMUl3QWVkY0RmSWY0ci0xQVJYQlFqQk9mRGdS?oc=5",
    29,
    "12/10 19:59"
+  ],
+  [
+   "【NISA】成長投資枠「残り100万円」！ 夫は“S&P500”推しですが、NVIDIAは「243→138ドル」に急落…「AI株はオワコン」と言われる今、本当に「S&P500で枠を使い切る」は得ですか？ - ライブドアニュース",
+   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BS0NKV1F5ZkQxUjYwZGFIOVl2dHV4bGNSRDdVcmJMcVp3a2hwc1RSZFUwT3NuWl9tcDFuQ2lkRlVRNW5EZXdNOVhycl9UWW1UcnFWaDNDNXd1THlWNnBn?oc=5",
+   21,
+   "12/10 20:02"
   ]
  ],
  "avg_fh": null,
