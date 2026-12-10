@@ -1,57 +1,9 @@
 {
- "at": "2026-12-10T23:57+09:00",
- "date": "2026-12-10",
- "alerts": [
-  {
-   "d": "2026-12-10",
-   "t": "12:55",
-   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
-   "body": "・12/09 21:07 Multiple Megaspeed employees at heart of Nvidia chip smuggling scandal report to Chinese intelligence, report claims — Trump repeatedly spoke of Jensen Huang’s ‘woman problems’ rather than national security - Tom's Hardware\n・12/09 21:07 Countdown to NVIDIA's 10-Q filing: The company fac",
-   "prio": "5"
-  },
-  {
-   "d": "2026-12-10",
-   "t": "12:55",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Futures Fall As Nvidia Files 10-Q; CPI Inflation Due - Investor's Business Daily（26分前）\n・Nvidia files delayed 10-Q; CEO Jensen Huang’s base salary reduced to $1 - Investing.com Australia（29分前）\n・Nvidia flags probes, lawsuits, possible export penalties in delayed filing - شبكة تواصل الإخبارية（23分前）\n・N",
-   "prio": "5"
-  },
-  {
-   "d": "2026-12-10",
-   "t": "13:05",
-   "title": "【AI株 急落の予兆】",
-   "body": "【ゆっくり下げ】7銘柄の平均がその日の高値（09:10）から-3.0%。検証105：急落日15/15で出た（空振り16/45）",
-   "prio": "5"
-  },
-  {
-   "d": "2026-12-10",
-   "t": "13:27",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・CRWV, IREN, NBIS Stocks Dip As Nvidia Warns Neocloud Partners May Struggle To Raise Capital - Stocktwits（5分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "d": "2026-12-10",
-   "t": "14:06",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Billionaire Ray Dalio Trimmed Nvidia During the Sell-Off. Here's the AI Stock His Firm Bought Instead. - The Motley Fool（6分前）\n・Nvidia's delayed filing reveals mounting crisis, Huang's $1 pay, $118B fortune - FlipItMoney（2分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "d": "2026-12-10",
-   "t": "14:57",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Jensen Huang salary: Nvidia CEO takes Rs 13.90 crore pay cut, forfeits Rs 1752 crore stocks, know his current salary - News24Online（17分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  }
- ],
+ "at": "2026-12-11T00:00+09:00",
+ "date": "2026-12-11",
+ "alerts": [],
  "stocks": [],
  "keys": [
-  [
-   "newspush",
-   "2026-12-10",
-   1796879179.7287488
-  ],
   [
    "news",
    "watchnvidiafilesdelayed10qrepo"
@@ -103,6 +55,10 @@
   [
    "news",
    "aichiprevenuesurges245whilenan"
+  ],
+  [
+   "news",
+   "nvidiawarnsinvestorsjensenhuan"
   ],
   [
    "news",
@@ -201,10 +157,6 @@
    "クラマー氏ai構築の減速でデータセンター株は電力と資金調達の"
   ],
   [
-   "B",
-   "2026-12-10"
-  ],
-  [
    "news",
    "temasekplanstoaddaiexposureaft"
   ],
@@ -297,11 +249,6 @@
    "nvidiacutsjensenhuangsannualsa"
   ],
   [
-   "newspush",
-   "2026-12-10",
-   1796874915.249998
-  ],
-  [
    "news",
    "nvidiacutshuangsstockcompensat"
   ],
@@ -336,11 +283,6 @@
   [
    "news",
    "nvidiajustputagiantwarninglabe"
-  ],
-  [
-   "newspush",
-   "2026-12-10",
-   1796882275.7322545
   ],
   [
    "news",
@@ -389,11 +331,6 @@
   [
    "news",
    "crwvirennbisdipasnvidiawarnsne"
-  ],
-  [
-   "newspush",
-   "2026-12-10",
-   1796876856.7658014
   ],
   [
    "news",
@@ -549,6 +486,10 @@
   ],
   [
    "news",
+   "megaspeeddenieslinkstochinesec"
+  ],
+  [
+   "news",
    "nvidiasdelayed10qfilingreveals"
   ],
   [
@@ -581,18 +522,6 @@
   ]
  ],
  "night": [
-  [
-   "Chinese AI Giant DeepSeek Targets $250B IPO Valuation, Well Below Anthropic $1.5T - CoinCodex",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM01KV0NqN2dKNU5jdEtPYTIyaVNwMkREVVNHNTRfQTlraTg0WTlEcm13SUowOVd0Z0RiOG55Ui0tcF9QREN1bnliX21JUEcwYnFJd2c3VXhxQnJvc1ZPNFVYY3lxU1pvbGQ5b1liOHBWbUNYU0duV0dFSFFuWDRSUkIyeFJsTHI4am14VmR4Q1RKeFNEZWlVMXN2OWRyNHhuUGw4UGhYY2FmeWlBdEYzMnFUSHM?oc=5",
-   11,
-   "12/10 22:38"
-  ],
-  [
-   "Elon Musk Warns of AI Debt Crisis as Nscale Pauses $45bn Anthropic Compute Work - Disruption Banking",
-   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSmtzTUQ2SDhWa2J2empfdWQ3ZDEwMjdXZ1cxMWViVW96eXpiVnJyWTVDLXI3bzEwQjBNeGJHTXhjR0dtbHBYeEdfMklXY3JvMDRlYXZmZ3ZRY3lxcU9SYllHS2JMNVJoQm5XWG9yLW5pLTlKa3Y3b0E5X0Zac2loa2lFNWtnSGtXN2N6eEdENkgzWFo2QmxQVGdXT1RuRHI0TEZ1MmFnNldqUEpwSmtiOWNXNTNZV2VvMl9FeHJlczI4dw?oc=5",
-   21,
-   "12/10 22:57"
-  ],
   [
    "TSMC Dropped 12% in a Month. Chip Stocks Were Pricing “Almost No Forward Earnings Growth,” per Morgan Stanley’s Mike Wilson - TIKR.com",
    "https://news.google.com/rss/articles/CBMinwJBVV95cUxNSVRIR1diNnBETWJOVG9iSS1VTGRrbGFZZWNPM2NuZll3dW96SVZXZnJqLTZ3SGpMUnNDekhhTjZ2ZlNzZERmSVBiTG5aT0xfWWFwcFVRbVJqZ0FkLUhRLWxOYTBpT3Q0dmo1cFFPZGoxbE9LVUhlV1l1MFpKejVsVjFmQUcxV0pkUGRmZXJHMnk3UHhrUERBZ3UtdThuVmVqN3I4TjViU2Z0akg5YVFTeDl1WUJGdXZGbGN4LUF5bnRHTXhMTm54bGpHQlIyR01FNVg5WjZSbXVzQ1RjdklJOFFVcHV4Q3V6amdfc29XVlRNSlFtdlg2SWFnb0FXdXRPdDYyOV84WUNHdkdKVjg2WHplWmRXWVhFODlOcWpfQQ?oc=5",
@@ -700,6 +629,18 @@
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRkQ2VVRvckNwVjdkaThqMnhPYkhuUXEwWTI5YWg4Y19rNmJyb3BTQVJRZGFSWlE2QWNxNm5BeUVqLVpTSmg1TzNMQ3BEZGJwbGtJRzR6SnJKN0hhNlhnbGxNWUFlNHZua2RpSFRaUGozTi1oVWVRcnNieGI0WTV3SFJrelhubWxw?oc=5",
    9,
    "12/10 23:54"
+  ],
+  [
+   "Nvidia Warns Investors: Jensen Huang Scandal Could Cost Billions In Fines - NDTV",
+   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObTBnZm42Qm4xd1lneHVvNmpHUW5vNVlSUG5EVU1ZczREVmtOU0ZWUDRuSGYtY0NYakp4dlhLMGt4VGtUS1dLYVJKVkhfazd4WTBYX1FvaG9SM01Qc1BMbnMtMEIyLXlKY3JVbWpLbUpRSUl3T3B4SXdoa0dFZTR6RllSWUR1eFdoWllYc2U4SWh6cVZEZGUyaGtWOEQydXJFdlJZaXdKSkNjdXpxcEdXbldJTklNNDBT0gHAAUFVX3lxTE5HQTNBeTQwQklDbHZSOENvTmhVWDh2OERlSko0SGpvS0hHNkNmdS00WVJ4ek5LMmdrTTR1N0FzdjVRbmJwLS13OUwxNkxYaGdwSG80V2lJMTRTbUZKYXFVcTRfY3o0elFCejI5UENraFFjZGh6eEdXX3V4TVk0QmNlLWh0RFZXZ3RPQUx5M240T2wwMEVJVHpfZUJiYzNWOVFWcW9yalBzNi1CdjNnczNTbW9jTnQyMGJxVHh3SUU4RA?oc=5",
+   10,
+   "12/11 00:00"
+  ],
+  [
+   "Megaspeed Denies Links to Chinese Chip Smuggling Defendant - Peradaban.id",
+   "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Wc1hLRWdRSDZ0R1B0VGZUQjJFdHlNanBoVGUxdGNLQ0ZqX08tQ0YxM3FaSUQwV0FXYnFwLW5aWnZsTG1Bb2JxWXBadDFDSHRYaW1oWXVIRFlkX0x6aG8tRWY0Y1hKU1ZGTjBONHl3?oc=5",
+   19,
+   "12/11 00:00"
   ]
  ],
  "avg_fh": null,
