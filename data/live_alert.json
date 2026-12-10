@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T22:57+09:00",
+ "at": "2026-12-10T23:00+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -95,6 +95,10 @@
   [
    "news",
    "nvidiachipsmugglingrowaccusedc"
+  ],
+  [
+   "news",
+   "tsmcdropped12inamonthchipstock"
   ],
   [
    "news",
@@ -510,12 +514,6 @@
  ],
  "night": [
   [
-   "CoreWeave and Nebius Stocks Drop. Blame Musk—and This Little-Known British Neocloud. - Barron's",
-   "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdzZ2OWRGQjBqbFNuN3d6d25XY1JMc21JSGhaN1RKY0lYNFJzRkh1S3hGYXNoc09iMGpHT0dxNU9sOUtnWTRTeHJQRmdHT1d3UjBaRWtMOWFsQnFfMVE0Q0FoZ3ptajF4S0U0Vko0RjRWbjZyVktvcWQyLV9XbnNQb2RySQ?oc=5",
-   3,
-   "12/10 21:42"
-  ],
-  [
    "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due - Investor's Business Daily",
    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
    7,
@@ -628,6 +626,12 @@
    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSmtzTUQ2SDhWa2J2empfdWQ3ZDEwMjdXZ1cxMWViVW96eXpiVnJyWTVDLXI3bzEwQjBNeGJHTXhjR0dtbHBYeEdfMklXY3JvMDRlYXZmZ3ZRY3lxcU9SYllHS2JMNVJoQm5XWG9yLW5pLTlKa3Y3b0E5X0Zac2loa2lFNWtnSGtXN2N6eEdENkgzWFo2QmxQVGdXT1RuRHI0TEZ1MmFnNldqUEpwSmtiOWNXNTNZV2VvMl9FeHJlczI4dw?oc=5",
    21,
    "12/10 22:57"
+  ],
+  [
+   "TSMC Dropped 12% in a Month. Chip Stocks Were Pricing “Almost No Forward Earnings Growth,” per Morgan Stanley’s Mike Wilson - TIKR.com",
+   "https://news.google.com/rss/articles/CBMinwJBVV95cUxNSVRIR1diNnBETWJOVG9iSS1VTGRrbGFZZWNPM2NuZll3dW96SVZXZnJqLTZ3SGpMUnNDekhhTjZ2ZlNzZERmSVBiTG5aT0xfWWFwcFVRbVJqZ0FkLUhRLWxOYTBpT3Q0dmo1cFFPZGoxbE9LVUhlV1l1MFpKejVsVjFmQUcxV0pkUGRmZXJHMnk3UHhrUERBZ3UtdThuVmVqN3I4TjViU2Z0akg5YVFTeDl1WUJGdXZGbGN4LUF5bnRHTXhMTm54bGpHQlIyR01FNVg5WjZSbXVzQ1RjdklJOFFVcHV4Q3V6amdfc29XVlRNSlFtdlg2SWFnb0FXdXRPdDYyOV84WUNHdkdKVjg2WHplWmRXWVhFODlOcWpfQQ?oc=5",
+   15,
+   "12/10 23:00"
   ]
  ],
  "avg_fh": null,
