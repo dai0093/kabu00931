@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T20:02+09:00",
+ "at": "2026-12-10T20:05+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -67,6 +67,10 @@
   [
    "news",
    "takeawaysfromnvidiasdelayedqua"
+  ],
+  [
+   "news",
+   "nvidiamicronandsandiskwhichsto"
   ],
   [
    "news",
@@ -354,12 +358,6 @@
  ],
  "night": [
   [
-   "Jensen Huang’s Scandal Costs Him Up To $189 Million In Nvidia Stock Awards—And Cuts His Salary To $1 - Forbes",
-   "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVjI3S0lmQ2RBcVNyckRlMU1xSzJvRzA1QTgxeTdZTmdmY0xFb1dSdTZwY295aktydlI5YXNwNy1PQjBaemwwWnFaUXdJSWx5MVNmYjNlWHpUQk9RRm1FYmRkVklOZDZQM2hrODhoM2I5dXdyZTcydnp3M0ZSc2pTMzh1OURmaUxWVTEyOHNZTnlyNUNHSVk3SndoZ1ZWY2tsUkFWN2pLTnAtTDh6NmNpSmdQV3BUcnd0WHB3QlM4OVl0dGMtdmdWUGczd1RFTHpVOG83aXZ2anhzNjhIbkRfSjNCMzVWZw?oc=5",
-   10,
-   "12/10 17:33"
-  ],
-  [
    "キオクシア、一時8%高から一転失速 NAND価格急落とNscale工事停止報道が重荷 - BigGo ファイナンス",
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hNzRzR2ZfYm9zMVpjYS1PQjFVTnVUcEVYNDNlVThhWE5vbTc0N2dETkYzRUdmMlQ4MVM0TnVMdkx2LTRvUlRaR0FaaW1neENGWENEeGQ5SXM0WFB1WGJ1Qmc4RzJsVG1tQl9NVHZtMUdzbW80?oc=5",
    13,
@@ -472,6 +470,12 @@
    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BS0NKV1F5ZkQxUjYwZGFIOVl2dHV4bGNSRDdVcmJMcVp3a2hwc1RSZFUwT3NuWl9tcDFuQ2lkRlVRNW5EZXdNOVhycl9UWW1UcnFWaDNDNXd1THlWNnBn?oc=5",
    21,
    "12/10 20:02"
+  ],
+  [
+   "Nvidia, Micron and Sandisk: Which Stock Has the Most Upside After the Latest Selloff? Wall Street Weighs In - NewsBreak: Local News & Alerts",
+   "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdlBGZUp2YTJEU1JwN25fcnk3LXNlQVdNSTFSaUdDcFFoU1pBaWg5SEVVNHdEalVKS19IOXdvOXY1WElJYVN6Nlc4eWR1LVRPVGhST2Q2eHhUTVBCakNsRnpmWmJZV096dE1QTi1saEwzTkhPS3NzREU4aURtZm94Q0lST1pBWDlLMXdndnk4YjdILU43WG1Ta3N3UnR5MTFPS3R3cV92QmJidXZRQzl1MWl3LUtKR2FwSC12SWpWQnllSktpa2tYbXRRS0dSRnNuYWhuSmJLcTRJNDA1VVRncGpQaFY5X2F4dWtyVGRabTUzYzJyRFE?oc=5",
+   5,
+   "12/10 20:05"
   ]
  ],
  "avg_fh": null,
