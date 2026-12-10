@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T22:54+09:00",
+ "at": "2026-12-10T22:57+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -207,6 +207,10 @@
   [
    "news",
    "nvidiaflagsnewrisksindelayed10"
+  ],
+  [
+   "news",
+   "elonmuskwarnsofaidebtcrisisasn"
   ],
   [
    "news",
@@ -506,12 +510,6 @@
  ],
  "night": [
   [
-   "Why Taiwan Semiconductor (TSMC) stock may drop 20% despite strong revenue growth - Invezz",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZENEWm93aHJNTFF4M1lpZEc1SWFKMjNsYWdOQTg3Rnl0c25DZjNqdThNVTd0ejZGbGJrNnQwQXZLTzM1Z0xkM19hSjJ4WS1oQldIZ01nbEFITlBfMHRBVmJ0cTBhNnlBdmtmYlBrVGNzVV96bTJkY01lTFBGQXhaRU55MWYzRmdBVU5IbkdBMWkwZC12WFh4dGNHb2xsS0FQN292UzVjeEtRVEFldE1kSWRhSQ?oc=5",
-   0,
-   "12/10 21:36"
-  ],
-  [
    "CoreWeave and Nebius Stocks Drop. Blame Musk—and This Little-Known British Neocloud. - Barron's",
    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdzZ2OWRGQjBqbFNuN3d6d25XY1JMc21JSGhaN1RKY0lYNFJzRkh1S3hGYXNoc09iMGpHT0dxNU9sOUtnWTRTeHJQRmdHT1d3UjBaRWtMOWFsQnFfMVE0Q0FoZ3ptajF4S0U0Vko0RjRWbjZyVktvcWQyLV9XbnNQb2RySQ?oc=5",
    3,
@@ -624,6 +622,12 @@
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM01KV0NqN2dKNU5jdEtPYTIyaVNwMkREVVNHNTRfQTlraTg0WTlEcm13SUowOVd0Z0RiOG55Ui0tcF9QREN1bnliX21JUEcwYnFJd2c3VXhxQnJvc1ZPNFVYY3lxU1pvbGQ5b1liOHBWbUNYU0duV0dFSFFuWDRSUkIyeFJsTHI4am14VmR4Q1RKeFNEZWlVMXN2OWRyNHhuUGw4UGhYY2FmeWlBdEYzMnFUSHM?oc=5",
    11,
    "12/10 22:38"
+  ],
+  [
+   "Elon Musk Warns of AI Debt Crisis as Nscale Pauses $45bn Anthropic Compute Work - Disruption Banking",
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSmtzTUQ2SDhWa2J2empfdWQ3ZDEwMjdXZ1cxMWViVW96eXpiVnJyWTVDLXI3bzEwQjBNeGJHTXhjR0dtbHBYeEdfMklXY3JvMDRlYXZmZ3ZRY3lxcU9SYllHS2JMNVJoQm5XWG9yLW5pLTlKa3Y3b0E5X0Zac2loa2lFNWtnSGtXN2N6eEdENkgzWFo2QmxQVGdXT1RuRHI0TEZ1MmFnNldqUEpwSmtiOWNXNTNZV2VvMl9FeHJlczI4dw?oc=5",
+   21,
+   "12/10 22:57"
   ]
  ],
  "avg_fh": null,
