@@ -14,10 +14,12 @@ async def main():
         errs=[];pg.on("pageerror",lambda e:errs.append(str(e)))
         await pg.goto("http://localhost:8765/signals.html");await pg.wait_for_timeout(8000)
         await pg.evaluate("()=>document.body.classList.add('alltabs')")  # タブ式：全タブを表示してから読む
+        await pg.evaluate("()=>{const e=document.getElementById('chkwarn');if(e)e.remove()}")  # 自分の警告文を読み直して警告が消えなくなるのを防ぐ
         body=await pg.inner_text("body")
         sig=await pg.evaluate("()=>{const e=document.getElementById('sigdate');return e?e.innerText:''}")
         robo=await pg.evaluate("()=>{const e=document.getElementById('robo');return e?e.innerText:''}")
         hdate=await pg.evaluate("()=>{const e=document.getElementById('hdate');return e?e.innerText:''}")
+        olt=await pg.evaluate("()=>{const e=document.getElementById('olines');return e?e.textContent:''}")  # 折りたたみの中も読む
         await b.close()
     for e in errs: P.append("画面のエラー: "+e[:120])
     for w in ("undefined","NaN","[object Object]","Invalid Date"):
@@ -51,7 +53,7 @@ async def main():
     # 5b 下値の線：データの線が画面に出ているか
     for s in (L("data/openlines.json") or {}).get("stocks",[]):
         for k in ("l50","l80"):
-            if s.get(k) and f"{s[k]:,}円" not in body: P.append(f"下値の線 {s['name']} {s[k]:,}円 が画面に無い")
+            if s.get(k) and f"{s[k]:,}円" not in olt: P.append(f"下値の線 {s['name']} {s[k]:,}円 が画面に無い")
     # 6 データの古さ（平日）
     if t.weekday()<5:
         for f,k,hrs in (("data/defense.json","updatedAt",30),("data/sectors.json","updatedAt",30),("data/asset_rules.json","updatedAt",30)):
