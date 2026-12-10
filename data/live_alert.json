@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T00:50+09:00",
+ "at": "2026-12-11T00:53+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -183,6 +183,10 @@
   [
    "news",
    "nisa成長投資枠残り100万円夫はsp500推しですがnv"
+  ],
+  [
+   "news",
+   "nvidiafalls35to128afterdelayed"
   ],
   [
    "news",
@@ -581,12 +585,6 @@
  ],
  "night": [
   [
-   "Nvidia Faces Chip Diversion Probe as China Black Market Prices Surge - Limapagi",
-   "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfZzY4TU1NZm1GbEJFOVhRN3U0cjZ1UlUxYVlzYUxvdWl6X1ZMMzBFMi10V3ZRa1NaOGI0ME9MNTdRSU5nN1JGdVVZNWE0T1ByTFdOOGUzUVVqUVFpN2J0c2F0NHMtM3VnVkVMSQ?oc=5",
-   25,
-   "12/10 23:41"
-  ],
-  [
    "Constellation Energy Sinks 12% in a Month as the AI Sell-Off Drags Power Stocks. Time to Load Up? - TIKR.com",
    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWTNGY2NhY25ib3dFaTNTOEJfZWM1WVN4YUZZQ0lxX3ROaEZVN2pYbzlPWVNiREFRekFkZTRNVkxOQ0JUM2IzQzA3c3NBQlpKVmVkYkpNTzNTMmZLRkxzZVBMU08tNG1KS2Q3SmNPbWZwTUNRd3hoV1h6cmJDNWtfeGFGMzhyRGRJYkRQWTd4LXYyekJzdkQ5QlROQUIwV19fa0ltWHNTLTg2ZERhWTZSSU1oUWxYSm9NTHdFaQ?oc=5",
    4,
@@ -699,6 +697,12 @@
    "https://news.google.com/rss/articles/CBMilgJBVV95cUxOQnpGQ2UyeS1yWEdGaFY3cGVsNEt0aXJ0VDBUTHpzRzVPMWxNaDctSmFCZnZRbzhtaGZ0UEs2VXpzclJrZHY2NkdIRmJqMGhwOWwweV9GeS1sekpEUXYxaUl4NllFOTZWNVhDYWhnbDJBenFkMWxmdkFyY0FSZmpzRTFUeUYzUDJab19sVjM5emxmQjcyR1dnR3RhX1FSUExLSWpuWERSNWt2X0Itb3FBMDgxX2JfVGktMTN4ZzdvTDVLTGFXZDBFWXEyZm04VXBRYWt4aEs0Tmh0MzdPUlEtbnE2eHpkckhEYUNrb0oyZDdfajBHRGprQ3VoV0k2VV9ma2hBNndPYlMxa1V4ZGhtdjVhc2w0dw?oc=5",
    24,
    "12/11 00:47"
+  ],
+  [
+   "Nvidia Falls 3.5% to $128 After Delayed 10-Q Discloses Material Internal-Control Weaknesses - bloomingbit",
+   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OV0VuV2ZpWWdWSm1XSTBVX1g0Ty1VSXRGZnM4QW9zd1VRTS1QbkVScGtmdm1oZDRRUEVodXRuaUNDNEFOZkVQZnpPdHJtYjNxYUZlNg?oc=5",
+   6,
+   "12/11 00:53"
   ]
  ],
  "avg_fh": null,
