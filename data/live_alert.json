@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T01:15+09:00",
+ "at": "2026-12-11T01:18+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -340,6 +340,10 @@
   ],
   [
    "news",
+   "nvidiasharesdropas10qcitesgove"
+  ],
+  [
+   "news",
    "southkoreasventureinvestmenthi"
   ],
   [
@@ -609,12 +613,6 @@
  ],
  "night": [
   [
-   "Nvidia Warns Investors: Jensen Huang Scandal Could Cost Billions In Fines - NDTV",
-   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObTBnZm42Qm4xd1lneHVvNmpHUW5vNVlSUG5EVU1ZczREVmtOU0ZWUDRuSGYtY0NYakp4dlhLMGt4VGtUS1dLYVJKVkhfazd4WTBYX1FvaG9SM01Qc1BMbnMtMEIyLXlKY3JVbWpLbUpRSUl3T3B4SXdoa0dFZTR6RllSWUR1eFdoWllYc2U4SWh6cVZEZGUyaGtWOEQydXJFdlJZaXdKSkNjdXpxcEdXbldJTklNNDBT0gHAAUFVX3lxTE5HQTNBeTQwQklDbHZSOENvTmhVWDh2OERlSko0SGpvS0hHNkNmdS00WVJ4ek5LMmdrTTR1N0FzdjVRbmJwLS13OUwxNkxYaGdwSG80V2lJMTRTbUZKYXFVcTRfY3o0elFCejI5UENraFFjZGh6eEdXX3V4TVk0QmNlLWh0RFZXZ3RPQUx5M240T2wwMEVJVHpfZUJiYzNWOVFWcW9yalBzNi1CdjNnczNTbW9jTnQyMGJxVHh3SUU4RA?oc=5",
-   10,
-   "12/11 00:00"
-  ],
-  [
    "Megaspeed Denies Links to Chinese Chip Smuggling Defendant - Peradaban.id",
    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Wc1hLRWdRSDZ0R1B0VGZUQjJFdHlNanBoVGUxdGNLQ0ZqX08tQ0YxM3FaSUQwV0FXYnFwLW5aWnZsTG1Bb2JxWXBadDFDSHRYaW1oWXVIRFlkX0x6aG8tRWY0Y1hKU1ZGTjBONHl3?oc=5",
    19,
@@ -727,6 +725,12 @@
    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsTEJ6cmdxdEFDZUJmaEFkTXNIN01BbHZMWDQ5UHdUSXJfYWIzaklJSFJLWGxsb01SYnZvNnNuS0xmamZGREJtel90b083RGVxZ0pGSE9OOEd1ZWcwQWZZa1VIcllZSERJTzYyanAwaWFNWGVLQ2k5QWlsV2JsQQ?oc=5",
    8,
    "12/11 01:15"
+  ],
+  [
+   "NVIDIA shares drop as 10-Q cites governance risks, analysts cut targets - StreetInsider",
+   "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOEhXLWVZQXlyRVdiazRvcVNLdGVMQWx4U1J4bkl2LVgxd1p0OG1QUlFmT0liNm9GZEZhT21zZWlvSzI1ZUFSR045aUJ1cjBTOWNzbURNSGE3LW9CZmZ6a2dETEp0SzI5bWR0c3lhMHZRY0JXNWJSYlR3bzdxM1BabVNDeF9rby05dXNFQTVPRnptSUNpX0NNZlVpVHpVXzc0eERSU0hMcHd4RXVIRXhaTm5jb211OHhGUi1CZXh4OHNJX09VbVE?oc=5",
+   0,
+   "12/11 01:18"
   ]
  ],
  "avg_fh": null,
