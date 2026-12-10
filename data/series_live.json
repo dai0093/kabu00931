@@ -65,10 +65,10 @@
   "source": "https://finance.yahoo.com/quote/BX/"
  },
  "frspread_m": {
-  "value": 147.4,
-  "observedAt": "2026-10-28",
+  "value": 151.7,
+  "observedAt": "2026-11-28",
   "change": "仏−独10年 月次平均（ECB）",
   "source": "https://data.ecb.europa.eu/"
  },
- "_at": "2026-12-10T15:46+09:00"
+ "_at": "2026-12-10T18:51+09:00"
 }
