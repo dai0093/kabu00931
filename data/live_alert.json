@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T23:03+09:00",
+ "at": "2026-12-10T23:07+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -231,6 +231,10 @@
   [
    "news",
    "nvidiadisclosessecdojandcommer"
+  ],
+  [
+   "news",
+   "edwarddowdfedpolicyerrorascurv"
   ],
   [
    "news",
@@ -514,12 +518,6 @@
  ],
  "night": [
   [
-   "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due - Investor's Business Daily",
-   "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
-   7,
-   "12/10 21:48"
-  ],
-  [
    "Nvidia CEO Jensen Huang faces classified US hearing over China chip smuggling probe | World News - Hindustan Times",
    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOWpHeHZPdVVtbmR0RTVQNTJCNEpaTkhsdFZlR0R2V3dibDdoYVN0TlVYR3I5X3VoX3BQMnRyNXpkMWk0eTlqa29yYXhCWFVabmpNMndtNHZlb0RDUmhNTDBPU0F1aHdnT1hjM1pqSHIyWUp0VVNqNzZvWFlpRm9XVktRUVpCY2NkM2RpdTVjeWFaZXRzQXFveG1qUnFiWTNLQnFNQTUwRGh5WkZaYkxCc1JvSUg4Ti1Uc2xlMG5SYTNTQmRNd1lwM0o4TWU1aVFRTGdlalhpajk3X3RMLWZB0gHkAUFVX3lxTE5OZ1lQMXI0cm05MVNtMUEtU0xXZnVyQ1RMSllsX040aEtjQ0lKTHRFaWxHbGh2X2lwRml5TVp4ZUZzRXpRZWlrd0RFb21BQlpDNkRpb0FFQm5YLV93NEh1UTg2d19WSXFNVUJ3UFgxLW1OVE9wM2pYVTVSM0hWZXFrNjRvYVVkcDFfOUxtaWl2T2NCWDRkd3o1WUFfaFZBd1pEbVp0TmJkTnJ0MjR0bDBFYVB2VWNSZVk2c0l6Z3YyRVRqTVkxdG5iSEVyUC1HVHZkMHljYlNSRjNlSWd1VDFNZGtBdA?oc=5",
    12,
@@ -632,6 +630,12 @@
    "https://news.google.com/rss/articles/CBMinwJBVV95cUxNSVRIR1diNnBETWJOVG9iSS1VTGRrbGFZZWNPM2NuZll3dW96SVZXZnJqLTZ3SGpMUnNDekhhTjZ2ZlNzZERmSVBiTG5aT0xfWWFwcFVRbVJqZ0FkLUhRLWxOYTBpT3Q0dmo1cFFPZGoxbE9LVUhlV1l1MFpKejVsVjFmQUcxV0pkUGRmZXJHMnk3UHhrUERBZ3UtdThuVmVqN3I4TjViU2Z0akg5YVFTeDl1WUJGdXZGbGN4LUF5bnRHTXhMTm54bGpHQlIyR01FNVg5WjZSbXVzQ1RjdklJOFFVcHV4Q3V6amdfc29XVlRNSlFtdlg2SWFnb0FXdXRPdDYyOV84WUNHdkdKVjg2WHplWmRXWVhFODlOcWpfQQ?oc=5",
    15,
    "12/10 23:00"
+  ],
+  [
+   "Edward Dowd: Fed policy error as curve prices slowdown, supply shock, AI credit stress - Traders Union",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQUpvc0lId2dlM184M0N2QmlpYTZ3TUxlNnF3WFRTTW9EcDc1QzFpM0VUUTdDdk9KWWx1bURabzNQeWd5bUpqRU80bklTcnBXRjhfbkVCc3p6Q3FoLTBNQl9jTlVqbUM0SllZV1puVkttRVRYM1B2LTRtVndzeVpnYWMyNGJuYURD?oc=5",
+   15,
+   "12/10 23:07"
   ]
  ],
  "avg_fh": null,
