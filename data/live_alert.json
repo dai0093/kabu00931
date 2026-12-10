@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T15:52+09:00",
+ "at": "2026-12-10T15:55+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -184,6 +184,10 @@
   ],
   [
    "news",
+   "appleaddsthemostmarketvalueoft"
+  ],
+  [
+   "news",
    "fitchwarnsofrisingriskofspread"
   ],
   [
@@ -226,6 +230,12 @@
    "https://news.google.com/rss/articles/CBMibkFVX3lxTE00TG9uUUR1Tms3XzdDcmlIMWw2NklKRC14bm9mVlEyTjBXenoycURqUUsxVXg4LVBMU3V1bnRYY3FPcHZXUGNjV3VFbGx0d0xmVmNic0JLZHM2QXVseTdQUU11OUxyWHhyLTNWNXhn?oc=5",
    16,
    "12/10 15:52"
+  ],
+  [
+   "Apple Adds the Most Market Value of Top 25 Companies in 2026, While Nvidia Posts the Largest Decline - Wisevoter",
+   "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM3E4X3daVHZvem5lb016c1NHLUFRTW9RbTdIOHFuWWJFakpvRkhJcERTclptNWVGZk9WSWRhUkFwbkpEYWdtMEt1Nndvc05ldjlUUXQ3c3FpMUVIVnhnVlBpYVdCQTNKeTg3SUtEZnMweHR1ZkRYSDdUYk5KeWlZa2Q4TDFWUmV6dTVuZXFXQmNjN0k?oc=5",
+   7,
+   "12/10 15:55"
   ]
  ],
  "avg_fh": null,
