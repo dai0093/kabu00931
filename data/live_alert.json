@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T20:30+09:00",
+ "at": "2026-12-10T20:33+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -115,6 +115,10 @@
   [
    "news",
    "fromunderwearbusinesstoaichips"
+  ],
+  [
+   "news",
+   "nvidiafacessecdojcommerceandst"
   ],
   [
    "news",
@@ -378,12 +382,6 @@
  ],
  "night": [
   [
-   "What we're learning about Nvidia chip smuggling, including new criminal charges - Texas Public Radio | TPR",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbjVkcFVRVVZic2FpTHJ4Qy1qa1VjdWVUQzM3eHlQRlVGbVBGQnBhNGFILWFvQ25zNUk1QjdhQnRzNGdUNXEyaXVVQkZHLTdqOEZzc1pNTVNzblE1ak9EZmstdjRMZ2Jlc2owaV95RVdZelpFZUdyQ1NRdFFsNVVTUG1uMXViTzJmM3F2SS1yTGVmS1dhQTJ6d0QxR2ZNM19rcG1Zd1dXYVBKR2Vx?oc=5",
-   3,
-   "12/10 18:33"
-  ],
-  [
    "Jensen Huang has his Nvidia salary cut to ONE DOLLAR and forfeits $189million in stock awards - Daily Mail",
    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUVRMUExEUXJ6bVAxaWltS1p6VlpFMmxqRTJCcUk1alpoWFk5ZEJVVlhRZ3dJTi1RZVZHNldBVklkbU0ySXdHUXJjS0lBOTc3YWF0Z1FaMzBXVkFremVWWjYyemtMVzZjYWw5T3J1WmdLeWtDLWt6R3VKS0w4RzZ4NkhUZng2d2U3RUREZktSUGNPS3ZCd1Zpb0hB0gGfAUFVX3lxTE4tejlXbzRpZUUwbWhEai1VN2YtYUJjQXltUlFnSmE2WF9KX21CemZPOVk1MjRFMkNuTUlEcGFWZVB1OU9QQzFheFBWcDFoTlVzemFUN1Bkd2dJMFlUSVRCbTNVVXJ2a3h1Zlc5STY5bml4TDlZUGlyTzJ5VnREWlVYUm13SEpPczFlZVVZeWlHck9kckVQTm9peDhONFpFcw?oc=5",
    8,
@@ -496,6 +494,12 @@
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTJGWnVKei1TRFB4ZHJvS3VZYkQ2UTI0NVRmc2MxT3I5aVVvWG5jVUlyeGtSWVZZQlhKSElyU0JsdUVCUjFtUFBCTHI1QXpLRUs0SGpBXzVUaUUtRUk0M2VibjdjRW1mX2pUS2Q4RjlYSmZZM1Q1aVJ1OFRESl9idkFDLXRWY0NLVEIzY3N6NzhyVUtyS1l1T0l4Q0RPTmdrVUlpb29VZGxESTRNN0E?oc=5",
    4,
    "12/10 20:30"
+  ],
+  [
+   "Nvidia faces SEC, DOJ, Commerce and state probes, its 10-Q shows - The Next Web",
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWXYyUm5pd1NoVGY4Q2lyaGg2dEd3cFYzMzdlVEhVcTFCSVotcGNQd1pfR25HYUxVdVY4a2U2YVJsZkdWWUhCVXBSYi1ZaGxTM3B2djFTWkZrNDhwNFdGbXRHYld6bFlSNzVlVXRoZUl3aHVnNEliYnRBcGh0OVNRazhrN19keW5FZHZRX1ViQlU?oc=5",
+   0,
+   "12/10 20:33"
   ]
  ],
  "avg_fh": null,
