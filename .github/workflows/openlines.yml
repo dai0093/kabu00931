@@ -1,0 +1,34 @@
+name: openlines
+# 下値の線：引け後に採点と翌営業日の線の固定。朝は予備（前日に固定済みなら何も変わらない）
+on:
+  schedule:
+    - cron: "12 7 * * 1-5"    # 16:12 JST
+    - cron: "22 9 * * 1-5"    # 18:22 JST（予備）
+    - cron: "17 21 * * 0-4"   # 6:17 JST（予備）
+  workflow_run:
+    workflows: [daily-scan, morning-reminder]
+    types: [completed]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scanner/openlines.py", "scanner/openlines_core.py", ".github/workflows/openlines.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: openlines
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install yfinance pandas jpholiday
+      - run: python scanner/openlines.py
+      - run: |
+          git config user.name "kabu-bot"; git config user.email "kabu-bot@users.noreply.github.com"
+          git add data/openlines.json; git diff --cached --quiet && exit 0
+          git commit -qm "openlines"; for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && exit 0; sleep $((RANDOM%10+5)); done; exit 1

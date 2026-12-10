@@ -150,6 +150,7 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 
 </section>
 <section class="tab" id="tab-ai">
+<div class="panel" id="olines"></div>
 <div class="panel" id="spill"></div>
 <div class="panel" id="aic"></div>
 <div class="panel alert" id="jmp" style="display:none"></div>
@@ -1085,6 +1086,28 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
  document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const el=document.getElementById(a.getAttribute('href').slice(1));const t=el&&el.closest('.tab');if(t){e.preventDefault();show(t.id.slice(4),1);setTimeout(()=>el.scrollIntoView(),50)}});
  addEventListener('hashchange',byHash);
  if(!byHash()){let k='judge';try{k=localStorage.getItem('tab')||k}catch(e){}if(!document.getElementById('tab-'+k))k='judge';show(k,1)}})();
+</script>
+<script>
+/* 下値の線（検証110）：始値からどこまで下がり得るか。方向は予測しない。data/openlines.json */
+(function(){const el=document.getElementById('olines');if(!el)return;const open={};
+ const y=v=>Math.round(v).toLocaleString('ja-JP')+'円',md=d=>(+d.slice(5,7))+'/'+(+d.slice(8,10));
+ async function upd(){let J;try{const r=await fetch('data/openlines.json?'+Date.now());if(!r.ok)throw 0;J=await r.json()}catch(e){if(!el.innerHTML)el.innerHTML='<div class="ttl"><span class="nm">下値の線</span></div><div class="note">データ取得待ち</div>';return}
+  const card=s=>{const has=s.open!=null;let st='始値が出ると円で表示',c='var(--sub)';
+   if(has){if(s.low<s.l80){st='80%の線も割った（5日に1日ほどの大きな下げ）';c='#ff6b6b'}else if(s.low<s.l50){st='中央の線を割った・80%の線の内側';c='#f0c060'}else{st='中央の線の内側';c='var(--good)'}}
+   return `<div style="border-top:1px solid var(--line);padding:12px 0"><div style="font-size:17px;font-weight:700">${s.name}</div>
+    <div class="row" style="border:0"><span>中央の線（50%）</span><b style="font-size:18px">${has?y(s.l50):'始値 −'+s.p50.toFixed(2)+'%'}</b></div>
+    <div class="row" style="border:0"><span>下限の線（80%）</span><b style="font-size:18px">${has?y(s.l80):'始値 −'+s.p80.toFixed(2)+'%'}</b></div>
+    ${has?`<div class="row" style="border:0"><span>今日の安値</span><b>${y(s.low)}</b></div>`:''}<div style="color:${c};font-size:14px;font-weight:700">${st}</div>
+    <details data-c="${s.code}" ${open[s.code]?'open':''}><summary class="note" style="cursor:pointer">計算を見る</summary><div class="note">直近10日の「始値→安値」の平均 ${s.base.toFixed(3)}%<br>中央：${s.base.toFixed(3)}×${s.q50.toFixed(3)}＝${s.p50.toFixed(2)}%${has?`<br>　${y(s.open)}×(1−${(s.p50/100).toFixed(4)})＝${y(s.l50)}`:''}<br>80%：${s.base.toFixed(3)}×${s.q80.toFixed(3)}＝${s.p80.toFixed(2)}%${has?`<br>　${y(s.open)}×(1−${(s.p80/100).toFixed(4)})＝${y(s.l80)}`:''}</div></details></div>`};
+  const S=J.stocks||[],K=J.score||{n:0},L=J.last,late=S.some(s=>s.late);
+  el.innerHTML=`<div class="ttl"><span class="nm">下値の線（${md(J.date)}）</span></div><div class="note">その日の安値が線の内側に収まる割合の目安です。上がるか下がるかは予測していません。</div>
+   ${S.slice(0,3).map(card).join('')}${S.length>3?`<details data-c="more" ${open.more?'open':''}><summary style="cursor:pointer;padding:10px 0;font-weight:700">ほか${S.length-3}銘柄を開く</summary>${S.slice(3).map(card).join('')}</details>`:''}
+   <div style="border-top:1px solid var(--line);padding-top:12px;font-weight:700">採点</div>
+   ${L?`<div class="row" style="border:0"><span>${md(L.d)}　80%の線の内側</span><b>${L.in80}/${L.n}銘柄</b></div>${L.miss.length?`<div class="note">外れ：${L.miss.join('、')}</div>`:''}<div class="row" style="border:0"><span>累計 ${K.days}日（狙い80%）</span><b>${(K.in80/K.n*100).toFixed(0)}%</b></div><div class="row" style="border:0"><span>中央の線（狙い50%）</span><b>${(K.in50/K.n*100).toFixed(0)}%</b></div>`:'<div class="note">最初の採点はこれからです</div>'}
+   ${late?'<div class="note">この日の線は9時より後に計算したため、採点に入れません。</div>':''}${(J.errors||[]).map(e=>`<div class="note" style="color:#ffb84d">・${e}</div>`).join('')}
+   <div class="note">更新 ${J.updatedAt.slice(5,16).replace('T',' ')}（取引中は約20分おき。株価は遅れて届きます）</div>`;
+  el.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{open[d.dataset.c]=d.open}))}
+ upd();setInterval(upd,60000)})();
 </script>
 </body>
 </html>

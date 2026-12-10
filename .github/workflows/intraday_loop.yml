@@ -41,7 +41,8 @@ jobs:
             python3 scanner/health.py || echo health失敗
             python3 scanner/jumps.py || echo jumps失敗
             python3 scanner/exits.py || echo exits失敗
-            for f in data/finwatch_intraday.json data/assets.json data/ah_sent.json data/health.json data/defense_intraday.json data/defense_sent.json data/jumps.json data/exits.enc data/holdings_user.enc; do [ -f $f ] && git add $f; done
+            python3 scanner/openlines.py || echo openlines失敗
+            for f in data/finwatch_intraday.json data/assets.json data/ah_sent.json data/health.json data/defense_intraday.json data/defense_sent.json data/jumps.json data/openlines.json data/exits.enc data/holdings_user.enc; do [ -f $f ] && git add $f; done
             git diff --cached --quiet || { git commit -qm "intraday loop $H" && git pull -q --rebase -X theirs && git push -q; } || echo push失敗
             sleep 1200
           done

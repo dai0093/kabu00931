@@ -37,6 +37,10 @@ if FI and now.weekday() < 5 and 10 <= now.hour < 16:
     try:
         if (now - datetime.fromisoformat(FI["updatedAt"])).total_seconds() > 2.5 * 3600: P.append(f"取引時間中の途中判定が止まっている（最後 {FI['updatedAt'][5:16]}）")
     except Exception: pass
+OP = ld("data/openlines.json")
+if OP and now.weekday() < 5 and not _hol(now.date()) and (now.hour, now.minute) >= (9, 50) and now.hour < 15:
+    if OP.get("date") != now.strftime("%Y-%m-%d"): P.append(f"下値の線が今日の分になっていない（{OP.get('date')}）")
+    elif any("open" not in s for s in OP.get("stocks", [])) or len(OP.get("stocks", [])) < 7: P.append("下値の線：始値か線が取れていない銘柄がある")
 H = {"at": now.isoformat(timespec="minutes"), "ok": not P, "problems": P}
 old = ld("data/health.json") or {}
 json.dump(H, open("data/health.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

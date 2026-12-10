@@ -48,6 +48,10 @@ async def main():
     # 5 急落検知の重複
     J=L("data/jumps.json") or {};cs=[h["code"] for h in J.get("hits",[])]
     if len(cs)!=len(set(cs)): P.append("急落検知に同じ銘柄が重複")
+    # 5b 下値の線：データの線が画面に出ているか
+    for s in (L("data/openlines.json") or {}).get("stocks",[]):
+        for k in ("l50","l80"):
+            if s.get(k) and f"{s[k]:,}円" not in body: P.append(f"下値の線 {s['name']} {s[k]:,}円 が画面に無い")
     # 6 データの古さ（平日）
     if t.weekday()<5:
         for f,k,hrs in (("data/defense.json","updatedAt",30),("data/sectors.json","updatedAt",30),("data/asset_rules.json","updatedAt",30)):
