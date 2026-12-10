@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T01:12+09:00",
+ "at": "2026-12-11T01:15+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -163,6 +163,10 @@
   [
    "news",
    "chineseaigiantdeepseektargets2"
+  ],
+  [
+   "news",
+   "whysandiskstockjustdroppedthem"
   ],
   [
    "news",
@@ -332,6 +336,10 @@
   ],
   [
    "news",
+   "adobeq4earningscallhighlightss"
+  ],
+  [
+   "news",
    "southkoreasventureinvestmenthi"
   ],
   [
@@ -496,6 +504,10 @@
   ],
   [
    "news",
+   "米国株式市場午前ダウ一時1000ドル超下落ハイテクａｉ株に売"
+  ],
+  [
+   "news",
    "nvidiasdelayed10qrevealslawsui"
   ],
   [
@@ -597,24 +609,6 @@
  ],
  "night": [
   [
-   "NVIDIA stock Analysis trades below pivot $131.99 - The Cryptonomist",
-   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOVNsMXZJN2pXM0dJbFFuRTRNT3hCSGFIUi1pbk5EUFZKZDdCVU15Mkh5R0tOVEFaVFptOWtZeEJHMmFnV3JHWlZJVFBHZkpJWmwzR0VFUE5zQmQ4RjkzUUNMcWktZERxRHg2NUFaSHNVR0FfWHRRREtHZjUtbGpQOVVFUWltWGVuM1ZZ?oc=5",
-   7,
-   "12/10 23:54"
-  ],
-  [
-   "Megaspeed Denies Ties to Chinese Chip Smuggling Defendant - Demokratis.co.id",
-   "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UczlBZU8wZFdmakRLVGlxeGJXVjFQMFNZc1pabnMwUF91azdYenkzNzZXVEFXOGcxLWNGa0YtdUJtVF80OGRiOGFZdnJJXzdaLTk2QnB3UjBvV0FWd3V5czJhVDhOVUI0Z25BR0JUQ0o?oc=5",
-   13,
-   "12/10 23:54"
-  ],
-  [
-   "AMD Stock Falls Over 2% in Premarket as Lawmakers Advance China Chip Export Restrictions - Wisevoter",
-   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRkQ2VVRvckNwVjdkaThqMnhPYkhuUXEwWTI5YWg4Y19rNmJyb3BTQVJRZGFSWlE2QWNxNm5BeUVqLVpTSmg1TzNMQ3BEZGJwbGtJRzR6SnJKN0hhNlhnbGxNWUFlNHZua2RpSFRaUGozTi1oVWVRcnNieGI0WTV3SFJrelhubWxw?oc=5",
-   9,
-   "12/10 23:54"
-  ],
-  [
    "Nvidia Warns Investors: Jensen Huang Scandal Could Cost Billions In Fines - NDTV",
    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObTBnZm42Qm4xd1lneHVvNmpHUW5vNVlSUG5EVU1ZczREVmtOU0ZWUDRuSGYtY0NYakp4dlhLMGt4VGtUS1dLYVJKVkhfazd4WTBYX1FvaG9SM01Qc1BMbnMtMEIyLXlKY3JVbWpLbUpRSUl3T3B4SXdoa0dFZTR6RllSWUR1eFdoWllYc2U4SWh6cVZEZGUyaGtWOEQydXJFdlJZaXdKSkNjdXpxcEdXbldJTklNNDBT0gHAAUFVX3lxTE5HQTNBeTQwQklDbHZSOENvTmhVWDh2OERlSko0SGpvS0hHNkNmdS00WVJ4ek5LMmdrTTR1N0FzdjVRbmJwLS13OUwxNkxYaGdwSG80V2lJMTRTbUZKYXFVcTRfY3o0elFCejI5UENraFFjZGh6eEdXX3V4TVk0QmNlLWh0RFZXZ3RPQUx5M240T2wwMEVJVHpfZUJiYzNWOVFWcW9yalBzNi1CdjNnczNTbW9jTnQyMGJxVHh3SUU4RA?oc=5",
    10,
@@ -715,6 +709,24 @@
    "https://news.google.com/rss/articles/CBMikAJBVV95cUxNNkVQWGZodmw2TVlHclo4WVRlWHNic2lqb0wtRnhZWGdCY3NZMFdhM2FqTS16N0VTeERfZDVEQTNzaXVLQXU3RzBndGx1Sml4NnRQVU8tcFNRazJNWjNKcFJEenplcG5YT080OGFjUjdwZnIxOXo4SlZhOTdHRE5FSjRqX0UtSk5EUTg4V25DWVZYX016YUF3TmlCMmtBUzBOcktRbDE2UUV4cDViVVFDWnplaFhjZ2VEQVNGSFd2T2JudW4wUVZUbjZlX3FNcVNuQS1xOElrTWF1c0dtVEZPZWhXRjViMmFHT2NHYjVvbGFmMnFqNEE3Y0t0cnBiOTNma0hkaW9hSkg2cDlwR0pyag?oc=5",
    5,
    "12/11 01:12"
+  ],
+  [
+   "Adobe Q4 Earnings Call Highlights Slowing Growth and AI Transition - The Globe and Mail",
+   "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMFd1SVJlemt0UEpBSFJtVFhIVHhnM2Nta29ud1RRbVoyZjRTbEljMzNNRWlRdEZoX290WjNHcW9KWUg5aVo1UlZ4X2JaYm9xbkVSeEVsTFdFSFRlQzBFS0wxaUU4eUJNOFZsNlduZUs0dHBPc3NpNFliQzQ5aUF4WlpSQWJNYkdJejBOS3R1am5DbXpXQjVfX3YtTnpsa0VlZ0EzNUxkTnNsU0twdVpCWWpaeVVPaS12c2FIQ2ZFTDdZQm1oN09yTWpNVXVJcWNFdGNHWHV1WkhSY3lRbDdtUFdPV0JrQQ?oc=5",
+   8,
+   "12/11 01:15"
+  ],
+  [
+   "米国株式市場・午前＝ダウ一時1000ドル超下落、ハイテク・ＡＩ株に売り｜Infoseekニュース - Infoseek",
+   "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rRlFEeHcxRWhweTlibU5CbG8xOWlIZTNzWEVadmVoRVFLVWpyeWJYLWM0aDliejk2bWJCUjd0TXN4SWJCZnFxUThhZzZoS0oxejZTRXdId2ZEbkdjaHh4OEtHZFZSN3dvQzhvMmtR?oc=5",
+   7,
+   "12/11 01:15"
+  ],
+  [
+   "Why Sandisk Stock Just Dropped - The Motley Fool",
+   "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsTEJ6cmdxdEFDZUJmaEFkTXNIN01BbHZMWDQ5UHdUSXJfYWIzaklJSFJLWGxsb01SYnZvNnNuS0xmamZGREJtel90b083RGVxZ0pGSE9OOEd1ZWcwQWZZa1VIcllZSERJTzYyanAwaWFNWGVLQ2k5QWlsV2JsQQ?oc=5",
+   8,
+   "12/11 01:15"
   ]
  ],
  "avg_fh": null,
