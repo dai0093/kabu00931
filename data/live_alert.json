@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T00:03+09:00",
+ "at": "2026-12-11T00:06+09:00",
  "date": "2026-12-11",
  "alerts": [],
  "stocks": [],
@@ -394,6 +394,10 @@
   ],
   [
    "news",
+   "mostofwallstreetfallsbutgainsf"
+  ],
+  [
+   "news",
    "nvidiafilesdelayed10qasjensenh"
   ],
   [
@@ -527,12 +531,6 @@
  ],
  "night": [
   [
-   "Edward Dowd: Fed policy error as curve prices slowdown, supply shock, AI credit stress - Traders Union",
-   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQUpvc0lId2dlM184M0N2QmlpYTZ3TUxlNnF3WFRTTW9EcDc1QzFpM0VUUTdDdk9KWWx1bURabzNQeWd5bUpqRU80bklTcnBXRjhfbkVCc3p6Q3FoLTBNQl9jTlVqbUM0SllZV1puVkttRVRYM1B2LTRtVndzeVpnYWMyNGJuYURD?oc=5",
-   15,
-   "12/10 23:07"
-  ],
-  [
    "US Export Curbs Push Nvidia B300 Black Market Prices Up 30% - Demokratis.co.id",
    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YNmQ0TDhFalVXckU0MlM0M1ZqUlBwRlMwUzBUWVh0QVpOQ2JrUUpvSzhXLUd5RzB3SzRmZU1fQThtTllJd1E2UlBXQWR2ejFNWVRPaFB1aThZcjdQMVctSEpDMlc4R29CdkFj?oc=5",
    8,
@@ -645,6 +643,12 @@
    "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BZjVjXzhGSXNlWmlUdExaZDRsekk1WnFBTVR4d0JiT3NER3pxUWpHbTREYzVMNTVQUGcwNTNoYWdjTks2OWRIYzhKRGRfelZMR3J6YzRjdWVCcHBqakFJbGVxeENHUUxsWDBZakpUMFZJTnVqTWpn?oc=5",
    12,
    "12/11 00:03"
+  ],
+  [
+   "Most of Wall Street falls, but gains for Broadcom and other AI stocks keep the losses in check - The Globe and Mail",
+   "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNW95V2xYclNaWldXMW5tRVNiZWZsU2prb1hWcUExcXNhWGJmTjZ4RjdpWlc0azFKTE9MeGhSLUxZWU5rQXFUTGxHU1V6YVRyOVJQZWdTaTJnSnRiS2dfX1puYzFzTlJwY0ZKQkdwYXBjc2ZLNzNiX2psNHRKSUI3Mm83cXBsX3V1U21QLXJIQkRmbDczak5nbGFLb0x6bEdoTkdKRXhrRld0bS04UGloc00yYl9CeWpJYV9weEFYM012aXdpWjhzSzk0eC1VbVY3Q2FRZW1hUEJ6YUpaUWFaTHkzSXpnTk10X29SeF9fb2ljMWtqUjQ0OFJYcVVEajBjWldlZWhXd3ZXQQ?oc=5",
+   13,
+   "12/11 00:06"
   ]
  ],
  "avg_fh": null,
