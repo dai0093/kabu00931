@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T16:05+09:00",
+ "at": "2026-12-10T16:08+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -49,57 +49,12 @@
  "keys": [
   [
    "news",
-   "futuresfallasnvidiafiles10qcpi"
-  ],
-  [
-   "news",
-   "nvidiacutsjensenhuangssalaryto"
-  ],
-  [
-   "news",
    "micronfaceslimitedmemoryoversu"
-  ],
-  [
-   "news",
-   "nvidia10qdisclosesusprobesinto"
-  ],
-  [
-   "news",
-   "nvidiasharesriseafterdelayedfi"
-  ],
-  [
-   "newspush",
-   "2026-12-10",
-   1796879179.7287488
-  ],
-  [
-   "news",
-   "nvidiaceojensenhuangssalarycut"
-  ],
-  [
-   "news",
-   "watchnvidiafilesdelayed10qrepo"
-  ],
-  [
-   "news",
-   "jensenhuangsalarynvidiaceotake"
   ],
   [
    "newspush",
    "2026-12-10",
    1796882275.7322545
-  ],
-  [
-   "news",
-   "billionaireraydaliotrimmednvid"
-  ],
-  [
-   "news",
-   "nvidiafilesdelayed10qasjensenh"
-  ],
-  [
-   "news",
-   "nvidiadisclosesinternalweaknes"
   ],
   [
    "news",
@@ -111,27 +66,7 @@
   ],
   [
    "news",
-   "financialcontrolschinalossesin"
-  ],
-  [
-   "news",
-   "nvidianvdafilesdelayed10qwhatn"
-  ],
-  [
-   "news",
-   "nvidiasdelayedfilingrevealsmou"
-  ],
-  [
-   "news",
    "nvidiastockwillslidebelowpostj"
-  ],
-  [
-   "news",
-   "usstockfuturesturnsharplylower"
-  ],
-  [
-   "news",
-   "fromunderwearbusinesstoaichips"
   ],
   [
    "newspush",
@@ -144,15 +79,75 @@
   ],
   [
    "news",
+   "aidebtboomraisesriskoffinancia"
+  ],
+  [
+   "news",
+   "nvidiafilingfedratehikeremovet"
+  ],
+  [
+   "news",
+   "fitchwarnsofrisingriskofspread"
+  ],
+  [
+   "news",
+   "affordablessdpricescouldbehere"
+  ],
+  [
+   "news",
+   "nvidiasdelayed10qrevealslawsui"
+  ],
+  [
+   "news",
+   "nvidiasdelayed10qrevealssecdoj"
+  ],
+  [
+   "news",
+   "watchnvidiafilesdelayed10qrepo"
+  ],
+  [
+   "news",
+   "nvidiafilesdelayed10qasjensenh"
+  ],
+  [
+   "news",
+   "financialcontrolschinalossesin"
+  ],
+  [
+   "news",
+   "nvidianvdafilesdelayed10qwhatn"
+  ],
+  [
+   "news",
+   "usstockfuturesturnsharplylower"
+  ],
+  [
+   "news",
    "crwvirennbisdipasnvidiawarnsne"
+  ],
+  [
+   "news",
+   "nvidiacutsjensenhuangssalaryto"
+  ],
+  [
+   "news",
+   "nvidiaceojensenhuangssalarycut"
+  ],
+  [
+   "news",
+   "jensenhuangsalarynvidiaceotake"
+  ],
+  [
+   "news",
+   "nvidiasdelayedfilingrevealsmou"
+  ],
+  [
+   "news",
+   "fromunderwearbusinesstoaichips"
   ],
   [
    "B",
    "2026-12-10"
-  ],
-  [
-   "news",
-   "nvidiashareslittlechangedinasi"
   ],
   [
    "news",
@@ -168,14 +163,6 @@
   ],
   [
    "news",
-   "aidebtboomraisesriskoffinancia"
-  ],
-  [
-   "news",
-   "nvidiafilingfedratehikeremovet"
-  ],
-  [
-   "news",
    "crwvirennbisstocksdipasnvidiaw"
   ],
   [
@@ -184,11 +171,40 @@
   ],
   [
    "news",
-   "appleaddsthemostmarketvalueoft"
+   "nvidiadisclosesinternalweaknes"
   ],
   [
    "news",
-   "fitchwarnsofrisingriskofspread"
+   "futuresfallasnvidiafiles10qcpi"
+  ],
+  [
+   "news",
+   "nvidia10qdisclosesusprobesinto"
+  ],
+  [
+   "news",
+   "nvidiasharesriseafterdelayedfi"
+  ],
+  [
+   "news",
+   "takeawaysfromnvidiasdelayedqua"
+  ],
+  [
+   "newspush",
+   "2026-12-10",
+   1796879179.7287488
+  ],
+  [
+   "news",
+   "billionaireraydaliotrimmednvid"
+  ],
+  [
+   "news",
+   "nvidiashareslittlechangedinasi"
+  ],
+  [
+   "news",
+   "appleaddsthemostmarketvalueoft"
   ],
   [
    "newspush",
@@ -198,18 +214,6 @@
   [
    "news",
    "nvdanvidiasubmitsdelayedsecfil"
-  ],
-  [
-   "news",
-   "affordablessdpricescouldbehere"
-  ],
-  [
-   "news",
-   "nvidiasdelayed10qrevealssecdoj"
-  ],
-  [
-   "news",
-   "nvidiasdelayed10qrevealslawsui"
   ]
  ],
  "night": [
@@ -236,6 +240,12 @@
    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM3E4X3daVHZvem5lb016c1NHLUFRTW9RbTdIOHFuWWJFakpvRkhJcERTclptNWVGZk9WSWRhUkFwbkpEYWdtMEt1Nndvc05ldjlUUXQ3c3FpMUVIVnhnVlBpYVdCQTNKeTg3SUtEZnMweHR1ZkRYSDdUYk5KeWlZa2Q4TDFWUmV6dTVuZXFXQmNjN0k?oc=5",
    7,
    "12/10 15:55"
+  ],
+  [
+   "Takeaways from Nvidia's delayed quarterly filing and CEO pay cut - Awani International",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVXdjbzc5SGUzb3dhOWctTzhRbGd1Wl9kQ0toNmVzUHAzLWEwam1zd19hdFEzNUtXc0cwOVFYZVU4eWs3ZHYxY3VvVWhQNW1INDVqbEROT2VBS0FleUhCMDJyaHc3Y19VSnYzQkstUW4tX2pYeThtM1BKNGFha0VxMFVYZlQzMVh3cURRSmFOZ09IbWxKTGgxX01vTFhnUThnN1ZvUlFFYWZwNmZXcXc?oc=5",
+   2,
+   "12/10 16:08"
   ]
  ],
  "avg_fh": null,
