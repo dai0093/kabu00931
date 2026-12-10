@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T21:48+09:00",
+ "at": "2026-12-10T21:52+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -222,6 +222,10 @@
   ],
   [
    "news",
+   "nvidiamaintainsreportedresults"
+  ],
+  [
+   "news",
    "nvidiastockwillslidebelowpostj"
   ],
   [
@@ -349,6 +353,10 @@
   ],
   [
    "news",
+   "nvidiaceotofacefreshquestionin"
+  ],
+  [
+   "news",
    "jensenhuangtakesa1paycutasnvid"
   ],
   [
@@ -441,18 +449,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia Flags New Risks in Delayed 10-Q: Here’s What Analysts Are Saying - TipRanks",
-   "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLUFTRXh5enhLUUYxdnZwZ1BCbzluZTRla0NrblFpX0lEUGtJbFdHZkdQb2RydEhWNlFaUjRCNDVwX1hxVzJCVXprNjRtUEtKbFJTYlF2ZlAzMm85Z0plS2lyNzJaTjdkUllJdWhMbEw3dVJDZlBmd1RxX2ZTMmNJNmtOU3pybWpxd2xFUGF4V2NMUFhkVEs3c0s1cF9heDNP?oc=5",
-   3,
-   "12/10 20:08"
-  ],
-  [
-   "Elon Musk Warns AI Debt Crisis Is ‘Already Here’ as Neoclouds Struggle to Fund Data Center Buildout: ‘If - Benzinga",
-   "https://news.google.com/rss/articles/CBMikwJBVV95cUxPVmliTnRWcmNnc25YWnltTWJkekJmalhtd1RNUllseHFTSWItYWt0Z3lmaVMxSkVrbW5XLTVhZlBrMm8yMEt3R19ONGZsZ2NDTVBxc2pPN09JWnNtTVFDZXR4LV84Y3dFbTBYSVRrMHhiTnNLSlhzVnNjY2ZELWM2T0pUTkdRUzdxMHVKNmJYalZPbVpwUWJHZDZPbDNVd1FEMHFZVVY3VXpZWFJUY2I0clZBSUxGbXZFNlVleUMtdno5VGQzNnJDY1ZiTURONmRienVRdVB1T3RIM0xwRHpQQTlSRnRFTm1PREtENHNWYlFFa1JVeHFneFgxcV90OHdKRDJaNUFJYjd1R1l1TW11NzZrYw?oc=5",
-   6,
-   "12/10 20:21"
-  ],
   [
    "Neocloud stocks fall after Nscale delays $45 billion Anthropic campus - JournalArta",
    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa3VkTkFkR01rN2lnWWZKS1RNT05fd0FscDd4cXlxNl9WMndiSGlxWXBMQmtUYWR1Zm0tVXNrOV9YQ3pUS1k5SUlFN2hwRUdmTWxVMjFiR2EyMjRUckxmNlRlY29nTER0S0hQYkN5RDFpb3k1MnNPZjhGaFRGV1BOcE1FTDJmOURJdGo0SU00Z0c3WW1PNk1sNVhpalNQa2tfdXk2SkJ4ZnprV0k?oc=5",
@@ -560,6 +556,18 @@
    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOWpHeHZPdVVtbmR0RTVQNTJCNEpaTkhsdFZlR0R2V3dibDdoYVN0TlVYR3I5X3VoX3BQMnRyNXpkMWk0eTlqa29yYXhCWFVabmpNMndtNHZlb0RDUmhNTDBPU0F1aHdnT1hjM1pqSHIyWUp0VVNqNzZvWFlpRm9XVktRUVpCY2NkM2RpdTVjeWFaZXRzQXFveG1qUnFiWTNLQnFNQTUwRGh5WkZaYkxCc1JvSUg4Ti1Uc2xlMG5SYTNTQmRNd1lwM0o4TWU1aVFRTGdlalhpajk3X3RMLWZB0gHkAUFVX3lxTE5OZ1lQMXI0cm05MVNtMUEtU0xXZnVyQ1RMSllsX040aEtjQ0lKTHRFaWxHbGh2X2lwRml5TVp4ZUZzRXpRZWlrd0RFb21BQlpDNkRpb0FFQm5YLV93NEh1UTg2d19WSXFNVUJ3UFgxLW1OVE9wM2pYVTVSM0hWZXFrNjRvYVVkcDFfOUxtaWl2T2NCWDRkd3o1WUFfaFZBd1pEbVp0TmJkTnJ0MjR0bDBFYVB2VWNSZVk2c0l6Z3YyRVRqTVkxdG5iSEVyUC1HVHZkMHljYlNSRjNlSWd1VDFNZGtBdA?oc=5",
    12,
    "12/10 21:48"
+  ],
+  [
+   "Nvidia maintains reported results as delayed SEC filing adds legal and compliance risks - Traders Union",
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWszMlNYT05RZEJTbjNYSjZWYnh2ZUF3Q1VhLU16eUdVVXhlQUx0MXFqT3lJd0owUEpJbHdESTF6dUZIQ1pscXltaWY5ZkxOTkNyU1dqNEZBcGNGVWw4dnV3dDJMdnItMy1STjlNSXpfR1JDY3pTNU9oZ25mTi1QdjhtSkN5WnhMNk9ZdmVFZmpSMFlSNlRVejhpT0VjOElLNFYxcQ?oc=5",
+   7,
+   "12/10 21:52"
+  ],
+  [
+   "NVIDIA CEO to face fresh questioning over China chip-smuggling probe - NewsBytes",
+   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQU9zSkt5b05DaG1vM0EzbEJrVTZNdk1Wbk45SWR5TERMQjVyMmRPZWRQUFhsdl80LXFsTHAzRjJITklhUXZtenUySElMc2ZreTMxWkZzZEZvZ2wyZjlvMU5zc0ZFMzBoOWJoOVBJaE1WWlNZMmxiYmFEel9Tdk4wcWNTdVB1WnZrVGR6UzVmLVRKTHRVYVlHbElpalk4SlY5NXNHNnFvT3dNNFNYYUNKbTJ2cks5N2Y3SjZQLUtrZw?oc=5",
+   2,
+   "12/10 21:52"
   ]
  ],
  "avg_fh": null,
