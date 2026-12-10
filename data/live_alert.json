@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T16:27+09:00",
+ "at": "2026-12-10T16:30+09:00",
  "date": "2026-12-10",
  "alerts": [
   {
@@ -88,6 +88,10 @@
   [
    "news",
    "fitchwarnsofrisingriskofspread"
+  ],
+  [
+   "news",
+   "nvidiadisclosessecdojandcommer"
   ],
   [
    "news",
@@ -218,6 +222,10 @@
   [
    "news",
    "nvdanvidiasubmitsdelayedsecfil"
+  ],
+  [
+   "news",
+   "nvidiaflags11businessrisksupfr"
   ]
  ],
  "night": [
@@ -256,6 +264,18 @@
    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcVlLRUR1YXBOUW0yYldXaUVwSVZLZl9rUUhkNWpRMzloVldzdkdqeHdHRXdzMTNtWHBSeDlqNmg0dzV6WlJqQ2R5MnEwTVc3cUozcWFBdjlnWG1qYmJwdHI5U2RqRWw0RjVYTmhsMG5TYmRVaG1ENFZEQVZiVnpUd2VoR0NSYjNkLTVNM21YNlJKTlZ1NzFqR2hoWXpZRGIxa3o0bDk0bTBBbFJLekNLTUxsR2lNd9IBtgFBVV95cUxPcVlLRUR1YXBOUW0yYldXaUVwSVZLZl9rUUhkNWpRMzloVldzdkdqeHdHRXdzMTNtWHBSeDlqNmg0dzV6WlJqQ2R5MnEwTVc3cUozcWFBdjlnWG1qYmJwdHI5U2RqRWw0RjVYTmhsMG5TYmRVaG1ENFZEQVZiVnpUd2VoR0NSYjNkLTVNM21YNlJKTlZ1NzFqR2hoWXpZRGIxa3o0bDk0bTBBbFJLekNLTUxsR2lNdw?oc=5",
    3,
    "12/10 16:11"
+  ],
+  [
+   "Nvidia flags 11 business risks, up from three, in delayed SEC filing - ET Enterprise AI",
+   "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTklyRnVHNGxlN1ZURFQ1TllMSFdORHozTHphb0ZrOFdnYk41eFBDWjRCWnR2c1ZtaWdmbTJwVkozQ2FZbnFLdmd6RGNyY1d4TXYyMWpaT3pNWEZxT3ZPcGltMll1N2RaYVZtQlhlSU5WNTc4ZFdvazJyeU5BR1BLeFBSODE1dURWZTRVTnplbjBwNUhpb1dYdkVfS3AtMm9EUDRDdHltOUpXbVJjak1PX2NTLXhQRmZRRGpXa016eF9pczcybWxFcVNpejZlYkd6dTRUdnFya9IB3AFBVV95cUxOVFAxYmIweEdXTkczNTB3SVN2N3pLUnptQ2ppUzVha2JoX1ZDUnJPTDdISFBtcTBSS2Y2ZlVSaEVibDNxcWVuc2tBOENGd3FjWVMwRXM0SnNqemR2Nmh5YXo2OFhsaUdVakhMZUdSTHVuZ045ckNTTmxYRWNOOTgxSGNsaUZUTGU1TVhjRklQckE4dmdMbi1jY1lxNjZDSENnTkltdHdWUFhIQWw2VWNzTkdUaExodmVUcG1ERW9XQmVVWmhoUnNRZDBIR202aGlNUWR6QmY5WkhsZTRq?oc=5",
+   3,
+   "12/10 16:30"
+  ],
+  [
+   "Nvidia discloses SEC, DOJ and Commerce investigations in delayed filing - Daily Voice Of Asia",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMllJNmhnMWJaMGtxUU8zTUJvNWZVSndsY2x3QkF6NjFLakFQX20tQUQ4bEhCRzVqUGVvQnhSYkpoTlkwSTBIR3R3RmJsa20tYnFKcWFJSXA5bkpXeVllMEIxOF9xUkdRd012LVZ5a1JrVVc4R0hwbXhSWm15LVVOLThfX0lXbWZqQmpocHlab0ZaSVJyUzI0U2tHQWF0Q0pVcXBwVkhLbDBBdw?oc=5",
+   1,
+   "12/10 16:30"
   ]
  ],
  "avg_fh": null,
