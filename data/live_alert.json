@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T19:23+09:00",
+ "at": "2026-12-11T19:26+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -601,6 +601,10 @@
   ],
   [
    "news",
+   "nvidialeadsstockmarketselloffw"
+  ],
+  [
+   "news",
    "edwarddowdfedpolicyerrorascurv"
   ],
   [
@@ -864,12 +868,6 @@
  ],
  "night": [
   [
-   "欧州半導体株が急落、Fed利上げ懸念とAI資金調達不安が重荷 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-   "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRVXBEYXJLOTk5T0dlTXBvcm5DVk1QQUtpbmlGd1VqcVh2eVJrZWNuU0cwSzg4TzBYMHNJSFJYOUNHdDFLNXlpeW5Xbkdad21wQ1hmTW9hUmZCem9jTmdtSXg2V3VhYjFKMERlV2RyVGM?oc=5",
-   11,
-   "12/11 17:45"
-  ],
-  [
    "Tech sell-off deepens as fears over AI spending grow - Euronews.com",
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMUFNSUF2bEFGcG5rNnVtczRZNlZnSWt2a2dhV0NCZmxNRlRudEppX1VOQV82U1R6TkZNS3VZaDBGV1RMLUlNQ1hJX2w0NHNrVE1kb1ZRSlhac2REQVF2Q0Nza09wSXB4WER1UXUzNnNwV1pJR0RHNERDTFNGbVY4OEhsQlFDRHJlMzlNaVZtb0tDblo2NC1oLVE3Z3ZWNG1ub3RyR0Z4Qy1TQQ?oc=5",
    18,
@@ -982,6 +980,12 @@
    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMllCQjRMVEFNZkJ0MTJqZWFiTmRWd1pxSk1HNUUtRWdaTG1CNVdBUm8wYVBUU3BnLTAzYndBb0RiRlp5UGp6VHZIUVN4RjFJaDZLbWpfaU9vbGJlLVRqMkIzRTR3ckRxc3hzLWZfbkNnWkFFZDdjYi1zWTZveW9ZakNTc2VXMTdzR0NLRF81NkJaVndTUVJz?oc=5",
    3,
    "12/11 19:19"
+  ],
+  [
+   "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street - Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5",
+   19,
+   "12/11 19:26"
   ]
  ],
  "avg_fh": null,
