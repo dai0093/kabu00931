@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T00:00+09:00",
+ "at": "2026-12-12T00:03+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -750,6 +750,10 @@
   ],
   [
    "news",
+   "goldmansachsplanstocutjuniorhi"
+  ],
+  [
+   "news",
    "プレマーケット注目銘柄プラネットラボとrhが急落nvidia"
   ],
   [
@@ -1047,12 +1051,6 @@
  ],
  "night": [
   [
-   "Lawmakers Blast Nvidia Despite Chip Smuggling Crackdown - Newsmax",
-   "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbVF3dkVDSm1KSW14cGNPZmpLR2Z6X1VCNG80cndtbFBJaTNxUF9NclN5LUt4MzBybnI4QVpyMFdab1NZRUJIbEpRSVhteGJNRkE0ZXhSTkJlREVsYjE2UFFGMnpVSXhWbFpfR1p4ZTNVUVIxWDFDc0ltNlZ0cHljNTFDRDM2ekxqTmU5RlZkTnhkRjR5QUh3UktrTQ?oc=5",
-   4,
-   "12/11 22:29"
-  ],
-  [
    "Nvidia Stock Dec. 11, Biagetti Method: Below Every Target - Finanza Italiacom",
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaXNWZGc0Nm1ULW40bUhkWGJCRzkxZDdQRzdOcjd5TlVSM09VUHJjMUxnM3Eza2RXSnRqMmdzbUxtemdmNFk3Wi0xaEZ1bDBMVWdBSzVnbTNqWXRFOVk4Z0pGVlk4UUZIek1leGFBdDFtZHdacF8zMmgxa1RtWDdtNlNSSlB2UVJQ?oc=5",
    5,
@@ -1165,6 +1163,12 @@
    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GT0xjSzBBRDJhekdhWUQzT0Z6R1FlNlRMemVqU0l5NEN5Y1JhdFZHTmoyR1lxcW83cVdKalNZUXQwZ0kwVzhjeFhyLUlBQTRrNE1MckVuVkV5SHBtUTU3ZTlxbXBLU2pGRDJhMElRaUxmeDJ0cnJrbEM1N1hFZw?oc=5",
    8,
    "12/12 00:00"
+  ],
+  [
+   "Goldman Sachs Plans To Cut Junior Hires By 10% Amid AI Push - Investor's Business Daily",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVXJSQy1kemZXNUl4cXBpWG1tbzFpTWZJbjRzZFJINFg0cTlaU1lHVlBQbURRcjB4MUFZQlR4V19SNmlPWXI4Wk9xMjBNOE9xYUU4Ym92R1dFbXhpUjZQUUUxUUVLcWpSeXJ4dkRzblFPUDF4YXpLWlRIRnNscVhORllvX0V4S1I3ME94WDVrcWN0YXBSVGstSEVLVlYxTnN3VFJIaUZpZjJRa05B?oc=5",
+   1,
+   "12/12 00:03"
   ]
  ],
  "avg_fh": null,
