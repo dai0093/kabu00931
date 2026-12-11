@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T22:23+09:00",
+ "at": "2026-12-11T22:26+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -568,6 +568,10 @@
   ],
   [
    "news",
+   "thedownloadaisivfgambleandnvid"
+  ],
+  [
+   "news",
    "asianstockstumbleasaifundingfe"
   ],
   [
@@ -661,6 +665,10 @@
   [
    "news",
    "nvidiaflagsnewrisksindelayed10"
+  ],
+  [
+   "news",
+   "stockmarketsoilpricesslumpongr"
   ],
   [
    "news",
@@ -1000,18 +1008,6 @@
  ],
  "night": [
   [
-   "Nvidia CEO Huang Faces Angry Lawmakers Over China Chip Smuggling - The Tech Buzz",
-   "https://news.google.com/rss/articles/CBMingFBVV95cUxPejlJT0VIajZ2Mms0MkxIUV9KMDJMZEtzbDJGWV9oc0x0bUh4N3d4ZVY1eDZVOTNvNU02NWI1UDlfb3NSd1dTSzYzV2MxMHNYZjJidVR0LXE5VUZsZ1lLRzczajFTSkJZMXY4T2Q0dU5DMXJFU2hYaEpWM3dOMmthVzc5WkRPUTFURzd4a2lCUk83ODZQTElOcTBfTnRpUQ?oc=5",
-   2,
-   "12/11 20:32"
-  ],
-  [
-   "Nvidia Stock Falls Again After Jensen Huang Acknowledges Chip Diversions to China - CoinCodex",
-   "https://news.google.com/rss/articles/CBMiugFBVV95cUxObk9FSHNvVF81OGlVeWl5d0RmWEs5NENSREVTUDNOaWt5YlNxalh4MFZjMnRPQzdvV21Uc1BENDU3S0JnUjltSDBxekkxR2lxakxFQ3lmMzlaVGpnVWJwY2t2TVJDZFcwTVV4NXhxTmRHOTd4WWU1cEZVV0ZTM1pQTWRQSmhzV196aG5jMlpiNnd3OWpIaTg2ckRXNzdkaDFlYzFDeC1nMHBRZm5JcmJEZy1udjMwSE1LYWc?oc=5",
-   12,
-   "12/11 20:35"
-  ],
-  [
    "Nvidia, Palantir and Meta fall more than 22% as AI spending draws scrutiny - JournalArta",
    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaUdObDlXRnRzdlJQUjRvWFpPUHBQNmp0STJ5X2Jpc0xkaWcyQkNTQXRGcGVzQ2hBQjJReEs1X2FhMWM0bGNxR1ozdEtTMWFSdGd3emhBd2xKd3B4ZEdQdF95MGF2M2xDWVR3SGduNVR1Nk8wSzdQdHVoQ0ZPbmZfaVFGZExqRTB2WmRWb1VhZF9OWnRneVFKbHQ3OUZMQnhtMkZEdl9EcVIwbjU1dEpsWg?oc=5",
    8,
@@ -1118,6 +1114,18 @@
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWU9IMGp4bnlfaW5vSHBPaWF6RlFwbFNjOWZrQXR5M28yT1l6YUFqbWFTM1E2MTVOYVQ3dENCLUlEelNFQmFfOWhPVEVQUFZpRXZ0SjF5bGNLWmlJLWdnTUhnN19iV3FGMFN1UVU0dXhlYXNKNWRYUzNlN243dDZtcjFGSjVuZ25J?oc=5",
    8,
    "12/11 22:19"
+  ],
+  [
+   "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan - MIT Technology Review",
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLWVEY2pzLXdKZ3NZcTJLX2pHMTJzYlBTbmxQY09fcGwwaXA3S3FkbUh1MWlFcTliVG5NU0R1YnJCaE5fc0R1WUFERElhVEZxOFNkMW5SNUZ4bHhpT1JKRVhGeDhkbE5Wa1d1bjI5OEFucVdTSzFIa1FrYkVQSnh1bmJ2VC1mRmRlM245UFlWZFhyaTVyaG9WOS1fQkFZR1NHS1JUaGx30gGrAUFVX3lxTE1FQVdGR2lyQkpYN1M3N3lVcE9Qa2F3QWZid241Q3ZlYUVWVnZjcmdUNGFpNFF4VnFMbk0tRXhHUHBBdFdEYWg4VFBQQkRCaE44a0t4d1FXdHZjbEFCUTY4LUVEM2VmeE1uZVl3dkduRG1KemJXa0NuM3hMMU5yWkVoUFZqbFBJbG5Ha2RaV1FHbHdCLTVhLWtYYmYyU2N1d3FiU0lsaFJ4d0VhUQ?oc=5",
+   16,
+   "12/11 22:26"
+  ],
+  [
+   "Stock markets, oil prices slump on growing AI fears - The Weekly Times",
+   "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQckhIZlhfR3hEMlJNcl9XQlA4Tm5LTC0zcWJGU1ppTUxoWFgxTzRvMkd1emZHQk9fNGJsMl9KaUd6T3g0NlV4MmRmWkdaRUxaTzFmdGhBc1A4b2tZZUQ2dF9MdmJfMDI5TWJqN0VrRzg2Q1pra0UwTGxTRkpqbVFHTXhOa1BZSE5CNWJLU2dRSnZ4VjljXzRHTWZpVElqdWJNUU5BRnhaT2hLNzhYYUFvcFctN1J2bk9KQ3hfdURoQVNjempEZE9Rc3BWd0gyN2YtYTliRlZHWmFrRlJ4c0NuQw?oc=5",
+   7,
+   "12/11 22:26"
   ]
  ],
  "avg_fh": null,
