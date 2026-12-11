@@ -1125,13 +1125,30 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
  let k='d1';try{k=localStorage.getItem('srk')||'d1'}catch(e){}
  const f=v=>v==null?'—':(v>0?'+':'')+v.toFixed(2)+'%';
  function draw(){const T=J.rows.find(r=>r.code==='1306'),R=J.rows.filter(r=>r.code!=='1306'&&r[k]!=null).sort((a,b)=>b[k]-a[k]),up=R.filter(r=>r[k]>0).length;
-  el.innerHTML=`<div class="ttl"><span class="nm">業種別ランキング（${(+J.date.slice(5,7))}/${(+J.date.slice(8,10))}終値）</span></div>
+  el.innerHTML=`<div class="ttl"><span class="nm">業種別ランキング（${(+J.date.slice(5,7))}/${(+J.date.slice(8,10))}${J.updatedAt.slice(0,10)===J.date&&J.updatedAt.slice(11,16)<'15:30'?' 途中値':' 終値'}）</span></div>
   <div style="display:flex;flex-wrap:wrap;gap:6px;margin:8px 0">${J.periods.map(([q,l])=>`<button data-k="${q}" style="flex:1 0 30%;padding:10px 0;font-size:15px;border-radius:8px;border:1px solid var(--line);background:${q===k?'#e0b050':'transparent'};color:${q===k?'#111':'var(--fg,#fff)'};font-weight:700">${l}</button>`).join('')}</div>
   <div class="note">上昇 ${up}業種・下落 ${R.length-up}業種／TOPIX ${T?f(T[k]):'—'}</div>
-  ${R.map((r,i)=>`<div class="row"><span><b style="display:inline-block;width:2em">${i+1}</b>${r.name}</span><b style="color:${r[k]>0?'#ff6b6b':r[k]<0?'#4da3ff':'inherit'};font-size:17px">${f(r[k])}</b></div>`).join('')}
+  <div id="schart"></div>
+  ${R.map((r,i)=>`<div class="row"><span><b style="display:inline-block;width:2.2em">${i+1}</b>${r.name}</span><b style="color:${r[k]>0?'#ff6b6b':r[k]<0?'#4da3ff':'inherit'};font-size:17px">${f(r[k])}</b></div>`).join('')}
   ${(J.errors||[]).map(e=>`<div class="note" style="color:#ffb84d">・${e}</div>`).join('')}
   <div class="note">東証17業種のETF（1617〜1633）の終値で計算。1週＝5営業日、1か月＝21、3か月＝63、6か月＝126、1年＝245営業日前と比較</div>`;
-  el.querySelectorAll('button[data-k]').forEach(b=>b.onclick=()=>{k=b.dataset.k;try{localStorage.setItem('srk',k)}catch(e){}draw()})}
+  el.querySelectorAll('button[data-k]').forEach(b=>b.onclick=()=>{k=b.dataset.k;try{localStorage.setItem('srk',k)}catch(e){}draw()});chart()}
+
+ /* 推移グラフ：1年前を0%。最初は1年の上位3・下位3とTOPIX。下の業種名を押すと線を出し入れ（最大7本） */
+ const PAL=['#ff6b6b','#f0a050','#e8d44d','#5bd17a','#4da3ff','#b07cff','#ff8fd0'];let sel=null;
+ try{sel=JSON.parse(localStorage.getItem('srsel')||'null')}catch(e){}
+ function chart(){const box=document.getElementById('schart'),SR=J.series||{},D=J.dates;if(!box)return;if(!D||!Object.keys(SR).length){box.innerHTML='<div class="note">推移データは次の更新から表示</div>';return}
+  const Y=J.rows.filter(r=>r.code!=='1306'&&SR[r.code]).sort((a,b)=>b.y1-a.y1);
+  if(!sel||!sel.length)sel=[...Y.slice(0,3),...Y.slice(-3)].map(r=>r.code);
+  const W=360,H=240,L=38,Rm=8,T=10,B=26,all=[...sel.map(c=>SR[c]).filter(Boolean),SR['1306']||[]].flat(),mx=Math.max(5,...all),mn=Math.min(-5,...all);
+  const x=i=>L+(W-L-Rm)*i/(D.length-1),y=v=>T+(H-T-B)*(mx-v)/(mx-mn),pth=a=>a.map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join('');
+  const st=Math.max(10,Math.ceil((mx-mn)/5/10)*10);let g='';for(let v=Math.ceil(mn/st)*st;v<=mx;v+=st)g+=`<line x1="${L}" x2="${W-Rm}" y1="${y(v)}" y2="${y(v)}" stroke="${v===0?'#888':'#2a3a55'}" stroke-width="${v===0?1.2:1}"/><text x="${L-4}" y="${y(v)+4}" fill="#9ab" font-size="11" text-anchor="end">${v>0?'+':''}${v}%</text>`;
+  const md=[0,Math.round((D.length-1)/2),D.length-1].map(i=>`<text x="${x(i)}" y="${H-8}" fill="#9ab" font-size="11" text-anchor="${i?i===D.length-1?'end':'middle':'start'}">${D[i].slice(2,4)}/${+D[i].slice(5,7)}</text>`).join('');
+  const ln=sel.map((c,i)=>SR[c]?`<path d="${pth(SR[c])}" fill="none" stroke="${PAL[i%7]}" stroke-width="2"/>`:'').join('')+(SR['1306']?`<path d="${pth(SR['1306'])}" fill="none" stroke="#ddd" stroke-width="1.5" stroke-dasharray="4 3"/>`:'');
+  box.innerHTML=`<div style="font-weight:700;margin:10px 0 4px">1年の推移（1年前＝0%）</div><svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto">${g}${md}${ln}</svg>
+   <div class="note">点線＝TOPIX。業種名を押すと線を出し入れ（最大7本）</div>
+   <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px">${Y.map(r=>{const j=sel.indexOf(r.code);return `<button data-s="${r.code}" style="padding:8px 10px;font-size:14px;border-radius:16px;border:1.5px solid ${j>=0?PAL[j%7]:'var(--line)'};background:transparent;color:${j>=0?PAL[j%7]:'#9ab'};font-weight:${j>=0?700:400}">${r.name} ${r.y1>0?'+':''}${r.y1.toFixed(1)}%</button>`}).join('')}</div>`;
+  box.querySelectorAll('button[data-s]').forEach(b=>b.onclick=()=>{const c=b.dataset.s,j=sel.indexOf(c);if(j>=0)sel.splice(j,1);else if(sel.length<7)sel.push(c);try{localStorage.setItem('srsel',JSON.stringify(sel))}catch(e){}chart()})}
  draw()})();
 </script>
 </body>
