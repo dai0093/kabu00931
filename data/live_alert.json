@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T16:10+09:00",
+ "at": "2026-12-11T16:14+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -334,6 +334,10 @@
   [
    "news",
    "huangsaysnvidiawilloverhaulchi"
+  ],
+  [
+   "news",
+   "日経平均は急反落米株安受けａｉ半導体株中心に幅広い売りinf"
   ],
   [
    "news",
@@ -748,6 +752,12 @@
    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ER1RVNXdHa28zUVBJVGxNM2FsallLcWZ1SWlEMndLSjExdzY0WVBYLW9NeHdVbWpVdlJVek9ZbW44eEZkU01WVjEzd2RKWGNTaTJFX00yTUs5dw?oc=5",
    8,
    "12/11 16:10"
+  ],
+  [
+   "日経平均は急反落、米株安受けＡＩ・半導体株中心に幅広い売り｜Infoseekニュース - Infoseek",
+   "https://news.google.com/rss/articles/CBMibkFVX3lxTE15cEJOeW1IUE9CUXZHS1ZORUs5Q0pTX0F0T1JyOW5TYXlSRnRMYVdVWm9JVW00NV85MlBTQjlZY0ZhWV9zYlpSY09MX2lKRTFWMzdic2doNUZoNkJvdzVGSTdJSzVPZzE3ZGlvRFFR?oc=5",
+   11,
+   "12/11 16:14"
   ]
  ],
  "avg_fh": null,
