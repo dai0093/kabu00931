@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T16:04+09:00",
+ "at": "2026-12-11T16:07+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -314,6 +314,10 @@
   [
    "news",
    "mostusstocksfallfollowingthela"
+  ],
+  [
+   "news",
+   "東京株式市場大引け急反落米株安受けａｉ半導体株中心に幅広い売"
   ],
   [
    "news",
@@ -728,6 +732,12 @@
    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdUZLSHY3cTRUVWRid3BWTW4xdFdZRnZPVFZDblJRYnlVMVN2cXZvbGFNUUZlbmdNRkY0ZUFkdm81aDdsREhTeFktXzl6RjgtdnFIX2kwQVh5b00tMk1ySjFLMk1WU25iNmFQUUlTSVdTQ3kwazZ4Vk83b2FvdHdfSUtib3JBOWNLYUlhQzkyRjJuOWk1eldRTnlrMDBXTHN5NDhneFpBREZkY1VGc0N4M1hnM2RCVTh2cm1jNXZuay1iS1E4OFliTUJYOTQtS0NlUnNYVE9n?oc=5",
    1,
    "12/11 16:01"
+  ],
+  [
+   "東京株式市場・大引け＝急反落、米株安受けＡＩ・半導体株中心に幅広い売り - Reuters",
+   "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUjd5ZW9ndjQtMkpXd2MwMHAtV0dxbS1rQzVPRGxScmtKbjVEYVVUN1k3cWJfWjhCUzltSWpmUW5JazJySkJMS0FCY191R2gtZVE1eHFON3MtbWJPdTl3ekhGLUtuWW9hM1hVeDVxbjdZU0pmSDl3cTBGMjgtSVJ3Y0FOck56dw?oc=5",
+   3,
+   "12/11 16:07"
   ]
  ],
  "avg_fh": null,
