@@ -1,40 +1,18 @@
 {
- "at": "2026-12-11T11:32+09:00",
+ "at": "2026-12-11T11:47+09:00",
  "th": -7.0,
  "hits": [
   {
    "code": "4062",
    "name": "イビデン",
-   "r": -8.1,
-   "price": 5399,
+   "r": -8.2,
+   "price": 5392,
    "prev": 5874,
    "news": [
     {
      "title": "日経平均は997円安でスタート、イビデンや古河電工などが下落／寄り付き概況(フィスコ) - Yahoo!ファイナンス",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS1pFQ1VyVVlEcmtsZkpwZlpCazEzeEJWTmcxNHpWQzBsdE1vbjdWX1JOWkdUbVRjVWxoVGFzSEtwdnRic2swdTl6WW5ZS2ZPeU1VNlFzLUZ0VzVsZFRLR3J6U1k4ZFVia2xsbjNvVkVNMTJRNjAxbVN3NzdqMGJtSzJGdE5fM3c?oc=5",
      "date": "Fri, 11 Dec 2026 00:33:48 GMT"
-    }
-   ]
-  },
-  {
-   "code": "6098",
-   "name": "リクルート",
-   "r": -7.3,
-   "price": 16430,
-   "prev": 17715,
-   "news": []
-  },
-  {
-   "code": "285A",
-   "name": "キオクシア",
-   "r": -7.1,
-   "price": 8853,
-   "prev": 9526,
-   "news": [
-    {
-     "title": "キオクシア、一時8%高から一転失速 NAND価格急落とNscale工事停止報道が重荷 - BigGo ファイナンス",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hNzRzR2ZfYm9zMVpjYS1PQjFVTnVUcEVYNDNlVThhWE5vbTc0N2dETkYzRUdmMlQ4MVM0TnVMdkx2LTRvUlRaR0FaaW1neENGWENEeGQ5SXM0WFB1WGJ1Qmc4RzJsVG1tQl9NVHZtMUdzbW80?oc=5",
-     "date": "Thu, 10 Dec 2026 08:26:00 GMT"
     }
    ]
   }
