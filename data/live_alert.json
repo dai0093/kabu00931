@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T16:29+09:00",
+ "at": "2026-12-11T16:33+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -86,6 +86,10 @@
   [
    "news",
    "日経平均大引け急反落ai半導体を中心に売り優勢12月11日株"
+  ],
+  [
+   "news",
+   "southkoreasharessetforweeklyde"
   ],
   [
    "news",
@@ -808,6 +812,12 @@
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUm5hQl9kTWplRExwc01LZnMxR0NMVGdfWVdzSnRXRnAyOEdLTWxydjNXSEJ0SVdKWE9OWnFWdUlacEJESHlKUzBUaEtKNkk2YVhVNHFCd0gydG1lNHFFdDFNNDJVc0FDMDBoemRtYkVkY1VWeVF4Y2ZkMVRfQWpsajAzdFpkajg?oc=5",
    3,
    "12/11 16:29"
+  ],
+  [
+   "South Korea shares set for weekly decline on AI selloff - Business Recorder",
+   "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZXE5NE8tRjNFbGFBRjlvUklTN0d3a0hMWFhURWluY21fcXdlNS1qMS0wNThkTTZwMlhTZjFLRVdIUGJBR3FOcVUxUnVPZE1SaXRqQlpXaUNBSnI3a2kyQWFsOGh5d0tWSnFVV253eGM1NGpiSmZDQlFFQnhpNnBQYktJUGlsUUNUQXBUTzJDNmwxNnFXc2VRejFXQdIBVkFVX3lxTE9QVzJvdTNTNEtxQmNXOEhBVU5nT2swd0dQVXpIWVNsQU5kR2xhOWh2bkVjLVppQktwSzZOTy1vVkJFMXB1R3ZZSUh2YnNYMnFTaU56cWdB?oc=5",
+   7,
+   "12/11 16:33"
   ]
  ],
  "avg_fh": null,
