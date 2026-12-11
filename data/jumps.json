@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T16:47+09:00",
+ "at": "2026-12-11T20:00+09:00",
  "th": -7.0,
  "hits": [
   {
@@ -8,13 +8,7 @@
    "r": -8.9,
    "price": 16135,
    "prev": 17715,
-   "news": [
-    {
-     "title": "東証14時 日経平均は安値圏 リクルートが一段安 銀行株も安い - 日本経済新聞",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uSlp4S0FQY3F4THhERjVsREQyQlJ5czZUVF9oX29Ia3pUZnVwczJMVzVaOFJaQXVEQjl1bkJBb09JUW9KRllyX2xrNlB6aldaYVBpdHUzNU44YWFrV3VZX0lUaVpHZlB4aTl5Tw?oc=5",
-     "date": "Fri, 11 Dec 2026 05:14:51 GMT"
-    }
-   ]
+   "news": []
   },
   {
    "code": "4062",
