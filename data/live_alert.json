@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T23:26+09:00",
+ "at": "2026-12-11T23:29+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -356,6 +356,10 @@
   [
    "news",
    "nvidianvdachinablackmarketchip"
+  ],
+  [
+   "news",
+   "hereswhyfiveconsecutiveweeksof"
   ],
   [
    "news",
@@ -1048,12 +1052,6 @@
  ],
  "night": [
   [
-   "Global Stock Selloff Deepens as AI Investment Fears Grow - bsinews.id",
-   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sck5YVjItU1FkSmFFYlYyWEtXTnBEVDhILXF2TkNoekJKY0hSS2dBaGgtdm4zWkgyVlBfclo2a3U2R2RxUXVVM3pteHlxdkdaMngtSUNISjZINWVhWlI5Qw?oc=5",
-   25,
-   "12/11 21:38"
-  ],
-  [
    "Video Stocks plunge amid AI, inflation jitters - ABC News - Breaking News, Latest News and Videos",
    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE45bV91Wl8zMC0wYm9wbWpITUZGU2xyaVVoN1VrYVcyVGVzLXlqaU5BVjJQRW5GTks0N0FjNE1TNHFYQThpcmpUTHJ0N18?oc=5",
    3,
@@ -1166,6 +1164,12 @@
    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZy1tOVFxUGhUS0JVNTJsQnQtSklWVFhoLVlBdnltSERjOThNSHQ0NExPamxCWG9YMThHX1FTSVNNREctYUlsRldrVnhHdHNnRjhfZ3JhQVBzMnhiYUIxcjdJVkMzTXVzeWZIcFN0ZEZOUkhXMFROSVk4dlhSNXdhMjdySWNNUTNncTRBc1NPTW5ONUg1Q1dSQjVTVzFPanlFSHNmb0RJUllzOTZSaGgyeE5RUQ?oc=5",
    3,
    "12/11 23:26"
+  ],
+  [
+   "Here's why five consecutive weeks of memory spot price drops isn't making DRAM cheaper to buy - PC Gamer",
+   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb0pYVkYzX09fc2pfOVBrY0loNWFPVlRXYnlTQi1pWnBFYnk4M05FdmxPb1ZqLVVIV0hBTDZTWnhiblpJU2lhUmtBLW9ES2ZxdXVpUmdkSXVmTDZBRW1SZ0d3NU5tTC1Qam11VWtvcGxqR1o2V0tfYTJjSUV2ay1yTEgtOFdTN3NMeEdPeXF3ZU9UTS1ZRVR5bGF3MkFqVlhoYUxablkzeHBpWmxUd0xpLWl0c2xPRTcyTUNGWFI0RGhhRnhtQVZYNWRiR2ZZUk9TSU9PRTVyYzYxLUxoYmc?oc=5",
+   9,
+   "12/11 23:29"
   ]
  ],
  "avg_fh": null,
