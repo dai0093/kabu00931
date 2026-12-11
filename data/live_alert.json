@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T22:29+09:00",
+ "at": "2026-12-11T22:32+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -592,6 +592,10 @@
   ],
   [
    "news",
+   "nvidiastockdec11biagettimethod"
+  ],
+  [
+   "news",
    "ai半導体売上245急増vsnandスポット価格20急落半導"
   ],
   [
@@ -1016,12 +1020,6 @@
  ],
  "night": [
   [
-   "Dell Technologies stock is nearing a death cross as AI bubble fears rise - Invezz",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU0xHWEhTMk1TekNtLXlJQktYXzBwTnVLMjVkbWVBajd6dDJnZmFiTmZpLWZBZHQwS0F4VFFVZlpXeGNHdHY2NWVkQTlMNjJ0OXNBNXRCTE9Xdl96ZEJyam8xNlM2WXFtZndRT3pfV0J6TUgxWmxQbEx2cF9LcUVWd3V4cFBpVmlBbHcySmtxd05mUXZZNjdTNWIybHFpQ3RSYzRXM185eFJZVGlucGlEeQ?oc=5",
-   3,
-   "12/11 21:10"
-  ],
-  [
    "NBIS vs. CRWV: Which Neocloud Stock Offers More Upside after Thursday’s AI Sell-Off? - TipRanks",
    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU1VwTk5oaVJrQTd0NjJuWjJBNHlJVjJoc0UwdUNnVnV4Q2Z0Q2JBX2g1VUxmd3oyWjdMeW5RUGxreDV4bW1Pci00dzZBNFVhYWc0RnhpZTMyRjZtOE05eGs1Z2xaZk9LOFRmMFdLMzl1MjBDcGtQX19TT1FrWnlFQzNOaEpyMUxhQ05lM211NHJMbkN0eG1zYm1lTnk4a3puTnJCUHUwbHFDU2didm9z?oc=5",
    8,
@@ -1134,6 +1132,12 @@
    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbVF3dkVDSm1KSW14cGNPZmpLR2Z6X1VCNG80cndtbFBJaTNxUF9NclN5LUt4MzBybnI4QVpyMFdab1NZRUJIbEpRSVhteGJNRkE0ZXhSTkJlREVsYjE2UFFGMnpVSXhWbFpfR1p4ZTNVUVIxWDFDc0ltNlZ0cHljNTFDRDM2ekxqTmU5RlZkTnhkRjR5QUh3UktrTQ?oc=5",
    4,
    "12/11 22:29"
+  ],
+  [
+   "Nvidia Stock Dec. 11, Biagetti Method: Below Every Target - Finanza Italiacom",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaXNWZGc0Nm1ULW40bUhkWGJCRzkxZDdQRzdOcjd5TlVSM09VUHJjMUxnM3Eza2RXSnRqMmdzbUxtemdmNFk3Wi0xaEZ1bDBMVWdBSzVnbTNqWXRFOVk4Z0pGVlk4UUZIek1leGFBdDFtZHdacF8zMmgxa1RtWDdtNlNSSlB2UVJQ?oc=5",
+   5,
+   "12/11 22:32"
   ]
  ],
  "avg_fh": null,
