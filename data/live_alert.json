@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T02:47+09:00",
+ "at": "2026-12-12T02:50+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -155,6 +155,10 @@
   [
    "news",
    "キオクシア一時8高から一転失速nand価格急落とnscale"
+  ],
+  [
+   "news",
+   "muskwarnsaidatacenterdebtcrisi"
   ],
   [
    "news",
@@ -1243,12 +1247,6 @@
  ],
  "night": [
   [
-   "Nvidia Cuts Jensen Huang's Annual Pay To $1, No Bonuses Or Stock Awards Through 2028; Here's His Salary Then And Now - IBTimes India",
-   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMFRBdGxMNWhkSUt2aHd5ejZXeDFvQ3MzdmtBSGtENURWQWdTOEJVNFpCRWFOTjRKRkowOEN1MzlVMHRmOXNqRFlOenBoNHBWWTFrTzlxbnB3eXVlRk82RTVmWHhhSFZJMkNMUkNmWkdJZU4wN2d6Uk1vemtoaktWUm1YNmNjbU94eHA3UVItN2M1c2RUdE85SHRjODVFcGRXUVgtSDAzNTNydFFIamFLUlg3ei05OUNVaFlTbk5OSmNkWkU?oc=5",
-   5,
-   "12/12 01:25"
-  ],
-  [
    "Nvidia CEO Faces Broader Congressional Export Control Probe - BeritaJejaring.co.id",
    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BN1d5aWhpV0YtR0VVRUZ1RTdkaUQ5T1dzV3oxTnphZWg3RWVpVXlsTTNTRGpBUEprWF9BNmxKYmd6OGNYZTZJWWFyNHVmTTNBemMydkNzXzVkRGxPRzAya2hkdHd4eVhfa19lZjBZWEdORXZienJV?oc=5",
    10,
@@ -1361,6 +1359,12 @@
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMVFlYndLcWZzNkEzVmYtWkJlRW9iTzF5bDJpeTJORm8xdl93TE9ZazNlYzVIN2w3QW5LQ2hOd0R2d0k0SW1aX2sxbzIwVW40SFFMbmVEVnRlaG95dzdoRjlyV3lQeHBScTNaa0R5emg5bUVXNFVQT0M2dGJQVGc5MUZ3RE1uLVE?oc=5",
    4,
    "12/12 02:47"
+  ],
+  [
+   "Musk Warns AI Data Center Debt Crisis Has Arrived - cwibc.co.id",
+   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZNjBnYUF4VklxYzJub3g5SnhSV0JBUjl1X3l1R2ZSTUUtX29raUpoZkdwYWpvQkhOeWJVZjk0cDZNbjZZdkh1QXhYQlFtcmJGUHVGVTFFS1RpeDE3ZzVialQ1Yy0?oc=5",
+   9,
+   "12/12 02:50"
   ]
  ],
  "avg_fh": null,
