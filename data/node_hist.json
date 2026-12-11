@@ -66,6 +66,12 @@
    "lit_since": "2026-12-11",
    "before_start": false,
    "st": "lit"
+  },
+  "金融機関株価": {
+   "since": "2026-12-11",
+   "lit_since": null,
+   "before_start": false,
+   "st": "near"
   }
  }
 }
