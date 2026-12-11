@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T01:44+09:00",
+ "at": "2026-12-12T01:47+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -1187,15 +1187,13 @@
   [
    "news",
    "techstocksmayreboundbeforeanot"
+  ],
+  [
+   "news",
+   "nvidiastockloseskeysupportasna"
   ]
  ],
  "night": [
-  [
-   "Nvidia stock: StoneX cuts target to USD 200, keeps Buy - ad-hoc-news.de",
-   "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYWdyVHlUeHBzcGRZVmFrR3psakRqTEFKeURZV0N2N0x4Qm9sdGpJNWV1UTdZenlqYWdNUk9kUTk1cUFmOWRFSFh3N0NTZTVoc1JTZEU1NnUxTFl6RjhSMGlUZHNMMExmSFc1M2h6QTMyN2ZadXlLbV9qOV9SRUgxMGdiN1h3WDNUVmRISS02OE00ZXpnYlpjeXBZcVdwSXVybGlIVWRjY2ktbVMzVV8zWXdPaE1HUQ?oc=5",
-   9,
-   "12/12 00:35"
-  ],
   [
    "AI financing fears, Nvidia scrutiny contribute to market selloff: Reuters - Crypto Briefing",
    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWJXdkFpLW5XQ2lqUjlOMjBCWDRpcXZtaFYtNHVxREZsaDQ0dWE2VG93YlVDaHQ4QUJteUNEN3UyaDdOb0RiWTk2QTI0cVNaN3RtbTFDaHlUdE5uMElYaGo2aWVQMTA3LURVQVFHbWxJOEVjTWoyZmR6cWdCdGhpNWxlREprVElOU3ZDM1ZxOFBLTEY5TFdZQ1lxR3U3RlVt?oc=5",
@@ -1309,6 +1307,12 @@
    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GRTNXZmFiTklWTE4tN1JtRzBaTk1UVnpEa0MxNERidFpjWXhQQzgyWEc5RGpuRF9oZlJtQ1lxYU1HU2VpTjVFM2lJS25LcGtUendIWVRnUlUza0ZsblR0eXduMjZuSWhra2pV?oc=5",
    3,
    "12/12 01:44"
+  ],
+  [
+   "Nvidia Stock Loses Key Support as Nasdaq 100 Sinks Into a Correction on AI Bubble Fears - The Market Periodical",
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYnpZUGZJWm1YdFBYV2czNG85WS00OVR3MlJQOFhhc2ZUWERGVTFxMTZKQTUwdG5GdFFreHJrcmw4NDZvb3NDWWpEUnVHVzRsZnZ2elJYN1MtMFRDaFUzdHJuQnNGOE5IUmVmcmlnQi1lZlVyNF8yTkhkNWxvSDFiS3hqRGhpV3Nfc2ZQUUd6blBSbXNHRTRXR0xZSEtRbWk2OFJHeG1DTVMycnY5RDVzSlhDQ21Qb2pIN3EwcEhmdGJCQQ?oc=5",
+   0,
+   "12/12 01:47"
   ]
  ],
  "avg_fh": null,
