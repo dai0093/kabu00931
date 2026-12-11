@@ -28,6 +28,7 @@ def state(code, rows, piv, ext, preds):
     d, h, l, c = rows[-1]
     st = {"code": code, "name": MAIN[code], "date": d, "close": c,
           "piv": [{"d": p["d"], "p": p["p"], "t": p["t"]} for p in piv[-5:]], "ext": ext, "lines": [], "pending": []}
+    st["done"] = [{"k": p["k"], "res": p["res"], "rd": p["rd"], "lvl": p["lvl"]} for p in preds if p["res"] and p["i"] == len(piv) - 1]
     for p in preds:
         if p["res"] is None:
             st["pending"].append({k: p[k] for k in ("k", "fix", "lvl", "note")} | ({"top": round(p["top"], 1)} if "top" in p else {}))

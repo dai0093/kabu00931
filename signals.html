@@ -1085,6 +1085,7 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
  async function upd(){let J;try{const r=await fetch('data/openlines.json?'+Date.now());if(!r.ok)throw 0;J=await r.json()}catch(e){if(!el.innerHTML)el.innerHTML='<div class="ttl"><span class="nm">下値の線</span></div><div class="note">データ取得待ち</div>';return}
   const card=s=>{const has=s.open!=null;let st='始値が出ると円で表示',c='var(--sub)';
    if(has){if(s.low<s.l80){st='80%の線も割った（5日に1日ほどの大きな下げ）';c='#ff6b6b'}else if(s.low<s.l50){st='中央の線を割った・80%の線の内側';c='#f0c060'}else{st='中央の線の内側';c='var(--good)'}}
+   const done=(s.done||[]).map(p=>`<div class="row" style="border:0"><span>${nm[p.k]}（この局面）</span><b style="color:${p.res==='hit'?'var(--good)':'#ff6b6b'}">${md(p.rd)} ${p.res==='hit'?'的中':'外れ'}</b></div>`).join('');
    return `<div style="border-top:1px solid var(--line);padding:12px 0"><div style="font-size:17px;font-weight:700">${s.name}</div>
     <div class="row" style="border:0"><span>中央の線（50%）</span><b style="font-size:18px">${has?y(s.l50):'始値 −'+s.p50.toFixed(2)+'%'}</b></div>
     <div class="row" style="border:0"><span>下限の線（80%）</span><b style="font-size:18px">${has?y(s.l80):'始値 −'+s.p80.toFixed(2)+'%'}</b></div>
@@ -1176,7 +1177,7 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
    else if(g.D!=null){body=`<div class="note">谷 ${y(g.from)}（${md(g.fromd)}）からの戻り。下げ幅 D＝ln(${y(g.high)}÷${y(g.from)})＝${g.D.toFixed(4)}、今の戻り率 ${g.rho_now.toFixed(2)}</div>`}
    const pend=(s.pending||[]).map(p=>`<div class="row" style="border:0"><span>${nm[p.k]}（${md(p.fix)}に固定）</span><b>信頼度 ${pc(cf(p.k))}</b></div><div class="note">${p.k==='T3b'?'押しの底が '+p.note+' に収まる':p.k==='T3a'?y(p.lvl)+' を割らずに止まる':p.k==='T1'||p.k==='T4'?y(p.lvl)+' を超えない':y(p.lvl)+' を超えない（戻りの上限）'}</div>`).join('');
    return `<div style="border-top:1px solid var(--line);padding:12px 0"><div style="font-size:17px;font-weight:700">${s.name}<span class="note">　${s.phase||''}</span></div>${body}
-    ${pend?`<div style="margin-top:6px;font-weight:700;font-size:14px">判定待ちの予測</div>${pend}`:'<div class="note">いま条件がそろっている定理はありません</div>'}</div>`};
+    ${pend?`<div style="margin-top:6px;font-weight:700;font-size:14px">判定待ちの予測</div>${pend}`:'<div class="note">いま判定待ちの予測はありません</div>'}${done}</div>`};
   const L=(J.live||[]).filter(x=>x.res).slice(-6).reverse();
   el.innerHTML=`<div class="ttl"><span class="nm">振幅の定理（${md(J.stocks&&J.stocks[0]?J.stocks[0].date:J.updatedAt)}）</span></div>
    <div class="note">見立てはバブル崩壊のままです。線は「下げが一旦止まりやすい所」と「戻りの上限」の目安で、買いの合図ではありません。山・谷はその日の値から機械的に決めています（${(J.th*100).toFixed(0)}%逆に動いたら確定）。</div>
