@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T01:43+09:00",
+ "at": "2026-12-11T15:22+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -8,205 +8,78 @@
    "title": "【先物の急落】",
    "body": "SOX指数 15分-1.71%・1時間+1.75%（段階-2.5%）\nニュースの確認を。",
    "prio": "5"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "15:22",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/11 00:15 DOJ charges three executives in alleged $2.5 billion Nvidia chip smuggling scheme linked to China - El Cronista\n・12/11 00:22 Nvidia cuts Huang's salary to $1 and admits errors in SEC filings - Pasquale Pillitteri\n・12/11 00:22 Stock Market Today: Dow Drops 766 Points, S&P 500 Falls 0.85%",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "15:22",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Kioxia stock falls as AI risks escalate: Buy the dip or brace for more downside? - Invezz（6分前）\n・US lawmakers blast Nvidia despite new move to fight chip smuggling - شبكة تواصل الإخبارية（18分前）\n・Nvidia’s AI warning triggers global stock rout, KOSPI plummets 4.9% - FlipItMoney（22分前）\n・Huang says Nvidia",
+   "prio": "5"
   }
  ],
- "stocks": [],
+ "stocks": [
+  {
+   "n": "アドバンテスト",
+   "px": 25710.0,
+   "fh": -2.4,
+   "fp": -4.7,
+   "hi_t": "09:50"
+  },
+  {
+   "n": "キオクシア",
+   "px": 8834.0,
+   "fh": -1.7,
+   "fp": -7.7,
+   "hi_t": "09:20"
+  },
+  {
+   "n": "イビデン",
+   "px": 5384.0,
+   "fh": -3.1,
+   "fp": -8.7,
+   "hi_t": "10:15"
+  },
+  {
+   "n": "フジクラ",
+   "px": 2294.0,
+   "fh": -1.1,
+   "fp": -4.4,
+   "hi_t": "09:55"
+  },
+  {
+   "n": "東京エレクトロン",
+   "px": 7710.0,
+   "fh": -2.0,
+   "fp": -4.3,
+   "hi_t": "09:55"
+  },
+  {
+   "n": "ソフトバンクG",
+   "px": 3313.0,
+   "fh": -0.5,
+   "fp": -4.6,
+   "hi_t": "12:35"
+  },
+  {
+   "n": "半導体ETF",
+   "px": 2984.0,
+   "fh": -1.4,
+   "fp": -4.2,
+   "hi_t": "09:55"
+  }
+ ],
  "keys": [
   [
-   "news",
-   "watchnvidiafilesdelayed10qrepo"
-  ],
-  [
-   "news",
-   "nvidiaslate10qisintheclearbutf"
-  ],
-  [
-   "news",
-   "nvidiasdelayed10qrevealssecdoj"
-  ],
-  [
-   "news",
-   "mostusstocksfallfollowingthela"
-  ],
-  [
-   "news",
-   "ai半導体売上245急増vsnandスポット価格20急落半導"
-  ],
-  [
-   "news",
-   "takeawaysfromnvidiasdelayedqua"
-  ],
-  [
-   "news",
-   "nvidiamicronandsandiskwhichsto"
-  ],
-  [
-   "news",
-   "nvdanvidiasubmitsdelayedsecfil"
-  ],
-  [
-   "news",
-   "appleaddsthemostmarketvalueoft"
-  ],
-  [
-   "news",
-   "nvidiaflags11businessrisksupfr"
-  ],
-  [
-   "news",
-   "financialcontrolschinalossesin"
-  ],
-  [
-   "news",
-   "nvidiachipsmugglingrowaccusedc"
-  ],
-  [
-   "news",
-   "tsmcdropped12inamonthchipstock"
-  ],
-  [
-   "news",
-   "aichiprevenuesurges245whilenan"
-  ],
-  [
-   "news",
-   "nvidiawarnsinvestorsjensenhuan"
-  ],
-  [
-   "news",
-   "whatwerelearningaboutnvidiachi"
-  ],
-  [
-   "news",
-   "chineseexecutivedenieswrongdoi"
-  ],
-  [
-   "news",
-   "bloombergcutsaiinfrastructures"
-  ],
-  [
-   "news",
-   "coreweaveandnebiusstocksarefal"
-  ],
-  [
-   "news",
-   "constellationenergysinks12inam"
-  ],
-  [
-   "news",
-   "keytakeawaysfromnvidiasdelayed"
-  ],
-  [
-   "news",
-   "drampricestoriseandnandflashto"
-  ],
-  [
-   "news",
-   "nvidiawarnsitmayfaceexportcont"
-  ],
-  [
-   "news",
-   "nvidiafilingfedratehikeremovet"
-  ],
-  [
-   "news",
-   "nvidia10qdisclosesusprobesinto"
-  ],
-  [
-   "news",
-   "mywarningabouttheaivaluationth"
-  ],
-  [
-   "news",
-   "fromunderwearbusinesstoaichips"
-  ],
-  [
-   "news",
-   "whytaiwansemiconductortsmcstoc"
-  ],
-  [
-   "news",
-   "nvidiafacessecdojcommerceandst"
-  ],
-  [
-   "news",
-   "megaspeeddeniesemployingexecut"
-  ],
-  [
-   "news",
-   "nvidiabrieflydrops7afterhoursa"
-  ],
-  [
-   "news",
-   "nvidiaceojensenhuangcutsannual"
-  ],
-  [
-   "news",
-   "neocloudstocksfallafternscaled"
-  ],
-  [
-   "news",
-   "nvidiafilesdelayed10qrevealing"
-  ],
-  [
-   "news",
-   "herearethursdaysbiggestanalyst"
-  ],
-  [
-   "news",
-   "cramerwarnsdatacenterstocksfac"
-  ],
-  [
-   "news",
-   "nvidiasdelayedfilingrevealsmou"
-  ],
-  [
-   "news",
-   "samsungtodowngradestorageofgal"
-  ],
-  [
-   "news",
-   "chineseaigiantdeepseektargets2"
-  ],
-  [
-   "news",
-   "whysandiskstockjustdroppedthem"
-  ],
-  [
-   "news",
-   "dowjonesfuturesfallafternvidia"
-  ],
-  [
-   "news",
-   "fitchwarnsthedebtbehindtheaibo"
-  ],
-  [
-   "news",
-   "クラマー氏ai構築の減速でデータセンター株は電力と資金調達の"
-  ],
-  [
-   "news",
-   "temasekplanstoaddaiexposureaft"
-  ],
-  [
-   "news",
-   "fitchwarnsofrisingriskofspread"
-  ],
-  [
-   "news",
-   "nisa成長投資枠残り100万円夫はsp500推しですがnv"
-  ],
-  [
-   "news",
-   "nvidiafalls35to128afterdelayed"
-  ],
-  [
-   "news",
-   "nvidiaflagsnewrisksindelayed10"
-  ],
-  [
-   "news",
-   "nvidiacutshuangssalaryto1andad"
+   "newspush",
+   "2026-12-11",
+   1796970171.667404
   ],
   [
    "news",
@@ -214,15 +87,27 @@
   ],
   [
    "news",
-   "elonmuskwarnsofaidebtcrisisasn"
+   "newchipsmugglingindictmentreve"
   ],
   [
    "news",
-   "nvidiafilesitsdelayed10qawards"
+   "herearethursdaysbiggestanalyst"
   ],
   [
    "news",
-   "nvidiacutsjensenhuangsbasesala"
+   "nvidiasjensenhuangpayslashedto"
+  ],
+  [
+   "news",
+   "elonmuskwarnsaidebtcrisisisalr"
+  ],
+  [
+   "news",
+   "hasnvidiareachedpeaknegativity"
+  ],
+  [
+   "news",
+   "nvidiasmakeorbreakwednesdaywha"
   ],
   [
    "news",
@@ -230,15 +115,31 @@
   ],
   [
    "news",
-   "nvidiadisclosessecdojandcommer"
+   "constellationenergysinks12inam"
   ],
   [
    "news",
-   "edwarddowdfedpolicyerrorascurv"
+   "nvidiachipsmugglingrowaccusedc"
   ],
   [
    "news",
-   "megaspeeddeniestiestochinesech"
+   "a60yearoldwhobought1000tsmcsha"
+  ],
+  [
+   "news",
+   "dowjonesfuturesfallafternvidia"
+  ],
+  [
+   "news",
+   "chineseaigiantdeepseektargets2"
+  ],
+  [
+   "news",
+   "coreweavesharesfell3afternvidi"
+  ],
+  [
+   "news",
+   "hedgefundexposuretoglobalaisto"
   ],
   [
    "news",
@@ -246,43 +147,71 @@
   ],
   [
    "news",
+   "jensenhuangtakesa1paycutasnvid"
+  ],
+  [
+   "news",
+   "megaspeeddenieslinkstochinesec"
+  ],
+  [
+   "news",
+   "nvidiaflagsprobeslawsuitspossi"
+  ],
+  [
+   "news",
+   "jensenhuangsalarynvidiaceotake"
+  ],
+  [
+   "news",
+   "palantiralumshit135bvaluationb"
+  ],
+  [
+   "news",
+   "jensenhuangfacesfreshusscrutin"
+  ],
+  [
+   "news",
+   "nvidiacutsjensenhuangsbasesala"
+  ],
+  [
+   "news",
    "broadcomstockparesgainsasbofac"
   ],
   [
    "news",
-   "nvidiastocknvdagainsanewbullin"
+   "micronstockwasdowngradedon2028"
   ],
   [
    "news",
-   "micronslipsasmemorymarketshare"
+   "appleaddsthemostmarketvalueoft"
   ],
   [
    "news",
-   "nvidiareviseschinaexportrisksa"
+   "nvidiasaiwarningtriggersglobal"
   ],
   [
    "news",
-   "usstockswallstfuturesslipasnvi"
+   "thefedhikesagainseestwomorein2"
   ],
   [
    "news",
-   "aidebtboomraisesriskoffinancia"
+   "nisa成長投資枠残り100万円夫はsp500推しですがnv"
   ],
   [
    "news",
-   "nvidiadisclosesinternalweaknes"
+   "aichiprevenuesurges245whilenan"
   ],
   [
    "news",
-   "coreweavenebiusandotherneoclou"
+   "usexportprobedrivesnvidiachipp"
   ],
   [
    "news",
-   "nvidiamaintainsreportedresults"
+   "nvidiasdelayed10qrevealssecdoj"
   ],
   [
    "news",
-   "nvidiastockwillslidebelowpostj"
+   "fitchwarnsthedebtbehindtheaibo"
   ],
   [
    "news",
@@ -290,7 +219,19 @@
   ],
   [
    "news",
-   "usexportcurbspushnvidiab300bla"
+   "kioxiasurges8thenfadesnandpric"
+  ],
+  [
+   "news",
+   "nvidiabrieflydrops7afterhoursa"
+  ],
+  [
+   "news",
+   "nvidiasharesdropas10qcitesgove"
+  ],
+  [
+   "news",
+   "mostofwallstreetfallsbutgainsf"
   ],
   [
    "news",
@@ -298,7 +239,463 @@
   ],
   [
    "news",
+   "nvidiajustputagiantwarninglabe"
+  ],
+  [
+   "news",
+   "nvidiasmugglingwhistleblowercl"
+  ],
+  [
+   "news",
+   "affordablessdpricescouldbehere"
+  ],
+  [
+   "news",
+   "coreweavestockfallsasaiinfrast"
+  ],
+  [
+   "news",
+   "nvidiacutsjensenhuangssalaryto"
+  ],
+  [
+   "news",
+   "oraclesdefaultinsurancecoststo"
+  ],
+  [
+   "news",
+   "adobeq4earningscallhighlightss"
+  ],
+  [
+   "news",
+   "nvidiastockanalysistradesbelow"
+  ],
+  [
+   "news",
+   "keytakeawaysfromnvidiasdelayed"
+  ],
+  [
+   "news",
+   "megaspeeddeniestiestoexecutive"
+  ],
+  [
+   "news",
+   "jensenhuangs1salaryotherdetail"
+  ],
+  [
+   "news",
+   "drampricestoriseandnandflashto"
+  ],
+  [
+   "news",
+   "bloombergcutsaiinfrastructures"
+  ],
+  [
+   "news",
+   "nvidiadisclosessubpoenaovermeg"
+  ],
+  [
+   "news",
+   "coreweaveoracleandnebiusstocks"
+  ],
+  [
+   "news",
+   "nvidiaflags11businessrisksupfr"
+  ],
+  [
+   "news",
+   "キオクシア一時8高から一転失速nand価格急落とnscale"
+  ],
+  [
+   "news",
+   "uslawmakersblastnvidiadespiten"
+  ],
+  [
+   "news",
+   "nvidiastockwillslidebelowpostj"
+  ],
+  [
+   "news",
+   "crwvirennbisdipasnvidiawarnsne"
+  ],
+  [
+   "news",
+   "nvidiaputsjensenhuangona1salar"
+  ],
+  [
+   "news",
    "nvidiacutshuangsstockcompensat"
+  ],
+  [
+   "news",
+   "wallstreetanalystscutmicronsto"
+  ],
+  [
+   "news",
+   "megaspeeddeniesemployingexecut"
+  ],
+  [
+   "news",
+   "chinachipsmugglingaccusedsoldu"
+  ],
+  [
+   "news",
+   "mostusstocksfallfollowingthela"
+  ],
+  [
+   "news",
+   "neocloudstocksfallafternscaled"
+  ],
+  [
+   "news",
+   "nvidiafaceschipdiversionprobea"
+  ],
+  [
+   "news",
+   "nvidiafalls35to128afterdelayed"
+  ],
+  [
+   "news",
+   "huangsaysnvidiawilloverhaulchi"
+  ],
+  [
+   "news",
+   "buythenvidiadipjensenhuangcong"
+  ],
+  [
+   "news",
+   "coreweaveandnebiusstocksdropbl"
+  ],
+  [
+   "news",
+   "crwvirennbisstocksdipasnvidiaw"
+  ],
+  [
+   "news",
+   "stocksfallasnscalehighlightsai"
+  ],
+  [
+   "news",
+   "nvidiaceojensenhuangcutsannual"
+  ],
+  [
+   "news",
+   "nvidiamicronandsandiskwhichsto"
+  ],
+  [
+   "news",
+   "samsungtodowngradestorageofgal"
+  ],
+  [
+   "news",
+   "fitchwarnsofrisingriskofspread"
+  ],
+  [
+   "news",
+   "nvidiaceojensenhuangssalarycut"
+  ],
+  [
+   "news",
+   "nvidiaquarterlyresults10qfilin"
+  ],
+  [
+   "news",
+   "nvidiamaintainsreportedresults"
+  ],
+  [
+   "news",
+   "rbcjustcutitsmicrontargetfrom1"
+  ],
+  [
+   "news",
+   "クラマー氏ai構築の減速でデータセンター株は電力と資金調達の"
+  ],
+  [
+   "news",
+   "nvidiaceojensenhuangfacesclass"
+  ],
+  [
+   "news",
+   "ddr5chippricesfallforfiveweeks"
+  ],
+  [
+   "news",
+   "marketopenfedhikeweighsonstock"
+  ],
+  [
+   "news",
+   "tsmcwhata50nvidiacutwouldreall"
+  ],
+  [
+   "news",
+   "nvidianasdaqnvdafilesdelayedqu"
+  ],
+  [
+   "news",
+   "nvidiaslate10qisintheclearbutf"
+  ],
+  [
+   "news",
+   "nvidiashareslittlechangedinasi"
+  ],
+  [
+   "news",
+   "nvidiafacessecdojcommerceandst"
+  ],
+  [
+   "news",
+   "coreweavenebiusandotherneoclou"
+  ],
+  [
+   "news",
+   "nvidiasharesriseafterdelayedfi"
+  ],
+  [
+   "news",
+   "whatwerelearningaboutnvidiachi"
+  ],
+  [
+   "news",
+   "nvdanvidiasubmitsdelayedsecfil"
+  ],
+  [
+   "news",
+   "nvidiafilesdelayed10qrevealing"
+  ],
+  [
+   "news",
+   "usagenciesinvestigatenvidiaand"
+  ],
+  [
+   "news",
+   "tsmcdropped12inamonthchipstock"
+  ],
+  [
+   "news",
+   "nvidiafilesitsdelayed10qawards"
+  ],
+  [
+   "news",
+   "nvidiaflagsnewrisksindelayed10"
+  ],
+  [
+   "news",
+   "nvidiadisclosessecdojandcommer"
+  ],
+  [
+   "news",
+   "nvidiacutsjensenhuangsalaryto1"
+  ],
+  [
+   "news",
+   "adobesharesfallasweakrevenueou"
+  ],
+  [
+   "news",
+   "nvidiasdelayedfilingrevealsmou"
+  ],
+  [
+   "news",
+   "temasekplanstoaddaiexposureaft"
+  ],
+  [
+   "news",
+   "usstockfuturesturnsharplylower"
+  ],
+  [
+   "news",
+   "edwarddowdfedpolicyerrorascurv"
+  ],
+  [
+   "news",
+   "morganstanleysaysbuythedropon8"
+  ],
+  [
+   "news",
+   "micronslipsasmemorymarketshare"
+  ],
+  [
+   "news",
+   "usexportcurbspushnvidiab300bla"
+  ],
+  [
+   "news",
+   "nvidiasharesfall35afterdelayed"
+  ],
+  [
+   "news",
+   "dojchargesthreeexecutivesinall"
+  ],
+  [
+   "news",
+   "watchnvidiafilesdelayed10qrepo"
+  ],
+  [
+   "news",
+   "whytaiwansemiconductortsmcstoc"
+  ],
+  [
+   "news",
+   "southkoreasventureinvestmenthi"
+  ],
+  [
+   "news",
+   "marketchatterchineseexecutivec"
+  ],
+  [
+   "news",
+   "thefbisaicyberattackwarninghas"
+  ],
+  [
+   "news",
+   "ai半導体売上245急増vsnandスポット価格20急落半導"
+  ],
+  [
+   "news",
+   "nvidiasdelayed10qreportapositi"
+  ],
+  [
+   "news",
+   "fromunderwearbusinesstoaichips"
+  ],
+  [
+   "news",
+   "nvidiadisclosesinternalweaknes"
+  ],
+  [
+   "news",
+   "nvidiachipsmugglingmovesfailto"
+  ],
+  [
+   "news",
+   "nvidiasdelayed10qrevealslawsui"
+  ],
+  [
+   "news",
+   "jensenhuangsscandalcostshimupt"
+  ],
+  [
+   "news",
+   "nvidia10qdisclosesusprobesinto"
+  ],
+  [
+   "news",
+   "whysandiskstockjustdroppedthem"
+  ],
+  [
+   "news",
+   "米国株式市場午前ダウ一時1000ドル超下落ハイテクａｉ株に売"
+  ],
+  [
+   "news",
+   "nvidianvdastockpriceprediction"
+  ],
+  [
+   "news",
+   "futuresfallasnvidiafiles10qcpi"
+  ],
+  [
+   "news",
+   "キオクシア株一時8高も上げ幅縮小nscale報道で半導体に売"
+  ],
+  [
+   "news",
+   "techstocksmayreboundbeforeanot"
+  ],
+  [
+   "news",
+   "jensenhuanghashisnvidiasalaryc"
+  ],
+  [
+   "news",
+   "nvidiacutshuangssalaryto1andad"
+  ],
+  [
+   "news",
+   "usstockswallstfuturesslipasnvi"
+  ],
+  [
+   "news",
+   "rosenblattsecuritiescutsnvidia"
+  ],
+  [
+   "news",
+   "kioxiastockfallsasairisksescal"
+  ],
+  [
+   "news",
+   "nvidiaceotofacefreshquestionin"
+  ],
+  [
+   "news",
+   "nvidiastocknvdagainsanewbullin"
+  ],
+  [
+   "news",
+   "coreweaveandnebiusstocksarefal"
+  ],
+  [
+   "news",
+   "nvidiafilingfedratehikeremovet"
+  ],
+  [
+   "news",
+   "micronfaceslimitedmemoryoversu"
+  ],
+  [
+   "news",
+   "billionaireraydaliotrimmednvid"
+  ],
+  [
+   "news",
+   "nvidiachippricessurgeinchinabl"
+  ],
+  [
+   "news",
+   "nvidiareviseschinaexportrisksa"
+  ],
+  [
+   "news",
+   "cramerwarnsdatacenterstocksfac"
+  ],
+  [
+   "news",
+   "ssdはまもなく値下がりramは様子見nand価格が20急落"
+  ],
+  [
+   "news",
+   "elonmuskwarnsofaidebtcrisisasn"
+  ],
+  [
+   "news",
+   "nvidiasdelayed10qfilingreveals"
+  ],
+  [
+   "news",
+   "financialcontrolschinalossesin"
+  ],
+  [
+   "news",
+   "stockmarkettodaydowdrops766poi"
+  ],
+  [
+   "news",
+   "mywarningabouttheaivaluationth"
+  ],
+  [
+   "news",
+   "takeawaysfromnvidiasdelayedqua"
+  ],
+  [
+   "news",
+   "nvidiawarnsinvestorsjensenhuan"
+  ],
+  [
+   "news",
+   "chineseexecutivedenieswrongdoi"
+  ],
+  [
+   "news",
+   "nvidiawarnsitmayfaceexportcont"
   ],
   [
    "fut",
@@ -308,447 +705,18 @@
   ],
   [
    "news",
-   "coreweaveoracleandnebiusstocks"
-  ],
-  [
-   "news",
-   "marketopenfedhikeweighsonstock"
-  ],
-  [
-   "news",
-   "morganstanleysaysbuythedropon8"
-  ],
-  [
-   "news",
-   "buythenvidiadipjensenhuangcong"
-  ],
-  [
-   "news",
-   "ddr5chippricesfallforfiveweeks"
-  ],
-  [
-   "news",
-   "coreweavesharesfell3afternvidi"
-  ],
-  [
-   "news",
-   "stockmarkettodaydowdrops766poi"
-  ],
-  [
-   "news",
-   "marketchatterchineseexecutivec"
-  ],
-  [
-   "news",
-   "adobeq4earningscallhighlightss"
-  ],
-  [
-   "news",
-   "nvidiasharesdropas10qcitesgove"
-  ],
-  [
-   "news",
-   "southkoreasventureinvestmenthi"
-  ],
-  [
-   "news",
-   "thefbisaicyberattackwarninghas"
-  ],
-  [
-   "news",
-   "nvidiajustputagiantwarninglabe"
-  ],
-  [
-   "news",
-   "micronfaceslimitedmemoryoversu"
-  ],
-  [
-   "news",
-   "nvidianvdastockpriceprediction"
-  ],
-  [
-   "news",
-   "hedgefundexposuretoglobalaisto"
-  ],
-  [
-   "news",
-   "palantiralumshit135bvaluationb"
-  ],
-  [
-   "news",
-   "nvidiaquarterlyresults10qfilin"
-  ],
-  [
-   "news",
-   "micronstockwasdowngradedon2028"
-  ],
-  [
-   "news",
-   "nvidiasjensenhuangpayslashedto"
-  ],
-  [
-   "news",
-   "futuresfallasnvidiafiles10qcpi"
-  ],
-  [
-   "news",
-   "nvidiasdelayed10qreportapositi"
-  ],
-  [
-   "news",
-   "megaspeeddeniestiestoexecutive"
-  ],
-  [
-   "news",
-   "billionaireraydaliotrimmednvid"
-  ],
-  [
-   "news",
-   "crwvirennbisdipasnvidiawarnsne"
-  ],
-  [
-   "news",
-   "rbcjustcutitsmicrontargetfrom1"
-  ],
-  [
-   "news",
-   "coreweaveandnebiusstocksdropbl"
-  ],
-  [
-   "news",
-   "hasnvidiareachedpeaknegativity"
-  ],
-  [
-   "news",
-   "キオクシア一時8高から一転失速nand価格急落とnscale"
-  ],
-  [
-   "news",
-   "nvidiasharesfall35afterdelayed"
-  ],
-  [
-   "news",
-   "thefedhikesagainseestwomorein2"
-  ],
-  [
-   "news",
-   "nvidiastockanalysistradesbelow"
-  ],
-  [
-   "news",
-   "dojchargesthreeexecutivesinall"
-  ],
-  [
-   "news",
-   "rosenblattsecuritiescutsnvidia"
-  ],
-  [
-   "news",
-   "nvidiafaceschipdiversionprobea"
-  ],
-  [
-   "news",
-   "nvidiasmugglingwhistleblowercl"
-  ],
-  [
-   "news",
-   "elonmuskwarnsaidebtcrisisisalr"
-  ],
-  [
-   "news",
-   "jensenhuangs1salaryotherdetail"
-  ],
-  [
-   "news",
-   "adobesharesfallasweakrevenueou"
-  ],
-  [
-   "news",
-   "nvidiadisclosessubpoenaovermeg"
-  ],
-  [
-   "news",
-   "nvidiaflagsprobeslawsuitspossi"
-  ],
-  [
-   "news",
-   "nvidiashareslittlechangedinasi"
-  ],
-  [
-   "news",
-   "mostofwallstreetfallsbutgainsf"
-  ],
-  [
-   "news",
    "nvidiafilesdelayed10qasjensenh"
   ],
   [
    "news",
-   "usstockfuturesturnsharplylower"
+   "megaspeeddeniestiestochinesech"
   ],
   [
    "news",
-   "kioxiasurges8thenfadesnandpric"
-  ],
-  [
-   "news",
-   "nvidiaceotofacefreshquestionin"
-  ],
-  [
-   "news",
-   "oraclesdefaultinsurancecoststo"
-  ],
-  [
-   "news",
-   "jensenhuangtakesa1paycutasnvid"
-  ],
-  [
-   "news",
-   "jensenhuangsalarynvidiaceotake"
-  ],
-  [
-   "news",
-   "nvidiaceojensenhuangssalarycut"
-  ],
-  [
-   "news",
-   "jensenhuanghashisnvidiasalaryc"
-  ],
-  [
-   "news",
-   "nvidiasharesriseafterdelayedfi"
-  ],
-  [
-   "news",
-   "米国株式市場午前ダウ一時1000ドル超下落ハイテクａｉ株に売"
-  ],
-  [
-   "news",
-   "nvidiasdelayed10qrevealslawsui"
-  ],
-  [
-   "news",
-   "usagenciesinvestigatenvidiaand"
-  ],
-  [
-   "news",
-   "wallstreetanalystscutmicronsto"
-  ],
-  [
-   "news",
-   "nvidiaputsjensenhuangona1salar"
-  ],
-  [
-   "news",
-   "chinachipsmugglingaccusedsoldu"
-  ],
-  [
-   "news",
-   "affordablessdpricescouldbehere"
-  ],
-  [
-   "news",
-   "a60yearoldwhobought1000tsmcsha"
-  ],
-  [
-   "news",
-   "nvidianasdaqnvdafilesdelayedqu"
-  ],
-  [
-   "news",
-   "techstocksmayreboundbeforeanot"
-  ],
-  [
-   "news",
-   "nvidiaceojensenhuangfacesclass"
-  ],
-  [
-   "news",
-   "jensenhuangsscandalcostshimupt"
-  ],
-  [
-   "news",
-   "nvidiacutsjensenhuangssalaryto"
-  ],
-  [
-   "news",
-   "stocksfallasnscalehighlightsai"
-  ],
-  [
-   "news",
-   "coreweavestockfallsasaiinfrast"
-  ],
-  [
-   "news",
-   "nvidiasmakeorbreakwednesdaywha"
-  ],
-  [
-   "news",
-   "nvidiachippricessurgeinchinabl"
-  ],
-  [
-   "news",
-   "megaspeeddenieslinkstochinesec"
-  ],
-  [
-   "news",
-   "nvidiasdelayed10qfilingreveals"
-  ],
-  [
-   "news",
-   "nvidiacutsjensenhuangsalaryto1"
-  ],
-  [
-   "news",
-   "newchipsmugglingindictmentreve"
-  ],
-  [
-   "news",
-   "jensenhuangfacesfreshusscrutin"
-  ],
-  [
-   "news",
-   "tsmcwhata50nvidiacutwouldreall"
-  ],
-  [
-   "news",
-   "crwvirennbisstocksdipasnvidiaw"
-  ],
-  [
-   "news",
-   "キオクシア株一時8高も上げ幅縮小nscale報道で半導体に売"
-  ],
-  [
-   "news",
-   "usexportprobedrivesnvidiachipp"
-  ],
-  [
-   "news",
-   "ssdはまもなく値下がりramは様子見nand価格が20急落"
+   "aidebtboomraisesriskoffinancia"
   ]
  ],
- "night": [
-  [
-   "DOJ charges three executives in alleged $2.5 billion Nvidia chip smuggling scheme linked to China - El Cronista",
-   "https://news.google.com/rss/articles/CBMiygFBVV95cUxONV91a3JYUVRJMVYycG8xZXFHVlp0aUFOU2k2TnRaN2VIQkp4QTVPWXl1NHVpZk12Nmk2QkFCZVJqT09vNDAyNlRBSUtsZFR5SmxpOFhITHljR3BVQjVmc3pfTXZvRElJQjRaZFpuWm5HOUlyVndBTHAzVDhRaEUwZ0hZYjBTT0V5UjA0WFdqUExuWUpjdk5faEJ5Q3gyWWk1a3lGcDhmUGxjWVRyZDFxTGN6X1Jyc0xxMjFITklaZWd6SlFlWExfcGF3?oc=5",
-   6,
-   "12/11 00:15"
-  ],
-  [
-   "Nvidia cuts Huang's salary to $1 and admits errors in SEC filings - Pasquale Pillitteri",
-   "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUE1XaWc4dzItQTJValliSVJLbjR3X1Bwdkd3ejBXeXNMMTMtOHh2eEdSelRtbTBZTVEzQV8zVnB5Sk5KYmdEX1NpVDNxLUdSOHhmSGxYOHFORWFIQkJsM0Nnc0dOa1VZOUMtMDU3b1N2aWlXNVhReGZ6WFhlXzZ4aHYtRXJJVlF0LWJrWUJqZUxJbXJRdm1kbXNwa2ZrWDFjMVZwYQ?oc=5",
-   3,
-   "12/11 00:22"
-  ],
-  [
-   "Stock Market Today: Dow Drops 766 Points, S&P 500 Falls 0.85% as Nvidia Slides on Nscale Project Pause - Around Prague",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFl4LU5CV2YxbFN6X2VJYnp6Qnp3QlFhWk5xdlFEdW44bHNuYW1hdU5Uc0l4Qk9wYTJKdWJuSnkwMXUyOHdRUE9MM2NlQ1lzUUhTUTgwNm9mdWRTYWpDanc1SDlxU3VPRDhoWEJLdlRMdV9VZjk0RURiM2FkbUgwUFVjYnBfTWhJQ2lwdW5xN0FhSUVsT1lhZFRSOHZqY1NuQXJvVWd5N2xkLTJ4T3V5VDdJdw?oc=5",
-   9,
-   "12/11 00:22"
-  ],
-  [
-   "Market Open: Fed Hike Weighs on Stocks as Chewy Soars and Nvidia Files Delayed 10-Q | Dec 10th - Stockhouse",
-   "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMDJneG1jWlJndEQ0cngxNVVnYVUxbDhhaVNUVlEyM2c3VmF2TzRCUWlwbjhUanhnNVVzRTI4eEN2OXBxR3dXTGlfMnY3b3JNdnBwSC1GRHAxbnhkVEZNY0JEbzkwS2J5RGRaRzM2V2pDbmN6b2VYSVg5VVJLVEpleW1pbWtjRnBNZWo5N3BOaG4tNGREQ1o3aS1UOEI0X2czRlFneVRFNkp2X0wteHM0Z2k4ZGV0dzhyN08tamNBcnJhakVtM05EQXZjX0pBSUk?oc=5",
-   17,
-   "12/11 00:22"
-  ],
-  [
-   "US Export Probe Drives Nvidia Chip Prices Higher in China - BeritaJejaring.co.id",
-   "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mUUhpUmROSmJmODhpSVUwckU3ZUExTW9ac0V2NXBtM252M2libTd0ODVrWFNkbE82VFQxQTc2TnJzQ2dYaWpENEkxRDlObUdOZnRGWWN1QkU0WUVRQ2F3SFFBazA1UWd1WTQwT09HUFNmMnpzX1NZTg?oc=5",
-   12,
-   "12/11 00:22"
-  ],
-  [
-   "DDR5 chip prices fall for five weeks in a row, but don't get your hopes up - Notebookcheck",
-   "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeEZaWjE5Q3RlWG5uY3M4LTZSZW1lZ2tmSUVlTmFGRHdWamtWTS14NVlta1R5cHlzZUZ0M3hyNlhUcmJMWl9lZFFsdlFyMkRfMmVQNEJ3Q0YxbkpNYnRFa25tSkNGMjVBMndyamFXTGlsYkpuU3RDaFFpdUdoRmxsTjhLOURja0VIYUUyLXdJLU5qcGxFLUNDT3VBcklNZ21YUmZ5MVhQUG5fNzN3c1cyMXQyWldYQWR5Q1E?oc=5",
-   5,
-   "12/11 00:25"
-  ],
-  [
-   "Broadcom stock pares gains as BofA cuts price target on 2028 AI spending concerns - Yahoo! Finance Canada",
-   "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTVhMSmNVT0UwQl8xSWJmam10YktobG5TVmV6cmNfTWR0SnNHbGFGa0dLamdseHp4V3pQeFIyVTRBbjN5ZjhORkFOWjVUcE9mTnZTdkpBM2lQbzV5VXBHd0VmS3E1VlBUWDJSUU9LY05teGE1bWxxSDFtc0g0N2t6QWRIS2cwcE5GZnBlaElySU8wTXIzUjEwN29PY2xSUWs4NzhCeUpqdmhyUTcybnZpaE5uQkVVX1VhUjFfUkQyajUzd25fX1FuV1F3?oc=5",
-   3,
-   "12/11 00:44"
-  ],
-  [
-   "Most US stocks fall following the latest inflation update, but Broadcom helps keep losses in check - Rocky Mount Telegram",
-   "https://news.google.com/rss/articles/CBMilgJBVV95cUxOQnpGQ2UyeS1yWEdGaFY3cGVsNEt0aXJ0VDBUTHpzRzVPMWxNaDctSmFCZnZRbzhtaGZ0UEs2VXpzclJrZHY2NkdIRmJqMGhwOWwweV9GeS1sekpEUXYxaUl4NllFOTZWNVhDYWhnbDJBenFkMWxmdkFyY0FSZmpzRTFUeUYzUDJab19sVjM5emxmQjcyR1dnR3RhX1FSUExLSWpuWERSNWt2X0Itb3FBMDgxX2JfVGktMTN4ZzdvTDVLTGFXZDBFWXEyZm04VXBRYWt4aEs0Tmh0MzdPUlEtbnE2eHpkckhEYUNrb0oyZDdfajBHRGprQ3VoV0k2VV9ma2hBNndPYlMxa1V4ZGhtdjVhc2w0dw?oc=5",
-   24,
-   "12/11 00:47"
-  ],
-  [
-   "Nvidia Falls 3.5% to $128 After Delayed 10-Q Discloses Material Internal-Control Weaknesses - bloomingbit",
-   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OV0VuV2ZpWWdWSm1XSTBVX1g0Ty1VSXRGZnM4QW9zd1VRTS1QbkVScGtmdm1oZDRRUEVodXRuaUNDNEFOZkVQZnpPdHJtYjNxYUZlNg?oc=5",
-   6,
-   "12/11 00:53"
-  ],
-  [
-   "Key takeaways from Nvidia's delayed 10-Q SEC filing - Yahoo! Finance Canada",
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT1djaDB5Vzk2ODZEOFFDRFYxWS1CNVRIVXFQU1lhSk9KQ3RHcGtjcVBrOFBYd1FPR3pqek5BU0VjamhGNVcwR0pVN0MxYWxWNkJMR1ZJS3lIdWpDeC1Mazd5MWl3WEM2LWlBU1dqYkJPVUZYZElINFdSNThBSElPSFJKTlJuWHJGekhCb3JoTl9GelFsekN2NExKQ0xSUTBaemc?oc=5",
-   9,
-   "12/11 00:56"
-  ],
-  [
-   "CoreWeave, Nebius, and Other Neocloud Stocks Drop on Nscale’s Data-Center Pause - Barron's",
-   "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdmRZWFpwQUtQeHc5VXFPV2dDQ2Z1anNSdkZHVFR6WUNOX19mc1JxLUtBZC01OEhNM1dHNElXdkJiMzk2bVVmNFVITjM4d1RobTNob0RtanBMVkNDV1dzS0xDUjVFdC1vX0hCMk1zRjhPaXZtc05iTlZ5RlA3UzVReGxraF9oYUhEbkdKWHNLbw?oc=5",
-   4,
-   "12/11 01:03"
-  ],
-  [
-   "A 60-Year-Old Who Bought 1,000 TSMC Shares at $101 in 2023 Just Watched It Fall 4% Despite 64% Sales Growth. Here's What's Left of His $239,000 Gain - 24/7 Wall St.",
-   "https://news.google.com/rss/articles/CBMikAJBVV95cUxNNkVQWGZodmw2TVlHclo4WVRlWHNic2lqb0wtRnhZWGdCY3NZMFdhM2FqTS16N0VTeERfZDVEQTNzaXVLQXU3RzBndGx1Sml4NnRQVU8tcFNRazJNWjNKcFJEenplcG5YT080OGFjUjdwZnIxOXo4SlZhOTdHRE5FSjRqX0UtSk5EUTg4V25DWVZYX016YUF3TmlCMmtBUzBOcktRbDE2UUV4cDViVVFDWnplaFhjZ2VEQVNGSFd2T2JudW4wUVZUbjZlX3FNcVNuQS1xOElrTWF1c0dtVEZPZWhXRjViMmFHT2NHYjVvbGFmMnFqNEE3Y0t0cnBiOTNma0hkaW9hSkg2cDlwR0pyag?oc=5",
-   5,
-   "12/11 01:12"
-  ],
-  [
-   "Adobe Q4 Earnings Call Highlights Slowing Growth and AI Transition - The Globe and Mail",
-   "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMFd1SVJlemt0UEpBSFJtVFhIVHhnM2Nta29ud1RRbVoyZjRTbEljMzNNRWlRdEZoX290WjNHcW9KWUg5aVo1UlZ4X2JaYm9xbkVSeEVsTFdFSFRlQzBFS0wxaUU4eUJNOFZsNlduZUs0dHBPc3NpNFliQzQ5aUF4WlpSQWJNYkdJejBOS3R1am5DbXpXQjVfX3YtTnpsa0VlZ0EzNUxkTnNsU0twdVpCWWpaeVVPaS12c2FIQ2ZFTDdZQm1oN09yTWpNVXVJcWNFdGNHWHV1WkhSY3lRbDdtUFdPV0JrQQ?oc=5",
-   8,
-   "12/11 01:15"
-  ],
-  [
-   "米国株式市場・午前＝ダウ一時1000ドル超下落、ハイテク・ＡＩ株に売り｜Infoseekニュース - Infoseek",
-   "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rRlFEeHcxRWhweTlibU5CbG8xOWlIZTNzWEVadmVoRVFLVWpyeWJYLWM0aDliejk2bWJCUjd0TXN4SWJCZnFxUThhZzZoS0oxejZTRXdId2ZEbkdjaHh4OEtHZFZSN3dvQzhvMmtR?oc=5",
-   7,
-   "12/11 01:15"
-  ],
-  [
-   "Why Sandisk Stock Just Dropped - The Motley Fool",
-   "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsTEJ6cmdxdEFDZUJmaEFkTXNIN01BbHZMWDQ5UHdUSXJfYWIzaklJSFJLWGxsb01SYnZvNnNuS0xmamZGREJtel90b083RGVxZ0pGSE9OOEd1ZWcwQWZZa1VIcllZSERJTzYyanAwaWFNWGVLQ2k5QWlsV2JsQQ?oc=5",
-   8,
-   "12/11 01:15"
-  ],
-  [
-   "NVIDIA shares drop as 10-Q cites governance risks, analysts cut targets - StreetInsider",
-   "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOEhXLWVZQXlyRVdiazRvcVNLdGVMQWx4U1J4bkl2LVgxd1p0OG1QUlFmT0liNm9GZEZhT21zZWlvSzI1ZUFSR045aUJ1cjBTOWNzbURNSGE3LW9CZmZ6a2dETEp0SzI5bWR0c3lhMHZRY0JXNWJSYlR3bzdxM1BabVNDeF9rby05dXNFQTVPRnptSUNpX0NNZlVpVHpVXzc0eERSU0hMcHd4RXVIRXhaTm5jb211OHhGUi1CZXh4OHNJX09VbVE?oc=5",
-   0,
-   "12/11 01:18"
-  ],
-  [
-   "Nvidia warns it may face export control fines over shipments to Taiwan customer — company vows to self-report any violations, says penalties ‘reasonably possible and could be material’ - Tom's Hardware",
-   "https://news.google.com/rss/articles/CBMizgJBVV95cUxPMnZlOGNySmZDdVZHYndIZjVudklsSnljSnN6aFc2SE5Eb1lrSXdPa0tyeGRGMlctNGxHMkprOU1xZlA2eDU2eUtmZlZHY3BQZnk4X0VKSW5XdEtkcFplRE1SLWZTSUJINmJ4Z2Y1eDVYb0k4UXo5dmhDWVZoTm9NRGs0ZXFzcW9qNjk5NkhzV3FoVWg5Unp3Z3JFakVweDV5UEhJUmhjdW85SHpzOXphUGFlUS1ibUhxb0VNdHQ5ZVBfUHZYUUtwX3VsT3VrbHNiQWxVQmZqcS1MWDk4cWtYRHVHMXR1OEVldWFVUGZPcEhsa0J2dUpzam9yT1hCa1dNcGpOUE0xV3Q3emFpeTVHUDNnVXNtREJiUjVUWWF1cGlQel8zb25XM3Z0ZUV2WjVldUFFUlNPTVYzaWdVTWhuaE9RVW9BSUJCN3NzVkFn?oc=5",
-   2,
-   "12/11 01:21"
-  ],
-  [
-   "Nvidia's Make or Break Wednesday: What the Delayed Filing Could Reveal and What It Means for the Stock - BBN Times",
-   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEdURG9CbDFfSDduU1VISjY2TE9NZTBETGxqemRDc3A4VHU2OGhGMFlXS3d0MGlYVk5KNzdIdTRzbmFTVmtsOERIY0x1RkpDRER1d3VxUHpTQ3JjTDVVUHZMOHZpRzV1dkhqWTFNQk9yVnl3Wnoyb1ZmQVBhcmZUX19vTjFvWHczYWswUkhpS3NCU29uVkN0eUVPZ0dqd3o0MldZb1VMWWZQaGdxVmx6Y3hmM2JaaU1SeFFPYng1TFprd19DaFhvVDVQWEpTRkhtM1E?oc=5",
-   18,
-   "12/11 01:25"
-  ],
-  [
-   "Has Nvidia reached ‘peak negativity’? Wall Street is divided as 10-Q lays bare the mounting risks. - MarketWatch",
-   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVzlJYVJRaDBuYTNMc2FONWROQlFCbkkzckdQZDEyNHBnMjBCOVA3WDg2TVd0UDM0Vm44ODlYN3I5YkYxSzNxV3B6MFRwX3E3REg5YlBzbElrRTdhWFROLV9jZS1uVnY1U3FDSjVJNGNOV3Nrc0dQUnRIdVh0Z2REUW9ySEhwVnpUMlRsNVBONFFDeUV4OEJZakRMZWZ6V2ZFeWV1VXlZT0FNNzVfUXNIcm1XaGtYbkR2U0ctWFBTVFpublRaQzRjaTJsNWtxelY0VG1J?oc=5",
-   4,
-   "12/11 01:43"
-  ],
-  [
-   "Nvidia Shares Fall 3.5% After Delayed Filing Flags Control Risks - www.tokenpost.com",
-   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0VjJjUWlPbU5wRWlISElwYXhWbkp4TVFvVzdabDBmQTVadUhaaVJTSGxpWFRnV2dXcW5SNXFTdTl2c0I2TEtuSC1wbUJVdVdnYU5OeENrdk8?oc=5",
-   20,
-   "12/11 01:43"
-  ]
- ],
- "avg_fh": null,
- "avg_fp": null
+ "night": [],
+ "avg_fh": -1.7,
+ "avg_fp": -5.5
 }
