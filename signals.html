@@ -1124,15 +1124,20 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
 (async function(){const el=document.getElementById('srank');if(!el)return;let J;
  try{const r=await fetch('data/sector_rank.json?'+Date.now());if(!r.ok)throw 0;J=await r.json()}catch(e){el.innerHTML='<div class="ttl"><span class="nm">業種別ランキング</span></div><div class="note">データ取得待ち（平日15:45に更新）</div>';return}
  let k='d1';try{k=localStorage.getItem('srk')||'d1'}catch(e){}
- const f=v=>v==null?'—':(v>0?'+':'')+v.toFixed(2)+'%';
+ const f=v=>v==null?'—':(v>0?'+':'')+v.toFixed(2)+'%',col=v=>v>0?'#ff6b6b':v<0?'#4da3ff':'inherit';
  function draw(){const T=J.rows.find(r=>r.code==='1306'),R=J.rows.filter(r=>r.code!=='1306'&&r[k]!=null).sort((a,b)=>b[k]-a[k]),up=R.filter(r=>r[k]>0).length;
   el.innerHTML=`<div class="ttl"><span class="nm">業種別ランキング（${(+J.date.slice(5,7))}/${(+J.date.slice(8,10))}${J.updatedAt.slice(0,10)===J.date&&J.updatedAt.slice(11,16)<'15:30'?' 途中値':' 終値'}）</span></div>
   <div style="display:flex;flex-wrap:wrap;gap:6px;margin:8px 0">${J.periods.map(([q,l])=>`<button data-k="${q}" style="flex:1 0 30%;padding:10px 0;font-size:15px;border-radius:8px;border:1px solid var(--line);background:${q===k?'#e0b050':'transparent'};color:${q===k?'#111':'var(--fg,#fff)'};font-weight:700">${l}</button>`).join('')}</div>
   <div class="note">上昇 ${up}業種・下落 ${R.length-up}業種／TOPIX ${T?f(T[k]):'—'}</div>
   <div id="schart"></div>
-  ${R.map((r,i)=>`<div class="row"><span><b style="display:inline-block;width:2.2em">${i+1}</b>${r.name}</span><b style="color:${r[k]>0?'#ff6b6b':r[k]<0?'#4da3ff':'inherit'};font-size:17px">${f(r[k])}</b></div>`).join('')}
+  ${R.map((r,i)=>{const v=`<b style="color:${col(r[k])};font-size:17px">${f(r[k])}</b>`,nm=`<span><b style="display:inline-block;width:2.2em">${i+1}</b>${r.name}<span class="note">　ETF ${r.code}</span>${r.ai?' <span style="font-size:12px;font-weight:700;color:#111;background:#e0b050;border-radius:4px;padding:1px 5px">AI含む</span>':''}</span>`;
+   if(!r.ai)return `<div class="row">${nm}${v}</div>`;
+   const C=r.comp,ai=C?C.top.filter(t=>t[2]).reduce((a,t)=>a+t[1],0):null;
+   return `<details class="row" style="display:block"><summary style="display:flex;justify-content:space-between;align-items:center;cursor:pointer;list-style:none">${nm}${v}</summary><div class="note" style="padding:4px 0 6px 2.2em">AI関連で入っている銘柄：${r.ai}${C?`<br>組入上位（${C.asof}）：${C.top.map(t=>`${t[2]?'<b>':''}${t[0]} ${t[1]}%${t[2]?'</b>':''}`).join('・')}<br>うちAI関連（太字）の合計 ${ai.toFixed(1)}%`:''}</div></details>`}).join('')}
+  ${(J.baskets||[]).length?`<div style="border-top:1px solid var(--line);margin-top:10px;padding-top:10px;font-weight:700">比較：個別銘柄の単純平均（ETFではありません）</div>
+   ${J.baskets.map(b=>`<details class="row" style="display:block"><summary style="display:flex;justify-content:space-between;align-items:center;cursor:pointer;list-style:none"><span>${b.name}</span><b style="color:${col(b[k])};font-size:17px">${f(b[k])}</b></summary><div class="note" style="padding:4px 0 6px">各銘柄の騰落率を足して${b.n[k]}で割った値<br>${Object.entries(b.each).map(([n,e])=>`${n} ${f(e[k])}`).join('・')}</div></details>`).join('')}`:''}
   ${(J.errors||[]).map(e=>`<div class="note" style="color:#ffb84d">・${e}</div>`).join('')}
-  <div class="note">東証17業種のETF（1617〜1633）の終値で計算。1週＝5営業日、1か月＝21、3か月＝63、6か月＝126、1年＝245営業日前と比較</div>`;
+  <div class="note">順位の17業種は、それぞれNEXT FUNDSのTOPIX-17業種ETF（1617〜1633）1本の終値です。中身は時価総額の大きい銘柄ほど比率が高い加重で、個別銘柄の平均ではありません。AI関連は1つの業種ではなく、主に電機・精密と鉄鋼・非鉄（電線・非鉄金属）に入っています。1週＝5営業日、1か月＝21、3か月＝63、6か月＝126、1年＝245営業日前と比較</div>`;
   el.querySelectorAll('button[data-k]').forEach(b=>b.onclick=()=>{k=b.dataset.k;try{localStorage.setItem('srk',k)}catch(e){}draw()});chart()}
 
  /* 推移グラフ：1年前を0%。最初は1年の上位3・下位3とTOPIX。下の業種名を押すと線を出し入れ（最大7本） */
