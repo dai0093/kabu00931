@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T20:00+09:00",
+ "at": "2026-12-11T20:04+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -130,6 +130,10 @@
   [
    "news",
    "coreweavesharesfell3afternvidi"
+  ],
+  [
+   "news",
+   "nandflashgiantsreconsidercapac"
   ],
   [
    "news",
@@ -306,6 +310,10 @@
   [
    "news",
    "nvidiastockanalysistradesbelow"
+  ],
+  [
+   "news",
+   "stockfuturesfallasaispendingco"
   ],
   [
    "news",
@@ -904,18 +912,6 @@
  ],
  "night": [
   [
-   "Nvidia Shares Fall 47 Percent Amid Leadership Crisis - cwibc.co.id",
-   "https://news.google.com/rss/articles/CBMia0FVX3lxTE93djVrRHRvMFdFME5ucGZhQlVCaHZwX0g1azZFYjRtSnJqemVrTGhnbGIyT1RwdF93a0dJUElJanU3eUJWWFZDU2h4UTdMd0dNNWNLakhnbktaVVFEcW1fN0dZVzF3NUNybnBV?oc=5",
-   8,
-   "12/11 18:32"
-  ],
-  [
-   "Further sell-off in tech stocks as anxiety grows over the future of AI and oil drops 5% - Newswav",
-   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTmN6N0k0bnZ5S3NSQ0pEVG5FdURBXzg0SkN4cGh6d1NEUjJuak1zYW1mZWdPYnItb2VWUk93c2VqRERBR1VSZ0xXQWhBcm9TZDlHeFhVSDFhRnQ2STBXc3hQdWRSbngtQkdIYUpzU0tnTGc5YlZ4d19Ob21kSmdkbEc5UTd1RVluYkllZzlRdWtrb0hzSXJZSkc4Q3JYQWpyTWxNbU5hRXdqY0ZIMUNSTk5UZV9RUQ?oc=5",
-   25,
-   "12/11 18:45"
-  ],
-  [
    "Despite a 26% Drop in a Month, Korean Retail Investors Buy ₩1.6 Trillion Worth of Nvidia on the Dip - 파이낸셜뉴스",
    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84VmN6X3NOaWNTampPNUxkQlpacjV3Vk0wM25EeEhkZ2txbnpfaXplM1Z6NHB1UWtKTmZ1Zk9FT1pWSTJIRG9RTDdwUENxYktLTUF5Ynl2a2E?oc=5",
    22,
@@ -1022,6 +1018,18 @@
    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTER4S19nQ3NRN2dkcjNpX2xHVnpBZXBKQV8yR1h4c28wY1ktYlplVE5QSzQ2aWdWVTAzcHpVX0Zsc2M3RUxoMHhSczM5SV9qQ2F0ZUFfcWRVZERjZnpzNWE2TWM1T2hPSzVIWW1pOGhMendqSHhWVjctUHZVRHFsajM2bUFlc3ZCQWtyV2prbUM0OG9SREs3aFVSUFA5aVB2NjBnTDBnak8tSlE?oc=5",
    3,
    "12/11 20:00"
+  ],
+  [
+   "Stock Futures Fall As AI Spending Concerns Rattle Markets — PANW, ORCL, GME, RBLX In Focus - Stocktwits",
+   "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdWlwT1VCU2tEVjdTcTd5OVRJVXVtdnBDTS1uYVpNNUNMdkFOX1JCMzVDWmozRVdQOVAyTHpFV0tXTHpMQjQ0Wkg0dThlQzVid0NGVE1rdTJYdEZvM3JjalB4VWtlTUh2WVJ6N1dQMExna0ZETnVCTzU1ckxTLWs0LW5ENzFmRmh6aG5HMGJIY3dLTEYzTlFEUndGZ2p1d2tURWQ3RGgySk5HTVpiQldxMlNkZWVsT29pY05YTVo0ejhIRkNOS21TZkFkUk1EcEtTcVJhd29vbjhLaUhGSXZ2TWxJbw?oc=5",
+   7,
+   "12/11 20:04"
+  ],
+  [
+   "NAND Flash Giants Reconsider Capacity Expansion as Prices Continue to Fall - TechPowerUp",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaE4wbXRVemZXM2FrWF8tXzV0LTdEQUdMaHJsOWx0TDdDQXlrbXVSQnl6OWx2SkxjdHkxU21fZ2Rfa3FjazFjenZzM2FqQUVYY0JoU0JCbmdIWEx5UnNUd0QzbTNwT19VSkVDVWhQLW90QXdfLTJ2NnQ3WkU2YjNUZ2UzNEU1Ul9HOVpaVkxXX2xDR0xNT0Zkb2NENUxDN1VoVWl4ZXA5dHp2Z3hjS2fSAbMBQVVfeXFMUHB2ZnFSbjk5QmtrRHlvNjFrREs2X1E0Qmp3SVlCcVlzaTA1Y05SNWEtRU4zZ1lpU2ZnZVJ2YTdjZmNwN2xHOTJtYXJESHctS1VsMTgtTElfTkphZlJBNjNvQVROOXdUVV9rUlhhM2VQUG9FdmN5MUo1WV9VeHlLd1NydlFyOG0wZzhIbXhGeU9aWUFTdllGWVVJZVYyd1RhQnBiQnB3ZmtkbnFDbXNLU19qLVE?oc=5",
+   13,
+   "12/11 20:04"
   ]
  ],
  "avg_fh": null,
