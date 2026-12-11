@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T00:26+09:00",
+ "at": "2026-12-12T00:29+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -454,6 +454,10 @@
   ],
   [
    "news",
+   "elonmuskwarnsofanaidatacenterd"
+  ],
+  [
+   "news",
    "wallstreettumblesasaifearsjolt"
   ],
   [
@@ -679,6 +683,10 @@
   [
    "news",
    "fromunderwearbusinesstoaichips"
+  ],
+  [
+   "news",
+   "uslawmakeraskssectoprobehuangs"
   ],
   [
    "news",
@@ -1095,18 +1103,6 @@
  ],
  "night": [
   [
-   "Lutnick Calls Commerce Unit 'FBI of Export Controls,' Vows More Indictments in China Chip Crackdown - Latin Times",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWI4cTk2X01xUE8yQWZtQXFBLTJlX252eEtGN28wRlh2eTFvdEtkZkE2YjdfQUdISzM3UThkbDFUbk1yd3pIMXZmY3VORlp4YkIxT210UzRBVjJvdlVnaUd5SEtkZWJWeF85MDJ6OExJVmV5aDRMMmxpQndXaENOZUR0a2g1aHc?oc=5",
-   5,
-   "12/11 23:38"
-  ],
-  [
-   "Dell Slips as Neocloud Spending Cut and Nvidia Sales Shift Test $132 Billion AI Backlog - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LSHpJWHE5ZW83ZGNsS3pzUmx3STJlalVSeUM4aG9kRlpjM0o0UHVSZXlDa2h1OFRBQTliNzZ5ZlpnVnpFQm1yT1YzRTg4UUpRelh0MU01bWRmQjhpTEgzQnNMdGNXcjl4RDB6WHBNUFVYUExyNFE?oc=5",
-   19,
-   "12/11 23:44"
-  ],
-  [
    "NVIDIA stock price target cut to $200 by StoneX on rental model shift - Investing.com UK",
    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQXN1N2NQbHVEWV9tWGNMWUtZc1JvejgzYVIycmZHa002THh4VGpNbUNvRXVsay1ZRW1UYlNqWVJ6cUlqdFl0LTUzcFFBTG8wdFVkcVhrckp5XzBOd0RndEhCa01pVU41UEVyTTNWSTJDTjFzb0ZQdzh4SVlNLUpaQl9zM0RyX2tzSkFlWnI1bDk5TUdBVGl5VTEteXpGc0xRZzMtNFR5dlZNeG9UWHZyMW1NUVV4X3dPLXZtbzRYUGkwOXVQc2RWRg?oc=5",
    10,
@@ -1213,6 +1209,18 @@
    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHBBR2lGbUk0cTNsdUp0MjZ4bTljbWJCUXZ5b3kwbjg2MDFqVE9FR0lRUDBFM1JhRlRmekk5Wkk1bHRTX0ZFT1l5VG5tZ1NsM0xrRVlHWTB6WHQ1R0RzTnJGdDBwNkM2alNvUXA0ZGlWazVxZ1MzMld4cDJ6VHdaMjB1ZXhTQjVBMmJyemRUSjZUOUllbngydEdpX0VFNXZab3c?oc=5",
    1,
    "12/12 00:22"
+  ],
+  [
+   "US lawmaker asks SEC to probe Huang's return to Nvidia - Breakingthenews.net",
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmtSRjVPR3lGeUYtVmRpVnB2QzM5cEtqbktUZndNVlNXTEZ2UGo1cUN2X2RRUk5uVmNSU2cySzJCM0RjUXVfRmo3OWdLODdzS2gwNVBHWjM1Nm5McGJGTWR5YVVJUTN2NHpUTTdiQTFtbTZEZzNNLXV4aEtEUU1vU0d0d3VVTWxfQWxiV2NiRFZEaVFUaWhjSUFhaXRYTkpk?oc=5",
+   4,
+   "12/12 00:29"
+  ],
+  [
+   "Elon Musk Warns of an AI Data Center Debt Crisis as CoreWeave Bonds Yield 16% and Nscale Pauses - FinanceFeeds",
+   "https://news.google.com/rss/articles/CBMieEFVX3lxTE4ydGx1YVdxYkZwbmlFZ2JENmNyLUd5RmtqaHpSemkweXBBWGU2MG51RVBMMlRWMThnb012bGtiRV9hVDZTR3VxMF9lQ29fenNteHRmRjQzdXBIY1RzQzJGMGhYNVEwUmdxMmZJa216OHFUVE5XMlZCcQ?oc=5",
+   26,
+   "12/12 00:29"
   ]
  ],
  "avg_fh": null,
