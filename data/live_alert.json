@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T01:38+09:00",
+ "at": "2026-12-12T01:41+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -291,6 +291,10 @@
   [
    "news",
    "nvidianvdapricetargetcutasaist"
+  ],
+  [
+   "news",
+   "asmlholdingstockuschiprestrict"
   ],
   [
    "news",
@@ -1183,12 +1187,6 @@
  ],
  "night": [
   [
-   "Mizuho Cut Its Oracle Target to $250 From $320. It Still Sees 158% Upside - TIKR.com",
-   "https://news.google.com/rss/articles/CBMinAFBVV95cUxORW9qd2wwVEhqS0x3VGN3SzZxUE8yUjJJY3RiMGR2WmNoREU1UFo2SkVoRDZuVGNKSmxXVmxxSnVPOHlqVHYxZEcyb0RZQjJGQTFSSGl3VElyUTZibnJvbzlBYl9RMTlFaHE0SEZXNWVvYV93Q3lzTTduVXJJOGFwREdFRXhiSVJoMTdxQk1yZ0Zha3JWdkNWMzYxdHg?oc=5",
-   1,
-   "12/12 00:35"
-  ],
-  [
    "Caterpillar Stock Plunges 8% as an AI Data Center Hits Pause - 24/7 Wall St.",
    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOEkyTFRQdThraEFka2p5dThrMlEyRHJDRk9LR1lnSEdNSVc1cDZvSkxEc3hKZUdqMkJxUGNrOGZVRlIzQzdzaUpPVmVzTmxtYkh6VnlQN0RGdjZzNWhYVWpMaUh4OGhIY1EyTkRBNVpBODdRdWo0TlFVbTdRMzNXUzF5cHpvWi1oXzZ4MzdFVEc3SHNrb1lKZm5EMHhZclNhUkY1aGNR?oc=5",
    27,
@@ -1301,6 +1299,12 @@
    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnVzbkpqRDFnVmFQWmZRdExST05kZWZ3RTROdm9Ta3BkaDR4M1pvQzVnSGRieXljUlg5TkRmNzNqX1MxMnB3YXpzUVZTWmU4aTNQbENOYXF2WXUtRDBiTUlFM0VIM3Q1WnRFbVUtaXRLcWdwOGxHb3RHaTF4MTZTN2dJdjlMSU9LLVlXYktBUk9EampZd1BIR3F2VDdmLThERHZ5eVNEOENPam9aLWR3?oc=5",
    4,
    "12/12 01:35"
+  ],
+  [
+   "ASML Holding stock: US chip restrictions delayed after House revolt - ad-hoc-news.de",
+   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVpWZG92X2Y0MXlDblQyT0JWTkFwbHE3enhoUUR4S2Jybl9tNFZGVVRNRDZJUlhsZ1dEajdKZUJEbnRTM2FiSTVKYVJHdHFOVTBPdDZ2UlJzTkJOWHVMNHprMmtwWHF4YnI0MHdWd1Rzc3RrT2RXU1paZDhfT0NJemIzWWtlZDM0ODJIcVhpbDBfU2VZSjBZZ1JHckpDWTFiaHo5VHhVcWZ6X0l1bFJJWDM0S1dKYzZhR05uUk1lMHY2QnJiSExHVw?oc=5",
+   5,
+   "12/12 01:41"
   ]
  ],
  "avg_fh": null,
