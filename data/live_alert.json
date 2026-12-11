@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T01:22+09:00",
+ "at": "2026-12-12T01:25+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -103,6 +103,10 @@
   [
    "news",
    "samsungtodowngradestorageofgal"
+  ],
+  [
+   "news",
+   "nvidiaceofacesbroadercongressi"
   ],
   [
    "news",
@@ -435,6 +439,10 @@
   [
    "news",
    "uscrackdownwasntenoughaschines"
+  ],
+  [
+   "news",
+   "nvidiacutsjensenhuangsannualpa"
   ],
   [
    "news",
@@ -1163,18 +1171,6 @@
  ],
  "night": [
   [
-   "Nvidia shares drop below price before CEO Huang's return -... - LBCI Lebanon",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1k5NWtxLVRnb3E5RDVLSzJBMDNpbkgwTFhqQXZFT21RbHp1ZnF1SS12dG5lbTVYLWVkaVlEU2F0ZDNxeGxTMUxUdzRGaDZ6UDYyNGRQLVdIcXV6YncxelBEY3JlR2hDMnl4bExPZDUtcm1YMFZ6cHU0SEkwbkZNQnZsYWpZQXpuTmxYeVZMQjJMbFdSWktKSWkySWZJS2pBZGtSa01wdVVDZw?oc=5",
-   5,
-   "12/12 00:19"
-  ],
-  [
-   "Nvidia (NVDA) Leads AI Stock Selloff as Fed Rate Hike Rattles Markets - GuruFocus",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTk5lTjA5RjkwZXBTTmh6NnViRHpvSWNkMWhiWVNjdlVQbG8yZXAyQmlfTXF2UXhLV1VsRjJWLVhuLXpqa2R3VjZMVktQMzA1ZnZFVW9ScEpabnd0aF9rbnFuazY0LTVBeDlZN0tGNEZyemx2Ni1NT1RyZFdWUXpIZURsQjJfQXlVeEVfVG1uSXhqZXdRaURON2M2clp3OUFGTVZJSExRQzJWUQ?oc=5",
-   1,
-   "12/12 00:22"
-  ],
-  [
    "NVIDIA (NVDA) Price Target Cut as AI Stocks Face Earnings Reset - GuruFocus",
    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHBBR2lGbUk0cTNsdUp0MjZ4bTljbWJCUXZ5b3kwbjg2MDFqVE9FR0lRUDBFM1JhRlRmekk5Wkk1bHRTX0ZFT1l5VG5tZ1NsM0xrRVlHWTB6WHQ1R0RzTnJGdDBwNkM2alNvUXA0ZGlWazVxZ1MzMld4cDJ6VHdaMjB1ZXhTQjVBMmJyemRUSjZUOUllbngydEdpX0VFNXZab3c?oc=5",
    1,
@@ -1281,6 +1277,18 @@
    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTHd3N25LWEJBMlNVQzFoaU5FWUlWa1FQb2lBT0ZYMTlkakE1ZXZZNTNfWmpQN3locXdHazlTZkJoN2l0RW5jRkJ2Sm9ZcEdrMmlOeS1yaUcyVEFwOWpmcVEwbEJfS2N0cnlfLWRYVWtBUmd5Q29hQ2hCZXRnR3RJV1lPbWNQYzA2cHBtQVdHeXFtZjdIWi0yRk1zaVpyM1RNYmg0VA?oc=5",
    2,
    "12/12 01:22"
+  ],
+  [
+   "Nvidia Cuts Jensen Huang's Annual Pay To $1, No Bonuses Or Stock Awards Through 2028; Here's His Salary Then And Now - IBTimes India",
+   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMFRBdGxMNWhkSUt2aHd5ejZXeDFvQ3MzdmtBSGtENURWQWdTOEJVNFpCRWFOTjRKRkowOEN1MzlVMHRmOXNqRFlOenBoNHBWWTFrTzlxbnB3eXVlRk82RTVmWHhhSFZJMkNMUkNmWkdJZU4wN2d6Uk1vemtoaktWUm1YNmNjbU94eHA3UVItN2M1c2RUdE85SHRjODVFcGRXUVgtSDAzNTNydFFIamFLUlg3ei05OUNVaFlTbk5OSmNkWkU?oc=5",
+   5,
+   "12/12 01:25"
+  ],
+  [
+   "Nvidia CEO Faces Broader Congressional Export Control Probe - BeritaJejaring.co.id",
+   "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BN1d5aWhpV0YtR0VVRUZ1RTdkaUQ5T1dzV3oxTnphZWg3RWVpVXlsTTNTRGpBUEprWF9BNmxKYmd6OGNYZTZJWWFyNHVmTTNBemMydkNzXzVkRGxPRzAya2hkdHd4eVhfa19lZjBZWEdORXZienJV?oc=5",
+   10,
+   "12/12 01:25"
   ]
  ],
  "avg_fh": null,
