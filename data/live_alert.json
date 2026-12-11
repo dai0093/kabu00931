@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T19:13+09:00",
+ "at": "2026-12-11T19:16+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -390,6 +390,10 @@
   [
    "news",
    "microntechnologymustockpricepr"
+  ],
+  [
+   "news",
+   "usstockfuturesfallasaifinancin"
   ],
   [
    "news",
@@ -856,12 +860,6 @@
  ],
  "night": [
   [
-   "Nvidia plans chip-sales overhaul to curb smuggling, Nikkei Asia reports - Digg",
-   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lMGxCUnUxR2FWSW1CZ3lPNkRlZklxUU9jT1BGRko1di1LUkZvbF9oU1g3SUZsOERJU3MtWFh4WGtSa3NfLTMwd2l6SVVsSXVaU1E?oc=5",
-   3,
-   "12/11 17:39"
-  ],
-  [
    "US stock futures dip after Anthropic-linked nScale pause, NVIDIA warning - NewsBytes",
    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdzJVWDh3UFVWUENFTkpNWjRjX00yVHBWRVhWWjVFT2d6dHhiUjB2ZDJmUFoxbTBxbS1oUTRQa29FRmRfSWh1U1ZCcWJOTzFFMk1ubDdOTEpYYjJRWWVsTzI4VGdPUEtacTVwXy04aWszLVBETHREbDNlTXdDTHFNVnlHa21wOWFseWQwTi1sZU5RWTVvUERxSnVxOGdJOFhGRmJ3T1F3OXU0UWJZWC1XREYyT2UzUjhIRUFV?oc=5",
    4,
@@ -974,6 +972,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Cazk3VGk1TmRXWnEzVG9rN3NxVDVVMmNHcHhjcmVZekNnbE9lYjlnaTNGRkdfRGRacENBSFRQR3FEVUtZcXZEZE5aaGtnQXlIOUlkM3VLX3VIWmxiWnhIYzFad21kTVhldEtTTFo5TWREV2dyUVE?oc=5",
    18,
    "12/11 19:13"
+  ],
+  [
+   "US Stock Futures Fall as AI Financing Concerns Deepen, Treasury Yields Decline and Oil Prices Slide: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3lST2g4UXhXRF9wWF9GeWdvZ0Ytcm5QNk1qQ2pmc0xzLWw2UE55c0R3RGFSbVVVY3FwY0ROeHZlazZJclU5TmxBZDBDRkVaS2JsYTdPclJLLW1kbUdsM2xOQWFnc2h2Q0FXdjdTeFhIb2JZeE1pSU8yLURiVThWRXVGb2R3TDhsT182SWxKdlMyN1k?oc=5",
+   17,
+   "12/11 19:16"
   ]
  ],
  "avg_fh": null,
