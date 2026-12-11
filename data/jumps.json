@@ -1,91 +1,42 @@
 {
- "at": "2026-12-11T09:25+09:00",
+ "at": "2026-12-11T09:45+09:00",
  "th": -7.0,
  "hits": [
   {
-   "code": "9984",
-   "name": "ソフトバンクG",
-   "r": -99.0,
-   "price": null,
-   "prev": 3458,
-   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
-   "news": []
-  },
-  {
-   "code": "285A",
-   "name": "キオクシア",
-   "r": -99.0,
-   "price": null,
-   "prev": 9526,
-   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "code": "4062",
+   "name": "イビデン",
+   "r": -8.2,
+   "price": 5393,
+   "prev": 5874,
    "news": [
     {
-     "title": "キオクシアHD 米エヌビディア株が安値接近、メガスピードと中国国家安全部の接触報道 - 日経CNBC online",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14MXFieDZNSDZlRWN3LXg5NGFKOFUyVGJJVWczQjNFV3NNcU5yYXlVeG5rR0szVVV3TFBHY1pLLXdYMnh1RW9nZ0pYdDRvbC13UmI4Mw?oc=5",
-     "date": "Wed, 09 Dec 2026 00:27:00 GMT"
-    },
-    {
-     "title": "キオクシア、一時8%高から一転失速 NAND価格急落とNscale工事停止報道が重荷 - BigGo ファイナンス",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hNzRzR2ZfYm9zMVpjYS1PQjFVTnVUcEVYNDNlVThhWE5vbTc0N2dETkYzRUdmMlQ4MVM0TnVMdkx2LTRvUlRaR0FaaW1neENGWENEeGQ5SXM0WFB1WGJ1Qmc4RzJsVG1tQl9NVHZtMUdzbW80?oc=5",
-     "date": "Thu, 10 Dec 2026 08:26:00 GMT"
+     "title": "日経平均は997円安でスタート、イビデンや古河電工などが下落／寄り付き概況(フィスコ) - Yahoo!ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS1pFQ1VyVVlEcmtsZkpwZlpCazEzeEJWTmcxNHpWQzBsdE1vbjdWX1JOWkdUbVRjVWxoVGFzSEtwdnRic2swdTl6WW5ZS2ZPeU1VNlFzLUZ0VzVsZFRLR3J6U1k4ZFVia2xsbjNvVkVNMTJRNjAxbVN3NzdqMGJtSzJGdE5fM3c?oc=5",
+     "date": "Fri, 11 Dec 2026 00:33:48 GMT"
     }
    ]
   },
   {
-   "code": "4062",
-   "name": "イビデン",
-   "r": -99.0,
-   "price": null,
-   "prev": 5874,
-   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
-   "news": []
-  },
-  {
    "code": "6525",
    "name": "KOKUSAI",
-   "r": -99.0,
-   "price": null,
+   "r": -7.6,
+   "price": 4657,
    "prev": 5039,
-   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
    "news": [
     {
      "title": "【アナリスト評価】ＫＯＫＵＳＡＩ、レーティング強気を継続、目標株価9,000円に引下げ（日系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU0NfbUkwYlNrUFIwOXl4WFpqeF9IUWVtLVdadWdKVmdaSEx3SzRQZkpxakhNNVB5Y202UjlQRF9aLUxwaTFCNFlMYTJ2RjBqRm5TZjBfNmYyRXdqMzVDX1F4bXJEYmVQb1dNZEtsemJWVXEzT3dlbjVWcHg5WU9IMjVPOFdDbGM?oc=5",
      "date": "Thu, 10 Dec 2026 11:44:24 GMT"
-    },
-    {
-     "title": "日経平均は456円安でスタート、KOKUSAIや東エレクなどが下落 - ｄメニューニュース",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMEJ2V250U0xqeWhlUnlVeXl2Z1RpenRTYjdiT3ppWDR3TWtCekNneUdtMDlrV1gyczVtSWFzMVlra1RzZGl3NXZSUTM5aXdYWTZNMlRXWjE1d0Z3Y1hNaG9qSUtjVXU5c0l3djR2eXBBMUw3TXF4XzdyX2N4SnZEVzRaa2JsUGvSAYwBQVVfeXFMTkRPWVBUZjZ6SG9felk3VGdWLVdWdjlLQm1zTXR1RjhaUzdNalhiRDl6N3pfSE1wanZBc0FMQnlBRzkwakxVaWI2eWhQOHlteGxVT0JuYUc2VmQzeWN6SGEwLVY0b21UWC1hYklWR0FzcmlueEdQZmxqcVdWbm1md3VIdTduSVgtWjdZSjk?oc=5",
-     "date": "Wed, 09 Dec 2026 00:32:00 GMT"
     }
    ]
   },
   {
    "code": "6976",
    "name": "太陽誘電",
-   "r": -8.5,
-   "price": 6880,
+   "r": -7.2,
+   "price": 6981,
    "prev": 7521,
    "news": []
-  },
-  {
-   "code": "5801",
-   "name": "古河電工",
-   "r": -8.3,
-   "price": 1946,
-   "prev": 2122,
-   "news": [
-    {
-     "title": "古河電工－みずほが目標株価引き下げ AI・半導体関連の株価評価低下を反映〔DZH 個別株情報〕(時事通信) - Yahoo!ファイナンス",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTjdNVHhVbjIwSGVFUGM1My0xZVRET3hsQ3VlNzFaa0NDR2FnLUxEQ3dhM21pZHFhQW9Lak1PZHdvMFhtakd0VUNOdmpINV83VnZVdjM1eW5CMFJ0R2lTMVBLNXJVQmFqallwRVhPY19lNTdiRzc1V3VXSDhIZkN5ZUduWDlMTE0?oc=5",
-     "date": "Thu, 10 Dec 2026 05:06:28 GMT"
-    },
-    {
-     "title": "古河電工－みずほが目標株価引き下げ AI・半導体関連の株価評価低下を反映 - Moomoo",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQXc1Wl9RblJEU25DVDBidF9GSGpGbXYxQ1hmNmtIblliRDBMSkJxSEtjdEJPQUNHM2RQckpmbU90dG42MjA2ZjQ1RlRTYjdzX2JPVV9VME82WTkzdDVJZ3F0SncwRHBibzAzYTZYNVhYSm4yQS1zVGxUUjRsdktncE5UMDdXMmg0UUJ3?oc=5",
-     "date": "Thu, 10 Dec 2026 05:22:32 GMT"
-    }
-   ]
   }
  ]
 }
