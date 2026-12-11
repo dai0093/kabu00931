@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T02:41+09:00",
+ "at": "2026-12-12T02:44+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -319,6 +319,10 @@
   [
    "news",
    "jensenhuangs1salaryotherdetail"
+  ],
+  [
+   "news",
+   "whyaresandisknasdaqsndksharess"
   ],
   [
    "news",
@@ -1235,12 +1239,6 @@
  ],
  "night": [
   [
-   "Dell Technologies Shares Drop Following Nvidia Business Model Shift - www.marketscreener.com",
-   "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd0FuYnR4SUU0cXBUT0tfSDRvTDhQRXhfbjhtUnVWdlFWSUlSTV8wR0dJYkQ0SEg1TjMwRFpvSlBpb0sxQXBURnhUaGFXSkdLT2tlUGJIMC1hR2tWUXRuRFpIMzNMU25GYTN0NUZ2S01Ydm9BaUJsVWtFak1PS2dzZmt0bjA2dWd4Rmh5RG5iNHJ3NUdIbHV3aGxVbDAtck5EWVJCYTd0ZS1jeDJkbnNYSmFCUFhwMVIyODBSMg?oc=5",
-   5,
-   "12/12 01:19"
-  ],
-  [
    "Nvidia filing flags probes, lawsuits and export penalty risks - India's News.Net",
    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTHd3N25LWEJBMlNVQzFoaU5FWUlWa1FQb2lBT0ZYMTlkakE1ZXZZNTNfWmpQN3locXdHazlTZkJoN2l0RW5jRkJ2Sm9ZcEdrMmlOeS1yaUcyVEFwOWpmcVEwbEJfS2N0cnlfLWRYVWtBUmd5Q29hQ2hCZXRnR3RJV1lPbWNQYzA2cHBtQVdHeXFtZjdIWi0yRk1zaVpyM1RNYmg0VA?oc=5",
    2,
@@ -1353,6 +1351,12 @@
    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMzFUbkdnNk16NUVoSTJWTzdNMnJFT2JQVThCd184Y0xuUzE5a3lLV001S2UtT3drMlpTTVY5UkpiMm9XMUlRakl6QU5qdU1PVzJNOElNSThkb05zQWoxZ2JjRzYyTDJQNWhuR3ZQeURtR0NqV3VaTW5fT0lBQS1HSDMtUUIxejBraFpYTk96aUljeXZhVWpXSWgtLVcwQnlKbmdzalFsMVNNczhmZ1RNSlZfdmI4WXN2ZlZtOW9vUGplZlJscGhicU1TY3o2LW9OWjFNWjIxMmZDaXdDOFE?oc=5",
    3,
    "12/12 02:38"
+  ],
+  [
+   "Why Are Sandisk (NASDAQ:SNDK) Shares Sinking Alongside Other Memory Names After an 8.6% Plunge? - Kalkine",
+   "https://news.google.com/rss/articles/CBMixwFBVV95cUxORVY2VlE3Um9xNUlDd0docTNWLTZlSTlrVWFxSUJqc2ZnWmR6RktrU0xUcWJjVEhqdUVZWS1LRkl3SEVBLXIwdndrc1RWY0E3YjYzN3VTZ3prN0ZHQ2E0NS1GNldIMkNZdHFIS1dCQ2NxNkdjSzZuTDd1WjFMQnlETWR2eFFMS29ZRG1oZm80MVNCWGs3V0xXTWtlbWxVdkVjNGxzbUExQXFUdEZtd2ZDTHhhcUlmbFlhRDV6S1hKelVYdnZISV9j?oc=5",
+   8,
+   "12/12 02:44"
   ]
  ],
  "avg_fh": null,
