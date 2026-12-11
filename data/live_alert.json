@@ -1,36 +1,7 @@
 {
- "at": "2026-12-11T23:57+09:00",
- "date": "2026-12-11",
- "alerts": [
-  {
-   "d": "2026-12-11",
-   "t": "00:09",
-   "title": "【先物の急落】",
-   "body": "SOX指数 15分-1.71%・1時間+1.75%（段階-2.5%）\nニュースの確認を。",
-   "prio": "5"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "15:22",
-   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
-   "body": "・12/11 00:15 DOJ charges three executives in alleged $2.5 billion Nvidia chip smuggling scheme linked to China - El Cronista\n・12/11 00:22 Nvidia cuts Huang's salary to $1 and admits errors in SEC filings - Pasquale Pillitteri\n・12/11 00:22 Stock Market Today: Dow Drops 766 Points, S&P 500 Falls 0.85%",
-   "prio": "5"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "15:22",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Kioxia stock falls as AI risks escalate: Buy the dip or brace for more downside? - Invezz（6分前）\n・US lawmakers blast Nvidia despite new move to fight chip smuggling - شبكة تواصل الإخبارية（18分前）\n・Nvidia’s AI warning triggers global stock rout, KOSPI plummets 4.9% - FlipItMoney（22分前）\n・Huang says Nvidia",
-   "prio": "5"
-  },
-  {
-   "d": "2026-12-11",
-   "t": "15:26",
-   "title": "【1日の中の急落】",
-   "body": "□日経平均 高値58,870（09:00）から-2.0%・前日比-3.6%（基準−2.0%）\n■＝本番（年5〜15回の下げ幅）□＝早め（年20〜30回）。検証103。",
-   "prio": "4"
-  }
- ],
+ "at": "2026-12-12T00:00+09:00",
+ "date": "2026-12-12",
+ "alerts": [],
  "stocks": [],
  "keys": [
   [
@@ -554,11 +525,6 @@
    "megaspeeddeniesemployingexecut"
   ],
   [
-   "^N225",
-   "2026-12-11",
-   "早め"
-  ],
-  [
    "news",
    "欧州半導体株が急落fed利上げ懸念とai資金調達不安が重荷i"
   ],
@@ -800,6 +766,10 @@
   ],
   [
    "news",
+   "stonexcutsnvidiapricetargetto2"
+  ],
+  [
+   "news",
    "morningcallsheetbuyingthedipnv"
   ],
   [
@@ -809,11 +779,6 @@
   [
    "news",
    "rbcjustcutitsmicrontargetfrom1"
-  ],
-  [
-   "newspush",
-   "2026-12-11",
-   1796970171.667404
   ],
   [
    "news",
@@ -846,12 +811,6 @@
   [
    "news",
    "techselloffdeepensasfearsovera"
-  ],
-  [
-   "fut",
-   "^SOX",
-   "2026-12-11",
-   -2.5
   ],
   [
    "news",
@@ -1088,12 +1047,6 @@
  ],
  "night": [
   [
-   "Nvidia tightens controls to prevent chip smuggling to China - Informat.ro",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxONnk2Z2NtQmJxbXJpMXgyLUVkMERSR1AzS0htUlVEcExPWkt3b05FbDZ2VUdJdll3eElTNERZZVdHRDVaUDF1NEttd2tmelJUWGJtNWR6QlJDdU1wWXF1RElmdmprX09Sc2R1aGxwbFFaQ0pTWjE0bTV6aGx5MVdQcDNkNTRuWW51UzNZV2dBdFVXOERiQWtCMzhBa1VySjE3TW5j?oc=5",
-   5,
-   "12/11 22:29"
-  ],
-  [
    "Lawmakers Blast Nvidia Despite Chip Smuggling Crackdown - Newsmax",
    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbVF3dkVDSm1KSW14cGNPZmpLR2Z6X1VCNG80cndtbFBJaTNxUF9NclN5LUt4MzBybnI4QVpyMFdab1NZRUJIbEpRSVhteGJNRkE0ZXhSTkJlREVsYjE2UFFGMnpVSXhWbFpfR1p4ZTNVUVIxWDFDc0ltNlZ0cHljNTFDRDM2ekxqTmU5RlZkTnhkRjR5QUh3UktrTQ?oc=5",
    4,
@@ -1206,6 +1159,12 @@
    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMzVNOGppeExmcVdHRlVGMkxMbzZiZHFBN21sVXAtaGk0OFdQZVdHLUF5ZWFKNjZxN0FXQThCT3J3U0dvM2ozcnQ2cV9VRklQbUxxN255VV9WdWpuV0R6dnhXUUd4ZUF6Z2ZJcFFXakFTa29veXVrejN2NWxxalk5UXV5SmM4bXJNMmMxN2pubkRiYy0xemFQWTd2cEI?oc=5",
    1,
    "12/11 23:57"
+  ],
+  [
+   "StoneX Cuts Nvidia Price Target to $200 From $270 but Keeps Buy Rating - Wisevoter",
+   "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GT0xjSzBBRDJhekdhWUQzT0Z6R1FlNlRMemVqU0l5NEN5Y1JhdFZHTmoyR1lxcW83cVdKalNZUXQwZ0kwVzhjeFhyLUlBQTRrNE1MckVuVkV5SHBtUTU3ZTlxbXBLU2pGRDJhMElRaUxmeDJ0cnJrbEM1N1hFZw?oc=5",
+   8,
+   "12/12 00:00"
   ]
  ],
  "avg_fh": null,
