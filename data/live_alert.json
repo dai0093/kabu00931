@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T17:29+09:00",
+ "at": "2026-12-11T17:32+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -357,6 +357,10 @@
   ],
   [
    "news",
+   "microntechnologymustockpricepr"
+  ],
+  [
+   "news",
    "neocloudstocksfallafternscaled"
   ],
   [
@@ -494,6 +498,10 @@
   [
    "news",
    "tsmcdropped12inamonthchipstock"
+  ],
+  [
+   "news",
+   "idoubledmymoneyontechstockssho"
   ],
   [
    "news",
@@ -768,18 +776,6 @@
  ],
  "night": [
   [
-   "AI crash hits D-Street! E2E Networks, Hitachi Energy, other AI-linked multibagger stocks drop up to 5% ami - The Economic Times",
-   "https://news.google.com/rss/articles/CBMiogJBVV95cUxObGwzdlZsZFh4LVg3S3ZVSFYyaHNwZG1yVVhDeC0wS2xXWEVyOFBkVjZ1TmU0Mk1GM0JaSzdsM2xZaVh6OGlQQVhuRHZZUFVkZUlrSGNzNnpZWXVhN0FCcjk1TjJONlo5OHRPMmVLUVU0VGVUSjJGZlRObFdWeW1Gc1RVSjdrdFRzU1I4VWR1b3RKWnQtU2pxQTBmaUF5ZzRwSHY0ZTF4SXVJQ2tpRnhQdjdnSURGdUxkcE1fSU53bG0yR0hveC1ROHdMdXQxeVh1dnlYWGRua0JzWjFvVkpjNmNMaWFtUUVxcTlZaHdGeFVnMmtCOW5HbnItS1ZNYWF2b3l0bHU5NnBESEQ2WFVVdmFuZ09TRExIRE0xb0NDNndtd9IBogJBVV95cUxObGwzdlZsZFh4LVg3S3ZVSFYyaHNwZG1yVVhDeC0wS2xXWEVyOFBkVjZ1TmU0Mk1GM0JaSzdsM2xZaVh6OGlQQVhuRHZZUFVkZUlrSGNzNnpZWXVhN0FCcjk1TjJONlo5OHRPMmVLUVU0VGVUSjJGZlRObFdWeW1Gc1RVSjdrdFRzU1I4VWR1b3RKWnQtU2pxQTBmaUF5ZzRwSHY0ZTF4SXVJQ2tpRnhQdjdnSURGdUxkcE1fSU53bG0yR0hveC1ROHdMdXQxeVh1dnlYWGRua0JzWjFvVkpjNmNMaWFtUUVxcTlZaHdGeFVnMmtCOW5HbnItS1ZNYWF2b3l0bHU5NnBESEQ2WFVVdmFuZ09TRExIRE0xb0NDNndtdw?oc=5",
-   9,
-   "12/11 15:45"
-  ],
-  [
-   "‘Big Short’ Investor Steve Eisman Warns Jensen Huang Will ‘Double Down’ On Nvidia’s Circular Financing - Benzinga",
-   "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMV8zYzZvZ3JSVDAzQXladUxNcHhZblEyZFk1RjE4a2Z3eE9jVDhEU1dtVXBJMXNxNGd5RkhhcWw1OXNtRi1vNV9jSTFvUUhQb2FXZ1l0OUhGd1VVQzhxeHJYWXYycGJNQWVKQWVzelJILTljc0lKOFBpWkV0U0tTYmZNZDdPTDY2SndRaGVpZWVRendvVlBFbm5LZnhMLUhBQ094SlRmU2IySk5RNlpNZ29mQ1dTUDFrVFlmc3FRMjBlbW5uemJoWXNaTGlUdncya1JhNnBXZjJIZExhS281dGhPQ2JpdGs2eVE1dWdkaDFqVFlnZmdJb1piZVBoNHBMUUdqZzlkWGtpZw?oc=5",
-   6,
-   "12/11 15:51"
-  ],
-  [
    "AI Funding Concerns Hit Japan and South Korea Stocks; Kospi Falls Over 5%, SK Hynix and Kioxia Drop Over 8% - TradingKey",
    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdUZLSHY3cTRUVWRid3BWTW4xdFdZRnZPVFZDblJRYnlVMVN2cXZvbGFNUUZlbmdNRkY0ZUFkdm81aDdsREhTeFktXzl6RjgtdnFIX2kwQVh5b00tMk1ySjFLMk1WU25iNmFQUUlTSVdTQ3kwazZ4Vk83b2FvdHdfSUtib3JBOWNLYUlhQzkyRjJuOWk1eldRTnlrMDBXTHN5NDhneFpBREZkY1VGc0N4M1hnM2RCVTh2cm1jNXZuay1iS1E4OFliTUJYOTQtS0NlUnNYVE9n?oc=5",
    1,
@@ -886,6 +882,18 @@
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdnBVcEZFcTJjUDF0ck5CYkZkdUxyNTc3S3c3aEtNblc0bkU0bzU3cG9qM0FQdkZKVGc0ZEt3OUh5X0V3S2UzMlNmcXZoanVlc08tRWpYNTRHQ2VyclhyeGZfYkp5QVlTdnMxb3RYY1VJb1ZuVGZvRzRIX09TX3ZSNmJPc1NlWVY4ODAtZjZ4b1hfSkU5VC1La29Ya0MxVjZRYXNXWEZHMllSUWFGak5XV3RieFU?oc=5",
    4,
    "12/11 17:29"
+  ],
+  [
+   "‘I doubled my money on tech stocks. Should I sell now before the AI bubble bursts?’ - The Telegraph",
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVnNRTEJwOFQtRW1pdENkRWtJOGVFZjVpbkpSWDJvTG56MC1xbVptQjluQThhUzhTNU9yZXl6LXRYN0dVNFZJVUlveFdpa09MSkRiVERzQ2pDMlZIT0EtQllOeFlOZHhXbW9XTThoVG5UaTBGRVFUT0hJc0RyRG53REd5UG9PR2VpSXBMUno3VGJlV2U1Uk9pSlF5UjE5cjRhMFJUWQ?oc=5",
+   2,
+   "12/11 17:32"
+  ],
+  [
+   "Micron Technology (MU) Stock Price Prediction: $698 pullback holds above $670 as analysts stay bullish despite target cuts - blockchain.news",
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdGNTOUlxTFN0SGk3WWNuMkhIX2R1dDZVNUdSNnRhWGh6TjdIcE5FZF9nWUV6c2dxemdZTXU0NkEzY1o0V29TU3A1MU1LNjNyUGRaYTNmVl9zY2ItRHotaE9HUGxRbTI3NjNRclpBSWI1NkdtZnhwb1h2TUs5N2t0bVVMbVMxUWxyWDRzZ0RXYUVsLVdtSXM2V0tPbE0?oc=5",
+   8,
+   "12/11 17:32"
   ]
  ],
  "avg_fh": null,
