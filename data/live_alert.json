@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T20:32+09:00",
+ "at": "2026-12-11T20:35+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -274,6 +274,10 @@
   [
    "news",
    "wallstreetselloffdeepensasinve"
+  ],
+  [
+   "news",
+   "nvidiastockfallsagainafterjens"
   ],
   [
    "news",
@@ -924,12 +928,6 @@
  ],
  "night": [
   [
-   "Fears of an AI bubble send stock markets tumbling; a Black Friday in Europe. The crisis triggered by Nscale - la Repubblica",
-   "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOEVRM0tERmF2aF80NGFnbnh1U2RtQnBoS0FYeUVzTFp5dEtlRTFheEpGZlgxMzZtZmhvVEZxSUxmUnVLT3lVaVFjWFZVekttT0V4V2JUYjBFYWxFN1ZENkJWMG1tc0d2aVlmSmFRbHc3NjVXM09uNnFLOW1KOGdKaV9rVHNRRDJRN0dnTVlmVHFWTE1Wb0QtLTJPOUFrN0VEME9IQTlQbHYwUFNSUmlNYko2RXh6ZERmRTZOTXRqX19heHB4ME5nT1lDWlZQRTZvOHAyclBFNDkxZEE?oc=5",
-   5,
-   "12/11 19:13"
-  ],
-  [
    "アジア株式市場「暗黒の金曜日」…AI資金難・米引き締めで半導体株が軒並み急落 - BigGo ファイナンス",
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SRTk1dUhWOWdJOVZaNFhCemZSZHdkWTdqUjc5LXZ6dlhCVXlfWGk4RmVKQTB6dVp3T2xXcmwtZHVMUDlxemlHSnM5WDdidUE3QkJTMHFtcWpXbWxsMzdpVFpLVDhBN3h6d09XS0pOMWZWVVFi?oc=5",
    18,
@@ -1042,6 +1040,12 @@
    "https://news.google.com/rss/articles/CBMingFBVV95cUxPejlJT0VIajZ2Mms0MkxIUV9KMDJMZEtzbDJGWV9oc0x0bUh4N3d4ZVY1eDZVOTNvNU02NWI1UDlfb3NSd1dTSzYzV2MxMHNYZjJidVR0LXE5VUZsZ1lLRzczajFTSkJZMXY4T2Q0dU5DMXJFU2hYaEpWM3dOMmthVzc5WkRPUTFURzd4a2lCUk83ODZQTElOcTBfTnRpUQ?oc=5",
    2,
    "12/11 20:32"
+  ],
+  [
+   "Nvidia Stock Falls Again After Jensen Huang Acknowledges Chip Diversions to China - CoinCodex",
+   "https://news.google.com/rss/articles/CBMiugFBVV95cUxObk9FSHNvVF81OGlVeWl5d0RmWEs5NENSREVTUDNOaWt5YlNxalh4MFZjMnRPQzdvV21Uc1BENDU3S0JnUjltSDBxekkxR2lxakxFQ3lmMzlaVGpnVWJwY2t2TVJDZFcwTVV4NXhxTmRHOTd4WWU1cEZVV0ZTM1pQTWRQSmhzV196aG5jMlpiNnd3OWpIaTg2ckRXNzdkaDFlYzFDeC1nMHBRZm5JcmJEZy1udjMwSE1LYWc?oc=5",
+   12,
+   "12/11 20:35"
   ]
  ],
  "avg_fh": null,
