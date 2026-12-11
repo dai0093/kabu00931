@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T16:17+09:00",
+ "at": "2026-12-11T16:20+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -537,6 +537,10 @@
   ],
   [
    "news",
+   "東京株２２４９円安ａｉ懸念で売り広がる時事通信ニュース"
+  ],
+  [
+   "news",
    "aifundingconcernshitjapanandso"
   ],
   [
@@ -778,6 +782,12 @@
    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tV1QyZThIcE5Gbk8yaFhFNGRQUTJScV82b25FWXZ2MHJ3a0RIWXQwUHhxVnE3c1hHUGYtYWs0cWd6ajN0TlJvTUc2RlJ0REV6ZjhvX0pvR3hZZw?oc=5",
    20,
    "12/11 16:17"
+  ],
+  [
+   "東京株、２２４９円安＝ＡＩ懸念で売り広がる - 時事通信ニュース",
+   "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPX2Q3dE5mS0xta1EyTExuRlB3TmdmcjFJWndxQkpOdGhZMUtxZksyY3lVaXhBbXRFNUNybE9rTW1uT0F4SkhhcnduY0F5bFptdmRpXw?oc=5",
+   7,
+   "12/11 16:20"
   ]
  ],
  "avg_fh": null,
