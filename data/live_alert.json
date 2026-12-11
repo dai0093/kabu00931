@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T00:54+09:00",
+ "at": "2026-12-12T00:57+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -371,6 +371,10 @@
   [
    "news",
    "nvidiasmugglingwhistleblowercl"
+  ],
+  [
+   "news",
+   "qualcommstockduggalwarnsmemory"
   ],
   [
    "news",
@@ -1135,12 +1139,6 @@
  ],
  "night": [
   [
-   "AI Data Center Debt Crisis: Musk Warns as Nscale Pauses Work - FinanceFeeds",
-   "https://news.google.com/rss/articles/CBMieEFVX3lxTE4ydGx1YVdxYkZwbmlFZ2JENmNyLUd5RmtqaHpSemkweXBBWGU2MG51RVBMMlRWMThnb012bGtiRV9hVDZTR3VxMF9lQ29fenNteHRmRjQzdXBIY1RzQzJGMGhYNVEwUmdxMmZJa216OHFUVE5XMlZCcQ?oc=5",
-   3,
-   "12/12 00:07"
-  ],
-  [
    "U.S. Stock Market Movements | NVIDIA to Change Chip Supply Model; Dell (DELL.US) Falls Nearly 7% in Early Trading - Moomoo",
    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbmo5VThrSGR4eFlCd0stRnBWSUM0Y2ZvQnZWcXJLZGJwNFpBYy13OEZ1VlF2cDZjMExNekRKUHFHMjlBT0sxdTlpSDFWekwtZHg5TzJUcFZ3YmZGUi1ObUlNajUwOERpdzdFRWpMN1NFNkV2NGx1UEVuT09NckhPaUx4RE5nM2FvYVRIWUcyMzRXNkJhTWI3bGM2ZTlHQi1xY1EwQktXSQ?oc=5",
    1,
@@ -1253,6 +1251,12 @@
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcWxDV2gwNURMNzNkTHNHNmZaNE42ZVoxV1RfRGhISkVUTXI3YVVTX1dCSEJ6X25PbDNVSFdBeGRFbVl4aU5OUFk4NGJFbG93SWUxTkNMdFZPM25HM2Y4VDBJOVdkY1hPTm1vRWlFVml6THVBWG9zWnFIZGMxWGhiRHRtMnl3UXgzdk1QSzV3?oc=5",
    2,
    "12/12 00:54"
+  ],
+  [
+   "Qualcomm stock: Duggal warns memory costs may curb demand - ad-hoc-news.de",
+   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeXNSMWZRRVJXOG1fQjRwUVhPWS0wc2RvcUF4akdJMGREQWI4Sm40eUtZWFN5TGxqMG1fd0VTUHZPanA3ejhvd0RFZlVKcENMSXhDV3VOa1NsWVFBZVU0REZ6cVRKbF9PZGxxbl94UGk0NThhMnVWbUc4QnNVOGFOYUd4R2VCd250SlU2ZWhXVFpqUms1eVRRdWxDQXl3VkJjM1ZfeE03c0N6aXBNOE1PSkc5ZHptMzB6TmVn?oc=5",
+   6,
+   "12/12 00:57"
   ]
  ],
  "avg_fh": null,
