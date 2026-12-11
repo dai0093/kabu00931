@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T00:35+09:00",
+ "at": "2026-12-12T00:38+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -51,6 +51,10 @@
   [
    "news",
    "jensenhuangsscandalcostshimupt"
+  ],
+  [
+   "news",
+   "aifinancingfearsnvidiascrutiny"
   ],
   [
    "news",
@@ -1115,12 +1119,6 @@
  ],
  "night": [
   [
-   "Oracle is 61.3% below its 52-week high ahead of earnings, with the article citing debt and OpenAI concentration risks. - Pluang",
-   "https://news.google.com/rss/articles/CBMinAFBVV95cUxObHZCcGIxNjlIdnBBa1l1UWJyaTQ3QnE4bEZfMGp6YWpXbURfZk5RdDI5VlVTR0ZWbkl0UEFYVG5ab1dhZG9HTXVRVkYzdnlUeVBPVnpjZmNJdVJQUXNHQ0NmN0pMNWpVUElqNkRwc1FlS3laYUR1U2k2R2FJdGVJQzlyRmQ4M01Bal9mLWpEUHppY0trY1hmX2JaNGI?oc=5",
-   10,
-   "12/11 23:54"
-  ],
-  [
    "US lawmakers criticize Nvidia amid new efforts to stop chip smuggling - FlipItMoney",
    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMzVNOGppeExmcVdHRlVGMkxMbzZiZHFBN21sVXAtaGk0OFdQZVdHLUF5ZWFKNjZxN0FXQThCT3J3U0dvM2ozcnQ2cV9VRklQbUxxN255VV9WdWpuV0R6dnhXUUd4ZUF6Z2ZJcFFXakFTa29veXVrejN2NWxxalk5UXV5SmM4bXJNMmMxN2pubkRiYy0xemFQWTd2cEI?oc=5",
    1,
@@ -1233,6 +1231,12 @@
    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYWdyVHlUeHBzcGRZVmFrR3psakRqTEFKeURZV0N2N0x4Qm9sdGpJNWV1UTdZenlqYWdNUk9kUTk1cUFmOWRFSFh3N0NTZTVoc1JTZEU1NnUxTFl6RjhSMGlUZHNMMExmSFc1M2h6QTMyN2ZadXlLbV9qOV9SRUgxMGdiN1h3WDNUVmRISS02OE00ZXpnYlpjeXBZcVdwSXVybGlIVWRjY2ktbVMzVV8zWXdPaE1HUQ?oc=5",
    9,
    "12/12 00:35"
+  ],
+  [
+   "AI financing fears, Nvidia scrutiny contribute to market selloff: Reuters - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWJXdkFpLW5XQ2lqUjlOMjBCWDRpcXZtaFYtNHVxREZsaDQ0dWE2VG93YlVDaHQ4QUJteUNEN3UyaDdOb0RiWTk2QTI0cVNaN3RtbTFDaHlUdE5uMElYaGo2aWVQMTA3LURVQVFHbWxJOEVjTWoyZmR6cWdCdGhpNWxlREprVElOU3ZDM1ZxOFBLTEY5TFdZQ1lxR3U3RlVt?oc=5",
+   3,
+   "12/12 00:38"
   ]
  ],
  "avg_fh": null,
