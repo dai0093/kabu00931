@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T00:19+09:00",
+ "at": "2026-12-12T00:22+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -275,6 +275,14 @@
   [
    "news",
    "stonexcutsnvidiapricetargetto2"
+  ],
+  [
+   "news",
+   "nvidianvdaleadsaistockselloffa"
+  ],
+  [
+   "news",
+   "nvidianvdapricetargetcutasaist"
   ],
   [
    "news",
@@ -1087,18 +1095,6 @@
  ],
  "night": [
   [
-   "デル株安、ネオクラウド支出削減とエヌビディアの販売体制見直しが1,320億ドル規模のAI受注残を試す - BigGo ファイナンス",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oNjg0MVZ3YVMxbVBpTnpkcTEyVzE0akphT2VrbjhBOTZsa0VNd2JhSTNud2VrTjF2Y3FrVnNJUW9ieGYxZXBOQTNYcWVHRzlTWWpOWkFYaEI4YzNuSi1zU1pkZnA2X2FuZDhRZDJUSmxua25p?oc=5",
-   10,
-   "12/11 23:35"
-  ],
-  [
-   "‘Never Seen A Threat Environment Like This Before’: Palo Alto CEO Warns As Cybersecurity Stocks Rally On Rising Attacks, AI Fears - Stocktwits",
-   "https://news.google.com/rss/articles/CBMimAJBVV95cUxPbFhDQUloSV8taXdNbmZUQjAyVHN4Q050RjVPbDIzREl5VlBMR2pabFpMOHBlb1g4bkRaZnhDM1hGVllSdVJoV2ZtbUhhN3J3cVE4N1p0UnhsalNoZUppaDRCNjZubDBvaUVHU2ZWZUFFTkVUMUtlNFJUbG5wZUU3Q3lBaWdxZm00QXpLMTRHbUJSWEM3aWFZS3BhQjRpQWdSZlNidDE0aC0yUHhZVWZ1amNEZTM3cHhmTXBLeDhaNHA4eTFWZDNmODBuY1gwUzBPeDluNW9ZRDdpY0F6RlViSnVrQnd4N00wTFZuc3dBc01FdGlyazA1azRXb01ZVnZUNHVaQ0MzTTcySEJPaUNnMG5ZdGVXX3Ez?oc=5",
-   8,
-   "12/11 23:35"
-  ],
-  [
    "Lutnick Calls Commerce Unit 'FBI of Export Controls,' Vows More Indictments in China Chip Crackdown - Latin Times",
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWI4cTk2X01xUE8yQWZtQXFBLTJlX252eEtGN28wRlh2eTFvdEtkZkE2YjdfQUdISzM3UThkbDFUbk1yd3pIMXZmY3VORlp4YkIxT210UzRBVjJvdlVnaUd5SEtkZWJWeF85MDJ6OExJVmV5aDRMMmxpQndXaENOZUR0a2g1aHc?oc=5",
    5,
@@ -1205,6 +1201,18 @@
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1k5NWtxLVRnb3E5RDVLSzJBMDNpbkgwTFhqQXZFT21RbHp1ZnF1SS12dG5lbTVYLWVkaVlEU2F0ZDNxeGxTMUxUdzRGaDZ6UDYyNGRQLVdIcXV6YncxelBEY3JlR2hDMnl4bExPZDUtcm1YMFZ6cHU0SEkwbkZNQnZsYWpZQXpuTmxYeVZMQjJMbFdSWktKSWkySWZJS2pBZGtSa01wdVVDZw?oc=5",
    5,
    "12/12 00:19"
+  ],
+  [
+   "Nvidia (NVDA) Leads AI Stock Selloff as Fed Rate Hike Rattles Markets - GuruFocus",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTk5lTjA5RjkwZXBTTmh6NnViRHpvSWNkMWhiWVNjdlVQbG8yZXAyQmlfTXF2UXhLV1VsRjJWLVhuLXpqa2R3VjZMVktQMzA1ZnZFVW9ScEpabnd0aF9rbnFuazY0LTVBeDlZN0tGNEZyemx2Ni1NT1RyZFdWUXpIZURsQjJfQXlVeEVfVG1uSXhqZXdRaURON2M2clp3OUFGTVZJSExRQzJWUQ?oc=5",
+   1,
+   "12/12 00:22"
+  ],
+  [
+   "NVIDIA (NVDA) Price Target Cut as AI Stocks Face Earnings Reset - GuruFocus",
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHBBR2lGbUk0cTNsdUp0MjZ4bTljbWJCUXZ5b3kwbjg2MDFqVE9FR0lRUDBFM1JhRlRmekk5Wkk1bHRTX0ZFT1l5VG5tZ1NsM0xrRVlHWTB6WHQ1R0RzTnJGdDBwNkM2alNvUXA0ZGlWazVxZ1MzMld4cDJ6VHdaMjB1ZXhTQjVBMmJyemRUSjZUOUllbngydEdpX0VFNXZab3c?oc=5",
+   1,
+   "12/12 00:22"
   ]
  ],
  "avg_fh": null,
