@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T01:13+09:00",
+ "at": "2026-12-12T01:16+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -467,6 +467,10 @@
   [
    "news",
    "furtherselloffintechstocksasan"
+  ],
+  [
+   "news",
+   "nvidiasharesfellnearly20afterh"
   ],
   [
    "news",
@@ -1151,12 +1155,6 @@
  ],
  "night": [
   [
-   "Amazon Stock Rebounds After Thursday Selloff as Investors Weigh AI Spending, AWS Growth and NYC Delivery Bill - International Business Times Australia",
-   "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTk9PUVFURjJzazFuWklETWRZcUJBOFBNZzU1aU9NOGNBWlVCX0N4SlJkckRrZFFkdnVsaFJlSFItbmhaWWx5eF9SX2FfVWZSVWZpOXZuMnNVbkY0V2c0UGZGN1BGMUFfY1d2M0psT2lyT1dQWDFIdGdVdWxUeWd6U2FFaw?oc=5",
-   8,
-   "12/12 00:10"
-  ],
-  [
    "Nintendo Shares Tumble 3% in Tokyo as Global Market Selloff and Memory Chip Costs Weigh on Switch 2 Maker - International Business Times Australia",
    "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5dFUyNGstY29MMzRXdmVSZmtrNC1LcTROYm84UVluQ0tSOFJ1cjUtck9OOHk4MENpZE1iVlJFN1RGZXlvaTVTcXZYWnFGM0J6UkVSM05TTHhFTjhraW0xTGdUOV9jOXNzU3JIaURqc1l2bjhKcjdCSTh5QnNqdw?oc=5",
    24,
@@ -1269,6 +1267,12 @@
    "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSmNRVXJ0V2wyaVViUTJpSXI5U1l1Qk1aSlFmbzFBeF9lcjBrQzdmdXJMaE5BVnRyU0x1S185NzMwQUNsZERmZV95emtueDZzOTloU2VIMlo4RFZWRUFwWjdNb2JwS1BpSUhXUjFacFk2bTJiQS1IMnJ3bDNfcU41Q1ZSeVB3QXVkeWh6YnVlZ0F5YlZMbHRVMS1hcktpamw1MnFHcTFLeG9mNnpCS3lNc3RVZUc1ZmhmTzYxVHVVaUZ1NWJEQS1TVDZYR2hzbjFaYnI4QkxhY25NeWl3OVlJS1c3bDg0bFF4TzNkaG93WnFVQzlJempFdVYyc1oyTlFEb3dCbg?oc=5",
    5,
    "12/12 01:13"
+  ],
+  [
+   "Nvidia shares fell nearly 20% after Huang’s rei... - Pluang",
+   "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYklUUDJub2x2WFV5cmRrWTk1QTJ6S3MtZ3NVOTdhdDk0YXQwaW5zalZUcHAwNFNHdFdna3hKeUY4VXpabUNuS2pzS1JfdlpBa0dWMzh3VmN0aHc0c0lWVTJ3Z2N3V2ZrVGJzanhkdW9vUENsZ25FMWNkbE81OHV4X09jQ2lRQ2pQcHc?oc=5",
+   2,
+   "12/12 01:16"
   ]
  ],
  "avg_fh": null,
