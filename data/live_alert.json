@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T17:51+09:00",
+ "at": "2026-12-11T17:54+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -557,6 +557,10 @@
   ],
   [
    "news",
+   "asianchipstocksslumponaifundin"
+  ],
+  [
+   "news",
    "micronslipsasmemorymarketshare"
   ],
   [
@@ -792,12 +796,6 @@
  ],
  "night": [
   [
-   "日経平均は急反落、米株安受けＡＩ・半導体株中心に幅広い売り - ｄメニューニュース",
-   "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV3lZUlVnZy1pQTZUS1Y0ZHJvcF9uUDRRaXdQMTNBZVJVZm5zbW11cmk0TDRDaGdfM2VHNjlhalhyLXhncUdtRVMxWEtsVGVJcDViQXFIVTFuTUdTRlZNaElaNTJHTmlOOW1vTlJJeC1QX1ZTb0RMd0F5dDI2SzlsYjRR0gGHAUFVX3lxTE5vQ2FqdlhhOE4wQV9PeXMxUGxacDQ1bnJCZVVwYi01UVBnd0xXS2VKMUFWZl9RQ0l0bGc5U0MzNE1qSDdmNDFYYTkxTnEyQ1kyZVQzSXlDQlFadXZsbDlNcXNUSktYS24za3hJV0ZxTGNHYW5CVnQxYUxrQ2xVbWlTSFE0ckZEWQ?oc=5",
-   15,
-   "12/11 16:17"
-  ],
-  [
    "Moderate AI Spending Slowdown Could Support U.S. ‘Goldilocks’ Economy - www.tokenpost.com",
    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tV1QyZThIcE5Gbk8yaFhFNGRQUTJScV82b25FWXZ2MHJ3a0RIWXQwUHhxVnE3c1hHUGYtYWs0cWd6ajN0TlJvTUc2RlJ0REV6ZjhvX0pvR3hZZw?oc=5",
    20,
@@ -910,6 +908,12 @@
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMUFNSUF2bEFGcG5rNnVtczRZNlZnSWt2a2dhV0NCZmxNRlRudEppX1VOQV82U1R6TkZNS3VZaDBGV1RMLUlNQ1hJX2w0NHNrVE1kb1ZRSlhac2REQVF2Q0Nza09wSXB4WER1UXUzNnNwV1pJR0RHNERDTFNGbVY4OEhsQlFDRHJlMzlNaVZtb0tDblo2NC1oLVE3Z3ZWNG1ub3RyR0Z4Qy1TQQ?oc=5",
    18,
    "12/11 17:51"
+  ],
+  [
+   "Asian Chip Stocks Slump on AI Funding Worries; MiniMax Soars… - Longbridge",
+   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZMWdJQVJJbmNNQk0wVjV4aV9GZnBBNDdlNTlUT2FGWDlmQzE3Sm8xeGxRMmNZcXI4eUpXWUl4TFpZb0QtMkYyajEyTmtuZ3FQbkpaYy12QQ?oc=5",
+   2,
+   "12/11 17:54"
   ]
  ],
  "avg_fh": null,
