@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T01:16+09:00",
+ "at": "2026-12-12T01:19+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -1098,6 +1098,10 @@
   ],
   [
    "news",
+   "delltechnologiessharesdropfoll"
+  ],
+  [
+   "news",
    "usstockmarketmovementsnvidiato"
   ],
   [
@@ -1154,12 +1158,6 @@
   ]
  ],
  "night": [
-  [
-   "Nintendo Shares Tumble 3% in Tokyo as Global Market Selloff and Memory Chip Costs Weigh on Switch 2 Maker - International Business Times Australia",
-   "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5dFUyNGstY29MMzRXdmVSZmtrNC1LcTROYm84UVluQ0tSOFJ1cjUtck9OOHk4MENpZE1iVlJFN1RGZXlvaTVTcXZYWnFGM0J6UkVSM05TTHhFTjhraW0xTGdUOV9jOXNzU3JIaURqc1l2bjhKcjdCSTh5QnNqdw?oc=5",
-   24,
-   "12/12 00:10"
-  ],
   [
    "BofA's Hartnett Says Wait For Fed Rate Cuts Before Buying Risk Assets — Flags AI Debt Crisis Risk - Yahoo Finance",
    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzMwdTJlYlhmV1FxN3Jwel9zcHhTell4R25KVHRjQVNxMW1Vb21qZnRJY1JESUNaZlNGWW1hR0tHVVljV3d6RW9JZHBQc2tMUldyVUotekxlZm1NQW9ubE9Edm5JMVFacVpQd1RNZnpNaGhCVnpfVmF3ak4xYVlBdGIxMEpuWlNBekFWemRTb2pHSE90azExZg?oc=5",
@@ -1273,6 +1271,12 @@
    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYklUUDJub2x2WFV5cmRrWTk1QTJ6S3MtZ3NVOTdhdDk0YXQwaW5zalZUcHAwNFNHdFdna3hKeUY4VXpabUNuS2pzS1JfdlpBa0dWMzh3VmN0aHc0c0lWVTJ3Z2N3V2ZrVGJzanhkdW9vUENsZ25FMWNkbE81OHV4X09jQ2lRQ2pQcHc?oc=5",
    2,
    "12/12 01:16"
+  ],
+  [
+   "Dell Technologies Shares Drop Following Nvidia Business Model Shift - www.marketscreener.com",
+   "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd0FuYnR4SUU0cXBUT0tfSDRvTDhQRXhfbjhtUnVWdlFWSUlSTV8wR0dJYkQ0SEg1TjMwRFpvSlBpb0sxQXBURnhUaGFXSkdLT2tlUGJIMC1hR2tWUXRuRFpIMzNMU25GYTN0NUZ2S01Ydm9BaUJsVWtFak1PS2dzZmt0bjA2dWd4Rmh5RG5iNHJ3NUdIbHV3aGxVbDAtck5EWVJCYTd0ZS1jeDJkbnNYSmFCUFhwMVIyODBSMg?oc=5",
+   5,
+   "12/12 01:19"
   ]
  ],
  "avg_fh": null,
