@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T20:57+09:00",
+ "at": "2026-12-11T21:00+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -122,6 +122,10 @@
   [
    "news",
    "dowjonesfuturesfallafternvidia"
+  ],
+  [
+   "news",
+   "marketwrapaifinancingconcernsp"
   ],
   [
    "news",
@@ -932,12 +936,6 @@
  ],
  "night": [
   [
-   "Asia Stocks Plunge on 'Black Friday' as AI Funding Crunch, US Tightening Hammer Chip Shares - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Cazk3VGk1TmRXWnEzVG9rN3NxVDVVMmNHcHhjcmVZekNnbE9lYjlnaTNGRkdfRGRacENBSFRQR3FEVUtZcXZEZE5aaGtnQXlIOUlkM3VLX3VIWmxiWnhIYzFad21kTVhldEtTTFo5TWREV2dyUVE?oc=5",
-   18,
-   "12/11 19:13"
-  ],
-  [
    "US Stock Futures Fall as AI Financing Concerns Deepen, Treasury Yields Decline and Oil Prices Slide: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3lST2g4UXhXRF9wWF9GeWdvZ0Ytcm5QNk1qQ2pmc0xzLWw2UE55c0R3RGFSbVVVY3FwY0ROeHZlazZJclU5TmxBZDBDRkVaS2JsYTdPclJLLW1kbUdsM2xOQWFnc2h2Q0FXdjdTeFhIb2JZeE1pSU8yLURiVThWRXVGb2R3TDhsT182SWxKdlMyN1k?oc=5",
    17,
@@ -1050,6 +1048,12 @@
    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaUdObDlXRnRzdlJQUjRvWFpPUHBQNmp0STJ5X2Jpc0xkaWcyQkNTQXRGcGVzQ2hBQjJReEs1X2FhMWM0bGNxR1ozdEtTMWFSdGd3emhBd2xKd3B4ZEdQdF95MGF2M2xDWVR3SGduNVR1Nk8wSzdQdHVoQ0ZPbmZfaVFGZExqRTB2WmRWb1VhZF9OWnRneVFKbHQ3OUZMQnhtMkZEdl9EcVIwbjU1dEpsWg?oc=5",
    8,
    "12/11 20:38"
+  ],
+  [
+   "Market Wrap: AI Financing Concerns Pull Indices Down, While Oil Drops Sharply - XTB.com",
+   "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ0JKR0hZbWtWU3lkdWxaeGZaZWdBaDZoVlQyeEY3ZHpVWUg4UUdrSUt2SHNpTWtwM2VENG1MUzNDMFZoUHNHbDFramxDaUlxR2ZWUWN5Yk5Hc1RTc0VWaEN2c0MzMk9peXFYZ0IxbG5aZmRCSDRKdEp0SDVVZmJFUTJnRkVwWkphMzlsWUQ4TVVpWndEVFBCdWZyZXNra0dBWVY5U3FqWjB1S3BLZU1xbHVKRDRnUkxrUHpndHROaXRnZ0k5V2VZVTM4djFNdw?oc=5",
+   13,
+   "12/11 21:00"
   ]
  ],
  "avg_fh": null,
