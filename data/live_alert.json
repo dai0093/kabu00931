@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T22:45+09:00",
+ "at": "2026-12-11T22:48+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -548,6 +548,10 @@
   ],
   [
    "news",
+   "creditissignalinganaicapexslow"
+  ],
+  [
+   "news",
    "ddr5chippricesfallforfiveweeks"
   ],
   [
@@ -1028,12 +1032,6 @@
  ],
  "night": [
   [
-   "Nvidia stock price forecast: Can 200-week SMA prevent drop toward $115? - Traders Union",
-   "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUnI1ZnhwMXk1XzQtbWdmLUZOLVMtMWVlNWk5dVVkVDd3RGc4WUZieWRsbTlwamJaRUgwY3BLdFc2bWdDYURheTJuWlZYRVZGYjBsUjhVWml0NllXanBGMWJ4RFpFNm1NZjhkV21zRktFRzlYZHI2Y2JpcnVGQlhZbXBObw?oc=5",
-   12,
-   "12/11 21:13"
-  ],
-  [
    "Deutsche Bank Cuts Micron Price Target by More Than 30% But Stays Bullish, Sees AI Raising the Earnings Floor - finance.biggo.com",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE45bno2OGNob3E4NG0yQjFXMENCakdGdlVQLTktRWZJZVFmWGljOTlpbWtCYUdMRDBZcU9TNWNTTkZHSC1ic2ZVYVo4UGNfS2c4RFJtaXdPX05hclRZUlU0ZFVRNGtCd3hHR216VEN4a3EyRUVlTnc?oc=5",
    8,
@@ -1146,6 +1144,12 @@
    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZGtOdWRBSHNRdWVDdllUQ21yTUtUaU5BMjRCSjdqaURPVVo4Z0hDdHpIQkxxMnMtVmMyRXdYWFpsTXF6eURlbDlCMWloVUdjNWI4cDZLSmxVdXNuT0hzRHplRkllbUdzeW52SEhrZHF1OUROcjlnX3pFYk1HM2JiQ1NGX0owNjJ5alJISW9iUDByYTRrbUM3UFNGOUdQRUZOcnVYem1ETEZNMUt3WVFEa0JPUU9QQUUtd1d0VEhvUkpZcTloOTFFRlUyQ1DSAdIBQVVfeXFMUGZoTmMwNUhBVlNxSGU5d25nTUhPVTNTd2t1cTJ1cTVCV2VoVlZiWWNJZFdkLWlBSmtELWY2NG42aC1aWnNXaTJ4bS1jZWtaZTM3V1JHRlowWXZBeklQZ1k1REhwdzA3bFNMMlVGckk0eFBMZllxNjVldzZMRV9tRnpZUnNFa2NmbEs3MlZvV3RsOC1qWERzM25LaV9xZmlGRHBUTG83ZmVwYTIxZVRqaXp6UTlOR3ZZZHZsOFZmZ2haV0JzOW1haWIwQzJ3TkRuOHNB?oc=5",
    5,
    "12/11 22:35"
+  ],
+  [
+   "Credit Is Signaling an AI Capex Slowdown | The Daily Spark - Apollo Global Management",
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcnJEdE53dUx1YmFMMnFkcTItb0k0OGNjQ1JCcWdEUmFVZ2Z0QV9NNWJTbThQcGFBNERXMkhYTUJUQ1JDSTF4bzFHRHJTbmdGYVd4TnVTeER5MGhsZGNmeTFWeEdiNXNFRERRdmEzR0pRWVZFdER0cmZodVkxUVlWdjhfWXFFT3l2bWprSjBVa2wwcWR4d1pwRTU4WDFUbGF2VEZBM0Fwb1Y?oc=5",
+   1,
+   "12/11 22:48"
   ]
  ],
  "avg_fh": null,
