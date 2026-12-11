@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T21:26+09:00",
+ "at": "2026-12-11T21:29+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -636,6 +636,10 @@
   ],
   [
    "news",
+   "nvidiab300greymarketpriceshit2"
+  ],
+  [
+   "news",
    "クラマー氏ai構築の減速でデータセンター株は電力と資金調達の"
   ],
   [
@@ -815,6 +819,10 @@
   ],
   [
    "news",
+   "stockstumbleamidinflationinter"
+  ],
+  [
+   "news",
    "coreweaveandnebiusstocksdropbl"
   ],
   [
@@ -960,18 +968,6 @@
  ],
  "night": [
   [
-   "Nvidia shares fall as Jensen Huang faces fresh scrutiny over AI chip smuggling to China - India News Network",
-   "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaWN2U3ZSR1RPb0gxQ2JQb1B2c1huUGU4UjNmcjJJWGVrM1Q2R095MThPSFFyMEs2cEFfRXZCcFNmbVo1ZlN1UjNfZzV4d3E4SXlsUzgzaUNTV015dmg4ZVlvYVZOMllNNlBIQVdUelQ4UUNjbzI3SmNTVW1RbloxQzlwUDJRYWV1QUIwaGtjLXdNMDVMb1FwczdMY3kxaUpyV3JWR3lNUnByWmtadk1KXzRBY2ZQV3RPbkt5M3RJTVFLUVU4?oc=5",
-   3,
-   "12/11 19:38"
-  ],
-  [
-   "Global stocks tumble as AI fears trigger technology sell-off - grafa.com",
-   "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTHRFS1VkSzFjSzFNZzR4YlVianJuWXJuN0dxUW1ld1FtSFdEYTBfREtyekY1ZEZmc2RDMnkwZmhSUGltczl4azh6eFRCOWd6WWVKUk5CYnBhNXI3Wm9pOUs4WDdhczF0Q1o5QTNraXdWQTYxT21SdFEzQTN0eFBRd3RBNi1NbF9XV0lJNmRXUnprZw?oc=5",
-   2,
-   "12/11 19:45"
-  ],
-  [
    "Asian stocks tumble as AI funding fears and Fed rate hikes unsettle investors - Free Press Kashmir",
    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3h6TzFzZTl1Z2V5UVJLWDhVTnFPYTV2Q2RjbWVaaU01dXdBSG55MWhiRUtEWDNZc3p4SU5OaDFsdy1lWW92bHI4R2RyZDZuSU5saGtPZkZhcEFBT3ctVFBjVUNCbktyTkpTQldmbHZ0RV9kMHRyNTl6TzIxU0hjRTlNU2VqRW5ybDVJODFaVTRBZmpvRDZvUVZkOTc3S0xWckxYckFLQXhONUx2YVdTWURoTFItMHVUYWVR0gHAAUFVX3lxTE9wSGdqWktJQUY4d19VbWFnb253dDlPaWF1SGltaUVVMDA0R3d4b1pDS0hOdFJFQTJnT1dlMDdIWkhqRm1BU2JlQ2pvNzluajFBXzJ0ejA5VWgtWUZFd1Y3QkxvblpTRE1ieVlWaHBvVkZjTGpsYU85WVl2eUxRZjhjeHp0QkpVeTBJMFlUSHRLcHpQMWIzZzBqUFIwUF9rcExJdnF0cWstMy1EQTdNQ3FFaW5WUEh3VXdHX2pvekdVTg?oc=5",
    13,
@@ -1078,6 +1074,18 @@
    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWmJmektNcmxuUUFsYmVDY1IyOTNGSm9XVk9iQTZYcWdqczZCUmhyaWhNMGhIQ3d6eEpRN1ptU0tRYkltbi1xSTg3bFE0X3BIT1ZuT290RXZHV09MeGtqR1dRNldNb0I0b0s5NTI0Q2JyR3dRYzQwbUVKY3I4VTFiTzloTGpyVVoyQTJQNkRwS2xKSHVCeUVBMURhcE1XWXNJU0pYUXNVWlFKYmtsUENYYQ?oc=5",
    10,
    "12/11 21:16"
+  ],
+  [
+   "Stocks Tumble Amid Inflation, Interest Rate Hike, Nvidia Scandal - TODAY.com",
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNXFDWHlkX1gweEh2eDhCZGNETU5VMjh5U3NRMHRlRTduU1MwUWtlOXhlOG5tZm5vVjhkbWVYeVhsZHZielZqbkJYcHV1STNGN19TUXBmU0t2Y0k3bjI5MVJpbDU2TzlEYmgzU2QzYmZrenJuX3ZxSGVJQWRBUG5GWnljd2JsQzFqeWZSUm1RaWEtMkxoaTg4SU1PeXRrX3Z6bUE?oc=5",
+   4,
+   "12/11 21:29"
+  ],
+  [
+   "Nvidia B300 Grey-Market Prices Hit $2.7M in China as Export Curbs Tighten (NVDA) - GuruFocus",
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTjVKVkF4MlB6M0VqX2ZzM3FuNG5RZzM1MUNmUGVLa3p0RE5LNk1waENCRkx4ZHYtNUtwLXczX2lrRU53RHEzbWZSU3lBTjNYVG94YjAwc3FkOTdBYjAwRmNvQTAzNHctN2d6RWFBYlA0SzNERGhPanlfN3JtSEJVOC1JZjN0YjNkdDZ6eFNQdjk2ODVJeEZDME4xSnJVdDRUdDdpdmZObU1DZmNBUlZ2Rmd1VFQ?oc=5",
+   6,
+   "12/11 21:29"
   ]
  ],
  "avg_fh": null,
