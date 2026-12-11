@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T00:48+09:00",
+ "at": "2026-12-12T00:51+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -986,6 +986,10 @@
   ],
   [
    "news",
+   "nvidialeasesaichipstoblocksmug"
+  ],
+  [
+   "news",
    "asianstockstumbleasaifundingfe"
   ],
   [
@@ -1127,12 +1131,6 @@
  ],
  "night": [
   [
-   "Goldman Sachs Plans To Cut Junior Hires By 10% Amid AI Push - Investor's Business Daily",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVXJSQy1kemZXNUl4cXBpWG1tbzFpTWZJbjRzZFJINFg0cTlaU1lHVlBQbURRcjB4MUFZQlR4V19SNmlPWXI4Wk9xMjBNOE9xYUU4Ym92R1dFbXhpUjZQUUUxUUVLcWpSeXJ4dkRzblFPUDF4YXpLWlRIRnNscVhORllvX0V4S1I3ME94WDVrcWN0YXBSVGstSEVLVlYxTnN3VFJIaUZpZjJRa05B?oc=5",
-   1,
-   "12/12 00:03"
-  ],
-  [
    "Red flags for U.S. stock liquidity! NVIDIA falls below pre-Jensen Huang reinstatement lows; sell-off no longer confined to the AI sector. - 富途牛牛",
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHpRWTF5cmtWTGNpT1hCZ1JuUXZwempRR0RYQnk1dDJzQWptSE03dkt2Z2Nzd1FnYkVKRHN6OFNQX2FITnBCSjNSS1pfQmhyenctQmdJSkZXU2VzSkdMUWhzSjlMajJDbmhSbFFfaXhPM3p2V1NicG9WTTFEaDlvVDRfWnN0V09TckZWQ3lQTEdPTHluaHNLQmtMRFpYb1U?oc=5",
    1,
@@ -1245,6 +1243,12 @@
    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ3FwaXgyRzFfalFmdEo4cUE5eDlJTXdRbUxtd0xfN0VBQ1F5RkJRNDJtanhIMU5Ya3YyQ0Z0bV9oWldyVG5LV2YxZ1J1Y21BankyVDFLdFhuUHVHTXZINWxYX2FMOFd2UmZyRzBFbmZHOTFpMTBBUXZYV0dBVnIxeVpZSG44Z1E3N2FRMzhrUlFDRHc?oc=5",
    9,
    "12/12 00:44"
+  ],
+  [
+   "NVIDIA Leases AI Chips to Block Smuggling to China - 조선일보",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdlB5MzdMNExkamVXVzc2NXdJUlZlTG51RkFaZ0FrM2dyNXJDQkdWUHlwZXNWRFFRN0JrZ3paYk9iQTRub1ltc0NGZGVtdnhNZG1KSy0yNEZJN3JYSnZqMGZSQlBwSTJ5TEpxbFE0TTI3bzlSc2RLaVYtak5lRGZ0bnNwWklwLWRF?oc=5",
+   1,
+   "12/12 00:51"
   ]
  ],
  "avg_fh": null,
