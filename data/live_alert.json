@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T21:10+09:00",
+ "at": "2026-12-11T21:13+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -560,6 +560,10 @@
   ],
   [
    "news",
+   "deutschebankcutsmicronpricetar"
+  ],
+  [
+   "news",
    "nvidiaflagsprobeslawsuitspossi"
   ],
   [
@@ -843,6 +847,10 @@
   ],
   [
    "news",
+   "nvidiastockpriceforecastcan200"
+  ],
+  [
+   "news",
    "nvdanvidiasubmitsdelayedsecfil"
   ],
   [
@@ -947,18 +955,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia, AMD and Micron stocks tumble as OpenAI revenue growth stalls - Beinsure",
-   "https://news.google.com/rss/articles/CBMimgFBVV95cUxObENvang1Z28wR3FHRGNoUURBT1lqUDh1ZW5SNVJwMjRLb1FCVzgxMkh1X2c4N2RPUTBFb013eTRQQlczQi1OQ2R1WEJuVUdwZHVCOTJTZnAwTWx2VjhfcXJjS1FiOWhTT0RrVkpsNTFHLXpGVTA3Z252VnhSQ1pYeGlmQ29FN0JaZ0JjMGVEbHp0OU83TXpWRFJB?oc=5",
-   3,
-   "12/11 19:29"
-  ],
-  [
-   "Nvidia Stock Nears 2026 Low: Can NVDA Defend $124.50 After Selloff? - TradingKey",
-   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU2lJUlVkZm40YTNsSWRsRmd3MXIwNlJxMFYwMXE3dFgzbmhaaHpKejJ6UHNHMWNCb3djcTJOQ1FhOUhISHhQbFNLbjNYb1hWVlZTWGlZSlBLakxZM3ZuTS1uNXZjVlJzY1JBZXJnS2pfdjljMUp6TnRIVzR1NE02czBVUHMwaGdWYzVNZF9YQXdMWVZHYk1XWTUtQUNtZmFpYWdZdHZXTEdzYUlqMW1RNTYtWFJoYm84ZzNkeHBrNU5Yc0N1TWJ6NEVvQXBqeDhQOW9wN1hRdmptbjg5?oc=5",
-   4,
-   "12/11 19:29"
-  ],
   [
    "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg.com",
    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5",
@@ -1066,6 +1062,18 @@
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWtzcnVHekNHNkhRaWluRG1sTG9fMDAxM2tfcHQ2NERpMGlhQ0Y0cE5sSXd0ZVBGSUxaS0U3bXNuOGZXaVFESnJIMlJNcTh0TThxanZ2c3pDMlMyMlFlT2FPbm4zVnh6cC1nRzFpN3pMZVpZNm9ZWDR0M0NPXzUya0RDMmt3X2xib3lucElFWUI2YXJVVFE3c0QyZ3M0Mm1oTVFrYVpRUUFMRDJh?oc=5",
    7,
    "12/11 21:10"
+  ],
+  [
+   "Nvidia stock price forecast: Can 200-week SMA prevent drop toward $115? - Traders Union",
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUnI1ZnhwMXk1XzQtbWdmLUZOLVMtMWVlNWk5dVVkVDd3RGc4WUZieWRsbTlwamJaRUgwY3BLdFc2bWdDYURheTJuWlZYRVZGYjBsUjhVWml0NllXanBGMWJ4RFpFNm1NZjhkV21zRktFRzlYZHI2Y2JpcnVGQlhZbXBObw?oc=5",
+   12,
+   "12/11 21:13"
+  ],
+  [
+   "Deutsche Bank Cuts Micron Price Target by More Than 30% But Stays Bullish, Sees AI Raising the Earnings Floor - finance.biggo.com",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE45bno2OGNob3E4NG0yQjFXMENCakdGdlVQLTktRWZJZVFmWGljOTlpbWtCYUdMRDBZcU9TNWNTTkZHSC1ic2ZVYVo4UGNfS2c4RFJtaXdPX05hclRZUlU0ZFVRNGtCd3hHR216VEN4a3EyRUVlTnc?oc=5",
+   8,
+   "12/11 21:13"
   ]
  ],
  "avg_fh": null,
