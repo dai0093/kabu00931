@@ -128,6 +128,7 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 <nav id="tabs"><button data-t="judge">判定</button><button data-t="crash">暴落</button><button data-t="ai">AI波及</button><button data-t="alloc">配分</button><button data-t="logic">ロジック</button><button data-t="hold">保有</button></nav>
 <section class="tab" id="tab-judge">
 <div id="crashbar"></div>
+<div class="panel" id="view"></div>
 <div id="kpi"></div>
 <div class="panel" id="robo"></div>
 <div class="panel" id="sig3"></div>
@@ -141,9 +142,9 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 <section class="tab" id="tab-crash">
 <div class="panel" id="guard"></div>
 <div class="panel" id="shock"></div>
-<div class="panel" id="crashcmp"></div>
-<div class="panel" id="fan"></div>
-<div class="panel" id="stkfan"></div>
+<div id="crashcmp" hidden></div>
+<div id="fan" hidden></div>
+<div id="stkfan" hidden></div>
 <div class="panel" id="half" data-fold></div>
 <div class="panel" id="trk" data-fold></div>
 <div class="panel" id="rtop" data-fold></div>
@@ -159,7 +160,7 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 
 </section>
 <section class="tab" id="tab-alloc">
-<div class="panel" id="fcst" data-fold></div>
+<div id="fcst" hidden></div>
 <div class="panel" id="risk" data-fold></div>
 
 </section>
@@ -473,7 +474,6 @@ function render(){
     return `<div class="ttl" style="margin-top:10px"><span class="nm">この先の確率（${esc(OL.for)}の取引に向けて）</span></div>`+L.map(([k,n])=>`<div class="row"><span>${n}</span><b class="${k.endsWith('up')?'':(P[k]>=2*B[k]?'up':'')}">${pc(P[k])}<span style="color:var(--sub);font-weight:400">（ふだん ${pc(B[k])}）</span></b></div>`).join('')+`<div class="note">この2つは、学習に使っていない新しい時期でも当たったもの（検証40：予測出来た）。日経${Math.round(OL.close).toLocaleString()}円からの値</div>`+R.map(([k,n])=>`<div class="row"><span style="color:var(--sub)">${n}</span><b style="color:var(--sub);font-weight:400">${pc(P[k])}（ふだん ${pc(B[k])}）</b></div>`).join('')+(OL.crowd&&OL.crowd.length?`<div class="ttl" style="margin-top:10px"><span class="nm">群集心理（検証41）</span></div>`+OL.crowd.map(c=>`<div class="row"><span>${esc(c.name)}</span><b class="${c.risk?'up':''}">${c.value}${esc(c.unit)}${c.risk?'　危険側':''}</b></div><div class="note">${esc(c.rule)}</div>`).join(''):'')+`<div class="note">灰色は参考値。後半の答え合わせで当たらなかった（予測出来なかった）ため、判定に使えません。数週間先とリーマン級の暴落は、今のデータでは確率を当てられていません。だから「崩れ始めたら即反応する」ルールで守ります</div>`})()}
    ${D.credit_cap?`<div class="row"><span>社債（HYG÷米国債）20日 ${D.credit_d20}%</span><b class="up">−2%以下のため 0%</b></div><div class="note">検証44：信号の本数に関係なく、社債が売られている間は持たない（最大の下げ −25%→−17%の傾向）</div>`:''}
    ${(D.loosen_warn&&D.loosen_warn.length)?`<div class="row"><span class="up">戻す方向の変更ですが、下げの兆候あり</span></div><div class="note">${D.loosen_warn.map(esc).join('／')}</div>`:''}
-   ${D.rebound?`<div class="row"><span>戻りの合図（SOX5日≥+5%）</span><b>${D.rebound.on?'<span class="pill p-lit">出ています</span>':'出ていません'}（SOX5日 ${D.rebound.sox5>0?'+':''}${D.rebound.sox5}%）</b></div>`+(D.rebound.on?'<div class="note">防御中でも戻してよい合図です（検証31）。戻すと、急落時の最悪損失は−8%→−12.5%に広がります。</div>':''):''}
    ${(()=>{const C=FW&&FW.credit;if(!C||C.error)return '<div class="row"><span>信用（社債）</span><b>取得できず</b></div>';const f=x=>(x>0?'+':'')+x+'%';return `<div class="row"><span>信用：ハイイールド社債（HYG÷米国債）</span><b>5日 ${f(C.HYG.d5)}／20日 ${f(C.HYG.d20)}</b></div><div class="row"><span>信用：投資適格社債（LQD÷米国債）</span><b>5日 ${f(C.LQD.d5)}／20日 ${f(C.LQD.d20)}</b></div><div class="note">下がるほど社債が売られている（リーマン型の経路）。HY/IG OASが自動で取れないための代わり。${esc(C.date)}時点。閾値は未検証のため、目標%には入れていません</div>`})()}
    ${(()=>{const g=FW&&FW.groups&&FW.groups['日本その他'];return g?`<div class="row"><span>日本の銀行その他（SBI・地銀ETFなど${g.n}社）</span><b>前日 ${g.med_d1}%／5日 ${g.med_d5}%</b></div>`:''})()}
    ${D.bottom&&!D.bottom.error?(D.bottom.active?`<div class="row"><span>日経は取引時間中の高値${fmt(D.bottom.peak)}円から${D.bottom.dd}%（週足）</span><b>${D.bottom.above?'<span class="pill p-lit">戻り高値を上抜け</span>':'戻り高値 '+fmt(D.bottom.reb)+'円を未上抜け（あと+'+D.bottom.toReb+'%）'}</b></div><div class="note">谷 ${fmt(D.bottom.valley)}円（${esc(D.bottom.valleyDate)}週）。${D.bottom.above?'底打ちの確認として、戻してよい根拠が1つ増えました。':'上抜けるまでは、底打ちとは見なしません。'}${esc(D.bottom.rule)}</div>`:`<div class="row"><span>日経は高値から${D.bottom.dd}%（週足）</span><b>−10%（${fmt(D.bottom.line10)}円）には未到達</b></div>`):''}
@@ -563,7 +563,7 @@ function render(){
  const n2=S2.filter(x=>x[1]).length,L2=n2>=2?'r':n2===1?'y':'g';
  // ③ 底打ち（買い戻し）条件
  const nk=NKD?Object.values(NKD).slice(-1)[0]:null,B=D.bottom||{};
- const AST=[['日本株（日経平均）',[[D.rebound&&D.rebound.on,'戻りの合図（SOX5日+5%）'],[B.above,'週足の戻り高値を上抜け'],[A['日本株']>=0,'200日線の上（今 '+(A['日本株']!=null?A['日本株'].toFixed(1)+'%':'—')+'）'],[nk>70799,'月足の戻り高値70,799円を上抜け（あと'+(nk?((70799/nk-1)*100).toFixed(1):'—')+'%）']]],
+ const AST=[['日本株（日経平均）',[[B.above,'週足の戻り高値を上抜け'],[A['日本株']>=0,'200日線の上（今 '+(A['日本株']!=null?A['日本株'].toFixed(1)+'%':'—')+'）'],[nk>70799,'月足の戻り高値70,799円を上抜け（あと'+(nk?((70799/nk-1)*100).toFixed(1):'—')+'%）']]],
   ['米国株（S&P500）',[[A['米国株']>=0,'200日線の上（今 '+(A['米国株']!=null?A['米国株'].toFixed(1)+'%':'—')+'）'],[hy!=null&&hy>-2,'社債の悪化が止まる（20日>−2%）']]],
   ['金',[[A['金']>=0,'200日線の上（今 '+(A['金']!=null?A['金'].toFixed(1)+'%':'—')+'）']]],
   ['株全体のロック解除（社債）',[[hy!=null&&hy>-2,'社債20日が−2%より上（今 '+(hy!=null?hy+'%':'—')+'）'],[(D.hold10_max||0)<1,'20営業日、危険信号なし']]]];
@@ -1095,6 +1095,25 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
    <div class="note">更新 ${J.updatedAt.slice(5,16).replace('T',' ')}（取引中は約20分おき。株価は遅れて届きます）</div>`;
   el.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{open[d.dataset.c]=d.open}))}
  upd();setInterval(upd,60000)})();
+</script>
+<script>
+/* 見立て（2026-12-11）：基本はバブル崩壊（AI投資の資金の逆回転）。戻りを前提にしない。下の条件がすべてそろうまで見立てを変えない */
+(async function(){const el=document.getElementById('view');if(!el)return;
+ const g=async u=>{try{const r=await fetch(u+'?t='+Date.now());return r.ok?r.json():null}catch(e){return null}};
+ const [S,A,N]=await Promise.all([g('data/sectors.json'),g('data/ai_cycle.json'),g('data/nk_daily.json')]);
+ const cr=(S&&S.credit)||{},G=(A&&A.groups)||[],lit=k=>{const x=G.find(y=>y.name.startsWith(k));return x?x.items.filter(i=>i.state==='lit'):null};
+ const d1=lit('①'),d3=lit('③');let nk=null,m200=null;if(N){const v=Object.keys(N).sort().map(k=>N[k]);nk=v[v.length-1];if(v.length>=200)m200=v.slice(-200).reduce((a,b)=>a+b,0)/200}
+ const C=[['社債の売りが止まる',cr.hy20!=null&&cr.hy20>0,'社債20日 '+(cr.hy20??'—')+'%（0%より上で達成）'],
+  ['市場の恐怖が収まる',cr.vix!=null&&cr.vix<20,'VIX '+(cr.vix??'—')+'（20未満で達成）'],
+  ['AIの需要の天井が否定される',d1&&d1.length===0,d1?(d1.length?'点灯中：'+d1.map(i=>i.k).join('、'):'点灯なし'):'取得できず'],
+  ['借金で支える仕組みが落ち着く',d3&&d3.length===0,d3?(d3.length?'点灯中：'+d3.map(i=>i.k).join('、'):'点灯なし'):'取得できず'],
+  ['日経が200日線の上',nk&&m200&&nk>m200,nk&&m200?`日経 ${Math.round(nk).toLocaleString()}円・200日線 ${Math.round(m200).toLocaleString()}円`:'—']];
+ const n=C.filter(c=>c[1]).length;
+ el.innerHTML=`<div class="ttl"><span class="nm">見立て：バブル崩壊</span><span class="badge b-buy">戻りを前提にしない</span></div>
+  <div class="note">AI投資を借金で支える仕組みが、利上げで逆回転している。下の5つがすべてそろうまで、見立ては変えない</div>
+  <div style="margin-top:8px;font-weight:700">見立てを変える条件（${n}/5 達成）</div>
+  ${C.map(c=>`<div class="row"><span>${c[1]?'✅':'❌'} ${c[0]}<br><span class="note">${c[2]}</span></span></div>`).join('')}
+  <div class="note">${A&&A.updatedAt?'AIの項目は '+A.updatedAt.slice(5,10)+' 時点（毎週月曜更新）':''}</div>`})();
 </script>
 </body>
 </html>
