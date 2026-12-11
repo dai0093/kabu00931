@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T15:39+09:00",
+ "at": "2026-12-11T15:42+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -45,6 +45,10 @@
   [
    "news",
    "newchipsmugglingindictmentreve"
+  ],
+  [
+   "news",
+   "nvidiashareshaveplungedamidscr"
   ],
   [
    "^N225",
@@ -617,6 +621,10 @@
   ],
   [
    "news",
+   "nvidiatoretainownershipofaiser"
+  ],
+  [
+   "news",
    "cramerwarnsdatacenterstocksfac"
   ],
   [
@@ -678,7 +686,20 @@
    "aidebtboomraisesriskoffinancia"
   ]
  ],
- "night": [],
+ "night": [
+  [
+   "Nvidia shares have plunged amid scrutiny of its... - Pluang",
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU1BKUHBIZkgybTBURlBoTXBhV3h5aWU3eTlyd1JMQndzZFFodFBUYmszdkxSX0RiTnROQzMtd3QzdHN3NjVSUndwSWtGN3VIQk5KUjY1d3psY2kwOUJ6Wk1LMEVLSENnOVZFWl9Lb25Xd2dvbHlyWW5UN3R5Y1dTVUtvYngtaHZHUkJXU1lzazY2RnJxSHJDV0ZyNnFucl9DRUpEMw?oc=5",
+   3,
+   "12/11 15:42"
+  ],
+  [
+   "NVIDIA to retain ownership of AI servers amid smuggling concerns - NewsBytes",
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTTBiRFdqVFJqaHBoOGNHaUZ2WWZDTTBnM1BYeGRVTU1jWG8xa1VYcXc3dDYzZTB0TnllZTd5WXkxUHdJbWpOUV9zVTB0RXZ4NmcwbTlvekx4cnhKUU5MTUZpRjBuWlVDU2ZqVGpPNHZ6T1hJMnNWVjNNcC00R2VmdTdzczZVRlpSRVNKQ1pyV2hvVy1IZmF5bjlzYzgxNGVoeHFUbWJ0ZGIwSUV0YVUzbkZqbE0?oc=5",
+   4,
+   "12/11 15:42"
+  ]
+ ],
  "avg_fh": null,
  "avg_fp": null
 }
