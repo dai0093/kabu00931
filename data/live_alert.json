@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T18:23+09:00",
+ "at": "2026-12-11T18:26+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -441,6 +441,10 @@
   ],
   [
    "news",
+   "nvidiashuangpledgesnewsafeguar"
+  ],
+  [
+   "news",
    "nvidiaquarterlyresults10qfilin"
   ],
   [
@@ -812,12 +816,6 @@
  ],
  "night": [
   [
-   "South Korea shares set for weekly decline on AI selloff - Business Recorder",
-   "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZXE5NE8tRjNFbGFBRjlvUklTN0d3a0hMWFhURWluY21fcXdlNS1qMS0wNThkTTZwMlhTZjFLRVdIUGJBR3FOcVUxUnVPZE1SaXRqQlpXaUNBSnI3a2kyQWFsOGh5d0tWSnFVV253eGM1NGpiSmZDQlFFQnhpNnBQYktJUGlsUUNUQXBUTzJDNmwxNnFXc2VRejFXQdIBVkFVX3lxTE9QVzJvdTNTNEtxQmNXOEhBVU5nT2swd0dQVXpIWVNsQU5kR2xhOWh2bkVjLVppQktwSzZOTy1vVkJFMXB1R3ZZSUh2YnNYMnFTaU56cWdB?oc=5",
-   7,
-   "12/11 16:33"
-  ],
-  [
    "Nikkei Stock Average Plunges 2,249 Points as UK's Nscale Halts Data Center Construction - BigGo Finance",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxRmlLYV9wd0c1aDJ1a1hpRWF2aGk0Zm9zWFZfRG1aM213UmhwRWo5R2NPcGplNE82S2lNZF9YME10Y21peHUwelVfYnRIR2owQldDUmp2OTZxelE2c3FYVXdkTi1ua2xkWHNRMG1QZnpoVzU0ZXc?oc=5",
    7,
@@ -930,6 +928,12 @@
    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGFYTGVhM1c1c2hpYjdrVmxmVTFYUW9pdURGd2tyOHJ5MksxbEFkWWpCM0pqS3BoWWZaS0lpbnprWUVSRHV4c25PaGxLRVNNX0RiRWRwRXhoRzUyaHNqV1Azcnh3a280SUUyeUxlNXR1Z29uM2tNMUVZeHQ3UDJKZjF5dkNKZm16U0k4ZE01VExuTnM4b0p6am9zY25sNE5BSl9oa01sZXJfXzdfZDdkTlhGVkdQTVlkQ3piLTc4WQ?oc=5",
    8,
    "12/11 18:20"
+  ],
+  [
+   "Nvidia's Huang pledges new safeguards to prevent chip smuggling to China - Modern Ghana",
+   "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMWpZWDdtSTk4LUxwQWdFQThtYzhHWjI2MnFfYVE4UVNYeTF4djQ2WjZBMVF1OXJXNG5SRWdTWW5vdlZxbWJieGdVTzBvTThkQndNeEFFaE1KVE9OdTg3cG1jWEZWeWk1djFKQUplVkJiNFU1OTBlSktGUFh3MkM5QUlvanJaUi04WHNqclJXVG4xRUlPZTNoetIBlwFBVV95cUxPdDdRNGRYcWgtR3k3dE52TUlLbjFKcDFsR29mR3h6RGs1aFBwT0w1eXZKNFBpb2NnVjY2VXN6d1pOTHZQamMzR05Fd3RuMktFY1RsbjZnQVdMWTZjOEpTNm80MGpoaGJqUW1OWF9lZXhqNGgtYkNZeFRQZGpwTjhUaFlmYW1vYnFaRnNfSU52NUhvZENlcThR?oc=5",
+   6,
+   "12/11 18:26"
   ]
  ],
  "avg_fh": null,
