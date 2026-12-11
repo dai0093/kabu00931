@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T01:41+09:00",
+ "at": "2026-12-12T01:44+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -790,6 +790,10 @@
   ],
   [
    "news",
+   "oecdwarnsaistockmarketcrashand"
+  ],
+  [
+   "news",
    "aidatacenterdelayspressurenvid"
   ],
   [
@@ -1187,12 +1191,6 @@
  ],
  "night": [
   [
-   "Caterpillar Stock Plunges 8% as an AI Data Center Hits Pause - 24/7 Wall St.",
-   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOEkyTFRQdThraEFka2p5dThrMlEyRHJDRk9LR1lnSEdNSVc1cDZvSkxEc3hKZUdqMkJxUGNrOGZVRlIzQzdzaUpPVmVzTmxtYkh6VnlQN0RGdjZzNWhYVWpMaUh4OGhIY1EyTkRBNVpBODdRdWo0TlFVbTdRMzNXUzF5cHpvWi1oXzZ4MzdFVEc3SHNrb1lKZm5EMHhZclNhUkY1aGNR?oc=5",
-   27,
-   "12/12 00:35"
-  ],
-  [
    "Nvidia stock: StoneX cuts target to USD 200, keeps Buy - ad-hoc-news.de",
    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYWdyVHlUeHBzcGRZVmFrR3psakRqTEFKeURZV0N2N0x4Qm9sdGpJNWV1UTdZenlqYWdNUk9kUTk1cUFmOWRFSFh3N0NTZTVoc1JTZEU1NnUxTFl6RjhSMGlUZHNMMExmSFc1M2h6QTMyN2ZadXlLbV9qOV9SRUgxMGdiN1h3WDNUVmRISS02OE00ZXpnYlpjeXBZcVdwSXVybGlIVWRjY2ktbVMzVV8zWXdPaE1HUQ?oc=5",
    9,
@@ -1305,6 +1303,12 @@
    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVpWZG92X2Y0MXlDblQyT0JWTkFwbHE3enhoUUR4S2Jybl9tNFZGVVRNRDZJUlhsZ1dEajdKZUJEbnRTM2FiSTVKYVJHdHFOVTBPdDZ2UlJzTkJOWHVMNHprMmtwWHF4YnI0MHdWd1Rzc3RrT2RXU1paZDhfT0NJemIzWWtlZDM0ODJIcVhpbDBfU2VZSjBZZ1JHckpDWTFiaHo5VHhVcWZ6X0l1bFJJWDM0S1dKYzZhR05uUk1lMHY2QnJiSExHVw?oc=5",
    5,
    "12/12 01:41"
+  ],
+  [
+   "OECD warns AI stock market crash and energy crisis threaten global growth - Beinsure",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GRTNXZmFiTklWTE4tN1JtRzBaTk1UVnpEa0MxNERidFpjWXhQQzgyWEc5RGpuRF9oZlJtQ1lxYU1HU2VpTjVFM2lJS25LcGtUendIWVRnUlUza0ZsblR0eXduMjZuSWhra2pV?oc=5",
+   3,
+   "12/12 01:44"
   ]
  ],
  "avg_fh": null,
