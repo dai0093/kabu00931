@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T22:16+09:00",
+ "at": "2026-12-11T22:19+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -264,6 +264,10 @@
   [
    "news",
    "micronslipsasmemorymarketshare"
+  ],
+  [
+   "news",
+   "uscrackdownwasntenoughaschines"
   ],
   [
    "news",
@@ -996,12 +1000,6 @@
  ],
  "night": [
   [
-   "Marc Guberti sees Sandisk, Nebius and Nvidia as potential bargains after recent share-price declines. - Pluang",
-   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdW1nQnFPX2FxWUVuM1JGNUpkaTk1VjFQdnFyMlYzcmdDc0dHVzJpZjktWW93OGJjalJ3R3R2REZhd3R5dkFJWTRqMlBYbjUyNjROQUE0ZVJUbnpLT2I3UlU4RmEyNjQ5cXdhYWxuRmJTYjZtaW54aTlIdUVFUnNUUGZoa1N3cFFLLVE?oc=5",
-   0,
-   "12/11 20:07"
-  ],
-  [
    "Nvidia CEO Huang Faces Angry Lawmakers Over China Chip Smuggling - The Tech Buzz",
    "https://news.google.com/rss/articles/CBMingFBVV95cUxPejlJT0VIajZ2Mms0MkxIUV9KMDJMZEtzbDJGWV9oc0x0bUh4N3d4ZVY1eDZVOTNvNU02NWI1UDlfb3NSd1dTSzYzV2MxMHNYZjJidVR0LXE5VUZsZ1lLRzczajFTSkJZMXY4T2Q0dU5DMXJFU2hYaEpWM3dOMmthVzc5WkRPUTFURzd4a2lCUk83ODZQTElOcTBfTnRpUQ?oc=5",
    2,
@@ -1114,6 +1112,12 @@
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlZiT0g4NUtJRE50RU5lcUpROWVnNGQ1c2xwMVV3b0ptU2JKNlVtZ1gyZ193ZkE1X25vbmhBeThOTFNTSjByeVhUTF9fVlNkdFNGS1dxN2xXLVVmQm9jWHVXVGppT1ZpQjFnU3ZkUTY2cXpaZ3pFcnNMT0VRSUZjcFVJZzZsalFFbTZzUDA4WnQyR3NLTU9LNlRoN0gwV292UENhRHFlclVZUGFwaUdnT0dkMVY?oc=5",
    5,
    "12/11 22:16"
+  ],
+  [
+   "US Crackdown Wasn’t Enough as Chinese Smugglers Turn to Europe for Nvidia AI Chips - www.techtimes.co.uk",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWU9IMGp4bnlfaW5vSHBPaWF6RlFwbFNjOWZrQXR5M28yT1l6YUFqbWFTM1E2MTVOYVQ3dENCLUlEelNFQmFfOWhPVEVQUFZpRXZ0SjF5bGNLWmlJLWdnTUhnN19iV3FGMFN1UVU0dXhlYXNKNWRYUzNlN243dDZtcjFGSjVuZ25J?oc=5",
+   8,
+   "12/11 22:19"
   ]
  ],
  "avg_fh": null,
