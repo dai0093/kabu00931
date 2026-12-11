@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T19:57+09:00",
+ "at": "2026-12-11T20:00+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -481,6 +481,10 @@
   ],
   [
    "news",
+   "hyperscalercapexwassettogrowne"
+  ],
+  [
+   "news",
    "nvidiaquarterlyresults10qfilin"
   ],
   [
@@ -546,6 +550,10 @@
   [
    "news",
    "whatwerelearningaboutnvidiachi"
+  ],
+  [
+   "news",
+   "isthememorymarketfacingreprici"
   ],
   [
    "news",
@@ -896,18 +904,6 @@
  ],
  "night": [
   [
-   "“Even a Data Center Under Construction Has Ground to a Halt”... Nvidia Plunges 5.5%, Samsung Electronics and SK hynix Retail Investors on High Alert [Money Signal] - 파이낸셜뉴스",
-   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGeXloVlVUNmlOazNHRk5rYklMVlZkTXB0RU4tMFVCaFdua3lnZUhBTlEzWkFxR1E0cnpKRzVOZFpZQkxWdmR0TjhBYnd1dDVHQ2RtMU13R24?oc=5",
-   29,
-   "12/11 18:29"
-  ],
-  [
-   "Nvidia Vera Rubin leasing plan targets chip smuggling - Howl.Link",
-   "https://news.google.com/rss/articles/CBMiO0FVX3lxTE96N1c1cDA0T3BaV0JBcVd5ZkpFMVF1TXVRY2xYSjhZRUR2UzQtMEhfenpkQTlDYzF6R0Fr?oc=5",
-   10,
-   "12/11 18:32"
-  ],
-  [
    "Nvidia Shares Fall 47 Percent Amid Leadership Crisis - cwibc.co.id",
    "https://news.google.com/rss/articles/CBMia0FVX3lxTE93djVrRHRvMFdFME5ucGZhQlVCaHZwX0g1azZFYjRtSnJqemVrTGhnbGIyT1RwdF93a0dJUElJanU3eUJWWFZDU2h4UTdMd0dNNWNLakhnbktaVVFEcW1fN0dZVzF3NUNybnBV?oc=5",
    8,
@@ -1014,6 +1010,18 @@
    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRkZtYU1Cb2NrRkNsWi1admQzYkpzRy1Fd3FEbGpQSVBzZXJFMjN5TnFseXRIT2k0RTNpTlBMOVhPQ3E0dW9rYW5ZcmVGYUd0bC1tQldXV01lWVRRa3MtMWpWcFNpQzZFc2c0cm52eFJlRkNyRV9WRmtvblloaUYzOXo3VWhQVldiOGU2cFBKWHFZT3djV3Rr?oc=5",
    10,
    "12/11 19:54"
+  ],
+  [
+   "Hyperscaler Capex Was Set to Grow Nearly 40% in 2027. Joe Terranova Says “Cut It in Half.” Nvidia Feels It - TIKR.com",
+   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOenlDNkpEUXZkdnY1UE5yckR4X2p3VDlkbGR2VUFaaV8wb1BRelI1OHJxdjlNdFFsWmZwc3duN2d3bHNraGQ2TEluWmVmZkVRWXVBLWd2dktDOXNONlk5M3BMV3cyZ3JDbndRc2IzdlVkaFRCNmtSZTdzTGw2SEJJamI3RmZtMlBmXzNzUXZkUlhfTktVRUhYNXM1ZkdlR0Q3UldkSGRqaktwYkJTZjBlbG9ibUYzR2pUSGdJazVlQXNKQU5rMnNhVm9UU3lJNDl1MlRvclVZYXV1SFpvcUF6LXN2UUpYUFFWUGhmNXRWVEJwS1ZjcndDTmRmTG8?oc=5",
+   4,
+   "12/11 20:00"
+  ],
+  [
+   "Is the memory market facing repricing? Elon Musk and SemiAnalysis share a bearish outlook, deeming 90% gross margins \"unsustainable\" as customers begin to cut back on allocations. - 富途牛牛",
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTER4S19nQ3NRN2dkcjNpX2xHVnpBZXBKQV8yR1h4c28wY1ktYlplVE5QSzQ2aWdWVTAzcHpVX0Zsc2M3RUxoMHhSczM5SV9qQ2F0ZUFfcWRVZERjZnpzNWE2TWM1T2hPSzVIWW1pOGhMendqSHhWVjctUHZVRHFsajM2bUFlc3ZCQWtyV2prbUM0OG9SREs3aFVSUFA5aVB2NjBnTDBnak8tSlE?oc=5",
+   3,
+   "12/11 20:00"
   ]
  ],
  "avg_fh": null,
