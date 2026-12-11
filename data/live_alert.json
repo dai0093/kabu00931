@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T01:00+09:00",
+ "at": "2026-12-12T01:03+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -567,6 +567,10 @@
   [
    "news",
    "goldmansachsplanstocutjuniorhi"
+  ],
+  [
+   "news",
+   "nvidiaslumps45frompeakevenasre"
   ],
   [
    "news",
@@ -1139,12 +1143,6 @@
  ],
  "night": [
   [
-   "U.S. Stock Market Movements | NVIDIA to Change Chip Supply Model; Dell (DELL.US) Falls Nearly 7% in Early Trading - Moomoo",
-   "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbmo5VThrSGR4eFlCd0stRnBWSUM0Y2ZvQnZWcXJLZGJwNFpBYy13OEZ1VlF2cDZjMExNekRKUHFHMjlBT0sxdTlpSDFWekwtZHg5TzJUcFZ3YmZGUi1ObUlNajUwOERpdzdFRWpMN1NFNkV2NGx1UEVuT09NckhPaUx4RE5nM2FvYVRIWUcyMzRXNkJhTWI3bGM2ZTlHQi1xY1EwQktXSQ?oc=5",
-   1,
-   "12/12 00:10"
-  ],
-  [
    "Nvidia Faces $31B Revenue Shift Under Vera Rubin Rental Plan, StoneX Says As It Cuts Price Target - Stocktwits",
    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNM1RfdzhwYnQ2UnJ1cjc1ck9IdEVxZ1oxd2hBLVVLa3lOQWFfSzAxc0VTZlBKUFhsZFNaMzNrQjBtRHFiN2pfX3E1UHdHM0prTFQ4b191UmltLUFYbk1yWWtIQmZVbmxxUUZqUWtLNUwyN0RobGtIblN0V3RqT0RjWXI1dUcyeFBmeHZsRlcwSDBHMG5KaUdDNTItN1haVS1xZTYxX2MtOGRaTFR1eG51c0VOQTZGZEhOZWNDRVN3d3BjaWNEay1JNVB4d3lrdHk0NmRxbUhxLVhhcERfZXpEV0dxRXJsX0tVbmdaZnBtdlEwdXM?oc=5",
    8,
@@ -1257,6 +1255,12 @@
    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeXNSMWZRRVJXOG1fQjRwUVhPWS0wc2RvcUF4akdJMGREQWI4Sm40eUtZWFN5TGxqMG1fd0VTUHZPanA3ejhvd0RFZlVKcENMSXhDV3VOa1NsWVFBZVU0REZ6cVRKbF9PZGxxbl94UGk0NThhMnVWbUc4QnNVOGFOYUd4R2VCd250SlU2ZWhXVFpqUms1eVRRdWxDQXl3VkJjM1ZfeE03c0N6aXBNOE1PSkc5ZHptMzB6TmVn?oc=5",
    6,
    "12/12 00:57"
+  ],
+  [
+   "Nvidia Slumps 45% From Peak Even as Revenue Doubles, and the Market Is Repricing the AI Trade - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvZHdxQl90LUpfbzgxTnE1QXpMWHoxekZNQklzZk16VEFrT21QZENPXzY2LVNqTExqZUdScEJ0Zkx6TEs1V05UZHRNZHAwRU40LTBjQzFIbjUyZnZmSXZFWEdaOXItQ3g0ZERIU2xrTnI1YnF3M0E?oc=5",
+   8,
+   "12/12 01:03"
   ]
  ],
  "avg_fh": null,
