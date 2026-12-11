@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T00:16+09:00",
+ "at": "2026-12-12T00:19+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -1010,6 +1010,10 @@
   ],
   [
    "news",
+   "nvidiasharesdropbelowpricebefo"
+  ],
+  [
+   "news",
    "lenovostockusitcpatentprobecov"
   ],
   [
@@ -1082,12 +1086,6 @@
   ]
  ],
  "night": [
-  [
-   "Here's why five consecutive weeks of memory spot price drops isn't making DRAM cheaper to buy - PC Gamer",
-   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb0pYVkYzX09fc2pfOVBrY0loNWFPVlRXYnlTQi1pWnBFYnk4M05FdmxPb1ZqLVVIV0hBTDZTWnhiblpJU2lhUmtBLW9ES2ZxdXVpUmdkSXVmTDZBRW1SZ0d3NU5tTC1Qam11VWtvcGxqR1o2V0tfYTJjSUV2ay1yTEgtOFdTN3NMeEdPeXF3ZU9UTS1ZRVR5bGF3MkFqVlhoYUxablkzeHBpWmxUd0xpLWl0c2xPRTcyTUNGWFI0RGhhRnhtQVZYNWRiR2ZZUk9TSU9PRTVyYzYxLUxoYmc?oc=5",
-   9,
-   "12/11 23:29"
-  ],
   [
    "デル株安、ネオクラウド支出削減とエヌビディアの販売体制見直しが1,320億ドル規模のAI受注残を試す - BigGo ファイナンス",
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oNjg0MVZ3YVMxbVBpTnpkcTEyVzE0akphT2VrbjhBOTZsa0VNd2JhSTNud2VrTjF2Y3FrVnNJUW9ieGYxZXBOQTNYcWVHRzlTWWpOWkFYaEI4YzNuSi1zU1pkZnA2X2FuZDhRZDJUSmxua25p?oc=5",
@@ -1201,6 +1199,12 @@
    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzMwdTJlYlhmV1FxN3Jwel9zcHhTell4R25KVHRjQVNxMW1Vb21qZnRJY1JESUNaZlNGWW1hR0tHVVljV3d6RW9JZHBQc2tMUldyVUotekxlZm1NQW9ubE9Edm5JMVFacVpQd1RNZnpNaGhCVnpfVmF3ak4xYVlBdGIxMEpuWlNBekFWemRTb2pHSE90azExZg?oc=5",
    18,
    "12/12 00:16"
+  ],
+  [
+   "Nvidia shares drop below price before CEO Huang's return -... - LBCI Lebanon",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1k5NWtxLVRnb3E5RDVLSzJBMDNpbkgwTFhqQXZFT21RbHp1ZnF1SS12dG5lbTVYLWVkaVlEU2F0ZDNxeGxTMUxUdzRGaDZ6UDYyNGRQLVdIcXV6YncxelBEY3JlR2hDMnl4bExPZDUtcm1YMFZ6cHU0SEkwbkZNQnZsYWpZQXpuTmxYeVZMQjJMbFdSWktKSWkySWZJS2pBZGtSa01wdVVDZw?oc=5",
+   5,
+   "12/12 00:19"
   ]
  ],
  "avg_fh": null,
