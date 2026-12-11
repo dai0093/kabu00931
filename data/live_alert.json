@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T17:26+09:00",
+ "at": "2026-12-11T17:29+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -90,6 +90,10 @@
   [
    "news",
    "日経平均大引け急反落ai半導体を中心に売り優勢12月11日株"
+  ],
+  [
+   "news",
+   "samsungmaydowngradethegalaxys2"
   ],
   [
    "news",
@@ -764,12 +768,6 @@
  ],
  "night": [
   [
-   "NVIDIA to retain ownership of AI servers amid smuggling concerns - NewsBytes",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTTBiRFdqVFJqaHBoOGNHaUZ2WWZDTTBnM1BYeGRVTU1jWG8xa1VYcXc3dDYzZTB0TnllZTd5WXkxUHdJbWpOUV9zVTB0RXZ4NmcwbTlvekx4cnhKUU5MTUZpRjBuWlVDU2ZqVGpPNHZ6T1hJMnNWVjNNcC00R2VmdTdzczZVRlpSRVNKQ1pyV2hvVy1IZmF5bjlzYzgxNGVoeHFUbWJ0ZGIwSUV0YVUzbkZqbE0?oc=5",
-   4,
-   "12/11 15:42"
-  ],
-  [
    "AI crash hits D-Street! E2E Networks, Hitachi Energy, other AI-linked multibagger stocks drop up to 5% ami - The Economic Times",
    "https://news.google.com/rss/articles/CBMiogJBVV95cUxObGwzdlZsZFh4LVg3S3ZVSFYyaHNwZG1yVVhDeC0wS2xXWEVyOFBkVjZ1TmU0Mk1GM0JaSzdsM2xZaVh6OGlQQVhuRHZZUFVkZUlrSGNzNnpZWXVhN0FCcjk1TjJONlo5OHRPMmVLUVU0VGVUSjJGZlRObFdWeW1Gc1RVSjdrdFRzU1I4VWR1b3RKWnQtU2pxQTBmaUF5ZzRwSHY0ZTF4SXVJQ2tpRnhQdjdnSURGdUxkcE1fSU53bG0yR0hveC1ROHdMdXQxeVh1dnlYWGRua0JzWjFvVkpjNmNMaWFtUUVxcTlZaHdGeFVnMmtCOW5HbnItS1ZNYWF2b3l0bHU5NnBESEQ2WFVVdmFuZ09TRExIRE0xb0NDNndtd9IBogJBVV95cUxObGwzdlZsZFh4LVg3S3ZVSFYyaHNwZG1yVVhDeC0wS2xXWEVyOFBkVjZ1TmU0Mk1GM0JaSzdsM2xZaVh6OGlQQVhuRHZZUFVkZUlrSGNzNnpZWXVhN0FCcjk1TjJONlo5OHRPMmVLUVU0VGVUSjJGZlRObFdWeW1Gc1RVSjdrdFRzU1I4VWR1b3RKWnQtU2pxQTBmaUF5ZzRwSHY0ZTF4SXVJQ2tpRnhQdjdnSURGdUxkcE1fSU53bG0yR0hveC1ROHdMdXQxeVh1dnlYWGRua0JzWjFvVkpjNmNMaWFtUUVxcTlZaHdGeFVnMmtCOW5HbnItS1ZNYWF2b3l0bHU5NnBESEQ2WFVVdmFuZ09TRExIRE0xb0NDNndtdw?oc=5",
    9,
@@ -882,6 +880,12 @@
    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOckFFaElsS0FBVGNTcVZlQmlicWx5a1dLM1RCekJjeEVOa3ZqbnNqc0YzczU4U2RrNk1jN1ZvSy05RURhS0ZadXhrYTFHT08zYkhYMEV0Ulo0VzVYYjBPaU1tV3lqR3YyUUJnTDFZaDZmM1F6cVJUeG5RQ19UVmJvV01McGliRHZRMkhycmZhazJGVmgyNEUyWTVDRGZzMXdsQlM4SW1BcDNLX1NmcnRIa3VfVUJvdw?oc=5",
    19,
    "12/11 17:07"
+  ],
+  [
+   "Samsung may downgrade the Galaxy S27 to 128GB storage to avoid a price hike - Gizmochina",
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdnBVcEZFcTJjUDF0ck5CYkZkdUxyNTc3S3c3aEtNblc0bkU0bzU3cG9qM0FQdkZKVGc0ZEt3OUh5X0V3S2UzMlNmcXZoanVlc08tRWpYNTRHQ2VyclhyeGZfYkp5QVlTdnMxb3RYY1VJb1ZuVGZvRzRIX09TX3ZSNmJPc1NlWVY4ODAtZjZ4b1hfSkU5VC1La29Ya0MxVjZRYXNXWEZHMllSUWFGak5XV3RieFU?oc=5",
+   4,
+   "12/11 17:29"
   ]
  ],
  "avg_fh": null,
