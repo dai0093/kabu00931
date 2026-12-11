@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T02:44+09:00",
+ "at": "2026-12-12T02:47+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -1050,6 +1050,10 @@
   ],
   [
    "news",
+   "amdsharesfall69to407asteeperdr"
+  ],
+  [
+   "news",
    "2tbsamsung9100prodealshaveshun"
   ],
   [
@@ -1239,12 +1243,6 @@
  ],
  "night": [
   [
-   "Nvidia filing flags probes, lawsuits and export penalty risks - India's News.Net",
-   "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTHd3N25LWEJBMlNVQzFoaU5FWUlWa1FQb2lBT0ZYMTlkakE1ZXZZNTNfWmpQN3locXdHazlTZkJoN2l0RW5jRkJ2Sm9ZcEdrMmlOeS1yaUcyVEFwOWpmcVEwbEJfS2N0cnlfLWRYVWtBUmd5Q29hQ2hCZXRnR3RJV1lPbWNQYzA2cHBtQVdHeXFtZjdIWi0yRk1zaVpyM1RNYmg0VA?oc=5",
-   2,
-   "12/12 01:22"
-  ],
-  [
    "Nvidia Cuts Jensen Huang's Annual Pay To $1, No Bonuses Or Stock Awards Through 2028; Here's His Salary Then And Now - IBTimes India",
    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMFRBdGxMNWhkSUt2aHd5ejZXeDFvQ3MzdmtBSGtENURWQWdTOEJVNFpCRWFOTjRKRkowOEN1MzlVMHRmOXNqRFlOenBoNHBWWTFrTzlxbnB3eXVlRk82RTVmWHhhSFZJMkNMUkNmWkdJZU4wN2d6Uk1vemtoaktWUm1YNmNjbU94eHA3UVItN2M1c2RUdE85SHRjODVFcGRXUVgtSDAzNTNydFFIamFLUlg3ei05OUNVaFlTbk5OSmNkWkU?oc=5",
    5,
@@ -1357,6 +1355,12 @@
    "https://news.google.com/rss/articles/CBMixwFBVV95cUxORVY2VlE3Um9xNUlDd0docTNWLTZlSTlrVWFxSUJqc2ZnWmR6RktrU0xUcWJjVEhqdUVZWS1LRkl3SEVBLXIwdndrc1RWY0E3YjYzN3VTZ3prN0ZHQ2E0NS1GNldIMkNZdHFIS1dCQ2NxNkdjSzZuTDd1WjFMQnlETWR2eFFMS29ZRG1oZm80MVNCWGs3V0xXTWtlbWxVdkVjNGxzbUExQXFUdEZtd2ZDTHhhcUlmbFlhRDV6S1hKelVYdnZISV9j?oc=5",
    8,
    "12/12 02:44"
+  ],
+  [
+   "AMD Shares Fall 6.9% to $407, a Steeper Drop Than Nvidia’s - FinanceFeeds",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMVFlYndLcWZzNkEzVmYtWkJlRW9iTzF5bDJpeTJORm8xdl93TE9ZazNlYzVIN2w3QW5LQ2hOd0R2d0k0SW1aX2sxbzIwVW40SFFMbmVEVnRlaG95dzdoRjlyV3lQeHBScTNaa0R5emg5bUVXNFVQT0M2dGJQVGc5MUZ3RE1uLVE?oc=5",
+   4,
+   "12/12 02:47"
   ]
  ],
  "avg_fh": null,
