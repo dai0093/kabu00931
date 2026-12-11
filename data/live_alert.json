@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T18:42+09:00",
+ "at": "2026-12-11T18:45+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -134,6 +134,10 @@
   [
    "news",
    "jensenhuangtakesa1paycutasnvid"
+  ],
+  [
+   "news",
+   "furtherselloffintechstocksasan"
   ],
   [
    "news",
@@ -828,12 +832,6 @@
  ],
  "night": [
   [
-   "Global stock markets tumble on AI concerns - Traders Union",
-   "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOEdBWncyX2g3UDVTcFp4MmYtWE54Tl9TWkw0R2tKMlZsa0VoUFBCc29ESWJYc2hyX3ZqR0JVZWFFUXBNS0lBVWpjV2JDNk1iS2hSWEF2eDJwaEkzajlKTGlHVEpXVEpteE91N3JTWWNwVFozNmdqYWhmM0FWZ20yVjBYanBDdGRRa1hXbFYyQzRaODg?oc=5",
-   8,
-   "12/11 16:51"
-  ],
-  [
    "Asia’s stock markets plunge as AI, interest rate fears rattle investors - Al Jazeera",
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMG9jNG94U1VwcjlHd001TmQ2Zk9BTTdmRlZUV0wyTXc2Y0szRUtDaEF3RVpQZHpQNEZLc0pRaFpnOS1zMFBOa3RGRmdnbVdhSkJuUG1COXdvc3I1OUo2QTVZVlJud1V2YXFLOUpBdWFlN29CMHEySmw4UGVVNW4wTVFVencyMjExUlJNMlhmejNPRE9yaVhfTWJ0ejFjeEJKeXVBT0Z1ZndFTGdKS0lVcTBISmLSAboBQVVfeXFMTlhpNlpYM2puWXVGRW80TUlXUHFmTXBlM19vb2NUSE9RQnNUd0ZDSnJLblZ6NEV4aUh0TExXU2hVWnRSZm9pbVVvX2dQNGdXZGhNYlRXY1RjVXBFQjB5VndQTzUzbFFYUXV1Z2laclNkc05vYm9jRlB4cDZhLVR5SVRsRGQtVXlpQXcyaHdmTkEzMXRJdTBwSXVlOFBGUWJhTGh4eHdiT1dMQmdKQnkzSE1XLVJmNm1IMjdn?oc=5",
    4,
@@ -946,6 +944,12 @@
    "https://news.google.com/rss/articles/CBMia0FVX3lxTE93djVrRHRvMFdFME5ucGZhQlVCaHZwX0g1azZFYjRtSnJqemVrTGhnbGIyT1RwdF93a0dJUElJanU3eUJWWFZDU2h4UTdMd0dNNWNLakhnbktaVVFEcW1fN0dZVzF3NUNybnBV?oc=5",
    8,
    "12/11 18:32"
+  ],
+  [
+   "Further sell-off in tech stocks as anxiety grows over the future of AI and oil drops 5% - Newswav",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTmN6N0k0bnZ5S3NSQ0pEVG5FdURBXzg0SkN4cGh6d1NEUjJuak1zYW1mZWdPYnItb2VWUk93c2VqRERBR1VSZ0xXQWhBcm9TZDlHeFhVSDFhRnQ2STBXc3hQdWRSbngtQkdIYUpzU0tnTGc5YlZ4d19Ob21kSmdkbEc5UTd1RVluYkllZzlRdWtrb0hzSXJZSkc4Q3JYQWpyTWxNbU5hRXdqY0ZIMUNSTk5UZV9RUQ?oc=5",
+   25,
+   "12/11 18:45"
   ]
  ],
  "avg_fh": null,
