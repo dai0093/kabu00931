@@ -1,6 +1,14 @@
 {
  "start": "2026-12-11",
- "curve": [],
+ "curve": [
+  {
+   "date": "2026-12-11",
+   "value": 7000000,
+   "value_def": 7000000,
+   "target": 0.0,
+   "nikkei": 7000000
+  }
+ ],
  "trades": [],
  "closed": 0,
  "hit": 0,
