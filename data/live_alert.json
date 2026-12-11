@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T01:03+09:00",
+ "at": "2026-12-12T01:07+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -602,6 +602,10 @@
   ],
   [
    "news",
+   "nvidiaownershipplantargetssmug"
+  ],
+  [
+   "news",
    "nvidiacutsjensenhuangsannualsa"
   ],
   [
@@ -1143,12 +1147,6 @@
  ],
  "night": [
   [
-   "Nvidia Faces $31B Revenue Shift Under Vera Rubin Rental Plan, StoneX Says As It Cuts Price Target - Stocktwits",
-   "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNM1RfdzhwYnQ2UnJ1cjc1ck9IdEVxZ1oxd2hBLVVLa3lOQWFfSzAxc0VTZlBKUFhsZFNaMzNrQjBtRHFiN2pfX3E1UHdHM0prTFQ4b191UmltLUFYbk1yWWtIQmZVbmxxUUZqUWtLNUwyN0RobGtIblN0V3RqT0RjWXI1dUcyeFBmeHZsRlcwSDBHMG5KaUdDNTItN1haVS1xZTYxX2MtOGRaTFR1eG51c0VOQTZGZEhOZWNDRVN3d3BjaWNEay1JNVB4d3lrdHk0NmRxbUhxLVhhcERfZXpEV0dxRXJsX0tVbmdaZnBtdlEwdXM?oc=5",
-   8,
-   "12/12 00:10"
-  ],
-  [
    "Neocloud Spending Forecasts Fall 40% In AI Reality Check - Forbes",
    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSWtMajBSSkVwcHlQUXROU2Zqc3hTVFBJOFZBbVpSb19BcUZhYllSXzZnLWU2dXR6ci1nc093eWFRV3hvTlFUeE1BNHBwMkdja1pSR3hrdHZtbWRac0VubEwwR3VPdzRJYkJoZDFPajhZVEZIcDFqMUh4bWdwSWJRWXVoYlNZdzJBOXNGcUVRTW4zNC1Pcy1wSzNzZ01tdFdaTXl2VmQ0eEt2Wmc?oc=5",
    10,
@@ -1261,6 +1259,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvZHdxQl90LUpfbzgxTnE1QXpMWHoxekZNQklzZk16VEFrT21QZENPXzY2LVNqTExqZUdScEJ0Zkx6TEs1V05UZHRNZHAwRU40LTBjQzFIbjUyZnZmSXZFWEdaOXItQ3g0ZERIU2xrTnI1YnF3M0E?oc=5",
    8,
    "12/12 01:03"
+  ],
+  [
+   "Nvidia ownership plan targets smuggling to China - Taipei Times",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BOXlxYklvb1JyMHpjMnpLUHVqeUVlMFJkOEpfd0duNlJGVXRiVGpURE42RGNLLTAwOTgtQjloQ01rMDEtcHJJejdBX1VxcFFnQ0NwblVSS1BJZjVSaThHLVJfQTNwRlIyWGRmNGFqNHhCb3ZxQ2c?oc=5",
+   6,
+   "12/12 01:07"
   ]
  ],
  "avg_fh": null,
