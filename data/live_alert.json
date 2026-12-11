@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T01:25+09:00",
+ "at": "2026-12-12T01:29+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -782,6 +782,10 @@
   ],
   [
    "news",
+   "aidatacenterdelayspressurenvid"
+  ],
+  [
+   "news",
    "nvidiastockpricetargetcutto200"
   ],
   [
@@ -1171,12 +1175,6 @@
  ],
  "night": [
   [
-   "NVIDIA (NVDA) Price Target Cut as AI Stocks Face Earnings Reset - GuruFocus",
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHBBR2lGbUk0cTNsdUp0MjZ4bTljbWJCUXZ5b3kwbjg2MDFqVE9FR0lRUDBFM1JhRlRmekk5Wkk1bHRTX0ZFT1l5VG5tZ1NsM0xrRVlHWTB6WHQ1R0RzTnJGdDBwNkM2alNvUXA0ZGlWazVxZ1MzMld4cDJ6VHdaMjB1ZXhTQjVBMmJyemRUSjZUOUllbngydEdpX0VFNXZab3c?oc=5",
-   1,
-   "12/12 00:22"
-  ],
-  [
    "US lawmaker asks SEC to probe Huang's return to Nvidia - Breakingthenews.net",
    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmtSRjVPR3lGeUYtVmRpVnB2QzM5cEtqbktUZndNVlNXTEZ2UGo1cUN2X2RRUk5uVmNSU2cySzJCM0RjUXVfRmo3OWdLODdzS2gwNVBHWjM1Nm5McGJGTWR5YVVJUTN2NHpUTTdiQTFtbTZEZzNNLXV4aEtEUU1vU0d0d3VVTWxfQWxiV2NiRFZEaVFUaWhjSUFhaXRYTkpk?oc=5",
    4,
@@ -1289,6 +1287,12 @@
    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BN1d5aWhpV0YtR0VVRUZ1RTdkaUQ5T1dzV3oxTnphZWg3RWVpVXlsTTNTRGpBUEprWF9BNmxKYmd6OGNYZTZJWWFyNHVmTTNBemMydkNzXzVkRGxPRzAya2hkdHd4eVhfa19lZjBZWEdORXZienJV?oc=5",
    10,
    "12/12 01:25"
+  ],
+  [
+   "AI Data Center Delays Pressure Nvidia and Technology Stocks - Limapagi",
+   "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aREdpTkY1Vml4LW5fQ1k3dkMwei0xc3l6Q2VXYW9yYnBJdzFwX3VJdENvcHNwWjJHS05ZbXZuQ1lDbkkwMW0zSzd1eWNQX3FrSDRCS2JJN2hSMHdyYVpvU0ZtR0FIQQ?oc=5",
+   9,
+   "12/12 01:29"
   ]
  ],
  "avg_fh": null,
