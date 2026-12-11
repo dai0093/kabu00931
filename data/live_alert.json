@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T16:26+09:00",
+ "at": "2026-12-11T16:29+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -82,6 +82,10 @@
   [
    "news",
    "constellationenergysinks12inam"
+  ],
+  [
+   "news",
+   "日経平均大引け急反落ai半導体を中心に売り優勢12月11日株"
   ],
   [
    "news",
@@ -218,6 +222,10 @@
   [
    "news",
    "affordablessdpricescouldbehere"
+  ],
+  [
+   "news",
+   "キオクシア株8安22兆円の自社株買い発表前を10下回るcry"
   ],
   [
    "news",
@@ -788,6 +796,18 @@
    "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPX2Q3dE5mS0xta1EyTExuRlB3TmdmcjFJWndxQkpOdGhZMUtxZksyY3lVaXhBbXRFNUNybE9rTW1uT0F4SkhhcnduY0F5bFptdmRpXw?oc=5",
    7,
    "12/11 16:20"
+  ],
+  [
+   "キオクシア株8%安、2.2兆円の自社株買い発表前を10%下回る - crypto-times.jp",
+   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tT1daTkU0UHlCNU9Uakg4bzBIWWQ0Z1djV2NNd2RhWjZZekpKSmxQcW9yVWV6ajZreDc2RWxlYWVlOG92QXNaY1Z2QUk4RXlYMFFwRTU4QlFsdnF5ajNB?oc=5",
+   4,
+   "12/11 16:29"
+  ],
+  [
+   "【↓】日経平均 大引け｜ 急反落、AI・半導体を中心に売り優勢 (12月11日)(株探ニュース) - Yahoo!ファイナンス",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUm5hQl9kTWplRExwc01LZnMxR0NMVGdfWVdzSnRXRnAyOEdLTWxydjNXSEJ0SVdKWE9OWnFWdUlacEJESHlKUzBUaEtKNkk2YVhVNHFCd0gydG1lNHFFdDFNNDJVc0FDMDBoemRtYkVkY1VWeVF4Y2ZkMVRfQWpsajAzdFpkajg?oc=5",
+   3,
+   "12/11 16:29"
   ]
  ],
  "avg_fh": null,
