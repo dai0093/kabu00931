@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T01:32+09:00",
+ "at": "2026-12-12T01:35+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -327,6 +327,10 @@
   [
    "news",
    "nvidiawarnsitmayfaceexportcont"
+  ],
+  [
+   "news",
+   "oraclehascrossedbelowmorethana"
   ],
   [
    "news",
@@ -986,6 +990,10 @@
   ],
   [
    "news",
+   "dellfallsnearly8amidnvidiassup"
+  ],
+  [
+   "news",
    "marketchatterchineseexecutivec"
   ],
   [
@@ -1175,18 +1183,6 @@
  ],
  "night": [
   [
-   "US lawmaker asks SEC to probe Huang's return to Nvidia - Breakingthenews.net",
-   "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmtSRjVPR3lGeUYtVmRpVnB2QzM5cEtqbktUZndNVlNXTEZ2UGo1cUN2X2RRUk5uVmNSU2cySzJCM0RjUXVfRmo3OWdLODdzS2gwNVBHWjM1Nm5McGJGTWR5YVVJUTN2NHpUTTdiQTFtbTZEZzNNLXV4aEtEUU1vU0d0d3VVTWxfQWxiV2NiRFZEaVFUaWhjSUFhaXRYTkpk?oc=5",
-   4,
-   "12/12 00:29"
-  ],
-  [
-   "Elon Musk Warns of an AI Data Center Debt Crisis as CoreWeave Bonds Yield 16% and Nscale Pauses - FinanceFeeds",
-   "https://news.google.com/rss/articles/CBMieEFVX3lxTE4ydGx1YVdxYkZwbmlFZ2JENmNyLUd5RmtqaHpSemkweXBBWGU2MG51RVBMMlRWMThnb012bGtiRV9hVDZTR3VxMF9lQ29fenNteHRmRjQzdXBIY1RzQzJGMGhYNVEwUmdxMmZJa216OHFUVE5XMlZCcQ?oc=5",
-   26,
-   "12/12 00:29"
-  ],
-  [
    "Mizuho Cut Its Oracle Target to $250 From $320. It Still Sees 158% Upside - TIKR.com",
    "https://news.google.com/rss/articles/CBMinAFBVV95cUxORW9qd2wwVEhqS0x3VGN3SzZxUE8yUjJJY3RiMGR2WmNoREU1UFo2SkVoRDZuVGNKSmxXVmxxSnVPOHlqVHYxZEcyb0RZQjJGQTFSSGl3VElyUTZibnJvbzlBYl9RMTlFaHE0SEZXNWVvYV93Q3lzTTduVXJJOGFwREdFRXhiSVJoMTdxQk1yZ0Zha3JWdkNWMzYxdHg?oc=5",
    1,
@@ -1293,6 +1289,18 @@
    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aREdpTkY1Vml4LW5fQ1k3dkMwei0xc3l6Q2VXYW9yYnBJdzFwX3VJdENvcHNwWjJHS05ZbXZuQ1lDbkkwMW0zSzd1eWNQX3FrSDRCS2JJN2hSMHdyYVpvU0ZtR0FIQQ?oc=5",
    9,
    "12/12 01:29"
+  ],
+  [
+   "Oracle Has “Crossed Below More Than a 50% Loss” This Year. Its Credit Swaps Say It’s Not Over - TIKR.com",
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSlUyckJoT29WN2VRazB2NHZiTlQ1VGdvOFhCWnVlNWt3bm1RUFZvQ3pmNHB3WWlZcVRHTHQ2VWlPaWU2OEZKWkNqbDBtR0l4X01NV054MndrdkVKZGwwN1JTUTBtR01XZUo1c3h2N1FpZzdoWW1sSURnNm4yUW1PcjNTY0Z0Zkx2WlVfdHNkYUFPaDUxYkJmWHcwX0dMcER5alZ3eFdFMTE4bE5YR1liZEpWa1Q?oc=5",
+   1,
+   "12/12 01:35"
+  ],
+  [
+   "Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlook (DELL:NYSE) - Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnVzbkpqRDFnVmFQWmZRdExST05kZWZ3RTROdm9Ta3BkaDR4M1pvQzVnSGRieXljUlg5TkRmNzNqX1MxMnB3YXpzUVZTWmU4aTNQbENOYXF2WXUtRDBiTUlFM0VIM3Q1WnRFbVUtaXRLcWdwOGxHb3RHaTF4MTZTN2dJdjlMSU9LLVlXYktBUk9EampZd1BIR3F2VDdmLThERHZ5eVNEOENPam9aLWR3?oc=5",
+   4,
+   "12/12 01:35"
   ]
  ],
  "avg_fh": null,
