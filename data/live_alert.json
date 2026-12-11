@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T02:03+09:00",
+ "at": "2026-12-12T02:06+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -398,6 +398,10 @@
   ],
   [
    "news",
+   "a65yearoldwhobought1000microns"
+  ],
+  [
+   "news",
    "mizuhocutitsoracletargetto250f"
   ],
   [
@@ -695,6 +699,10 @@
   [
    "news",
    "usagenciesinvestigatenvidiaand"
+  ],
+  [
+   "news",
+   "topmiddaystoriesdellhpesharesf"
   ],
   [
    "news",
@@ -1166,6 +1174,10 @@
   ],
   [
    "news",
+   "stonexscodyacreejustcuthisnvid"
+  ],
+  [
+   "news",
    "ssdはまもなく値下がりramは様子見nand価格が20急落"
   ],
   [
@@ -1206,24 +1218,6 @@
   ]
  ],
  "night": [
-  [
-   "NVIDIA Leases AI Chips to Block Smuggling to China - 조선일보",
-   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdlB5MzdMNExkamVXVzc2NXdJUlZlTG51RkFaZ0FrM2dyNXJDQkdWUHlwZXNWRFFRN0JrZ3paYk9iQTRub1ltc0NGZGVtdnhNZG1KSy0yNEZJN3JYSnZqMGZSQlBwSTJ5TEpxbFE0TTI3bzlSc2RLaVYtak5lRGZ0bnNwWklwLWRF?oc=5",
-   1,
-   "12/12 00:51"
-  ],
-  [
-   "Nvidia, Chip Stocks Rebound Before Open After AI Selloff - Dawan Africa",
-   "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcWxDV2gwNURMNzNkTHNHNmZaNE42ZVoxV1RfRGhISkVUTXI3YVVTX1dCSEJ6X25PbDNVSFdBeGRFbVl4aU5OUFk4NGJFbG93SWUxTkNMdFZPM25HM2Y4VDBJOVdkY1hPTm1vRWlFVml6THVBWG9zWnFIZGMxWGhiRHRtMnl3UXgzdk1QSzV3?oc=5",
-   2,
-   "12/12 00:54"
-  ],
-  [
-   "Qualcomm stock: Duggal warns memory costs may curb demand - ad-hoc-news.de",
-   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeXNSMWZRRVJXOG1fQjRwUVhPWS0wc2RvcUF4akdJMGREQWI4Sm40eUtZWFN5TGxqMG1fd0VTUHZPanA3ejhvd0RFZlVKcENMSXhDV3VOa1NsWVFBZVU0REZ6cVRKbF9PZGxxbl94UGk0NThhMnVWbUc4QnNVOGFOYUd4R2VCd250SlU2ZWhXVFpqUms1eVRRdWxDQXl3VkJjM1ZfeE03c0N6aXBNOE1PSkc5ZHptMzB6TmVn?oc=5",
-   6,
-   "12/12 00:57"
-  ],
   [
    "Nvidia Slumps 45% From Peak Even as Revenue Doubles, and the Market Is Repricing the AI Trade - BigGo Finance",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvZHdxQl90LUpfbzgxTnE1QXpMWHoxekZNQklzZk16VEFrT21QZENPXzY2LVNqTExqZUdScEJ0Zkx6TEs1V05UZHRNZHAwRU40LTBjQzFIbjUyZnZmSXZFWEdaOXItQ3g0ZERIU2xrTnI1YnF3M0E?oc=5",
@@ -1325,6 +1319,24 @@
    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR1JBb3kzc2ljX29ZLW0xVndKUWppRXRwblBWN3ZuNEFmVmZRRDdXUGdNTkswT2pNVFBPWjBkVnozcUhHeks2dUZoZ0VvdHV5UV9JWHN2ZmpHYUc1VS10d1VfQXotZWFlMmFraVVfNWMzSXVYQ2RpM3pNVklNN21XcC1KUmNMeWI4eFkzZi1vQUVvcTN0ajRUSkRuT3FqVVhXdnVLQnE1RW82NkRjY2JaM3dLcHUyUGpDTngwazNPbEN3U2NIeXluc2w0WlpmV0dOSGZDeHdxSHFWcGJ1OHRQM3FEWndzaHkyYTJhQVVB?oc=5",
    1,
    "12/12 02:03"
+  ],
+  [
+   "A 65-Year-Old Who Bought 1,000 Micron Shares at $264 Just Watched It Shrug Off a Qualcomm Warning and Climb 7%. Here's How Much His Gain Has Grown - 24/7 Wall St.",
+   "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWFlqNjR3X0dXcUdqbDVseU10VTVrVFp0dFVuM01Vdjd3Sy04ZERadnpiWlF4RWNUMGRFZ3RwcUhGMEUtT1NXOUU0MW1jTWVsTTk1b1JBYS1YY1g3UktUaUFmUEZFbzN3aUEtMzFRSXhqMkdsMmxtcERCUDZ1ajJrS0Z3NkxyTDVOTTZ6QWYySm5hVFRmQ2ljNUxWZ05HTDFXMXBYOGZKT3VyelZLTElORmxnQk5tOWpZSExuSFluWGJIdG1OU3p5b0R4a1QzN3p6RVZsdGtERVVIdmF0ZGNZRENaQ0VybWZTWDJ2eFVOVTZ0a2Ficzc0NWxaNFlKVHAzUzNLNm9ZWGdzVzdjQzBHY2tUUQ?oc=5",
+   4,
+   "12/12 02:06"
+  ],
+  [
+   "StoneX's Cody Acree Just Cut His NVIDIA Target to $200 Over a $31 Billion Rental Shift. Here's What It Means for a 64-Year-Old With $150,000 in NVDA - 24/7 Wall St.",
+   "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPc0FTRjdVY3BrLUJmcks3b0paYkRyWkxPYnUxZnhOLTJWUXZES1hJTzhYZ2RXR3dPMFAzWUhna09XMnd3dlhhOXFORDhVcmxLR2lWcVBWeUhvc1hBTGFiaS14ZVRBVy1oS1o0dDJWYnNCQ0tZRE9leHFMZjFuUHVwNW10UThLT19mbkxDY1NhelNBbWNRa3RVVzR4QVVfMU9QODAwbzRCYkFubFg4SURaVDJyZEFSYVdlcWpHeUdXN1M3aE5oOGZDc3o4WjRkbk80VWdmcUZxLXpGRVVuaWpjTFJodVYza2IxNUsySVpqd3ZkS2VFWjFyNkZZeF9GbnJMTGlUQVV0b0JyYk8wTVpqdzBVTFI3UEpoYWlGUDdXcFN6UUFsZ21MMWZ3RE5keUZGOTJTTkxzVDdEcU0wWnU2bDRB?oc=5",
+   1,
+   "12/12 02:06"
+  ],
+  [
+   "Top Midday Stories: Dell, HPE Shares Fall on Change to Nvidia Business Model; Anthropic Says Catastrophic AI Risk Has Grown - www.marketscreener.com",
+   "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMlY0M0RQbXFDT250OEQwV2JqUmJvaEFhc1hhRkZLcTYxN094ckl6LW9tckU3UHJUZGItMkk3dE1nOEs5eGstUzRGODZVOHhJemZoNHFXTmxibWZCWlZ0RVJwdmpLQm04ZHNnZVdWMXNsRkZ0NmRNaUk3THBvVzR0azR1Sk53d25BSU81a0RaVFl0bkhJTld1UlhmRnFuV3RzWXpCTWxId0pMS2p6QkIxZ1dBdF90TlBBN0NzQTN5MzVPaWc1TzJCQ04zYlMyYWRNa1JQWkxZdkhoOVNQb3NWUE1hRGw?oc=5",
+   4,
+   "12/12 02:06"
   ]
  ],
  "avg_fh": null,
