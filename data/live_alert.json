@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T23:48+09:00",
+ "at": "2026-12-11T23:51+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -324,6 +324,10 @@
   [
    "news",
    "crwvirennbisstocksdipasnvidiaw"
+  ],
+  [
+   "news",
+   "dellsharesfall8asnvidiaplansto"
   ],
   [
    "news",
@@ -1076,12 +1080,6 @@
  ],
  "night": [
   [
-   "US Crackdown Wasn’t Enough as Chinese Smugglers Turn to Europe for Nvidia AI Chips - www.techtimes.co.uk",
-   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWU9IMGp4bnlfaW5vSHBPaWF6RlFwbFNjOWZrQXR5M28yT1l6YUFqbWFTM1E2MTVOYVQ3dENCLUlEelNFQmFfOWhPVEVQUFZpRXZ0SjF5bGNLWmlJLWdnTUhnN19iV3FGMFN1UVU0dXhlYXNKNWRYUzNlN243dDZtcjFGSjVuZ25J?oc=5",
-   8,
-   "12/11 22:19"
-  ],
-  [
    "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan - MIT Technology Review",
    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLWVEY2pzLXdKZ3NZcTJLX2pHMTJzYlBTbmxQY09fcGwwaXA3S3FkbUh1MWlFcTliVG5NU0R1YnJCaE5fc0R1WUFERElhVEZxOFNkMW5SNUZ4bHhpT1JKRVhGeDhkbE5Wa1d1bjI5OEFucVdTSzFIa1FrYkVQSnh1bmJ2VC1mRmRlM245UFlWZFhyaTVyaG9WOS1fQkFZR1NHS1JUaGx30gGrAUFVX3lxTE1FQVdGR2lyQkpYN1M3N3lVcE9Qa2F3QWZid241Q3ZlYUVWVnZjcmdUNGFpNFF4VnFMbk0tRXhHUHBBdFdEYWg4VFBQQkRCaE44a0t4d1FXdHZjbEFCUTY4LUVEM2VmeE1uZVl3dkduRG1KemJXa0NuM3hMMU5yWkVoUFZqbFBJbG5Ha2RaV1FHbHdCLTVhLWtYYmYyU2N1d3FiU0lsaFJ4d0VhUQ?oc=5",
    16,
@@ -1194,6 +1192,12 @@
    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa25aOUE0dlpVZTJWQzlsdGZXT1BxeHJPMUF5djMtaDhOTVVRbXgzeUZ3N0hUZXJ5VmhBT013VFJqRVI1MHRSMjNDZ3RwWGR4TkdKdWUyNHJSS1kyZ3ZlR2ZPQk9SZVBsakczdWRCeldiMlBfOVdmVXI5NlhBNUYzSU1tdG5kTS02SmJHa2FSMzVfZndHbFRYUmNQQTd6TjhzaXFfbUZyVnFYX1R2UGFoY292YmItR1JP?oc=5",
    8,
    "12/11 23:48"
+  ],
+  [
+   "Dell shares fall 8% as Nvidia plans to keep ownership of some AI systems - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WZjJXcUJxYlNEcWRsMUxvT1dnRlBMTkZLR3h1RVFkV3M5UWhJbC1hb0d4R1V3WXVLMlZKOG4zUnJGS0xZWHNRZXpKejM4OUxSaUtrVzVkbEFLWVFhOTB4UHhoUm95U1FBN1hJT1NFSGFpUndhZFBzbGZjNA?oc=5",
+   5,
+   "12/11 23:51"
   ]
  ],
  "avg_fh": null,
