@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T21:35+09:00",
+ "at": "2026-12-11T21:38+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -303,6 +303,10 @@
   ],
   [
    "news",
+   "videostocksplungeamidaiinflati"
+  ],
+  [
+   "news",
    "stocksplungebondsrallyasaiconc"
   ],
   [
@@ -500,6 +504,10 @@
   [
    "news",
    "aidebtboomraisesriskoffinancia"
+  ],
+  [
+   "news",
+   "globalstockselloffdeepensasaii"
   ],
   [
    "news",
@@ -968,18 +976,6 @@
  ],
  "night": [
   [
-   "Asian stocks tumble as AI funding fears and Fed rate hikes unsettle investors - Free Press Kashmir",
-   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3h6TzFzZTl1Z2V5UVJLWDhVTnFPYTV2Q2RjbWVaaU01dXdBSG55MWhiRUtEWDNZc3p4SU5OaDFsdy1lWW92bHI4R2RyZDZuSU5saGtPZkZhcEFBT3ctVFBjVUNCbktyTkpTQldmbHZ0RV9kMHRyNTl6TzIxU0hjRTlNU2VqRW5ybDVJODFaVTRBZmpvRDZvUVZkOTc3S0xWckxYckFLQXhONUx2YVdTWURoTFItMHVUYWVR0gHAAUFVX3lxTE9wSGdqWktJQUY4d19VbWFnb253dDlPaWF1SGltaUVVMDA0R3d4b1pDS0hOdFJFQTJnT1dlMDdIWkhqRm1BU2JlQ2pvNzluajFBXzJ0ejA5VWgtWUZFd1Y3QkxvblpTRE1ieVlWaHBvVkZjTGpsYU85WVl2eUxRZjhjeHp0QkpVeTBJMFlUSHRLcHpQMWIzZzBqUFIwUF9rcExJdnF0cWstMy1EQTdNQ3FFaW5WUEh3VXdHX2pvekdVTg?oc=5",
-   13,
-   "12/11 19:51"
-  ],
-  [
-   "Wall Street Sell-Off Deepens as Investors Retreat From AI Stocks - Demokratis.co.id",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRkZtYU1Cb2NrRkNsWi1admQzYkpzRy1Fd3FEbGpQSVBzZXJFMjN5TnFseXRIT2k0RTNpTlBMOVhPQ3E0dW9rYW5ZcmVGYUd0bC1tQldXV01lWVRRa3MtMWpWcFNpQzZFc2c0cm52eFJlRkNyRV9WRmtvblloaUYzOXo3VWhQVldiOGU2cFBKWHFZT3djV3Rr?oc=5",
-   10,
-   "12/11 19:54"
-  ],
-  [
    "Hyperscaler Capex Was Set to Grow Nearly 40% in 2027. Joe Terranova Says “Cut It in Half.” Nvidia Feels It - TIKR.com",
    "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOenlDNkpEUXZkdnY1UE5yckR4X2p3VDlkbGR2VUFaaV8wb1BRelI1OHJxdjlNdFFsWmZwc3duN2d3bHNraGQ2TEluWmVmZkVRWXVBLWd2dktDOXNONlk5M3BMV3cyZ3JDbndRc2IzdlVkaFRCNmtSZTdzTGw2SEJJamI3RmZtMlBmXzNzUXZkUlhfTktVRUhYNXM1ZkdlR0Q3UldkSGRqaktwYkJTZjBlbG9ibUYzR2pUSGdJazVlQXNKQU5rMnNhVm9UU3lJNDl1MlRvclVZYXV1SFpvcUF6LXN2UUpYUFFWUGhmNXRWVEJwS1ZjcndDTmRmTG8?oc=5",
    4,
@@ -1086,6 +1082,18 @@
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTjVKVkF4MlB6M0VqX2ZzM3FuNG5RZzM1MUNmUGVLa3p0RE5LNk1waENCRkx4ZHYtNUtwLXczX2lrRU53RHEzbWZSU3lBTjNYVG94YjAwc3FkOTdBYjAwRmNvQTAzNHctN2d6RWFBYlA0SzNERGhPanlfN3JtSEJVOC1JZjN0YjNkdDZ6eFNQdjk2ODVJeEZDME4xSnJVdDRUdDdpdmZObU1DZmNBUlZ2Rmd1VFQ?oc=5",
    6,
    "12/11 21:29"
+  ],
+  [
+   "Global Stock Selloff Deepens as AI Investment Fears Grow - bsinews.id",
+   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sck5YVjItU1FkSmFFYlYyWEtXTnBEVDhILXF2TkNoekJKY0hSS2dBaGgtdm4zWkgyVlBfclo2a3U2R2RxUXVVM3pteHlxdkdaMngtSUNISjZINWVhWlI5Qw?oc=5",
+   25,
+   "12/11 21:38"
+  ],
+  [
+   "Video Stocks plunge amid AI, inflation jitters - ABC News - Breaking News, Latest News and Videos",
+   "https://news.google.com/rss/articles/CBMiTEFVX3lxTE45bV91Wl8zMC0wYm9wbWpITUZGU2xyaVVoN1VrYVcyVGVzLXlqaU5BVjJQRW5GTks0N0FjNE1TNHFYQThpcmpUTHJ0N18?oc=5",
+   3,
+   "12/11 21:38"
   ]
  ],
  "avg_fh": null,
