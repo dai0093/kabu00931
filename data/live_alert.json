@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T16:39+09:00",
+ "at": "2026-12-11T16:42+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -158,6 +158,10 @@
   [
    "news",
    "appleaddsthemostmarketvalueoft"
+  ],
+  [
+   "news",
+   "nikkeistockaverageplunges2249p"
   ],
   [
    "news",
@@ -818,6 +822,12 @@
    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZXE5NE8tRjNFbGFBRjlvUklTN0d3a0hMWFhURWluY21fcXdlNS1qMS0wNThkTTZwMlhTZjFLRVdIUGJBR3FOcVUxUnVPZE1SaXRqQlpXaUNBSnI3a2kyQWFsOGh5d0tWSnFVV253eGM1NGpiSmZDQlFFQnhpNnBQYktJUGlsUUNUQXBUTzJDNmwxNnFXc2VRejFXQdIBVkFVX3lxTE9QVzJvdTNTNEtxQmNXOEhBVU5nT2swd0dQVXpIWVNsQU5kR2xhOWh2bkVjLVppQktwSzZOTy1vVkJFMXB1R3ZZSUh2YnNYMnFTaU56cWdB?oc=5",
    7,
    "12/11 16:33"
+  ],
+  [
+   "Nikkei Stock Average Plunges 2,249 Points as UK's Nscale Halts Data Center Construction - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxRmlLYV9wd0c1aDJ1a1hpRWF2aGk0Zm9zWFZfRG1aM213UmhwRWo5R2NPcGplNE82S2lNZF9YME10Y21peHUwelVfYnRIR2owQldDUmp2OTZxelE2c3FYVXdkTi1ua2xkWHNRMG1QZnpoVzU0ZXc?oc=5",
+   7,
+   "12/11 16:42"
   ]
  ],
  "avg_fh": null,
