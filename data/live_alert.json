@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T19:26+09:00",
+ "at": "2026-12-11T19:29+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -693,6 +693,10 @@
   ],
   [
    "news",
+   "nvidiastocknears2026lowcannvda"
+  ],
+  [
+   "news",
    "nvidiasdelayed10qrevealslawsui"
   ],
   [
@@ -750,6 +754,10 @@
   [
    "news",
    "rosenblattsecuritiescutsnvidia"
+  ],
+  [
+   "news",
+   "nvidiaamdandmicronstockstumble"
   ],
   [
    "news",
@@ -868,18 +876,6 @@
  ],
  "night": [
   [
-   "Tech sell-off deepens as fears over AI spending grow - Euronews.com",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMUFNSUF2bEFGcG5rNnVtczRZNlZnSWt2a2dhV0NCZmxNRlRudEppX1VOQV82U1R6TkZNS3VZaDBGV1RMLUlNQ1hJX2w0NHNrVE1kb1ZRSlhac2REQVF2Q0Nza09wSXB4WER1UXUzNnNwV1pJR0RHNERDTFNGbVY4OEhsQlFDRHJlMzlNaVZtb0tDblo2NC1oLVE3Z3ZWNG1ub3RyR0Z4Qy1TQQ?oc=5",
-   18,
-   "12/11 17:51"
-  ],
-  [
-   "Asian Chip Stocks Slump on AI Funding Worries; MiniMax Soars… - Longbridge",
-   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZMWdJQVJJbmNNQk0wVjV4aV9GZnBBNDdlNTlUT2FGWDlmQzE3Sm8xeGxRMmNZcXI4eUpXWUl4TFpZb0QtMkYyajEyTmtuZ3FQbkpaYy12QQ?oc=5",
-   2,
-   "12/11 17:54"
-  ],
-  [
    "Nvidia stock risk rises amid investigations and leadership concerns: Motley Fool - Crypto Briefing",
    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWi0yUVhuc2dZQkUtMWZYbEpIT1c0TEdNZFpfWHAyMzMwTkxKaUl4Si1EWk40dVU4RHZlbW5YY3c4dVcxM2dOckxHVF9GUXhocVQ5TDFGcFd0Qm03VE8zVUUyX1hfSHVtS3FpamVES3YxWTlLcG9CekRQenJCR2hKTThPMkc3UGhRY0cycjZlLXZMSHJMU1NqWWltSW82NVZxNnB4OS1KaHhNcmc?oc=5",
    2,
@@ -986,6 +982,18 @@
    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5",
    19,
    "12/11 19:26"
+  ],
+  [
+   "Nvidia, AMD and Micron stocks tumble as OpenAI revenue growth stalls - Beinsure",
+   "https://news.google.com/rss/articles/CBMimgFBVV95cUxObENvang1Z28wR3FHRGNoUURBT1lqUDh1ZW5SNVJwMjRLb1FCVzgxMkh1X2c4N2RPUTBFb013eTRQQlczQi1OQ2R1WEJuVUdwZHVCOTJTZnAwTWx2VjhfcXJjS1FiOWhTT0RrVkpsNTFHLXpGVTA3Z252VnhSQ1pYeGlmQ29FN0JaZ0JjMGVEbHp0OU83TXpWRFJB?oc=5",
+   3,
+   "12/11 19:29"
+  ],
+  [
+   "Nvidia Stock Nears 2026 Low: Can NVDA Defend $124.50 After Selloff? - TradingKey",
+   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU2lJUlVkZm40YTNsSWRsRmd3MXIwNlJxMFYwMXE3dFgzbmhaaHpKejJ6UHNHMWNCb3djcTJOQ1FhOUhISHhQbFNLbjNYb1hWVlZTWGlZSlBLakxZM3ZuTS1uNXZjVlJzY1JBZXJnS2pfdjljMUp6TnRIVzR1NE02czBVUHMwaGdWYzVNZF9YQXdMWVZHYk1XWTUtQUNtZmFpYWdZdHZXTEdzYUlqMW1RNTYtWFJoYm84ZzNkeHBrNU5Yc0N1TWJ6NEVvQXBqeDhQOW9wN1hRdmptbjg5?oc=5",
+   4,
+   "12/11 19:29"
   ]
  ],
  "avg_fh": null,
