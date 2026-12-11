@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T02:32+09:00",
+ "at": "2026-12-12T02:35+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -726,6 +726,10 @@
   ],
   [
    "news",
+   "sandisksinks16inaweekasbernste"
+  ],
+  [
+   "news",
    "dellsharesfall8asnvidiaplansto"
   ],
   [
@@ -1227,12 +1231,6 @@
  ],
  "night": [
   [
-   "Super Micro Is Down 22% in a Month as Dell Sinks 8% Today and AI Server Stocks Reel From NVIDIA's Testimony and a Taiwan Export Probe - 24/7 Wall St.",
-   "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSmNRVXJ0V2wyaVViUTJpSXI5U1l1Qk1aSlFmbzFBeF9lcjBrQzdmdXJMaE5BVnRyU0x1S185NzMwQUNsZERmZV95emtueDZzOTloU2VIMlo4RFZWRUFwWjdNb2JwS1BpSUhXUjFacFk2bTJiQS1IMnJ3bDNfcU41Q1ZSeVB3QXVkeWh6YnVlZ0F5YlZMbHRVMS1hcktpamw1MnFHcTFLeG9mNnpCS3lNc3RVZUc1ZmhmTzYxVHVVaUZ1NWJEQS1TVDZYR2hzbjFaYnI4QkxhY25NeWl3OVlJS1c3bDg0bFF4TzNkaG93WnFVQzlJempFdVYyc1oyTlFEb3dCbg?oc=5",
-   5,
-   "12/12 01:13"
-  ],
-  [
    "Nvidia shares fell nearly 20% after Huang’s rei... - Pluang",
    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYklUUDJub2x2WFV5cmRrWTk1QTJ6S3MtZ3NVOTdhdDk0YXQwaW5zalZUcHAwNFNHdFdna3hKeUY4VXpabUNuS2pzS1JfdlpBa0dWMzh3VmN0aHc0c0lWVTJ3Z2N3V2ZrVGJzanhkdW9vUENsZ25FMWNkbE81OHV4X09jQ2lRQ2pQcHc?oc=5",
    2,
@@ -1345,6 +1343,12 @@
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ2VKdlNmc0FFMEFzV0UwT3RBY1JOUjR0bzZDYTgyZzNHdXhEYjJjQnRiX2ZGZVpRYmlodDdndGlTcmFQQ213YnFpZ245OEZObHdka1hzODZYUks0cW5hcVJxeG1IRElMZmo2WUlKSUVQYXVQRHgtSmtucWVOeTdBRTVkTVVEQ0Y4UjdKOUJZRHRpNlZkaEtxMHZyNVl3VHlqd2hzTkI3M1lnUQ?oc=5",
    3,
    "12/12 02:19"
+  ],
+  [
+   "Sandisk Sinks 16% in a Week as Bernstein Sees Memory Prices “Peak in 6/12 Months.” Is the Selling Overdone? - TIKR.com",
+   "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeDFZZGtjeFBMekdzRFNYSHE4Sm9LcE5MNHV0QWUxaG9mSWVSR2ROUmJtMmxXNzZKV1FCMGlCVWZKbFhrSzNvUzRXTXNIQ010dGl3VllMSUJ5aDZvV3pGQnExM1lPQ01Cc0E5RkJlZkxMaW5FSzRXMDFiejNFT3pacFY0alY5OGZVLTRmVWlfeDFkVExBcm81TG44SXZnU3UtVHExWlQ2T0FFeWRjYVpIcWMzaFhaSkhfRDNBd0FVRWlqeTd0MW9r?oc=5",
+   2,
+   "12/12 02:35"
   ]
  ],
  "avg_fh": null,
