@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T16:48+09:00",
+ "at": "2026-12-11T16:51+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -310,6 +310,10 @@
   [
    "news",
    "nvidiaputsjensenhuangona1salar"
+  ],
+  [
+   "news",
+   "globalstockmarketstumbleonaico"
   ],
   [
    "news",
@@ -848,6 +852,12 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yamxSRU9pM2FCWXBMVEpNWGFZS0prM3pQS3lPaGVsVG12OEQ4NWI4NWRPLVdaa1o5REdxR0JMVWRKd1JKYV9aQlVSU0pzaHBNY1R3djk0aTZ0VUFfX2dGTFJtM1p0M1Bsdnk3cW1SeVItT0JW?oc=5",
    10,
    "12/11 16:45"
+  ],
+  [
+   "Global stock markets tumble on AI concerns - Traders Union",
+   "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOEdBWncyX2g3UDVTcFp4MmYtWE54Tl9TWkw0R2tKMlZsa0VoUFBCc29ESWJYc2hyX3ZqR0JVZWFFUXBNS0lBVWpjV2JDNk1iS2hSWEF2eDJwaEkzajlKTGlHVEpXVEpteE91N3JTWWNwVFozNmdqYWhmM0FWZ20yVjBYanBDdGRRa1hXbFYyQzRaODg?oc=5",
+   8,
+   "12/11 16:51"
   ]
  ],
  "avg_fh": null,
