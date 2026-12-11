@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T23:44+09:00",
+ "at": "2026-12-11T23:48+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -855,6 +855,10 @@
   ],
   [
    "news",
+   "lenovostockusitcpatentprobecov"
+  ],
+  [
+   "news",
    "dowjonesfutureswhattodoafternv"
   ],
   [
@@ -1072,12 +1076,6 @@
  ],
  "night": [
   [
-   "Dow Jones Futures: What To Do After Nvidia Leads Market Sell-Off; Oil Prices Dive - Investor's Business Daily",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlZiT0g4NUtJRE50RU5lcUpROWVnNGQ1c2xwMVV3b0ptU2JKNlVtZ1gyZ193ZkE1X25vbmhBeThOTFNTSjByeVhUTF9fVlNkdFNGS1dxN2xXLVVmQm9jWHVXVGppT1ZpQjFnU3ZkUTY2cXpaZ3pFcnNMT0VRSUZjcFVJZzZsalFFbTZzUDA4WnQyR3NLTU9LNlRoN0gwV292UENhRHFlclVZUGFwaUdnT0dkMVY?oc=5",
-   5,
-   "12/11 22:16"
-  ],
-  [
    "US Crackdown Wasn’t Enough as Chinese Smugglers Turn to Europe for Nvidia AI Chips - www.techtimes.co.uk",
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWU9IMGp4bnlfaW5vSHBPaWF6RlFwbFNjOWZrQXR5M28yT1l6YUFqbWFTM1E2MTVOYVQ3dENCLUlEelNFQmFfOWhPVEVQUFZpRXZ0SjF5bGNLWmlJLWdnTUhnN19iV3FGMFN1UVU0dXhlYXNKNWRYUzNlN243dDZtcjFGSjVuZ25J?oc=5",
    8,
@@ -1190,6 +1188,12 @@
    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQXN1N2NQbHVEWV9tWGNMWUtZc1JvejgzYVIycmZHa002THh4VGpNbUNvRXVsay1ZRW1UYlNqWVJ6cUlqdFl0LTUzcFFBTG8wdFVkcVhrckp5XzBOd0RndEhCa01pVU41UEVyTTNWSTJDTjFzb0ZQdzh4SVlNLUpaQl9zM0RyX2tzSkFlWnI1bDk5TUdBVGl5VTEteXpGc0xRZzMtNFR5dlZNeG9UWHZyMW1NUVV4X3dPLXZtbzRYUGkwOXVQc2RWRg?oc=5",
    10,
    "12/11 23:44"
+  ],
+  [
+   "Lenovo stock: USITC patent probe covers memory products - ad-hoc-news.de",
+   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa25aOUE0dlpVZTJWQzlsdGZXT1BxeHJPMUF5djMtaDhOTVVRbXgzeUZ3N0hUZXJ5VmhBT013VFJqRVI1MHRSMjNDZ3RwWGR4TkdKdWUyNHJSS1kyZ3ZlR2ZPQk9SZVBsakczdWRCeldiMlBfOVdmVXI5NlhBNUYzSU1tdG5kTS02SmJHa2FSMzVfZndHbFRYUmNQQTd6TjhzaXFfbUZyVnFYX1R2UGFoY292YmItR1JP?oc=5",
+   8,
+   "12/11 23:48"
   ]
  ],
  "avg_fh": null,
