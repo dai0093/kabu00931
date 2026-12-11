@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T20:29+09:00",
+ "at": "2026-12-11T20:32+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -418,6 +418,10 @@
   [
    "news",
    "neocloudstocksfallafternscaled"
+  ],
+  [
+   "news",
+   "nvidiaceohuangfacesangrylawmak"
   ],
   [
    "news",
@@ -920,12 +924,6 @@
  ],
  "night": [
   [
-   "Wall Street tumbles as AI fears jolt tech stocks - Jefferson City News Tribune",
-   "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVV95d1U1ZVpOMmdKSVdCSkdoQUlueFBlUkJtQUI4UHNNY3JMZlZZUnN3WlNRVUZ3T1NLbVFoY0VyLVJYSWN3RllESUw0WV85c2RfS19waElzbkhMMWs0Y2I3WXdpOXNvc2JzY00tQW1rVmdXSHp6S2I0bGQ0djBvOXY2Z2gwM1JHNmsxRXNxd1VYREJOZVBCXzFn?oc=5",
-   7,
-   "12/11 19:07"
-  ],
-  [
    "Fears of an AI bubble send stock markets tumbling; a Black Friday in Europe. The crisis triggered by Nscale - la Repubblica",
    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOEVRM0tERmF2aF80NGFnbnh1U2RtQnBoS0FYeUVzTFp5dEtlRTFheEpGZlgxMzZtZmhvVEZxSUxmUnVLT3lVaVFjWFZVekttT0V4V2JUYjBFYWxFN1ZENkJWMG1tc0d2aVlmSmFRbHc3NjVXM09uNnFLOW1KOGdKaV9rVHNRRDJRN0dnTVlmVHFWTE1Wb0QtLTJPOUFrN0VEME9IQTlQbHYwUFNSUmlNYko2RXh6ZERmRTZOTXRqX19heHB4ME5nT1lDWlZQRTZvOHAyclBFNDkxZEE?oc=5",
    5,
@@ -1038,6 +1036,12 @@
    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdW1nQnFPX2FxWUVuM1JGNUpkaTk1VjFQdnFyMlYzcmdDc0dHVzJpZjktWW93OGJjalJ3R3R2REZhd3R5dkFJWTRqMlBYbjUyNjROQUE0ZVJUbnpLT2I3UlU4RmEyNjQ5cXdhYWxuRmJTYjZtaW54aTlIdUVFUnNUUGZoa1N3cFFLLVE?oc=5",
    0,
    "12/11 20:07"
+  ],
+  [
+   "Nvidia CEO Huang Faces Angry Lawmakers Over China Chip Smuggling - The Tech Buzz",
+   "https://news.google.com/rss/articles/CBMingFBVV95cUxPejlJT0VIajZ2Mms0MkxIUV9KMDJMZEtzbDJGWV9oc0x0bUh4N3d4ZVY1eDZVOTNvNU02NWI1UDlfb3NSd1dTSzYzV2MxMHNYZjJidVR0LXE5VUZsZ1lLRzczajFTSkJZMXY4T2Q0dU5DMXJFU2hYaEpWM3dOMmthVzc5WkRPUTFURzd4a2lCUk83ODZQTElOcTBfTnRpUQ?oc=5",
+   2,
+   "12/11 20:32"
   ]
  ],
  "avg_fh": null,
