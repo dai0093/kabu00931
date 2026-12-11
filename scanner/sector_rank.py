@@ -13,6 +13,9 @@ ser, dates = {}, None
 for c, n in list(S.items()) + [("1306", "TOPIX（比較）")]:
     s = X.get(f"{c}.T")
     s = s.dropna() if s is not None else None
+    if s is not None:  # 取得元の誤った値（0円や1日だけ飛んだ値）を除く：前後5日の中央値から25%以上離れた日を捨てる
+        s = s[s > 0]; m = s.rolling(5, center=True, min_periods=3).median(); bad = (s / m - 1).abs() > 0.25
+        if bad.any(): err.append(f"{n}（{c}）の誤った値 {int(bad.sum())}日分を除外"); s = s[~bad]
     if s is None or len(s) < 30: err.append(f"{n}（{c}）のデータが取れない"); continue
     r = {"code": c, "name": n, "last": round(float(s.iloc[-1]), 1), "date": str(s.index[-1].date())}
     for k, _, d in P: r[k] = round((float(s.iloc[-1]) / float(s.iloc[-1 - d]) - 1) * 100, 2) if len(s) > d else None
