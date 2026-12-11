@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T19:48+09:00",
+ "at": "2026-12-11T19:51+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -190,6 +190,10 @@
   [
    "news",
    "usstockfuturesdipafteranthropi"
+  ],
+  [
+   "news",
+   "asianstockstumbleasaifundingfe"
   ],
   [
    "news",
@@ -888,12 +892,6 @@
  ],
  "night": [
   [
-   "2TB Samsung 9100 PRO deal shaves hundreds off the recent peak prices of this PCIe 5.0 drive - PC Guide",
-   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGFYTGVhM1c1c2hpYjdrVmxmVTFYUW9pdURGd2tyOHJ5MksxbEFkWWpCM0pqS3BoWWZaS0lpbnprWUVSRHV4c25PaGxLRVNNX0RiRWRwRXhoRzUyaHNqV1Azcnh3a280SUUyeUxlNXR1Z29uM2tNMUVZeHQ3UDJKZjF5dkNKZm16U0k4ZE01VExuTnM4b0p6am9zY25sNE5BSl9oa01sZXJfXzdfZDdkTlhGVkdQTVlkQ3piLTc4WQ?oc=5",
-   8,
-   "12/11 18:20"
-  ],
-  [
    "Nvidia's Huang pledges new safeguards to prevent chip smuggling to China - Modern Ghana",
    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMWpZWDdtSTk4LUxwQWdFQThtYzhHWjI2MnFfYVE4UVNYeTF4djQ2WjZBMVF1OXJXNG5SRWdTWW5vdlZxbWJieGdVTzBvTThkQndNeEFFaE1KVE9OdTg3cG1jWEZWeWk1djFKQUplVkJiNFU1OTBlSktGUFh3MkM5QUlvanJaUi04WHNqclJXVG4xRUlPZTNoetIBlwFBVV95cUxPdDdRNGRYcWgtR3k3dE52TUlLbjFKcDFsR29mR3h6RGs1aFBwT0w1eXZKNFBpb2NnVjY2VXN6d1pOTHZQamMzR05Fd3RuMktFY1RsbjZnQVdMWTZjOEpTNm80MGpoaGJqUW1OWF9lZXhqNGgtYkNZeFRQZGpwTjhUaFlmYW1vYnFaRnNfSU52NUhvZENlcThR?oc=5",
    6,
@@ -1006,6 +1004,12 @@
    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTHRFS1VkSzFjSzFNZzR4YlVianJuWXJuN0dxUW1ld1FtSFdEYTBfREtyekY1ZEZmc2RDMnkwZmhSUGltczl4azh6eFRCOWd6WWVKUk5CYnBhNXI3Wm9pOUs4WDdhczF0Q1o5QTNraXdWQTYxT21SdFEzQTN0eFBRd3RBNi1NbF9XV0lJNmRXUnprZw?oc=5",
    2,
    "12/11 19:45"
+  ],
+  [
+   "Asian stocks tumble as AI funding fears and Fed rate hikes unsettle investors - Free Press Kashmir",
+   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3h6TzFzZTl1Z2V5UVJLWDhVTnFPYTV2Q2RjbWVaaU01dXdBSG55MWhiRUtEWDNZc3p4SU5OaDFsdy1lWW92bHI4R2RyZDZuSU5saGtPZkZhcEFBT3ctVFBjVUNCbktyTkpTQldmbHZ0RV9kMHRyNTl6TzIxU0hjRTlNU2VqRW5ybDVJODFaVTRBZmpvRDZvUVZkOTc3S0xWckxYckFLQXhONUx2YVdTWURoTFItMHVUYWVR0gHAAUFVX3lxTE9wSGdqWktJQUY4d19VbWFnb253dDlPaWF1SGltaUVVMDA0R3d4b1pDS0hOdFJFQTJnT1dlMDdIWkhqRm1BU2JlQ2pvNzluajFBXzJ0ejA5VWgtWUZFd1Y3QkxvblpTRE1ieVlWaHBvVkZjTGpsYU85WVl2eUxRZjhjeHp0QkpVeTBJMFlUSHRLcHpQMWIzZzBqUFIwUF9rcExJdnF0cWstMy1EQTdNQ3FFaW5WUEh3VXdHX2pvekdVTg?oc=5",
+   13,
+   "12/11 19:51"
   ]
  ],
  "avg_fh": null,
