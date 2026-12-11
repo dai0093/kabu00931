@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T18:29+09:00",
+ "at": "2026-12-11T18:32+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -241,6 +241,10 @@
   ],
   [
    "news",
+   "nvidiaverarubinleasingplantarg"
+  ],
+  [
+   "news",
    "nvidiacutsjensenhuangsannualsa"
   ],
   [
@@ -430,6 +434,10 @@
   [
    "news",
    "fitchwarnsofrisingriskofspread"
+  ],
+  [
+   "news",
+   "nvidiasharesfall47percentamidl"
   ],
   [
    "news",
@@ -820,18 +828,6 @@
  ],
  "night": [
   [
-   "As AI goes on a borrowing binge, credit markets aren’t waiting for downgrades - Moneycontrol.com",
-   "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSnktQ2UtZ09XU05JNDMxSXZXbDQ0bndWY2xwTlpxLWdaeldYQzNGc3hHeWNVYmo2T1ctNzQzYzM5eV9pT0FMUFdEU1J6VnlZRmZ6XzRBeUNyYkUtR05ZeFBNNF9ueWU4TE5tSk9yZVhOcmhHSGF4UUJNNTROQ1pVRW5JRVhQb25VSXJCREFMVFA2cl9oTGZZWmxMS0NCSmRkSWg5blE2czhPcGhSMlJMVW5RMnlrVmJfb0x0YkJ4bmliTUpsVk9EY3QyX0VSUDV3V3l5aDlpOUbSAd4BQVVfeXFMT3BLU1AzVVQ3Z2t0UmxuUkNTOHFPeElOdkZBN3AxbVJUaGFXaGJQYmt2am5CR3Iwek1HOTd2SDh4VVJHNExWVlQ1aXlyRF9UMHE1RFpOTm9zcmlodFZVSzU5WDZPSUpJS2NuM25jbW1iamNaN3pTeGRuLTJMTUdpZTB5TUE5YjN5UElOSFlEei1OeDlVbTJfS2p5WjUxdW1IRmlaSG9JSWxEV0M2MFVpS0RhR2daUTQxQ0NhZTZOb0hMMl9nMUxwNmhCaE02Z2puUWxPNF9QV2MzZWJzNlZB?oc=5",
-   11,
-   "12/11 16:45"
-  ],
-  [
-   "AI投資心理の動揺でウォン相場が1,330ウォン台に反発…半導体輸出のドル売りが上値を抑制 - BigGo ファイナンス",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yamxSRU9pM2FCWXBMVEpNWGFZS0prM3pQS3lPaGVsVG12OEQ4NWI4NWRPLVdaa1o5REdxR0JMVWRKd1JKYV9aQlVSU0pzaHBNY1R3djk0aTZ0VUFfX2dGTFJtM1p0M1Bsdnk3cW1SeVItT0JW?oc=5",
-   10,
-   "12/11 16:45"
-  ],
-  [
    "Global stock markets tumble on AI concerns - Traders Union",
    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOEdBWncyX2g3UDVTcFp4MmYtWE54Tl9TWkw0R2tKMlZsa0VoUFBCc29ESWJYc2hyX3ZqR0JVZWFFUXBNS0lBVWpjV2JDNk1iS2hSWEF2eDJwaEkzajlKTGlHVEpXVEpteE91N3JTWWNwVFozNmdqYWhmM0FWZ20yVjBYanBDdGRRa1hXbFYyQzRaODg?oc=5",
    8,
@@ -938,6 +934,18 @@
    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGeXloVlVUNmlOazNHRk5rYklMVlZkTXB0RU4tMFVCaFdua3lnZUhBTlEzWkFxR1E0cnpKRzVOZFpZQkxWdmR0TjhBYnd1dDVHQ2RtMU13R24?oc=5",
    29,
    "12/11 18:29"
+  ],
+  [
+   "Nvidia Vera Rubin leasing plan targets chip smuggling - Howl.Link",
+   "https://news.google.com/rss/articles/CBMiO0FVX3lxTE96N1c1cDA0T3BaV0JBcVd5ZkpFMVF1TXVRY2xYSjhZRUR2UzQtMEhfenpkQTlDYzF6R0Fr?oc=5",
+   10,
+   "12/11 18:32"
+  ],
+  [
+   "Nvidia Shares Fall 47 Percent Amid Leadership Crisis - cwibc.co.id",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE93djVrRHRvMFdFME5ucGZhQlVCaHZwX0g1azZFYjRtSnJqemVrTGhnbGIyT1RwdF93a0dJUElJanU3eUJWWFZDU2h4UTdMd0dNNWNLakhnbktaVVFEcW1fN0dZVzF3NUNybnBV?oc=5",
+   8,
+   "12/11 18:32"
   ]
  ],
  "avg_fh": null,
