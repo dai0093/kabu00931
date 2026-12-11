@@ -1,0 +1,30 @@
+name: swings
+# 振幅の定理：引け後に転換点を更新し、予測の固定と採点
+on:
+  schedule:
+    - cron: "17 7 * * 1-5"    # 16:17 JST
+    - cron: "27 9 * * 1-5"    # 18:27 JST（予備）
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scanner/swings.py", "scanner/swings_core.py", ".github/workflows/swings.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: swings
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install yfinance pandas
+      - run: python scanner/swings.py
+      - run: |
+          git config user.name "kabu-bot"; git config user.email "kabu-bot@users.noreply.github.com"
+          git add data/swings.json; git diff --cached --quiet && exit 0
+          git commit -qm "swings"; for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && exit 0; sleep $((RANDOM%10+5)); done; exit 1

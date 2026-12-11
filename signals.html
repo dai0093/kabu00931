@@ -124,7 +124,7 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
  <div class="upd">最終更新<br><span id="hupd">--</span></div>
 </div>
 
-<div style="font-size:11px;color:#8b98ad;text-align:right;margin:2px 4px">画面の版 12-09（タブ式）</div>
+<div style="font-size:11px;color:#8b98ad;text-align:right;margin:2px 4px">画面の版 12-11（振幅の定理）</div>
 <nav id="tabs"><button data-t="judge">判定</button><button data-t="crash">暴落</button><button data-t="ai">AI波及</button><button data-t="alloc">配分</button><button data-t="sect">業種</button><button data-t="logic">ロジック</button><button data-t="hold">保有</button></nav>
 <section class="tab" id="tab-judge">
 <div id="crashbar"></div>
@@ -152,6 +152,7 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 </section>
 <section class="tab" id="tab-ai">
 <div class="panel" id="olines"></div>
+<div class="panel" id="swings"></div>
 <div class="panel" id="spill"></div>
 <div class="panel" id="aic"></div>
 <div class="panel alert" id="jmp" style="display:none"></div>
@@ -1150,6 +1151,43 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px">${Y.map(r=>{const j=sel.indexOf(r.code);return `<button data-s="${r.code}" style="padding:6px 9px;font-size:13px;border-radius:14px;white-space:nowrap;border:1.5px solid ${j>=0?PAL[j%7]:'var(--line)'};background:transparent;color:${j>=0?PAL[j%7]:'#9ab'};font-weight:${j>=0?700:400}">${r.name} ${r.y1>0?'+':''}${r.y1.toFixed(1)}%</button>`}).join('')}</div>`;
   box.querySelectorAll('button[data-s]').forEach(b=>b.onclick=()=>{const c=b.dataset.s,j=sel.indexOf(c);if(j>=0)sel.splice(j,1);else if(sel.length<7)sel.push(c);try{localStorage.setItem('srsel',JSON.stringify(sel))}catch(e){}chart()})}
  draw()})();
+</script>
+<script>
+/* 振幅の定理（2026-12-11）：転換点の振幅比で次の山・谷の線を出し、毎日採点。data/swings.json */
+(function(){const el=document.getElementById('swings');if(!el)return;const open={};
+ const y=v=>Math.round(v).toLocaleString('ja-JP')+'円',md=d=>(+d.slice(5,7))+'/'+(+d.slice(8,10)),pc=v=>(v*100).toFixed(0)+'%';
+ const nm={T1:'定理1',T2:'定理2',T3a:'定理3a',T3b:'定理3b',T4:'定理4'};
+ async function upd(){let J;try{const r=await fetch('data/swings.json?'+Date.now());if(!r.ok)throw 0;J=await r.json()}catch(e){if(!el.innerHTML)el.innerHTML='<div class="ttl"><span class="nm">振幅の定理</span></div><div class="note">データ取得待ち</div>';return}
+  const C=J.claims||{},cf=k=>C[k]?C[k].all.conf:.5;
+  const conf=k=>{const c=C[k];if(!c)return'';const a=c.all;return `<div style="border-top:1px solid var(--line);padding:10px 0">
+    <div class="row" style="border:0"><span style="font-weight:700">${c.name}</span><b style="font-size:20px">${pc(a.conf)}</b></div>
+    <div class="note">的中 ${a.s}/${a.n}件 → (${a.s}＋1)÷(${a.n}＋2)＝${pc(a.conf)}</div>
+    <div class="note">うち定理を作るとき見ていない銘柄：${c.other.s}/${c.other.n}件　本番（${md(J.start)}〜）：${c.live.s}/${c.live.n}件</div></div>`};
+  const card=s=>{const g=s.leg||{};let body='';
+   if(g.why){body=`<div class="note">山 ${y(g.from)}（${md(g.fromd)}）からの下げ。終値 ${y(s.close)}、前の谷 ${y(g.low)}（割ると新安値）。${g.why}</div>`}
+   else if(g.lv){const lv=g.lv,kc=g.k_close,col=kc>0.65?'#ff6b6b':kc>=0.49?'#f0c060':'var(--good)';
+    body=`<div class="note">戻りの山 ${y(g.from)}（${md(g.fromd)}）からの押し</div>
+     <div class="row" style="border:0"><span>押し0.49</span><b>${y(lv['0.49'])}</b></div>
+     <div class="row" style="border:0"><span>押し0.57（下げ止まりの候補）</span><b style="font-size:18px">${y(lv['0.57'])}</b></div>
+     <div class="row" style="border:0"><span>押し0.65（ここを割ると定理3は外れ）</span><b>${y(lv['0.65'])}</b></div>
+     <div class="row" style="border:0"><span>前の谷（割ると新安値）</span><b>${y(lv['1.0'])}</b></div>
+     <div style="color:${col};font-size:14px;font-weight:700">終値 ${y(s.close)}　押し k＝${kc.toFixed(2)}</div>
+     <details data-c="${s.code}" ${open[s.code]?'open':''}><summary class="note" style="cursor:pointer">計算を見る</summary><div class="note">戻り幅 U＝ln(${y(g.from)}÷${y(g.low)})＝${g.U.toFixed(4)}<br>押し0.57の線＝${y(g.from)}×e^(−0.57×${g.U.toFixed(4)})＝${y(lv['0.57'])}<br>押し0.65の線＝${y(g.from)}×e^(−0.65×${g.U.toFixed(4)})＝${y(lv['0.65'])}<br>今の k＝ln(${y(g.from)}÷${y(s.close)})÷${g.U.toFixed(4)}＝${kc.toFixed(3)}</div></details>`}
+   else if(g.D!=null){body=`<div class="note">谷 ${y(g.from)}（${md(g.fromd)}）からの戻り。下げ幅 D＝ln(${y(g.high)}÷${y(g.from)})＝${g.D.toFixed(4)}、今の戻り率 ${g.rho_now.toFixed(2)}</div>`}
+   const pend=(s.pending||[]).map(p=>`<div class="row" style="border:0"><span>${nm[p.k]}（${md(p.fix)}に固定）</span><b>信頼度 ${pc(cf(p.k))}</b></div><div class="note">${p.k==='T3b'?'押しの底が '+p.note+' に収まる':p.k==='T3a'?y(p.lvl)+' を割らずに止まる':p.k==='T1'||p.k==='T4'?y(p.lvl)+' を超えない':y(p.lvl)+' を超えない（戻りの上限）'}</div>`).join('');
+   return `<div style="border-top:1px solid var(--line);padding:12px 0"><div style="font-size:17px;font-weight:700">${s.name}<span class="note">　${s.phase||''}</span></div>${body}
+    ${pend?`<div style="margin-top:6px;font-weight:700;font-size:14px">判定待ちの予測</div>${pend}`:'<div class="note">いま条件がそろっている定理はありません</div>'}</div>`};
+  const L=(J.live||[]).filter(x=>x.res).slice(-6).reverse();
+  el.innerHTML=`<div class="ttl"><span class="nm">振幅の定理（${md(J.stocks&&J.stocks[0]?J.stocks[0].date:J.updatedAt)}）</span></div>
+   <div class="note">見立てはバブル崩壊のままです。線は「下げが一旦止まりやすい所」と「戻りの上限」の目安で、買いの合図ではありません。山・谷はその日の値から機械的に決めています（${(J.th*100).toFixed(0)}%逆に動いたら確定）。</div>
+   ${(J.stocks||[]).map(card).join('')}
+   <div style="border-top:1px solid var(--line);padding-top:12px;font-weight:700">定理ごとの信頼度</div>
+   ${Object.keys(C).map(conf).join('')}
+   <details data-c="log" ${open.log?'open':''}><summary style="cursor:pointer;padding:10px 0;font-weight:700">本番の採点記録</summary>${L.length?L.map(x=>`<div class="row" style="border:0"><span>${md(x.rd)} ${x.c} ${nm[x.k]}</span><b style="color:${x.res==='hit'?'var(--good)':'#ff6b6b'}">${x.res==='hit'?'的中':'外れ'}</b></div>`).join(''):'<div class="note">本番の採点はこれからです</div>'}</details>
+   ${(J.errors||[]).map(e=>`<div class="note" style="color:#ffb84d">・${e}</div>`).join('')}
+   <div class="note">更新 ${J.updatedAt.slice(5,16).replace('T',' ')}（引け後に採点）</div>`;
+  el.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{open[d.dataset.c]=d.open}))}
+ upd();setInterval(upd,300000)})();
 </script>
 </body>
 </html>
