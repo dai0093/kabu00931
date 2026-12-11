@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T19:04+09:00",
+ "at": "2026-12-11T19:07+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -37,6 +37,10 @@
    "newspush",
    "2026-12-11",
    1796970171.667404
+  ],
+  [
+   "news",
+   "wallstreettumblesasaifearsjolt"
   ],
   [
    "news",
@@ -840,12 +844,6 @@
  ],
  "night": [
   [
-   "CoreWeave Stock Falls 6% As A Builder Pauses. Who’s Next? - Trefis",
-   "https://news.google.com/rss/articles/CBMitgFBVV95cUxOckFFaElsS0FBVGNTcVZlQmlicWx5a1dLM1RCekJjeEVOa3ZqbnNqc0YzczU4U2RrNk1jN1ZvSy05RURhS0ZadXhrYTFHT08zYkhYMEV0Ulo0VzVYYjBPaU1tV3lqR3YyUUJnTDFZaDZmM1F6cVJUeG5RQ19UVmJvV01McGliRHZRMkhycmZhazJGVmgyNEUyWTVDRGZzMXdsQlM4SW1BcDNLX1NmcnRIa3VfVUJvdw?oc=5",
-   19,
-   "12/11 17:07"
-  ],
-  [
    "Samsung may downgrade the Galaxy S27 to 128GB storage to avoid a price hike - Gizmochina",
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdnBVcEZFcTJjUDF0ck5CYkZkdUxyNTc3S3c3aEtNblc0bkU0bzU3cG9qM0FQdkZKVGc0ZEt3OUh5X0V3S2UzMlNmcXZoanVlc08tRWpYNTRHQ2VyclhyeGZfYkp5QVlTdnMxb3RYY1VJb1ZuVGZvRzRIX09TX3ZSNmJPc1NlWVY4ODAtZjZ4b1hfSkU5VC1La29Ya0MxVjZRYXNXWEZHMllSUWFGak5XV3RieFU?oc=5",
    4,
@@ -958,6 +956,12 @@
    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUmV4X29PTXNQQURlR24zMlBQaDBKTnpFOWxfMnpQZFRMYkdEMU92ZGQzNldQTHJNQVdkY3J0TGtNZW9VTW1mbFZBdUhaazBlZG1XdDdZQ3cyZi1mSERJRUxjTEJaZlNTMmpBRG5Cekw3VC1JTmFqM1NINXgzcUoxbHVVNXhuVGwyQVJNa1puckotSGRuVnNWcmlnVVM0ZnhZaHk1Y0RvTXAzNTA?oc=5",
    2,
    "12/11 19:01"
+  ],
+  [
+   "Wall Street tumbles as AI fears jolt tech stocks - Jefferson City News Tribune",
+   "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVV95d1U1ZVpOMmdKSVdCSkdoQUlueFBlUkJtQUI4UHNNY3JMZlZZUnN3WlNRVUZ3T1NLbVFoY0VyLVJYSWN3RllESUw0WV85c2RfS19waElzbkhMMWs0Y2I3WXdpOXNvc2JzY00tQW1rVmdXSHp6S2I0bGQ0djBvOXY2Z2gwM1JHNmsxRXNxd1VYREJOZVBCXzFn?oc=5",
+   7,
+   "12/11 19:07"
   ]
  ],
  "avg_fh": null,
