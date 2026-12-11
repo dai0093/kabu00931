@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T01:47+09:00",
+ "at": "2026-12-12T01:51+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -1098,6 +1098,10 @@
   ],
   [
    "news",
+   "amdvsqualcommasaibubblefearsgr"
+  ],
+  [
+   "news",
    "usexportcurbspushnvidiab300bla"
   ],
   [
@@ -1194,12 +1198,6 @@
   ]
  ],
  "night": [
-  [
-   "AI financing fears, Nvidia scrutiny contribute to market selloff: Reuters - Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWJXdkFpLW5XQ2lqUjlOMjBCWDRpcXZtaFYtNHVxREZsaDQ0dWE2VG93YlVDaHQ4QUJteUNEN3UyaDdOb0RiWTk2QTI0cVNaN3RtbTFDaHlUdE5uMElYaGo2aWVQMTA3LURVQVFHbWxJOEVjTWoyZmR6cWdCdGhpNWxlREprVElOU3ZDM1ZxOFBLTEY5TFdZQ1lxR3U3RlVt?oc=5",
-   3,
-   "12/12 00:38"
-  ],
   [
    "Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review - Investor's Business Daily",
    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZGc3WXVaaXhEeUhtaW91aVlNdGZyeXR2ZkpseTFMcW5ybmRiaXZZUG16blZtNmhYRHZ2T0Q5dVZNaWVUR19hbFptQmYwT3pTLUgtRjRCUnJTQlJMekhucnRLRFpvYXVXX2tsNUJxNlhtejY5RmdNRWR6LUxYdzB0Q1NlMlpKUE1Ma1c1QUJDVURBZWUtRHROWE1R?oc=5",
@@ -1313,6 +1311,12 @@
    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYnpZUGZJWm1YdFBYV2czNG85WS00OVR3MlJQOFhhc2ZUWERGVTFxMTZKQTUwdG5GdFFreHJrcmw4NDZvb3NDWWpEUnVHVzRsZnZ2elJYN1MtMFRDaFUzdHJuQnNGOE5IUmVmcmlnQi1lZlVyNF8yTkhkNWxvSDFiS3hqRGhpV3Nfc2ZQUUd6blBSbXNHRTRXR0xZSEtRbWk2OFJHeG1DTVMycnY5RDVzSlhDQ21Qb2pIN3EwcEhmdGJCQQ?oc=5",
    0,
    "12/12 01:47"
+  ],
+  [
+   "AMD vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Stock Offers Better Value for 2027? - The Motley Fool",
+   "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdVdEV1JBV1BGaHhYQzZsd2sxYXMwUkxkZFlqMjVIUXFsQUxsNjJLbnJuZWpSbkhadmg3Y3ppWWdYV2R5QVo2cEoxejB4bTNMdWlMWG9taWRmUjlIMlJvNW9uUVpMckRXYkNUVGwzYWIxVVV0SWZmMGhrYi03OVQxVHRzbkhQNEtpOV8tUml3RVVUQWNwOGNLZ1VPQzBtbW9lRlREWFFoVVpPc0dsN0c1UWt1ZTZFV05VTzdERHkxb1V2eTRQZUlNUGhvUWJlLTk1ZGFJR2RQN0EzdVdzb3o5Wg?oc=5",
+   5,
+   "12/12 01:51"
   ]
  ],
  "avg_fh": null,
