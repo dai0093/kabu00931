@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T18:26+09:00",
+ "at": "2026-12-11T18:29+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -609,6 +609,10 @@
   ],
   [
    "news",
+   "evenadatacenterunderconstructi"
+  ],
+  [
+   "news",
    "marketchatterchineseexecutivec"
   ],
   [
@@ -816,12 +820,6 @@
  ],
  "night": [
   [
-   "Nikkei Stock Average Plunges 2,249 Points as UK's Nscale Halts Data Center Construction - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxRmlLYV9wd0c1aDJ1a1hpRWF2aGk0Zm9zWFZfRG1aM213UmhwRWo5R2NPcGplNE82S2lNZF9YME10Y21peHUwelVfYnRIR2owQldDUmp2OTZxelE2c3FYVXdkTi1ua2xkWHNRMG1QZnpoVzU0ZXc?oc=5",
-   7,
-   "12/11 16:42"
-  ],
-  [
    "As AI goes on a borrowing binge, credit markets aren’t waiting for downgrades - Moneycontrol.com",
    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSnktQ2UtZ09XU05JNDMxSXZXbDQ0bndWY2xwTlpxLWdaeldYQzNGc3hHeWNVYmo2T1ctNzQzYzM5eV9pT0FMUFdEU1J6VnlZRmZ6XzRBeUNyYkUtR05ZeFBNNF9ueWU4TE5tSk9yZVhOcmhHSGF4UUJNNTROQ1pVRW5JRVhQb25VSXJCREFMVFA2cl9oTGZZWmxMS0NCSmRkSWg5blE2czhPcGhSMlJMVW5RMnlrVmJfb0x0YkJ4bmliTUpsVk9EY3QyX0VSUDV3V3l5aDlpOUbSAd4BQVVfeXFMT3BLU1AzVVQ3Z2t0UmxuUkNTOHFPeElOdkZBN3AxbVJUaGFXaGJQYmt2am5CR3Iwek1HOTd2SDh4VVJHNExWVlQ1aXlyRF9UMHE1RFpOTm9zcmlodFZVSzU5WDZPSUpJS2NuM25jbW1iamNaN3pTeGRuLTJMTUdpZTB5TUE5YjN5UElOSFlEei1OeDlVbTJfS2p5WjUxdW1IRmlaSG9JSWxEV0M2MFVpS0RhR2daUTQxQ0NhZTZOb0hMMl9nMUxwNmhCaE02Z2puUWxPNF9QV2MzZWJzNlZB?oc=5",
    11,
@@ -934,6 +932,12 @@
    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMWpZWDdtSTk4LUxwQWdFQThtYzhHWjI2MnFfYVE4UVNYeTF4djQ2WjZBMVF1OXJXNG5SRWdTWW5vdlZxbWJieGdVTzBvTThkQndNeEFFaE1KVE9OdTg3cG1jWEZWeWk1djFKQUplVkJiNFU1OTBlSktGUFh3MkM5QUlvanJaUi04WHNqclJXVG4xRUlPZTNoetIBlwFBVV95cUxPdDdRNGRYcWgtR3k3dE52TUlLbjFKcDFsR29mR3h6RGs1aFBwT0w1eXZKNFBpb2NnVjY2VXN6d1pOTHZQamMzR05Fd3RuMktFY1RsbjZnQVdMWTZjOEpTNm80MGpoaGJqUW1OWF9lZXhqNGgtYkNZeFRQZGpwTjhUaFlmYW1vYnFaRnNfSU52NUhvZENlcThR?oc=5",
    6,
    "12/11 18:26"
+  ],
+  [
+   "“Even a Data Center Under Construction Has Ground to a Halt”... Nvidia Plunges 5.5%, Samsung Electronics and SK hynix Retail Investors on High Alert [Money Signal] - 파이낸셜뉴스",
+   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGeXloVlVUNmlOazNHRk5rYklMVlZkTXB0RU4tMFVCaFdua3lnZUhBTlEzWkFxR1E0cnpKRzVOZFpZQkxWdmR0TjhBYnd1dDVHQ2RtMU13R24?oc=5",
+   29,
+   "12/11 18:29"
   ]
  ],
  "avg_fh": null,
