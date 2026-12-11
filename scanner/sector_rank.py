@@ -17,8 +17,13 @@ AIIN = {"1625": "キオクシア・アドバンテスト・イビデン・東京
 BASK = [("ai", "AI関連14銘柄の平均", {"285A": "キオクシア", "6857": "アドバンテスト", "4062": "イビデン", "8035": "東京エレクトロン", "6146": "ディスコ", "6920": "レーザーテック", "7735": "SCREEN", "6526": "ソシオネクスト", "3436": "SUMCO", "5803": "フジクラ", "5802": "住友電工", "5801": "古河電工", "5016": "JX金属", "9984": "ソフトバンクG"}),
         ("nfai", "鉄鋼・非鉄のうち電線・AI素材5銘柄の平均", {"5803": "フジクラ", "5802": "住友電工", "5801": "古河電工", "5016": "JX金属", "5706": "三井金属"}),
         ("nfst", "鉄鋼・非鉄のうち鉄鋼・資源5銘柄の平均", {"5401": "日本製鉄", "5713": "住友金属鉱山", "5411": "JFE HD", "5406": "神戸製鋼所", "5711": "三菱マテリアル"})]
+# 半導体のテーマETF（17業種とは別枠。順位には入れない）
+THEME = {"200A": ["日経半導体株ETF（野村）", "日経半導体株指数・30銘柄・キオクシア約36%（2026-06末）"],
+         "2644": ["半導体関連-日本株式ETF（グローバルX）", "FactSet Japan Semiconductor・キオクシアなし、東京エレクトロン約11%（2026-06末）"],
+         "282A": ["日本の半導体10銘柄ETF", "代表的な半導体関連10銘柄に集中"],
+         "2243": ["米国半導体ETF（グローバルX・円建て）", "SOX指数連動（米国株）"]}
 P = [("d1", "1日", 1), ("w1", "1週", 5), ("m1", "1か月", 21), ("m3", "3か月", 63), ("m6", "6か月", 126), ("y1", "1年", 245)]
-IND = sorted({c for _, _, m in BASK for c in m})
+IND = sorted({c for _, _, m in BASK for c in m} | set(THEME))
 X = yf.download([f"{c}.T" for c in S] + ["1306.T"] + [f"{c}.T" for c in IND], period="2y", auto_adjust=True, progress=False)["Close"]
 X.index = pd.to_datetime(X.index).tz_localize(None)
 rows, err = [], []
@@ -39,6 +44,14 @@ for c, n in list(S.items()) + [("1306", "TOPIX（比較）")]:
 newest = max(r["date"] for r in rows)
 def clean(s):
     s = s.dropna(); s = s[s > 0]; m = s.rolling(5, center=True, min_periods=3).median(); return s[(s / m - 1).abs() <= 0.25]
+theme = []
+for c, (n, note) in THEME.items():
+    x = X.get(f"{c}.T"); x = clean(x) if x is not None else None
+    if x is None or len(x) < 30: err.append(f"{n}（{c}）のデータが取れない"); continue
+    t = {"code": c, "name": n, "kind": "theme", "note": note, "date": str(x.index[-1].date())}
+    for k, _, d in P: t[k] = round((float(x.iloc[-1]) / float(x.iloc[-1 - d]) - 1) * 100, 2) if len(x) > d else None
+    if t["date"] != newest: err.append(f"{n}（{c}）の値が {t['date']} のまま")
+    theme.append(t)
 bask = []
 for key, n, mem in BASK:
     b = {"code": key, "name": n, "kind": "avg", "members": list(mem.values()), "n": {}, "each": {}}
@@ -54,6 +67,6 @@ for key, n, mem in BASK:
     bask.append(b)
 for r in rows:
     if r["date"] != newest: err.append(f"{r['name']} の値が {r['date']} のまま（取引が少ないETF）")
-J = {"updatedAt": datetime.now(timezone(timedelta(hours=9))).isoformat(timespec="minutes"), "date": newest, "periods": [[k, l] for k, l, _ in P], "rows": rows, "baskets": bask, "errors": err, "dates": dates, "series": ser}
+J = {"updatedAt": datetime.now(timezone(timedelta(hours=9))).isoformat(timespec="minutes"), "date": newest, "periods": [[k, l] for k, l, _ in P], "rows": rows, "baskets": bask, "theme": theme, "errors": err, "dates": dates, "series": ser}
 tmp = "data/sector_rank.json.tmp"; json.dump(J, open(tmp, "w", encoding="utf-8"), ensure_ascii=False); os.replace(tmp, "data/sector_rank.json")
 print(newest, len(rows), err)
