@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T16:14+09:00",
+ "at": "2026-12-11T16:17+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -201,6 +201,10 @@
   ],
   [
    "news",
+   "moderateaispendingslowdowncoul"
+  ],
+  [
+   "news",
    "nvidiacutsjensenhuangsannualsa"
   ],
   [
@@ -230,6 +234,10 @@
   [
    "news",
    "adobeq4earningscallhighlightss"
+  ],
+  [
+   "news",
+   "日経平均は急反落米株安受けａｉ半導体株中心に幅広い売りｄメニ"
   ],
   [
    "news",
@@ -758,6 +766,18 @@
    "https://news.google.com/rss/articles/CBMibkFVX3lxTE15cEJOeW1IUE9CUXZHS1ZORUs5Q0pTX0F0T1JyOW5TYXlSRnRMYVdVWm9JVW00NV85MlBTQjlZY0ZhWV9zYlpSY09MX2lKRTFWMzdic2doNUZoNkJvdzVGSTdJSzVPZzE3ZGlvRFFR?oc=5",
    11,
    "12/11 16:14"
+  ],
+  [
+   "日経平均は急反落、米株安受けＡＩ・半導体株中心に幅広い売り - ｄメニューニュース",
+   "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV3lZUlVnZy1pQTZUS1Y0ZHJvcF9uUDRRaXdQMTNBZVJVZm5zbW11cmk0TDRDaGdfM2VHNjlhalhyLXhncUdtRVMxWEtsVGVJcDViQXFIVTFuTUdTRlZNaElaNTJHTmlOOW1vTlJJeC1QX1ZTb0RMd0F5dDI2SzlsYjRR0gGHAUFVX3lxTE5vQ2FqdlhhOE4wQV9PeXMxUGxacDQ1bnJCZVVwYi01UVBnd0xXS2VKMUFWZl9RQ0l0bGc5U0MzNE1qSDdmNDFYYTkxTnEyQ1kyZVQzSXlDQlFadXZsbDlNcXNUSktYS24za3hJV0ZxTGNHYW5CVnQxYUxrQ2xVbWlTSFE0ckZEWQ?oc=5",
+   15,
+   "12/11 16:17"
+  ],
+  [
+   "Moderate AI Spending Slowdown Could Support U.S. ‘Goldilocks’ Economy - www.tokenpost.com",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tV1QyZThIcE5Gbk8yaFhFNGRQUTJScV82b25FWXZ2MHJ3a0RIWXQwUHhxVnE3c1hHUGYtYWs0cWd6ajN0TlJvTUc2RlJ0REV6ZjhvX0pvR3hZZw?oc=5",
+   20,
+   "12/11 16:17"
   ]
  ],
  "avg_fh": null,
