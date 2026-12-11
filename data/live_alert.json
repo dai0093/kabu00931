@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T22:13+09:00",
+ "at": "2026-12-11T22:16+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -791,6 +791,10 @@
   ],
   [
    "news",
+   "dowjonesfutureswhattodoafternv"
+  ],
+  [
+   "news",
    "huangsaysnvidiawilloverhaulchi"
   ],
   [
@@ -992,12 +996,6 @@
  ],
  "night": [
   [
-   "US stock futures inch lower after AI, rate-hike bets drive selloff - WNWN-FM",
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUEk3cS1HQmxyVzdmZTJxbi0xOGpwOFF6UGdfLTlCcmU0RjYwZXFmN3NfeTBCMmZxa0JtT3ZlVV9LcGF0Q2NXRHo0U0tjenRnUFZidUF0S3pBWE9WUmdvNFVjUnhRNFBmTF9fWE9qVTFUZ3I3dGVScmNpVjE5NFhxYnl1ZDRUT2ozczJIbmNIVFFaRHRmYVROWUZJbDE2aFd6RUE?oc=5",
-   0,
-   "12/11 20:07"
-  ],
-  [
    "Marc Guberti sees Sandisk, Nebius and Nvidia as potential bargains after recent share-price declines. - Pluang",
    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdW1nQnFPX2FxWUVuM1JGNUpkaTk1VjFQdnFyMlYzcmdDc0dHVzJpZjktWW93OGJjalJ3R3R2REZhd3R5dkFJWTRqMlBYbjUyNjROQUE0ZVJUbnpLT2I3UlU4RmEyNjQ5cXdhYWxuRmJTYjZtaW54aTlIdUVFUnNUUGZoa1N3cFFLLVE?oc=5",
    0,
@@ -1110,6 +1108,12 @@
    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX0toOUt2QU1JSm9JQ090aXNQUlJBM0FkQXgzOGQ3VlZ5bW8wNHJLYWNjdGJVYTFIeGJ0cURGdWhQUDFGU1AtZU5BN2tkeE1zVkZKN0gxd0loM0pmMWNwVDJEeUxJa0xQOV8tUnBJYWJWdUhlOU1OUWg5My1weEZ0WWljd1M4WklVSGhvTFRQY2VGLVZwZ25XbnpnZ2hRSFFja0d0OVUtM3lNZk04My1UbDV3S1N0N2M?oc=5",
    8,
    "12/11 22:00"
+  ],
+  [
+   "Dow Jones Futures: What To Do After Nvidia Leads Market Sell-Off; Oil Prices Dive - Investor's Business Daily",
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlZiT0g4NUtJRE50RU5lcUpROWVnNGQ1c2xwMVV3b0ptU2JKNlVtZ1gyZ193ZkE1X25vbmhBeThOTFNTSjByeVhUTF9fVlNkdFNGS1dxN2xXLVVmQm9jWHVXVGppT1ZpQjFnU3ZkUTY2cXpaZ3pFcnNMT0VRSUZjcFVJZzZsalFFbTZzUDA4WnQyR3NLTU9LNlRoN0gwV292UENhRHFlclVZUGFwaUdnT0dkMVY?oc=5",
+   5,
+   "12/11 22:16"
   ]
  ],
  "avg_fh": null,
