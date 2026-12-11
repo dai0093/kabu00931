@@ -38,7 +38,7 @@ except Exception: old = {}
 prev = (old.get("state") or {}).get("frac"); last_m = (old.get("state") or {}).get("month")
 now = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))); cm = now.strftime("%Y-%m")
 A = J["alloc"][-1]; sw = sum(A["w"])
-ETF = [[["1655 米国株", 1]], [["1475 TOPIX", .21], ["486A 欧州株", .79]], [["1658 新興国株", 1]], [["1656 米国債", 1]], [["2258 ハイイールド債", 1]], [["1566 新興国債", 1]], [["1659 米国リート", 1]], [["314A 金", 1]]]
+ETF = [[["1655 米国株", 1]], [["1321 日経225", .21], ["486A 欧州株(買い足し)", .79]], [["1658 新興国株(買い足し)", 1]], [["1486 米国債", 1]], [["2258 ハイイールド債(買い足し)", 1]], [["1566 新興国債(買い足し)", 1]], [["1659 米国リート(買い足し)", 1]], [["1540 純金", 1]]]
 def plan(f):
     L = [f"持つ {round(f*100)}%・現金 {round((1-f)*100)}%"]
     for i, g in enumerate(ETF):
@@ -49,7 +49,7 @@ def plan(f):
 ev_ = list(old.get("events") or []); title = None
 if prev is not None and abs(fr - prev) > 1e-9:
     title = ("【緊急リバランス】暴落の合図" if fr < prev else "【戻しのリバランス】合図が解除") + f" 持つ {round(prev*100)}%→{round(fr*100)}%"
-    body = plan(fr) + "\n金額は判定タブで総額を入れて確認"
+    body = plan(fr) + "\n1632・1657・1671・1343・2510は配分に入らないため売却して現金\n金額は判定タブで総額を入れて確認"
     ev_.append({"at": now.isoformat(timespec="minutes"), "kind": "緊急" if fr < prev else "戻し", "from": prev, "to": fr})
 elif last_m is not None and last_m != cm:
     title = f"【月末リバランス】{int(cm[5:])}月 持つ {round(fr*100)}%"

@@ -1031,23 +1031,28 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
 /* 配分（一本化 2026-12-09）：持つ割合＝min(月次ルール, 暴落合図)、配分＝FOLIO公表配分、残りは円の現金 */
 (async function(){const el=document.getElementById('robo');if(!el)return;let J,U;
  try{[J,U]=await Promise.all([fetch('data/robopro.json?'+Date.now()).then(r=>r.json()),fetch('data/robopro_unified.json?'+Date.now()).then(r=>r.json())])}catch(e){el.innerHTML='<div class="note">データ取得待ち</div>';return}
- const FD=[[['1655','iシェアーズ S&P500 米国株 ETF',0.066,1,1]],
- [['1475','iシェアーズ・コア TOPIX ETF',0.066,10,0.21],['486A','NF・欧州株ユーロ・ストックス50ヘッジ無ETF',0.198,1,0.79]],
- [['1658','iシェアーズ・コア MSCI 新興国株 ETF',0.253,1,1]],
- [['1656','iシェアーズ・コア 米国債7-10年 ETF',0.154,10,1]],
- [['2258','iシェアーズ 米ドル建てハイイールド社債 ETF（ヘッジなし）',0.209,10,1]],
- [['1566','上場インデックスファンド新興国債券',0.495,1,1]],
- [['1659','iシェアーズ 米国リート ETF',0.216,1,1]],
- [['314A','iシェアーズ ゴールド ETF',0.22,1,1]]];
+ const FD=[[['1655','iシェアーズ S&P500 米国株 ETF',null,1,1,1]],
+ [['1321','NF日経225（登録済み）',null,1,0.21,1],['486A','NF・欧州株ユーロ・ストックス50ヘッジ無ETF',null,1,0.79,0]],
+ [['1658','iシェアーズ・コア MSCI 新興国株 ETF',null,1,1,0]],
+ [['1486','上場米債ヘッジなし（S&P米国債7-10年）',null,1,1,1]],
+ [['2258','iシェアーズ 米ドル建てハイイールド社債 ETF（ヘッジなし）',null,10,1,0]],
+ [['1566','上場インデックスファンド新興国債券',null,1,1,0]],
+ [['1659','iシェアーズ 米国リート ETF',null,1,1,0]],
+ [['1540','純金信託（登録済み）',null,1,1,1]]];
+ /* 登録済みETFのうち、FOLIOの8資産に当たらないもの（配分に入らない＝売却して現金） */
+ const OUT=[['1632','NF金融（除く銀行）T17','金融の業種ETF。FOLIOの8資産に無い'],['1657','iS MSCI先進国株','中身の約7割が米国株で1655と重なる。先進国（除く米国）の代わりにならない'],
+  ['1671','WTI原油ETF','原油はFOLIOの8資産に無い'],['1343','NF J-REIT','日本のリート。FOLIOのリートは米国リート（1659）'],['2510','NF国内債券','日本国債。FOLIOの8資産に無い。待機資金は円の現金（検証した規則どおり）']];
  const yen=v=>Math.round(v).toLocaleString('ja-JP')+'円',pc=v=>(v>0?'+':'')+v.toFixed(2)+'%',L=J.live||{},A=J.alloc[J.alloc.length-1];
  const t=U.today,fb=t.frac_b,fc=t.frac_c,fr=Math.min(fb,fc),n=t.max20;
  let tot=0;try{tot=+localStorage.getItem('roboTotal')||0}catch(e){}
  function plan(){const box=document.getElementById('roboPlan');if(!box)return;
   const sw=A.w.reduce((x,y)=>x+y,0),PJ=L.px_jp||{};let used=0,rows='';
-  if(fr>0)J.assets.forEach((a,i)=>{const w=A.w[i]/sw;if(!w)return;FD[i].forEach(([c,nm,f,u,sh])=>{const pct=w*sh*fr*100;if(pct<0.05)return;
-   let tail='';if(tot){const p=PJ[c]&&PJ[c].px,q=p?Math.floor(tot*pct/100/(p*u))*u:0,v=q*p;used+=v;tail=`<br><span class="note">${q}口 ＝ ${yen(v)}</span>`}
-   rows+=`<div class="row" style="align-items:flex-start"><span><b>${c}</b> ${a}${sh<1?`（${sh===0.21?'日本':'欧州'}分）`:''}<br><span class="note">${nm}</span>${tail}</span><b style="white-space:nowrap;font-size:18px">${pct.toFixed(1)}%</b></div>`})});
+  J.assets.forEach((a,i)=>{const w=A.w[i]/sw;FD[i].forEach(([c,nm,f,u,sh,have])=>{const pct=w*sh*fr*100;if(pct<0.05&&!have)return;
+   let tail='';if(tot&&pct>0){const p=PJ[c]&&PJ[c].px,q=p?Math.floor(tot*pct/100/(p*u))*u:0,v=q*p;used+=v;tail=p?`<br><span class="note">${q}口 ＝ ${yen(v)}</span>`:'<br><span class="note">価格の取得待ち</span>'}else if(pct<0.05)tail='<br><span class="note">今日は持たない（売却して現金）</span>';
+   rows+=`<div class="row" style="align-items:flex-start"><span><b>${c}</b> ${a}${sh<1?`（${sh===0.21?'日本':'欧州'}分）`:''} ${have?'':'<span style="font-size:12px;font-weight:700;color:#111;background:#7cc4ff;border-radius:4px;padding:1px 5px">買い足し</span>'}<br><span class="note">${nm}</span>${tail}</span><b style="white-space:nowrap;font-size:18px">${pct.toFixed(1)}%</b></div>`})});
   const cash=tot?tot-used:null;
+  const ref=J.assets.map((a,i)=>FD[i].map(([c,nm,f,u,sh,have])=>{const v=A.w[i]/sw*sh*100;return v>=0.05?`${c} ${v.toFixed(1)}%${have?'':'（買い足し）'}`:''}).filter(Boolean).join('・')).filter(Boolean).join('・');
+  rows+=`<div style="margin-top:8px;font-weight:700;font-size:14px">登録済みで配分に入らないもの（売却して現金）</div>`+OUT.map(([c,nm,why])=>`<div class="row" style="align-items:flex-start"><span><b>${c}</b> ${nm}<br><span class="note">${why}</span></span><b style="font-size:18px">0%</b></div>`).join('')+(fr<1?`<div class="note" style="margin-top:6px">持つ割合が100%のときの比率（${A.from.slice(5).replace('-','/')} 変更のFOLIO配分）：${ref}</div>`:'');
   box.innerHTML=rows+`<div class="row"><span><b>円の現金</b>${tot?`<br><span class="note">${yen(cash)}</span>`:''}</span><b style="font-size:18px">${((1-fr)*100).toFixed(1)}%</b></div>`+(tot?'<div class="note">口数は前営業日の終値で計算。売買単位は証券会社の画面で確認</div>':'<div class="note">総額を入れると口数と金額も出ます</div>')}
  const R=U.result;
  const E=(U.events||[]).filter(e=>e.kind!=='月末').slice(-1)[0],ed=E&&(Date.now()-new Date(E.at))<10*864e5;
