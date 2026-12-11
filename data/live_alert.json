@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T02:16+09:00",
+ "at": "2026-12-12T02:19+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -523,6 +523,10 @@
   [
    "news",
    "whysandiskstockjustdroppedthem"
+  ],
+  [
+   "news",
+   "delldellstockfallsasnvidiakeep"
   ],
   [
    "news",
@@ -1223,12 +1227,6 @@
  ],
  "night": [
   [
-   "Nvidia ownership plan targets smuggling to China - Taipei Times",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BOXlxYklvb1JyMHpjMnpLUHVqeUVlMFJkOEpfd0duNlJGVXRiVGpURE42RGNLLTAwOTgtQjloQ01rMDEtcHJJejdBX1VxcFFnQ0NwblVSS1BJZjVSaThHLVJfQTNwRlIyWGRmNGFqNHhCb3ZxQ2c?oc=5",
-   6,
-   "12/12 01:07"
-  ],
-  [
    "Super Micro Is Down 22% in a Month as Dell Sinks 8% Today and AI Server Stocks Reel From NVIDIA's Testimony and a Taiwan Export Probe - 24/7 Wall St.",
    "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSmNRVXJ0V2wyaVViUTJpSXI5U1l1Qk1aSlFmbzFBeF9lcjBrQzdmdXJMaE5BVnRyU0x1S185NzMwQUNsZERmZV95emtueDZzOTloU2VIMlo4RFZWRUFwWjdNb2JwS1BpSUhXUjFacFk2bTJiQS1IMnJ3bDNfcU41Q1ZSeVB3QXVkeWh6YnVlZ0F5YlZMbHRVMS1hcktpamw1MnFHcTFLeG9mNnpCS3lNc3RVZUc1ZmhmTzYxVHVVaUZ1NWJEQS1TVDZYR2hzbjFaYnI4QkxhY25NeWl3OVlJS1c3bDg0bFF4TzNkaG93WnFVQzlJempFdVYyc1oyTlFEb3dCbg?oc=5",
    5,
@@ -1341,6 +1339,12 @@
    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSEhGS19uYy1NZEV2M1B5X2xGU3ZiNk5seUowTzVyNktLdXlwMFBHS1Q5OXQxemxfbXBpZ0J0amRSY2dSdVc5TzdQS3ZuM0FCTTRXaXFXYm53SnR2UElQZWc1aGs5TE9USFFnQjBBclZSekZ3b1YyaTBNTVdlc0xheQ?oc=5",
    6,
    "12/12 02:13"
+  ],
+  [
+   "Dell (DELL) Stock Falls as Nvidia Keeps Integrated AI Systems In-House - GuruFocus",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ2VKdlNmc0FFMEFzV0UwT3RBY1JOUjR0bzZDYTgyZzNHdXhEYjJjQnRiX2ZGZVpRYmlodDdndGlTcmFQQ213YnFpZ245OEZObHdka1hzODZYUks0cW5hcVJxeG1IRElMZmo2WUlKSUVQYXVQRHgtSmtucWVOeTdBRTVkTVVEQ0Y4UjdKOUJZRHRpNlZkaEtxMHZyNVl3VHlqd2hzTkI3M1lnUQ?oc=5",
+   3,
+   "12/12 02:19"
   ]
  ],
  "avg_fh": null,
