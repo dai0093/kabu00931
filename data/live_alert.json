@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T00:32+09:00",
+ "at": "2026-12-12T00:35+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -370,6 +370,10 @@
   ],
   [
    "news",
+   "mizuhocutitsoracletargetto250f"
+  ],
+  [
+   "news",
    "nvidia10qdisclosesusprobesinto"
   ],
   [
@@ -459,6 +463,10 @@
   [
    "news",
    "wallstreettumblesasaifearsjolt"
+  ],
+  [
+   "news",
+   "nvidiastockstonexcutstargettou"
   ],
   [
    "news",
@@ -870,6 +878,10 @@
   ],
   [
    "news",
+   "caterpillarstockplunges8asanai"
+  ],
+  [
+   "news",
    "nvidiamaintainsreportedresults"
   ],
   [
@@ -1103,24 +1115,6 @@
  ],
  "night": [
   [
-   "NVIDIA stock price target cut to $200 by StoneX on rental model shift - Investing.com UK",
-   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQXN1N2NQbHVEWV9tWGNMWUtZc1JvejgzYVIycmZHa002THh4VGpNbUNvRXVsay1ZRW1UYlNqWVJ6cUlqdFl0LTUzcFFBTG8wdFVkcVhrckp5XzBOd0RndEhCa01pVU41UEVyTTNWSTJDTjFzb0ZQdzh4SVlNLUpaQl9zM0RyX2tzSkFlWnI1bDk5TUdBVGl5VTEteXpGc0xRZzMtNFR5dlZNeG9UWHZyMW1NUVV4X3dPLXZtbzRYUGkwOXVQc2RWRg?oc=5",
-   10,
-   "12/11 23:44"
-  ],
-  [
-   "Lenovo stock: USITC patent probe covers memory products - ad-hoc-news.de",
-   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa25aOUE0dlpVZTJWQzlsdGZXT1BxeHJPMUF5djMtaDhOTVVRbXgzeUZ3N0hUZXJ5VmhBT013VFJqRVI1MHRSMjNDZ3RwWGR4TkdKdWUyNHJSS1kyZ3ZlR2ZPQk9SZVBsakczdWRCeldiMlBfOVdmVXI5NlhBNUYzSU1tdG5kTS02SmJHa2FSMzVfZndHbFRYUmNQQTd6TjhzaXFfbUZyVnFYX1R2UGFoY292YmItR1JP?oc=5",
-   8,
-   "12/11 23:48"
-  ],
-  [
-   "Dell shares fall 8% as Nvidia plans to keep ownership of some AI systems - Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WZjJXcUJxYlNEcWRsMUxvT1dnRlBMTkZLR3h1RVFkV3M5UWhJbC1hb0d4R1V3WXVLMlZKOG4zUnJGS0xZWHNRZXpKejM4OUxSaUtrVzVkbEFLWVFhOTB4UHhoUm95U1FBN1hJT1NFSGFpUndhZFBzbGZjNA?oc=5",
-   5,
-   "12/11 23:51"
-  ],
-  [
    "Oracle is 61.3% below its 52-week high ahead of earnings, with the article citing debt and OpenAI concentration risks. - Pluang",
    "https://news.google.com/rss/articles/CBMinAFBVV95cUxObHZCcGIxNjlIdnBBa1l1UWJyaTQ3QnE4bEZfMGp6YWpXbURfZk5RdDI5VlVTR0ZWbkl0UEFYVG5ab1dhZG9HTXVRVkYzdnlUeVBPVnpjZmNJdVJQUXNHQ0NmN0pMNWpVUElqNkRwc1FlS3laYUR1U2k2R2FJdGVJQzlyRmQ4M01Bal9mLWpEUHppY0trY1hmX2JaNGI?oc=5",
    10,
@@ -1221,6 +1215,24 @@
    "https://news.google.com/rss/articles/CBMieEFVX3lxTE4ydGx1YVdxYkZwbmlFZ2JENmNyLUd5RmtqaHpSemkweXBBWGU2MG51RVBMMlRWMThnb012bGtiRV9hVDZTR3VxMF9lQ29fenNteHRmRjQzdXBIY1RzQzJGMGhYNVEwUmdxMmZJa216OHFUVE5XMlZCcQ?oc=5",
    26,
    "12/12 00:29"
+  ],
+  [
+   "Mizuho Cut Its Oracle Target to $250 From $320. It Still Sees 158% Upside - TIKR.com",
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxORW9qd2wwVEhqS0x3VGN3SzZxUE8yUjJJY3RiMGR2WmNoREU1UFo2SkVoRDZuVGNKSmxXVmxxSnVPOHlqVHYxZEcyb0RZQjJGQTFSSGl3VElyUTZibnJvbzlBYl9RMTlFaHE0SEZXNWVvYV93Q3lzTTduVXJJOGFwREdFRXhiSVJoMTdxQk1yZ0Zha3JWdkNWMzYxdHg?oc=5",
+   1,
+   "12/12 00:35"
+  ],
+  [
+   "Caterpillar Stock Plunges 8% as an AI Data Center Hits Pause - 24/7 Wall St.",
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOEkyTFRQdThraEFka2p5dThrMlEyRHJDRk9LR1lnSEdNSVc1cDZvSkxEc3hKZUdqMkJxUGNrOGZVRlIzQzdzaUpPVmVzTmxtYkh6VnlQN0RGdjZzNWhYVWpMaUh4OGhIY1EyTkRBNVpBODdRdWo0TlFVbTdRMzNXUzF5cHpvWi1oXzZ4MzdFVEc3SHNrb1lKZm5EMHhZclNhUkY1aGNR?oc=5",
+   27,
+   "12/12 00:35"
+  ],
+  [
+   "Nvidia stock: StoneX cuts target to USD 200, keeps Buy - ad-hoc-news.de",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYWdyVHlUeHBzcGRZVmFrR3psakRqTEFKeURZV0N2N0x4Qm9sdGpJNWV1UTdZenlqYWdNUk9kUTk1cUFmOWRFSFh3N0NTZTVoc1JTZEU1NnUxTFl6RjhSMGlUZHNMMExmSFc1M2h6QTMyN2ZadXlLbV9qOV9SRUgxMGdiN1h3WDNUVmRISS02OE00ZXpnYlpjeXBZcVdwSXVybGlIVWRjY2ktbVMzVV8zWXdPaE1HUQ?oc=5",
+   9,
+   "12/12 00:35"
   ]
  ],
  "avg_fh": null,
