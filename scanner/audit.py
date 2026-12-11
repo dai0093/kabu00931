@@ -78,7 +78,12 @@ for n,t in (("キオクシア","285A.T"),("イビデン","4062.T"),("アドバ�
                 m=yf.download(t,period="5d",interval="5m",progress=False,auto_adjust=False)["Close"].squeeze().dropna()
                 m.index=m.index.tz_convert("Asia/Tokyo") if m.index.tzinfo else m.index
                 mm=m[m.index.strftime("%Y-%m-%d")==k]
-                if len(mm): chk(f"{n} {k}（5分足の終値で照合）",d[k],float(mm.iloc[-1]),max(1,abs(d[k])*0.003))
+                # 2026-12-12修正：東京は15:30の引けの板寄せで終値が決まり、5分足の最後の値と0.5%程度ずれることがある（12/11アドバンテスト 25500 vs 25615）。
+                # 1.5%以内は「参考の一致」とし、それを超えるずれだけを不一致にする（翌日、日足が揃えば通常の照合に戻る）
+                if len(mm):
+                    _v=float(mm.iloc[-1])
+                    if abs(d[k]-_v)<=abs(_v)*0.015 and t.endswith(".T"): OKS.append(f"{n} {k}：5分足の最後の値 {_v:g} と{(d[k]/_v-1)*100:+.2f}%（引けの板寄せ分。日足が揃えば再照合）")
+                    else: chk(f"{n} {k}（5分足の終値で照合）",d[k],_v,max(1,abs(d[k])*0.003))
                 else: OKS.append(f"{n} {k}：Yahooの日足・5分足とも未反映（照合待ち）")
             except Exception as e: OKS.append(f"{n} {k}：照合待ち（{e}）")
 # セクター（各銘柄の高値から）
