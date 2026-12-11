@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T20:35+09:00",
+ "at": "2026-12-11T20:38+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -753,6 +753,10 @@
   ],
   [
    "news",
+   "nvidiapalantirandmetafallmoret"
+  ],
+  [
+   "news",
    "nvidia10qdisclosesusprobesinto"
   ],
   [
@@ -928,12 +932,6 @@
  ],
  "night": [
   [
-   "アジア株式市場「暗黒の金曜日」…AI資金難・米引き締めで半導体株が軒並み急落 - BigGo ファイナンス",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SRTk1dUhWOWdJOVZaNFhCemZSZHdkWTdqUjc5LXZ6dlhCVXlfWGk4RmVKQTB6dVp3T2xXcmwtZHVMUDlxemlHSnM5WDdidUE3QkJTMHFtcWpXbWxsMzdpVFpLVDhBN3h6d09XS0pOMWZWVVFi?oc=5",
-   18,
-   "12/11 19:13"
-  ],
-  [
    "Asia Stocks Plunge on 'Black Friday' as AI Funding Crunch, US Tightening Hammer Chip Shares - BigGo Finance",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Cazk3VGk1TmRXWnEzVG9rN3NxVDVVMmNHcHhjcmVZekNnbE9lYjlnaTNGRkdfRGRacENBSFRQR3FEVUtZcXZEZE5aaGtnQXlIOUlkM3VLX3VIWmxiWnhIYzFad21kTVhldEtTTFo5TWREV2dyUVE?oc=5",
    18,
@@ -1046,6 +1044,12 @@
    "https://news.google.com/rss/articles/CBMiugFBVV95cUxObk9FSHNvVF81OGlVeWl5d0RmWEs5NENSREVTUDNOaWt5YlNxalh4MFZjMnRPQzdvV21Uc1BENDU3S0JnUjltSDBxekkxR2lxakxFQ3lmMzlaVGpnVWJwY2t2TVJDZFcwTVV4NXhxTmRHOTd4WWU1cEZVV0ZTM1pQTWRQSmhzV196aG5jMlpiNnd3OWpIaTg2ckRXNzdkaDFlYzFDeC1nMHBRZm5JcmJEZy1udjMwSE1LYWc?oc=5",
    12,
    "12/11 20:35"
+  ],
+  [
+   "Nvidia, Palantir and Meta fall more than 22% as AI spending draws scrutiny - JournalArta",
+   "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaUdObDlXRnRzdlJQUjRvWFpPUHBQNmp0STJ5X2Jpc0xkaWcyQkNTQXRGcGVzQ2hBQjJReEs1X2FhMWM0bGNxR1ozdEtTMWFSdGd3emhBd2xKd3B4ZEdQdF95MGF2M2xDWVR3SGduNVR1Nk8wSzdQdHVoQ0ZPbmZfaVFGZExqRTB2WmRWb1VhZF9OWnRneVFKbHQ3OUZMQnhtMkZEdl9EcVIwbjU1dEpsWg?oc=5",
+   8,
+   "12/11 20:38"
   ]
  ],
  "avg_fh": null,
