@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T19:32+09:00",
+ "at": "2026-12-11T19:35+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -613,6 +613,10 @@
   ],
   [
    "news",
+   "stocksplungebondsrallyasaiconc"
+  ],
+  [
+   "news",
    "asianchipstocksslumponaifundin"
   ],
   [
@@ -876,12 +880,6 @@
  ],
  "night": [
   [
-   "Nvidia stock risk rises amid investigations and leadership concerns: Motley Fool - Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWi0yUVhuc2dZQkUtMWZYbEpIT1c0TEdNZFpfWHAyMzMwTkxKaUl4Si1EWk40dVU4RHZlbW5YY3c4dVcxM2dOckxHVF9GUXhocVQ5TDFGcFd0Qm03VE8zVUUyX1hfSHVtS3FpamVES3YxWTlLcG9CekRQenJCR2hKTThPMkc3UGhRY0cycjZlLXZMSHJMU1NqWWltSW82NVZxNnB4OS1KaHhNcmc?oc=5",
-   2,
-   "12/11 18:07"
-  ],
-  [
    "Nvidia’s filing details ongoing investigations,... - Pluang",
    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaE5IWEpWdWsxdkZfazJxWS1nNW11TV9ualVUU1hVd1NwTDVJbFhtM0pUTXhQRVZzQ1RCMFdpaEowTnMwMUtFWHhKUUFBdFR0Y2ZTdUNBYXhUUUVaUERiRDdENHBoNlBPRzBZT0tONVBnWTM2NGpFTWgyWEF4WGlYQTRka2JzN2hURHpYdGJIQmtabk4yOHJscg?oc=5",
    3,
@@ -994,6 +992,12 @@
    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU2lJUlVkZm40YTNsSWRsRmd3MXIwNlJxMFYwMXE3dFgzbmhaaHpKejJ6UHNHMWNCb3djcTJOQ1FhOUhISHhQbFNLbjNYb1hWVlZTWGlZSlBLakxZM3ZuTS1uNXZjVlJzY1JBZXJnS2pfdjljMUp6TnRIVzR1NE02czBVUHMwaGdWYzVNZF9YQXdMWVZHYk1XWTUtQUNtZmFpYWdZdHZXTEdzYUlqMW1RNTYtWFJoYm84ZzNkeHBrNU5Yc0N1TWJ6NEVvQXBqeDhQOW9wN1hRdmptbjg5?oc=5",
    4,
    "12/11 19:29"
+  ],
+  [
+   "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5",
+   26,
+   "12/11 19:35"
   ]
  ],
  "avg_fh": null,
