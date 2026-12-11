@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T17:42+09:00",
+ "at": "2026-12-11T17:45+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -54,6 +54,10 @@
    "^N225",
    "2026-12-11",
    "早め"
+  ],
+  [
+   "news",
+   "欧州半導体株が急落fed利上げ懸念とai資金調達不安が重荷i"
   ],
   [
    "news",
@@ -784,12 +788,6 @@
  ],
  "night": [
   [
-   "日経平均は急反落、米株安受けＡＩ・半導体株中心に幅広い売り - ニューズウィーク日本版",
-   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ER1RVNXdHa28zUVBJVGxNM2FsallLcWZ1SWlEMndLSjExdzY0WVBYLW9NeHdVbWpVdlJVek9ZbW44eEZkU01WVjEzd2RKWGNTaTJFX00yTUs5dw?oc=5",
-   8,
-   "12/11 16:10"
-  ],
-  [
    "日経平均は急反落、米株安受けＡＩ・半導体株中心に幅広い売り｜Infoseekニュース - Infoseek",
    "https://news.google.com/rss/articles/CBMibkFVX3lxTE15cEJOeW1IUE9CUXZHS1ZORUs5Q0pTX0F0T1JyOW5TYXlSRnRMYVdVWm9JVW00NV85MlBTQjlZY0ZhWV9zYlpSY09MX2lKRTFWMzdic2doNUZoNkJvdzVGSTdJSzVPZzE3ZGlvRFFR?oc=5",
    11,
@@ -902,6 +900,12 @@
    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdzJVWDh3UFVWUENFTkpNWjRjX00yVHBWRVhWWjVFT2d6dHhiUjB2ZDJmUFoxbTBxbS1oUTRQa29FRmRfSWh1U1ZCcWJOTzFFMk1ubDdOTEpYYjJRWWVsTzI4VGdPUEtacTVwXy04aWszLVBETHREbDNlTXdDTHFNVnlHa21wOWFseWQwTi1sZU5RWTVvUERxSnVxOGdJOFhGRmJ3T1F3OXU0UWJZWC1XREYyT2UzUjhIRUFV?oc=5",
    4,
    "12/11 17:39"
+  ],
+  [
+   "欧州半導体株が急落、Fed利上げ懸念とAI資金調達不安が重荷 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRVXBEYXJLOTk5T0dlTXBvcm5DVk1QQUtpbmlGd1VqcVh2eVJrZWNuU0cwSzg4TzBYMHNJSFJYOUNHdDFLNXlpeW5Xbkdad21wQ1hmTW9hUmZCem9jTmdtSXg2V3VhYjFKMERlV2RyVGM?oc=5",
+   11,
+   "12/11 17:45"
   ]
  ],
  "avg_fh": null,
