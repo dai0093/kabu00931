@@ -125,7 +125,7 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 </div>
 
 <div style="font-size:11px;color:#8b98ad;text-align:right;margin:2px 4px">画面の版 12-09（タブ式）</div>
-<nav id="tabs"><button data-t="judge">判定</button><button data-t="crash">暴落</button><button data-t="ai">AI波及</button><button data-t="alloc">配分</button><button data-t="logic">ロジック</button><button data-t="hold">保有</button></nav>
+<nav id="tabs"><button data-t="judge">判定</button><button data-t="crash">暴落</button><button data-t="ai">AI波及</button><button data-t="alloc">配分</button><button data-t="sect">業種</button><button data-t="logic">ロジック</button><button data-t="hold">保有</button></nav>
 <section class="tab" id="tab-judge">
 <div id="crashbar"></div>
 <div class="panel" id="view"></div>
@@ -163,6 +163,9 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 <div id="fcst" hidden></div>
 <div class="panel" id="risk" data-fold></div>
 
+</section>
+<section class="tab" id="tab-sect">
+<div class="panel" id="srank"></div>
 </section>
 <section class="tab" id="tab-logic">
 <h2 id="logicH">ロジックツリー（市場リスクダッシュボード）</h2><div class="panel" id="lt"></div>
@@ -1114,6 +1117,22 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
   <div style="margin-top:8px;font-weight:700">見立てを変える条件（${n}/5 達成）</div>
   ${C.map(c=>`<div class="row"><span>${c[1]?'✅':'❌'} ${c[0]}<br><span class="note">${c[2]}</span></span></div>`).join('')}
   <div class="note">${A&&A.updatedAt?'AIの項目は '+A.updatedAt.slice(5,10)+' 時点（毎週月曜更新）':''}</div>`})();
+</script>
+<script>
+/* 業種別ランキング（TOPIX-17業種ETF）：期間を選ぶと、上昇・下落と順位を表示。data/sector_rank.json */
+(async function(){const el=document.getElementById('srank');if(!el)return;let J;
+ try{const r=await fetch('data/sector_rank.json?'+Date.now());if(!r.ok)throw 0;J=await r.json()}catch(e){el.innerHTML='<div class="ttl"><span class="nm">業種別ランキング</span></div><div class="note">データ取得待ち（平日15:45に更新）</div>';return}
+ let k='d1';try{k=localStorage.getItem('srk')||'d1'}catch(e){}
+ const f=v=>v==null?'—':(v>0?'+':'')+v.toFixed(2)+'%';
+ function draw(){const T=J.rows.find(r=>r.code==='1306'),R=J.rows.filter(r=>r.code!=='1306'&&r[k]!=null).sort((a,b)=>b[k]-a[k]),up=R.filter(r=>r[k]>0).length;
+  el.innerHTML=`<div class="ttl"><span class="nm">業種別ランキング（${(+J.date.slice(5,7))}/${(+J.date.slice(8,10))}終値）</span></div>
+  <div style="display:flex;flex-wrap:wrap;gap:6px;margin:8px 0">${J.periods.map(([q,l])=>`<button data-k="${q}" style="flex:1 0 30%;padding:10px 0;font-size:15px;border-radius:8px;border:1px solid var(--line);background:${q===k?'#e0b050':'transparent'};color:${q===k?'#111':'var(--fg,#fff)'};font-weight:700">${l}</button>`).join('')}</div>
+  <div class="note">上昇 ${up}業種・下落 ${R.length-up}業種／TOPIX ${T?f(T[k]):'—'}</div>
+  ${R.map((r,i)=>`<div class="row"><span><b style="display:inline-block;width:2em">${i+1}</b>${r.name}</span><b style="color:${r[k]>0?'#ff6b6b':r[k]<0?'#4da3ff':'inherit'};font-size:17px">${f(r[k])}</b></div>`).join('')}
+  ${(J.errors||[]).map(e=>`<div class="note" style="color:#ffb84d">・${e}</div>`).join('')}
+  <div class="note">東証17業種のETF（1617〜1633）の終値で計算。1週＝5営業日、1か月＝21、3か月＝63、6か月＝126、1年＝245営業日前と比較</div>`;
+  el.querySelectorAll('button[data-k]').forEach(b=>b.onclick=()=>{k=b.dataset.k;try{localStorage.setItem('srk',k)}catch(e){}draw()})}
+ draw()})();
 </script>
 </body>
 </html>
