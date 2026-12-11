@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T17:04+09:00",
+ "at": "2026-12-11T17:07+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -62,6 +62,10 @@
   [
    "news",
    "nvidiasjensenhuangpayslashedto"
+  ],
+  [
+   "news",
+   "coreweavestockfalls6asabuilder"
   ],
   [
    "news",
@@ -617,6 +621,10 @@
   ],
   [
    "news",
+   "nvidiaworriesintensifyafterjen"
+  ],
+  [
+   "news",
    "futuresfallasnvidiafiles10qcpi"
   ],
   [
@@ -756,12 +764,6 @@
  ],
  "night": [
   [
-   "Nvidia shares have plunged amid scrutiny of its... - Pluang",
-   "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU1BKUHBIZkgybTBURlBoTXBhV3h5aWU3eTlyd1JMQndzZFFodFBUYmszdkxSX0RiTnROQzMtd3QzdHN3NjVSUndwSWtGN3VIQk5KUjY1d3psY2kwOUJ6Wk1LMEVLSENnOVZFWl9Lb25Xd2dvbHlyWW5UN3R5Y1dTVUtvYngtaHZHUkJXU1lzazY2RnJxSHJDV0ZyNnFucl9DRUpEMw?oc=5",
-   3,
-   "12/11 15:42"
-  ],
-  [
    "NVIDIA to retain ownership of AI servers amid smuggling concerns - NewsBytes",
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTTBiRFdqVFJqaHBoOGNHaUZ2WWZDTTBnM1BYeGRVTU1jWG8xa1VYcXc3dDYzZTB0TnllZTd5WXkxUHdJbWpOUV9zVTB0RXZ4NmcwbTlvekx4cnhKUU5MTUZpRjBuWlVDU2ZqVGpPNHZ6T1hJMnNWVjNNcC00R2VmdTdzczZVRlpSRVNKQ1pyV2hvVy1IZmF5bjlzYzgxNGVoeHFUbWJ0ZGIwSUV0YVUzbkZqbE0?oc=5",
    4,
@@ -868,6 +870,18 @@
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMG9jNG94U1VwcjlHd001TmQ2Zk9BTTdmRlZUV0wyTXc2Y0szRUtDaEF3RVpQZHpQNEZLc0pRaFpnOS1zMFBOa3RGRmdnbVdhSkJuUG1COXdvc3I1OUo2QTVZVlJud1V2YXFLOUpBdWFlN29CMHEySmw4UGVVNW4wTVFVencyMjExUlJNMlhmejNPRE9yaVhfTWJ0ejFjeEJKeXVBT0Z1ZndFTGdKS0lVcTBISmLSAboBQVVfeXFMTlhpNlpYM2puWXVGRW80TUlXUHFmTXBlM19vb2NUSE9RQnNUd0ZDSnJLblZ6NEV4aUh0TExXU2hVWnRSZm9pbVVvX2dQNGdXZGhNYlRXY1RjVXBFQjB5VndQTzUzbFFYUXV1Z2laclNkc05vYm9jRlB4cDZhLVR5SVRsRGQtVXlpQXcyaHdmTkEzMXRJdTBwSXVlOFBGUWJhTGh4eHdiT1dMQmdKQnkzSE1XLVJmNm1IMjdn?oc=5",
    4,
    "12/11 17:04"
+  ],
+  [
+   "Nvidia worries intensify after Jensen Huang admits chips diverted to China; Shares drop 1.5% in overnight session - Upstox",
+   "https://news.google.com/rss/articles/CBMigwJBVV95cUxPTDR4TDdobG1vYU5STUhrallmbFZXTWlISWJqTWItWUtFUlJFc0YwRzdpQ0hmLTdwV3laLUlxcVFFU040eEhDQzFoYnBVXzMxN1EyclVlODBfY2tLdElMc3ZDSGhtalZMcXI4RUpzRDRMYVFQNTRIZjBlMEhCb0lRQkdfSGFtcHlleW51Uy15VW0wRFhNMGptc1l2ZlZ0aHJrcnM2Y1c1VzhoUDJMalNld25hQXNfdGJRdnNfQzF1ejFsRWZtWHJXX2ljYnhfYU9MVW5jbXhQcUxiQzItNnp4em5kanI5Y0h1QmZQT25wcWFFTTlaTVpLRlJ4NGdyQUFVMGpV?oc=5",
+   17,
+   "12/11 17:07"
+  ],
+  [
+   "CoreWeave Stock Falls 6% As A Builder Pauses. Who’s Next? - Trefis",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxOckFFaElsS0FBVGNTcVZlQmlicWx5a1dLM1RCekJjeEVOa3ZqbnNqc0YzczU4U2RrNk1jN1ZvSy05RURhS0ZadXhrYTFHT08zYkhYMEV0Ulo0VzVYYjBPaU1tV3lqR3YyUUJnTDFZaDZmM1F6cVJUeG5RQ19UVmJvV01McGliRHZRMkhycmZhazJGVmgyNEUyWTVDRGZzMXdsQlM4SW1BcDNLX1NmcnRIa3VfVUJvdw?oc=5",
+   19,
+   "12/11 17:07"
   ]
  ],
  "avg_fh": null,
