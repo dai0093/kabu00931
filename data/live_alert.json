@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T19:35+09:00",
+ "at": "2026-12-11T19:38+09:00",
  "date": "2026-12-11",
  "alerts": [
   {
@@ -857,6 +857,10 @@
   ],
   [
    "news",
+   "nvidiasharesfallasjensenhuangf"
+  ],
+  [
+   "news",
    "nvidiawarnsitmayfaceexportcont"
   ],
   [
@@ -879,12 +883,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia’s filing details ongoing investigations,... - Pluang",
-   "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaE5IWEpWdWsxdkZfazJxWS1nNW11TV9ualVUU1hVd1NwTDVJbFhtM0pUTXhQRVZzQ1RCMFdpaEowTnMwMUtFWHhKUUFBdFR0Y2ZTdUNBYXhUUUVaUERiRDdENHBoNlBPRzBZT0tONVBnWTM2NGpFTWgyWEF4WGlYQTRka2JzN2hURHpYdGJIQmtabk4yOHJscg?oc=5",
-   3,
-   "12/11 18:07"
-  ],
   [
    "Global stocks tumble as AI financing concerns grip markets - Profit by Pakistan Today",
    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb1F0c1FISWdwQWRBbTJqNXBKSE1mT1dVMWZkbG5vbzctLWVJUHRXTTc1TklGcm5XWnY0QzJfYUdPNFVfRkFDN1YtQzBEM0Jud1NsWlBjYXd0RXBETk85R2tBMU53b0NnM1BQdnhuUzUwX2hEYlVrNER4RkhiWjBOS256a2JjMFhlS3h5TFVnV3NsZ254d0ZhOVYzOWgwbUN1SjFQVk44ZTZRSzBxWF9LZlJYalJDbVhFYi1jTmZ4UW0tNG9zWVI0WWlCb2ZINzJ1MExydA?oc=5",
@@ -998,6 +996,12 @@
    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5",
    26,
    "12/11 19:35"
+  ],
+  [
+   "Nvidia shares fall as Jensen Huang faces fresh scrutiny over AI chip smuggling to China - India News Network",
+   "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaWN2U3ZSR1RPb0gxQ2JQb1B2c1huUGU4UjNmcjJJWGVrM1Q2R095MThPSFFyMEs2cEFfRXZCcFNmbVo1ZlN1UjNfZzV4d3E4SXlsUzgzaUNTV015dmg4ZVlvYVZOMllNNlBIQVdUelQ4UUNjbzI3SmNTVW1RbloxQzlwUDJRYWV1QUIwaGtjLXdNMDVMb1FwczdMY3kxaUpyV3JWR3lNUnByWmtadk1KXzRBY2ZQV3RPbkt5M3RJTVFLUVU4?oc=5",
+   3,
+   "12/11 19:38"
   ]
  ],
  "avg_fh": null,
