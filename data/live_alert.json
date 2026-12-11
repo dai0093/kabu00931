@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T00:51+09:00",
+ "at": "2026-12-12T00:54+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -710,6 +710,10 @@
   ],
   [
    "news",
+   "nvidiachipstocksreboundbeforeo"
+  ],
+  [
+   "news",
    "rosenblattsecuritiescutsnvidia"
   ],
   [
@@ -1131,12 +1135,6 @@
  ],
  "night": [
   [
-   "Red flags for U.S. stock liquidity! NVIDIA falls below pre-Jensen Huang reinstatement lows; sell-off no longer confined to the AI sector. - 富途牛牛",
-   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHpRWTF5cmtWTGNpT1hCZ1JuUXZwempRR0RYQnk1dDJzQWptSE03dkt2Z2Nzd1FnYkVKRHN6OFNQX2FITnBCSjNSS1pfQmhyenctQmdJSkZXU2VzSkdMUWhzSjlMajJDbmhSbFFfaXhPM3p2V1NicG9WTTFEaDlvVDRfWnN0V09TckZWQ3lQTEdPTHluaHNLQmtMRFpYb1U?oc=5",
-   1,
-   "12/12 00:07"
-  ],
-  [
    "AI Data Center Debt Crisis: Musk Warns as Nscale Pauses Work - FinanceFeeds",
    "https://news.google.com/rss/articles/CBMieEFVX3lxTE4ydGx1YVdxYkZwbmlFZ2JENmNyLUd5RmtqaHpSemkweXBBWGU2MG51RVBMMlRWMThnb012bGtiRV9hVDZTR3VxMF9lQ29fenNteHRmRjQzdXBIY1RzQzJGMGhYNVEwUmdxMmZJa216OHFUVE5XMlZCcQ?oc=5",
    3,
@@ -1249,6 +1247,12 @@
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdlB5MzdMNExkamVXVzc2NXdJUlZlTG51RkFaZ0FrM2dyNXJDQkdWUHlwZXNWRFFRN0JrZ3paYk9iQTRub1ltc0NGZGVtdnhNZG1KSy0yNEZJN3JYSnZqMGZSQlBwSTJ5TEpxbFE0TTI3bzlSc2RLaVYtak5lRGZ0bnNwWklwLWRF?oc=5",
    1,
    "12/12 00:51"
+  ],
+  [
+   "Nvidia, Chip Stocks Rebound Before Open After AI Selloff - Dawan Africa",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcWxDV2gwNURMNzNkTHNHNmZaNE42ZVoxV1RfRGhISkVUTXI3YVVTX1dCSEJ6X25PbDNVSFdBeGRFbVl4aU5OUFk4NGJFbG93SWUxTkNMdFZPM25HM2Y4VDBJOVdkY1hPTm1vRWlFVml6THVBWG9zWnFIZGMxWGhiRHRtMnl3UXgzdk1QSzV3?oc=5",
+   2,
+   "12/12 00:54"
   ]
  ],
  "avg_fh": null,
