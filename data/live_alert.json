@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T02:10+09:00",
+ "at": "2026-12-12T02:13+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -587,6 +587,10 @@
   [
    "news",
    "neocloudcapexcutsarethefirstsh"
+  ],
+  [
+   "news",
+   "maxinewatersaskssectoinvestiga"
   ],
   [
    "news",
@@ -1219,12 +1223,6 @@
  ],
  "night": [
   [
-   "Nvidia Slumps 45% From Peak Even as Revenue Doubles, and the Market Is Repricing the AI Trade - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvZHdxQl90LUpfbzgxTnE1QXpMWHoxekZNQklzZk16VEFrT21QZENPXzY2LVNqTExqZUdScEJ0Zkx6TEs1V05UZHRNZHAwRU40LTBjQzFIbjUyZnZmSXZFWEdaOXItQ3g0ZERIU2xrTnI1YnF3M0E?oc=5",
-   8,
-   "12/12 01:03"
-  ],
-  [
    "Nvidia ownership plan targets smuggling to China - Taipei Times",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BOXlxYklvb1JyMHpjMnpLUHVqeUVlMFJkOEpfd0duNlJGVXRiVGpURE42RGNLLTAwOTgtQjloQ01rMDEtcHJJejdBX1VxcFFnQ0NwblVSS1BJZjVSaThHLVJfQTNwRlIyWGRmNGFqNHhCb3ZxQ2c?oc=5",
    6,
@@ -1337,6 +1335,12 @@
    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMlY0M0RQbXFDT250OEQwV2JqUmJvaEFhc1hhRkZLcTYxN094ckl6LW9tckU3UHJUZGItMkk3dE1nOEs5eGstUzRGODZVOHhJemZoNHFXTmxibWZCWlZ0RVJwdmpLQm04ZHNnZVdWMXNsRkZ0NmRNaUk3THBvVzR0azR1Sk53d25BSU81a0RaVFl0bkhJTld1UlhmRnFuV3RzWXpCTWxId0pMS2p6QkIxZ1dBdF90TlBBN0NzQTN5MzVPaWc1TzJCQ04zYlMyYWRNa1JQWkxZdkhoOVNQb3NWUE1hRGw?oc=5",
    4,
    "12/12 02:06"
+  ],
+  [
+   "Maxine Waters Asks SEC to Investigate Jensen Huang’s Return as Nvidia CEO - Hokanews",
+   "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSEhGS19uYy1NZEV2M1B5X2xGU3ZiNk5seUowTzVyNktLdXlwMFBHS1Q5OXQxemxfbXBpZ0J0amRSY2dSdVc5TzdQS3ZuM0FCTTRXaXFXYm53SnR2UElQZWc1aGs5TE9USFFnQjBBclZSekZ3b1YyaTBNTVdlc0xheQ?oc=5",
+   6,
+   "12/12 02:13"
   ]
  ],
  "avg_fh": null,
