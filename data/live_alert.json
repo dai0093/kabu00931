@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T17:19+09:00",
+ "at": "2026-12-12T17:22+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -950,6 +950,10 @@
   ],
   [
    "news",
+   "samsungskhynixandmicronreporte"
+  ],
+  [
+   "news",
    "米国株式市場午前ダウ一時1000ドル超下落ハイテクａｉ株に売"
   ],
   [
@@ -1283,12 +1287,6 @@
  ],
  "night": [
   [
-   "Neocloud Capex Cuts Are “the First Shoe to Drop,” per Sarah Hunt. CoreWeave and Nebius Exposed - TIKR.com",
-   "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR1JBb3kzc2ljX29ZLW0xVndKUWppRXRwblBWN3ZuNEFmVmZRRDdXUGdNTkswT2pNVFBPWjBkVnozcUhHeks2dUZoZ0VvdHV5UV9JWHN2ZmpHYUc1VS10d1VfQXotZWFlMmFraVVfNWMzSXVYQ2RpM3pNVklNN21XcC1KUmNMeWI4eFkzZi1vQUVvcTN0ajRUSkRuT3FqVVhXdnVLQnE1RW82NkRjY2JaM3dLcHUyUGpDTngwazNPbEN3U2NIeXluc2w0WlpmV0dOSGZDeHdxSHFWcGJ1OHRQM3FEWndzaHkyYTJhQVVB?oc=5",
-   1,
-   "12/12 02:03"
-  ],
-  [
    "A 65-Year-Old Who Bought 1,000 Micron Shares at $264 Just Watched It Shrug Off a Qualcomm Warning and Climb 7%. Here's How Much His Gain Has Grown - 24/7 Wall St.",
    "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWFlqNjR3X0dXcUdqbDVseU10VTVrVFp0dFVuM01Vdjd3Sy04ZERadnpiWlF4RWNUMGRFZ3RwcUhGMEUtT1NXOUU0MW1jTWVsTTk1b1JBYS1YY1g3UktUaUFmUEZFbzN3aUEtMzFRSXhqMkdsMmxtcERCUDZ1ajJrS0Z3NkxyTDVOTTZ6QWYySm5hVFRmQ2ljNUxWZ05HTDFXMXBYOGZKT3VyelZLTElORmxnQk5tOWpZSExuSFluWGJIdG1OU3p5b0R4a1QzN3p6RVZsdGtERVVIdmF0ZGNZRENaQ0VybWZTWDJ2eFVOVTZ0a2Ficzc0NWxaNFlKVHAzUzNLNm9ZWGdzVzdjQzBHY2tUUQ?oc=5",
    4,
@@ -1401,6 +1399,12 @@
    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeDBnTnptemJEaVJKWnMtSzlOV0piS1kwR0hwaEV6RzB1RFJoRFoxVkpJRmphLU9mbGVrbUlkb2NhVm5RYWRtSERUczh5eTV6QmpPdE1nOTNNOThpcDdBR0F5Ujk5ajdXQ0RPZUNDaWtHY1c0UlE4d1o5OGY1QXZaSEx4ZmVGak5YMnN5VXV0dVFkY3o5VHJsUWRyNFVSc0JpX2FCbHp1RzdOa3NTSHhkbENKbjRJLS0xRlRaRmxxRk1pZw?oc=5",
    13,
    "12/12 17:13"
+  ],
+  [
+   "Samsung, SK hynix, and Micron reportedly reconsider NAND expansion plans as prices tumble - TweakTown",
+   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNlRYeW84dGVTT0Ruc2RkM0N1b25ZVEM4Snl4SXBwWEF2YW13V2FjZkVUc1hMeEMtaHJOSDZUNkpHNXJYVTl4eHpUQ0d3bHZzWlVwMFBYYklFTmdaVzdPc0MzV09leGpTUENhSDRZMnNNN0tkcEJGNUt5RlVrNEtxUDI1RUJLamU3SVFiUTBYRzFTTlRCak5qVTVQWW1TTnJoOXNFYUlVOFI3TWc2UU9pWjc0cDhEOFh3OXppeThpcHZmejQxdDJZNXpuY1ZRaTI5Ync?oc=5",
+   5,
+   "12/12 17:22"
   ]
  ],
  "avg_fh": null,
