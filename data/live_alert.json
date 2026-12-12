@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T17:35+09:00",
+ "at": "2026-12-12T17:38+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -35,6 +35,10 @@
   [
    "news",
    "nvidiacutshuangssalaryto1andad"
+  ],
+  [
+   "news",
+   "armstockdrops10amidopenaireven"
   ],
   [
    "news",
@@ -1303,12 +1307,6 @@
  ],
  "night": [
   [
-   "Dell (DELL) Stock Falls as Nvidia Keeps Integrated AI Systems In-House - GuruFocus",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ2VKdlNmc0FFMEFzV0UwT3RBY1JOUjR0bzZDYTgyZzNHdXhEYjJjQnRiX2ZGZVpRYmlodDdndGlTcmFQQ213YnFpZ245OEZObHdka1hzODZYUks0cW5hcVJxeG1IRElMZmo2WUlKSUVQYXVQRHgtSmtucWVOeTdBRTVkTVVEQ0Y4UjdKOUJZRHRpNlZkaEtxMHZyNVl3VHlqd2hzTkI3M1lnUQ?oc=5",
-   3,
-   "12/12 02:19"
-  ],
-  [
    "Sandisk Sinks 16% in a Week as Bernstein Sees Memory Prices “Peak in 6/12 Months.” Is the Selling Overdone? - TIKR.com",
    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeDFZZGtjeFBMekdzRFNYSHE4Sm9LcE5MNHV0QWUxaG9mSWVSR2ROUmJtMmxXNzZKV1FCMGlCVWZKbFhrSzNvUzRXTXNIQ010dGl3VllMSUJ5aDZvV3pGQnExM1lPQ01Cc0E5RkJlZkxMaW5FSzRXMDFiejNFT3pacFY0alY5OGZVLTRmVWlfeDFkVExBcm81TG44SXZnU3UtVHExWlQ2T0FFeWRjYVpIcWMzaFhaSkhfRDNBd0FVRWlqeTd0MW9r?oc=5",
    2,
@@ -1421,6 +1419,12 @@
    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT0RxNFlTaFFNTUkxQ0dZZHA3R3BBT3B2V1o0Z3c4UmZXTmxpZGZGVzNweEpsOUhjcjhMeFpzVUNwR1VPRDRxb25CSngwcm96SEJPT2JraVZjQ0tHMzM2YnJTeGV6aGpUUXBmc2NaTTJNMU5adENRWTNnV05BRDhEeEFJQktKeEV2WlJJ?oc=5",
    1,
    "12/12 17:31"
+  ],
+  [
+   "Arm Stock Drops 10% Amid OpenAI Revenue Concerns, but AI Growth Prospects Remain Strong - SSBCrack",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnJ3amctMl9pNGFFV2w0T2VMYmFjWDdtQ3MyVXVsZExwRThQZ3lGWjB5djc4Nkh6TWR1TFZNZ1pNOUxudm1fQ0syQV8xbGdLZk5oa01ZTlQ4M1pJUldRaER3TWJNY3Q1N2lfbUE4MjN5QUdFWVo2SHItR1JDNGV6WlFlTFBHaktTT0ZyVW1IclAzc0wwTGFKbGRhNmUzUGdvNVpBUXdMZF9OLUFjc0V3bFBR?oc=5",
+   7,
+   "12/12 17:38"
   ]
  ],
  "avg_fh": null,
