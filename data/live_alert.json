@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T15:58+09:00",
+ "at": "2026-12-12T16:01+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -31,6 +31,10 @@
   [
    "news",
    "nvidiacutshuangssalaryto1andad"
+  ],
+  [
+   "news",
+   "samsungcutsitssmartphonetarget"
   ],
   [
    "news",
@@ -1263,12 +1267,6 @@
  ],
  "night": [
   [
-   "ASML Holding stock: US chip restrictions delayed after House revolt - ad-hoc-news.de",
-   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVpWZG92X2Y0MXlDblQyT0JWTkFwbHE3enhoUUR4S2Jybl9tNFZGVVRNRDZJUlhsZ1dEajdKZUJEbnRTM2FiSTVKYVJHdHFOVTBPdDZ2UlJzTkJOWHVMNHprMmtwWHF4YnI0MHdWd1Rzc3RrT2RXU1paZDhfT0NJemIzWWtlZDM0ODJIcVhpbDBfU2VZSjBZZ1JHckpDWTFiaHo5VHhVcWZ6X0l1bFJJWDM0S1dKYzZhR05uUk1lMHY2QnJiSExHVw?oc=5",
-   5,
-   "12/12 01:41"
-  ],
-  [
    "OECD warns AI stock market crash and energy crisis threaten global growth - Beinsure",
    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GRTNXZmFiTklWTE4tN1JtRzBaTk1UVnpEa0MxNERidFpjWXhQQzgyWEc5RGpuRF9oZlJtQ1lxYU1HU2VpTjVFM2lJS25LcGtUendIWVRnUlUza0ZsblR0eXduMjZuSWhra2pV?oc=5",
    3,
@@ -1381,6 +1379,12 @@
    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVUhUS1JOTWsydFpuazNFdDNYWkk4TkR3Ym5VVlVnWTNtOFc2OW42cWxuUW0tdGJCbDhiZm8wbWotNUwzNVhKMDdpTVNKU3MzTWJTXzNfMGg1NHJ6UVY0LUwxSmFGekNzTUpmOTMxTkR4SlJQRS1qbS1hYXZqVjBzbWw1TU9ZRkNfd2QwX29GMWo4N09CaEh6NUJzSTZPMVVLZzBfaGdMQ2hrQ3dDY3U2cmlSUl9NTXdqc1JBc1MtUQ?oc=5",
    1,
    "12/12 15:58"
+  ],
+  [
+   "Samsung cuts its smartphone target, with Galaxy A series hit hardest - Gizmochina",
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVENRSzg4ek1mbmlCQVNtdF9LOV9zTUpDeldTd0tFVnhpNGVQVlI0ODY3SDVZRVVvQi14N3p1NDNvVDZrTkR4QnpVX2xaRjJ4NmVWUXNQYUFZM3RyNnBDODhqazJBOXplREl1NlozRHU0Nm02SVlpdnRvZXd1RzRCdUt6aDZxdTFvczlZY1oyRUhDdXJ1Ymc2bS1va1Q?oc=5",
+   24,
+   "12/12 16:01"
   ]
  ],
  "avg_fh": null,
