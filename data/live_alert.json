@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T17:25+09:00",
+ "at": "2026-12-12T17:28+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -247,6 +247,10 @@
   [
    "news",
    "dellslipsasneocloudspendingcut"
+  ],
+  [
+   "news",
+   "wsjopenaimissedproductrevenuet"
   ],
   [
    "news",
@@ -1291,12 +1295,6 @@
  ],
  "night": [
   [
-   "StoneX's Cody Acree Just Cut His NVIDIA Target to $200 Over a $31 Billion Rental Shift. Here's What It Means for a 64-Year-Old With $150,000 in NVDA - 24/7 Wall St.",
-   "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPc0FTRjdVY3BrLUJmcks3b0paYkRyWkxPYnUxZnhOLTJWUXZES1hJTzhYZ2RXR3dPMFAzWUhna09XMnd3dlhhOXFORDhVcmxLR2lWcVBWeUhvc1hBTGFiaS14ZVRBVy1oS1o0dDJWYnNCQ0tZRE9leHFMZjFuUHVwNW10UThLT19mbkxDY1NhelNBbWNRa3RVVzR4QVVfMU9QODAwbzRCYkFubFg4SURaVDJyZEFSYVdlcWpHeUdXN1M3aE5oOGZDc3o4WjRkbk80VWdmcUZxLXpGRVVuaWpjTFJodVYza2IxNUsySVpqd3ZkS2VFWjFyNkZZeF9GbnJMTGlUQVV0b0JyYk8wTVpqdzBVTFI3UEpoYWlGUDdXcFN6UUFsZ21MMWZ3RE5keUZGOTJTTkxzVDdEcU0wWnU2bDRB?oc=5",
-   1,
-   "12/12 02:06"
-  ],
-  [
    "Top Midday Stories: Dell, HPE Shares Fall on Change to Nvidia Business Model; Anthropic Says Catastrophic AI Risk Has Grown - www.marketscreener.com",
    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMlY0M0RQbXFDT250OEQwV2JqUmJvaEFhc1hhRkZLcTYxN094ckl6LW9tckU3UHJUZGItMkk3dE1nOEs5eGstUzRGODZVOHhJemZoNHFXTmxibWZCWlZ0RVJwdmpLQm04ZHNnZVdWMXNsRkZ0NmRNaUk3THBvVzR0azR1Sk53d25BSU81a0RaVFl0bkhJTld1UlhmRnFuV3RzWXpCTWxId0pMS2p6QkIxZ1dBdF90TlBBN0NzQTN5MzVPaWc1TzJCQ04zYlMyYWRNa1JQWkxZdkhoOVNQb3NWUE1hRGw?oc=5",
    4,
@@ -1409,6 +1407,12 @@
    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaDBELXgyaW01cTcyOXRyYTBkNXA5M2MxcHBLcDBOMkY5UGJ4WnFkSkFrUFhaLUJwYWhSdlQ0dnFydnNKVXlHTFU0ODFvZjZfamNFd3NEQ3lOZ01TZUJVT2EyV2JXWG1SYTg2ZWdMbUlzay1leVVmc2Rzb09CNnZnMWFNNl9PZ3o4OEZGZFRUMnBwdDdmazJ0VC1lVGMwSFB6NG9ieVN1WUtFY0Zhb1Q2ZTNwcjFHN1dpVXpXMA?oc=5",
    2,
    "12/12 17:25"
+  ],
+  [
+   "WSJ: OpenAI missed product revenue target by 42% - LIGA.net",
+   "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb01kQXFhZmhmb2RsclRSekVLUHFoS0U1UGtJNTBSbUFaX3FvTktsY29Cd2hwSi1rMG9WdG9RbHlYOWVxbEZPOVZkOWdjMklJZlN2c2IzeVRVTkV3WTFUWGQ3b2ZtODVfXzJ0d04yaHFTWGk4UmtiUjlsV1czek4wbHpjODnSAYoBQVVfeXFMUG0zNVFEa1N6RGE0LW10ODV1X3E5U3NUVDAya3M0NTJOQ245cVgzU01NSzhCY1ZuTTdOTkZ2M05rdGp4c1V5dm0wRUE1U0F6aklrbm1hTkdVdXVPRmpPb3ptQ1RqMkNyWkxCVkRQWHRadWZKT1dTcEJVbDM0dW10N2l3VDIySXlxemRR?oc=5",
+   1,
+   "12/12 17:28"
   ]
  ],
  "avg_fh": null,
