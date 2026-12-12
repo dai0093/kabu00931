@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T19:30+09:00",
+ "at": "2026-12-12T19:33+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -291,6 +291,10 @@
   [
    "news",
    "tsmcwhata50nvidiacutwouldreall"
+  ],
+  [
+   "news",
+   "nvidiastockfalls797asaichipren"
   ],
   [
    "news",
@@ -623,6 +627,10 @@
   [
    "news",
    "buythenvidiadipjensenhuangcong"
+  ],
+  [
+   "news",
+   "エヌビディア1300億ドル規模の四半期を予告sec司法省の調"
   ],
   [
    "news",
@@ -1367,18 +1375,6 @@
  ],
  "night": [
   [
-   "Nvidia Stock Tests Key Support as OpenAI Misses Revenue Targets - The Market Periodical",
-   "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaDBELXgyaW01cTcyOXRyYTBkNXA5M2MxcHBLcDBOMkY5UGJ4WnFkSkFrUFhaLUJwYWhSdlQ0dnFydnNKVXlHTFU0ODFvZjZfamNFd3NEQ3lOZ01TZUJVT2EyV2JXWG1SYTg2ZWdMbUlzay1leVVmc2Rzb09CNnZnMWFNNl9PZ3o4OEZGZFRUMnBwdDdmazJ0VC1lVGMwSFB6NG9ieVN1WUtFY0Zhb1Q2ZTNwcjFHN1dpVXpXMA?oc=5",
-   2,
-   "12/12 17:25"
-  ],
-  [
-   "WSJ: OpenAI missed product revenue target by 42% - LIGA.net",
-   "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb01kQXFhZmhmb2RsclRSekVLUHFoS0U1UGtJNTBSbUFaX3FvTktsY29Cd2hwSi1rMG9WdG9RbHlYOWVxbEZPOVZkOWdjMklJZlN2c2IzeVRVTkV3WTFUWGQ3b2ZtODVfXzJ0d04yaHFTWGk4UmtiUjlsV1czek4wbHpjODnSAYoBQVVfeXFMUG0zNVFEa1N6RGE0LW10ODV1X3E5U3NUVDAya3M0NTJOQ245cVgzU01NSzhCY1ZuTTdOTkZ2M05rdGp4c1V5dm0wRUE1U0F6aklrbm1hTkdVdXVPRmpPb3ptQ1RqMkNyWkxCVkRQWHRadWZKT1dTcEJVbDM0dW10N2l3VDIySXlxemRR?oc=5",
-   1,
-   "12/12 17:28"
-  ],
-  [
    "ARM Stock: drops 10.2% as OpenAI selloff spreads - El-Balad.com",
    "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByak9PUWV2VzZfbVNJZDJWS3FqWmNWeHljWjRuc3dYM3ByVVlVd2J4LUxQSkVNeU51Wlc1dFhUcFJfajJzeHdqXw?oc=5",
    8,
@@ -1485,6 +1481,18 @@
    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTU9XRzhZNDBaNXVsZG9sTThhdjZxbll2NkthdUJBUlJfRUJxcUFKSVVfRF9ERHF1WmJqM2NES2hMSGpyaldqa1VlVzNWbzgtY09fX3A0d3FON0IxMG1xUERrQm1vZEIxel9xZkFuVjBKdWxYUmMzSjJjbW01MncyWW5zX2hfOHBiSGh0V1huWW1FY2RhUnRMaEh0ZE1CNUVURkhteVB5cnRZLXptdWxZWnNIRVVoRHhOLVBrcnZVWFZtZnlxeGxIdmR4RUZsTkc2NXRCeGJLRQ?oc=5",
    3,
    "12/12 19:30"
+  ],
+  [
+   "Nvidia stock falls 7.97% as AI chip rentals reshape strategy - ad-hoc-news.de",
+   "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWTBmdFNFZ0JTRnZ6NUVPZi1FdWN0d3E5bS1OcVVoR1k4OVpjVk8yUkRPbV9va2R5NjNiZUJnNzBmc2JteUM3Y0NKOURMR09XQ2RFZXBCLWJxQ0R0VlhpTkRFdEJnaDdCTzFkUE1BWmNHU1dRUkVSQ09pcXh2Z25pZEM1YzhBUnIza1pnaGU3UW96Ml9LQjByMDJHNC1pTEVMSjk5QmtEUXNzRThKU0VjMWtXc0ZOSGc0bDRfUVVZc0N2WThhWHJpRzR3?oc=5",
+   21,
+   "12/12 19:33"
+  ],
+  [
+   "エヌビディア、1,300億ドル規模の四半期を予告 SEC・司法省の調査が株価の重荷に - BigGo ファイナンス",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FVXBCWDdYcTFDbDRXYTlveVVVTHhrV3l3WWNfekhvMHNLLWUyUE5rQnNFdDhTNEs3RkJDYXpKV0NEYlRDdDEyZmJhVFo2T1kyR1B0b09QamRtVkJLYzA5TXAtSjdwTG5SQnlTeUJCUVlxUDJ3?oc=5",
+   8,
+   "12/12 19:33"
   ]
  ],
  "avg_fh": null,
