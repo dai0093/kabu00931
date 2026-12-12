@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T18:56+09:00",
+ "at": "2026-12-12T18:59+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -55,6 +55,10 @@
   [
    "news",
    "nvidiaplanschipsalesoverhaulto"
+  ],
+  [
+   "news",
+   "reportopenaifalls42shortofitsp"
   ],
   [
    "news",
@@ -926,6 +930,10 @@
   ],
   [
    "news",
+   "nvidiaissuesnewstockgrantstost"
+  ],
+  [
+   "news",
    "日経平均は急反落米株安受けａｉ半導体株中心に幅広い売りニュー"
   ],
   [
@@ -1027,6 +1035,10 @@
   [
    "news",
    "oraclestockfalls261asaifunding"
+  ],
+  [
+   "news",
+   "openaimissesproductrevenuegoal"
   ],
   [
    "news",
@@ -1347,24 +1359,6 @@
  ],
  "night": [
   [
-   "US Ministers Clash Over Nvidia AI Chip Exports and Smuggling to China - Dailyhunt",
-   "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY2tqTnE2RWtrakdkT1JzQzloVnJTclNja2tpaC0zeWJ3MTNtY1FRRWFyVElGLUZUdHN3ZkxhcF9kUVNjUmI0QXJvSDJaZHJYYVNvVjg0Mm9CaTVwc0xEc1lQeTFhb3lKR1V1YXlNTU1sWURYSVF3UTgzQ05RQ1RQVEZfc3hRX1BsWUd2OTV2eDg4ZkdRWGliNUxhLTNqVkc3a05KSlhVclRzUzJvRENsOVJPOTNYQmlTUzEwQ0RsSlh3dk5KLXdTekthMzd5QnVNaXc4QTlVT2xlT3RSaDFkOVNGWkFwLVVSd242U2dDN2hraC01?oc=5",
-   0,
-   "12/12 16:10"
-  ],
-  [
-   "上場時「キオクシア株」を“2000株”買った父が10月に亡くなり、11月の暴落で「5900万円」相続時より値下がり…それなのに「売却すると1074万円の税金」でがく然！ 損したのにナゼ？ 税金の仕組みを解説 - Ameba News [アメーバニュース]",
-   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTRDB6NnFSSlYwMGtzWDVwU3h3U0o2Y1kxSUN6Q3F6eVEyYXlnSnNTQmw5T2steUNYRXNLbVlGTWZHSFJnRmxFYmpCQjA4RUg1dURtMVBsYkNqdw?oc=5",
-   1,
-   "12/12 16:23"
-  ],
-  [
-   "Nvidia CEO's clout with Trump blamed for slow Commerce Department probe into export controls involving China: Report | Hindustan Times - Hindustan Times",
-   "https://news.google.com/rss/articles/CBMirgJBVV95cUxOWUZCaVdCYmM5VFpQM0dxWmJWTXFaVXJYNnFkNE04bjA0VTQwaXkxNGRSY1AtT29fZGFQd3FST2tKd1lGVkhDazYzUUQ3VXpBdm1UeTVDR2dyU2gydXdSMEhfWmJ4TDFVUEtNUFY2UFBtZ0dMWERnUi1mbUVsQl9rVmp6ZDdrR0tjb21ZMzRuVENwTXQ2c2FjTWRPdk9UeXhGVFBHZmtDTDg2dzZUSFBwSG9CSTdicDRFS2Vnb0R0UUFuTnhTdGtjSndsbjVLQTdaSHlqUTlyNlRTblpETHlJQW04S3JSQ2dhRFVJMWVwT1RFSzItaEF3aERyU25pSDJxeEpIc1M1VVhlYk9oeDh2bUNVTzNiTUY0cmNNYWcwYjJUQWRLVEFfSHBnanZPZ9IBswJBVV95cUxOT1hLck5uLUkyMmlWODlzYUg5MVA5cTB1RDVKZW5ocGFJaU9mb3VXbzBpV2NiQk9PcFhuMTZUa19tMVZ0cnN3TzBEZUVVaHZjZU5UeVpYN2lyenRpT2ZBUjZJOTZILXBkMWRwUG9Ucm5qX3kyczd2bzB3NWRGOUtQVkpZY0tERldWYnoxOTc3clNLck5WcW5sOHV4Y0U1VjNFMVNkN2NHM0lGaFFOZ1p0ZHllQmltMlRZZWJaLVctUGE3dG54bEVOWUk3N1ZDVF9XMkZEbFF3T0dTOVFFWFNmNE1wSkZITDFzNk12V1F0NXF2VzhxMnNfZzd4anV0WE8yT1Nnd1o1Y0xFVm5rM1hadDZtcVJwb2p2dmpubVBmMUtyQXBmWFFXM0tWdzEwUVJfWEtF?oc=5",
-   13,
-   "12/12 16:45"
-  ],
-  [
    "Key facts: NVIDIA Posts $115.8B Revenue; StoneX, Peers Cut Targets - TradingView",
    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeDBnTnptemJEaVJKWnMtSzlOV0piS1kwR0hwaEV6RzB1RFJoRFoxVkpJRmphLU9mbGVrbUlkb2NhVm5RYWRtSERUczh5eTV6QmpPdE1nOTNNOThpcDdBR0F5Ujk5ajdXQ0RPZUNDaWtHY1c0UlE4d1o5OGY1QXZaSEx4ZmVGak5YMnN5VXV0dVFkY3o5VHJsUWRyNFVSc0JpX2FCbHp1RzdOa3NTSHhkbENKbjRJLS0xRlRaRmxxRk1pZw?oc=5",
    13,
@@ -1465,6 +1459,24 @@
    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WNy1fYlFldGNRczJWaFg5U09jV0NiMEh5MFZiR2JWTk9TUzU4QlMteUhsd0JnTUYzZ3NEVVdINW5tUUxzVGRyMmp2M3J5SmRIZ1RQbE5uMEZETUpyNGNGZVpUZ3cxOTJBNkZvQ1BmaXE1aHBweUx6Y3BUcw?oc=5",
    2,
    "12/12 18:52"
+  ],
+  [
+   "OpenAI misses product revenue goal by 42% - BusinessLine",
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNamdHYVc1V1VnYml3NzcxLVY3eGFRb1hNZE1lT0ZDX2JGcldyYWRJWHdoMmZwbmlZaU96c2o0OEVPMEt5dmhiWDRhWWR4aGFXMmRvUUlobk4wVHJuS2x5S2wyNHlQZ2pFNWhYTDhsNG5kNXlHSDFET09DdTlIbTNRNVVXaG1QVkhnQjljRkVyX3ptT3RPUmY0MDlPZ0k3UGZDN2Q2aDVRYlA0SXPSAbIBQVVfeXFMT2VvV0xDNmtvLWxlTGxFLXVOOTAwOTNxdnJNU3NXUGU2UkRvTXIwV1BzS2czbkZqVkkyNWhTWVQyYUtqSUt0V2pHSTBtNnBpcmg3emJwQ1FOdVZzZlZoMU5UUG4zY1l3cWpCRFNkeW95dXNYY2l4THpOZVFmcVdHeUJWSTViakhaVlB4QjNBZ0hLTFBFQjExdk4tNnY5WXNkWVFfWEs4Q2twMDUzWTBNZXMwUQ?oc=5",
+   15,
+   "12/12 18:59"
+  ],
+  [
+   "Report: OpenAI falls 42% short of its product revenue target - FlipItMoney",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNVVfb0YwRFJKTWVoNVlDNjI0cS11YUhSV1gwQ1MxSVlCN0otTkw1bHRYZVRxeWhOc012U05BNDA4TmVDOE9JUGl6RG5zX3dtQzkxN0F5V0laSTFGNHlRVFJmSW1PV0Z0S3cwY1Z4a21NUHgyWFdEVkJabUxzLUhGNGhaMDRXa3VnLUhzeUVn?oc=5",
+   2,
+   "12/12 18:59"
+  ],
+  [
+   "Nvidia issues new stock grants to staff and execs following share slump - FlipItMoney",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNGJxTFUzbE1BX29zc0tHZkxxRXJxSnloTjh0UTRpZHg2QWIzdTNWenJkeW9iSG4weDJpSkpMRm9PTEtfU1BZb0pyMjRMU1VmTnZTc2lzRTZXYnpReXVKSXdRb1o3bUNFQWo3QWdLdWRHRzJGTXo3QjhLalNxMmo4cU50UU9oeXJDNU1LaVBaTzBCa0w5UnhabnM0emRBdEU?oc=5",
+   2,
+   "12/12 18:59"
   ]
  ],
  "avg_fh": null,
