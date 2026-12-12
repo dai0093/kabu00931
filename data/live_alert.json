@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T16:42+09:00",
+ "at": "2026-12-12T16:45+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -315,6 +315,10 @@
   [
    "news",
    "microntechnologymustockpricepr"
+  ],
+  [
+   "news",
+   "nvidiaceoscloutwithtrumpblamed"
   ],
   [
    "news",
@@ -1275,12 +1279,6 @@
  ],
  "night": [
   [
-   "AMD vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Stock Offers Better Value for 2027? - The Motley Fool",
-   "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdVdEV1JBV1BGaHhYQzZsd2sxYXMwUkxkZFlqMjVIUXFsQUxsNjJLbnJuZWpSbkhadmg3Y3ppWWdYV2R5QVo2cEoxejB4bTNMdWlMWG9taWRmUjlIMlJvNW9uUVpMckRXYkNUVGwzYWIxVVV0SWZmMGhrYi03OVQxVHRzbkhQNEtpOV8tUml3RVVUQWNwOGNLZ1VPQzBtbW9lRlREWFFoVVpPc0dsN0c1UWt1ZTZFV05VTzdERHkxb1V2eTRQZUlNUGhvUWJlLTk1ZGFJR2RQN0EzdVdzb3o5Wg?oc=5",
-   5,
-   "12/12 01:51"
-  ],
-  [
    "Nvidia Stock Plunges 5% as $175 Billion in Market Value Vanishes - GuruFocus",
    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTzk2VGo5YzlmbG9GOGNoa0NKdUk2dmEweG5JQnpSby1zeVZCQ3ZWd2I2SmRFZEk1TUt6VUxqQ0lUcGxqeFBMUktMeGZJeHZWN0JJZUdVbDExZXJPLU16Y0lXRkY3dnZSNzZqdmdLcTItVDVZeFFLa09IeGZuTTg4cmN5ZjBKOGJ4Q1A5c0N5R0wtanROTGw1dVkxeEtvOGtNZ0p3?oc=5",
    3,
@@ -1393,6 +1391,12 @@
    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTRDB6NnFSSlYwMGtzWDVwU3h3U0o2Y1kxSUN6Q3F6eVEyYXlnSnNTQmw5T2steUNYRXNLbVlGTWZHSFJnRmxFYmpCQjA4RUg1dURtMVBsYkNqdw?oc=5",
    1,
    "12/12 16:23"
+  ],
+  [
+   "Nvidia CEO's clout with Trump blamed for slow Commerce Department probe into export controls involving China: Report | Hindustan Times - Hindustan Times",
+   "https://news.google.com/rss/articles/CBMirgJBVV95cUxOWUZCaVdCYmM5VFpQM0dxWmJWTXFaVXJYNnFkNE04bjA0VTQwaXkxNGRSY1AtT29fZGFQd3FST2tKd1lGVkhDazYzUUQ3VXpBdm1UeTVDR2dyU2gydXdSMEhfWmJ4TDFVUEtNUFY2UFBtZ0dMWERnUi1mbUVsQl9rVmp6ZDdrR0tjb21ZMzRuVENwTXQ2c2FjTWRPdk9UeXhGVFBHZmtDTDg2dzZUSFBwSG9CSTdicDRFS2Vnb0R0UUFuTnhTdGtjSndsbjVLQTdaSHlqUTlyNlRTblpETHlJQW04S3JSQ2dhRFVJMWVwT1RFSzItaEF3aERyU25pSDJxeEpIc1M1VVhlYk9oeDh2bUNVTzNiTUY0cmNNYWcwYjJUQWRLVEFfSHBnanZPZ9IBswJBVV95cUxOT1hLck5uLUkyMmlWODlzYUg5MVA5cTB1RDVKZW5ocGFJaU9mb3VXbzBpV2NiQk9PcFhuMTZUa19tMVZ0cnN3TzBEZUVVaHZjZU5UeVpYN2lyenRpT2ZBUjZJOTZILXBkMWRwUG9Ucm5qX3kyczd2bzB3NWRGOUtQVkpZY0tERldWYnoxOTc3clNLck5WcW5sOHV4Y0U1VjNFMVNkN2NHM0lGaFFOZ1p0ZHllQmltMlRZZWJaLVctUGE3dG54bEVOWUk3N1ZDVF9XMkZEbFF3T0dTOVFFWFNmNE1wSkZITDFzNk12V1F0NXF2VzhxMnNfZzd4anV0WE8yT1Nnd1o1Y0xFVm5rM1hadDZtcVJwb2p2dmpubVBmMUtyQXBmWFFXM0tWdzEwUVJfWEtF?oc=5",
+   13,
+   "12/12 16:45"
   ]
  ],
  "avg_fh": null,
