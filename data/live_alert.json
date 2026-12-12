@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T17:28+09:00",
+ "at": "2026-12-12T17:31+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -974,6 +974,10 @@
   ],
   [
    "news",
+   "armstockdrops102asopenaisellof"
+  ],
+  [
+   "news",
    "mizuhocutitsoracletargetto250f"
   ],
   [
@@ -1079,6 +1083,10 @@
   [
    "news",
    "175億ドル科技ファンドの運用者エヌビディア株を削減anth"
+  ],
+  [
+   "news",
+   "nvidiaandteslastocksleadwallst"
   ],
   [
    "news",
@@ -1295,18 +1303,6 @@
  ],
  "night": [
   [
-   "Top Midday Stories: Dell, HPE Shares Fall on Change to Nvidia Business Model; Anthropic Says Catastrophic AI Risk Has Grown - www.marketscreener.com",
-   "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMlY0M0RQbXFDT250OEQwV2JqUmJvaEFhc1hhRkZLcTYxN094ckl6LW9tckU3UHJUZGItMkk3dE1nOEs5eGstUzRGODZVOHhJemZoNHFXTmxibWZCWlZ0RVJwdmpLQm04ZHNnZVdWMXNsRkZ0NmRNaUk3THBvVzR0azR1Sk53d25BSU81a0RaVFl0bkhJTld1UlhmRnFuV3RzWXpCTWxId0pMS2p6QkIxZ1dBdF90TlBBN0NzQTN5MzVPaWc1TzJCQ04zYlMyYWRNa1JQWkxZdkhoOVNQb3NWUE1hRGw?oc=5",
-   4,
-   "12/12 02:06"
-  ],
-  [
-   "Maxine Waters Asks SEC to Investigate Jensen Huang’s Return as Nvidia CEO - Hokanews",
-   "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSEhGS19uYy1NZEV2M1B5X2xGU3ZiNk5seUowTzVyNktLdXlwMFBHS1Q5OXQxemxfbXBpZ0J0amRSY2dSdVc5TzdQS3ZuM0FCTTRXaXFXYm53SnR2UElQZWc1aGs5TE9USFFnQjBBclZSekZ3b1YyaTBNTVdlc0xheQ?oc=5",
-   6,
-   "12/12 02:13"
-  ],
-  [
    "Dell (DELL) Stock Falls as Nvidia Keeps Integrated AI Systems In-House - GuruFocus",
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ2VKdlNmc0FFMEFzV0UwT3RBY1JOUjR0bzZDYTgyZzNHdXhEYjJjQnRiX2ZGZVpRYmlodDdndGlTcmFQQ213YnFpZ245OEZObHdka1hzODZYUks0cW5hcVJxeG1IRElMZmo2WUlKSUVQYXVQRHgtSmtucWVOeTdBRTVkTVVEQ0Y4UjdKOUJZRHRpNlZkaEtxMHZyNVl3VHlqd2hzTkI3M1lnUQ?oc=5",
    3,
@@ -1413,6 +1409,18 @@
    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb01kQXFhZmhmb2RsclRSekVLUHFoS0U1UGtJNTBSbUFaX3FvTktsY29Cd2hwSi1rMG9WdG9RbHlYOWVxbEZPOVZkOWdjMklJZlN2c2IzeVRVTkV3WTFUWGQ3b2ZtODVfXzJ0d04yaHFTWGk4UmtiUjlsV1czek4wbHpjODnSAYoBQVVfeXFMUG0zNVFEa1N6RGE0LW10ODV1X3E5U3NUVDAya3M0NTJOQ245cVgzU01NSzhCY1ZuTTdOTkZ2M05rdGp4c1V5dm0wRUE1U0F6aklrbm1hTkdVdXVPRmpPb3ptQ1RqMkNyWkxCVkRQWHRadWZKT1dTcEJVbDM0dW10N2l3VDIySXlxemRR?oc=5",
    1,
    "12/12 17:28"
+  ],
+  [
+   "ARM Stock: drops 10.2% as OpenAI selloff spreads - El-Balad.com",
+   "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByak9PUWV2VzZfbVNJZDJWS3FqWmNWeHljWjRuc3dYM3ByVVlVd2J4LUxQSkVNeU51Wlc1dFhUcFJfajJzeHdqXw?oc=5",
+   8,
+   "12/12 17:31"
+  ],
+  [
+   "Nvidia and Tesla stocks lead Wall Street declines - Ticker News",
+   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT0RxNFlTaFFNTUkxQ0dZZHA3R3BBT3B2V1o0Z3c4UmZXTmxpZGZGVzNweEpsOUhjcjhMeFpzVUNwR1VPRDRxb25CSngwcm96SEJPT2JraVZjQ0tHMzM2YnJTeGV6aGpUUXBmc2NaTTJNMU5adENRWTNnV05BRDhEeEFJQktKeEV2WlJJ?oc=5",
+   1,
+   "12/12 17:31"
   ]
  ],
  "avg_fh": null,
