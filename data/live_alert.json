@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T18:40+09:00",
+ "at": "2026-12-12T18:43+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -830,6 +830,10 @@
   ],
   [
    "news",
+   "irensharesfallasaiinfrastructu"
+  ],
+  [
+   "news",
    "chineseaigiantdeepseektargets2"
   ],
   [
@@ -1339,12 +1343,6 @@
  ],
  "night": [
   [
-   "NVIDIA (NASDAQ:NVDA) Stock Gets Downgrade from Wall Street Zen - MarketBeat",
-   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVUhUS1JOTWsydFpuazNFdDNYWkk4TkR3Ym5VVlVnWTNtOFc2OW42cWxuUW0tdGJCbDhiZm8wbWotNUwzNVhKMDdpTVNKU3MzTWJTXzNfMGg1NHJ6UVY0LUwxSmFGekNzTUpmOTMxTkR4SlJQRS1qbS1hYXZqVjBzbWw1TU9ZRkNfd2QwX29GMWo4N09CaEh6NUJzSTZPMVVLZzBfaGdMQ2hrQ3dDY3U2cmlSUl9NTXdqc1JBc1MtUQ?oc=5",
-   1,
-   "12/12 15:58"
-  ],
-  [
    "Samsung cuts its smartphone target, with Galaxy A series hit hardest - Gizmochina",
    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVENRSzg4ek1mbmlCQVNtdF9LOV9zTUpDeldTd0tFVnhpNGVQVlI0ODY3SDVZRVVvQi14N3p1NDNvVDZrTkR4QnpVX2xaRjJ4NmVWUXNQYUFZM3RyNnBDODhqazJBOXplREl1NlozRHU0Nm02SVlpdnRvZXd1RzRCdUt6aDZxdTFvczlZY1oyRUhDdXJ1Ymc2bS1va1Q?oc=5",
    24,
@@ -1457,6 +1455,12 @@
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxORnZFbVlSQXY2MS0wNHhvdDV0T0hWdXB6MFNZbUQ3WmFvNENpUHRmeUwtT3o2U1hDa3BKcVc2THJlbjM3MnFDd1FlVmtraWNzc05pakRmbGNpSk9WRHhaRHV6bjNFM1pCbzRCVm44bXJEYmtCSjZWRVh6d2w0ZldmR09GcWtTU0s2amExMHNR?oc=5",
    2,
    "12/12 18:18"
+  ],
+  [
+   "IREN Shares Fall as AI Infrastructure Financing Risks Grow - cwibc.co.id",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjN25ocVhuNUFLLWNYZThvc25xUWZmUXV3eXI2SURaSEZ1NklfRmQ4RHc5YmJuOC1aR2lwMHFGSm5UbmVaX0tiLVZVT1o5SjhsdEFUNFFVSlVwUQ?oc=5",
+   12,
+   "12/12 18:43"
   ]
  ],
  "avg_fh": null,
