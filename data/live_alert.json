@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T21:00+09:00",
+ "at": "2026-12-12T21:04+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -1138,6 +1138,10 @@
   ],
   [
    "news",
+   "nvidiaissuesextrastockgrantsaf"
+  ],
+  [
+   "news",
    "micronfaceslimitedmemoryoversu"
   ],
   [
@@ -1415,12 +1419,6 @@
  ],
  "night": [
   [
-   "OpenAI missed most November revenue targets, wh... - Pluang",
-   "https://news.google.com/rss/articles/CBMijgFBVV95cUxORnZFbVlSQXY2MS0wNHhvdDV0T0hWdXB6MFNZbUQ3WmFvNENpUHRmeUwtT3o2U1hDa3BKcVc2THJlbjM3MnFDd1FlVmtraWNzc05pakRmbGNpSk9WRHhaRHV6bjNFM1pCbzRCVm44bXJEYmtCSjZWRVh6d2w0ZldmR09GcWtTU0s2amExMHNR?oc=5",
-   2,
-   "12/12 18:18"
-  ],
-  [
    "IREN Shares Fall as AI Infrastructure Financing Risks Grow - cwibc.co.id",
    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjN25ocVhuNUFLLWNYZThvc25xUWZmUXV3eXI2SURaSEZ1NklfRmQ4RHc5YmJuOC1aR2lwMHFGSm5UbmVaX0tiLVZVT1o5SjhsdEFUNFFVSlVwUQ?oc=5",
    12,
@@ -1533,6 +1531,12 @@
    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xTVN6SkpuUTdyVTNnOHNfSmN5elNaRGs0WEhiLUhnV3lvbFdfTDdCNkpoWnAxM0JiVXRGek9FVmNUVzVGdlUzSnlpYlZ1SzE3VFVTd29UcnlReDNQQnZBd25sRkE?oc=5",
    4,
    "12/12 20:48"
+  ],
+  [
+   "Nvidia Issues Extra Stock Grants After 32 Percent Share Drop - Limapagi",
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTE9USExYWUlUYlRRVktldWt2SkVRelBCMUc4VTRJMEFrQlN1MS1jZVJDeEJ1X1JQbjRmRjF0UE40cWsza0YwdndtdXhTMFNfaTN2dDVzR0pTNDlPdGI0OGpNTkRveTFaemM1Sm8taU4yZ3o?oc=5",
+   6,
+   "12/12 21:04"
   ]
  ],
  "avg_fh": null,
