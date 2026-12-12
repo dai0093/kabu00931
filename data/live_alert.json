@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T17:22+09:00",
+ "at": "2026-12-12T17:25+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -603,6 +603,10 @@
   [
    "news",
    "nvidiastockpriceforecastcan200"
+  ],
+  [
+   "news",
+   "nvidiastocktestskeysupportasop"
   ],
   [
    "news",
@@ -1287,12 +1291,6 @@
  ],
  "night": [
   [
-   "A 65-Year-Old Who Bought 1,000 Micron Shares at $264 Just Watched It Shrug Off a Qualcomm Warning and Climb 7%. Here's How Much His Gain Has Grown - 24/7 Wall St.",
-   "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWFlqNjR3X0dXcUdqbDVseU10VTVrVFp0dFVuM01Vdjd3Sy04ZERadnpiWlF4RWNUMGRFZ3RwcUhGMEUtT1NXOUU0MW1jTWVsTTk1b1JBYS1YY1g3UktUaUFmUEZFbzN3aUEtMzFRSXhqMkdsMmxtcERCUDZ1ajJrS0Z3NkxyTDVOTTZ6QWYySm5hVFRmQ2ljNUxWZ05HTDFXMXBYOGZKT3VyelZLTElORmxnQk5tOWpZSExuSFluWGJIdG1OU3p5b0R4a1QzN3p6RVZsdGtERVVIdmF0ZGNZRENaQ0VybWZTWDJ2eFVOVTZ0a2Ficzc0NWxaNFlKVHAzUzNLNm9ZWGdzVzdjQzBHY2tUUQ?oc=5",
-   4,
-   "12/12 02:06"
-  ],
-  [
    "StoneX's Cody Acree Just Cut His NVIDIA Target to $200 Over a $31 Billion Rental Shift. Here's What It Means for a 64-Year-Old With $150,000 in NVDA - 24/7 Wall St.",
    "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPc0FTRjdVY3BrLUJmcks3b0paYkRyWkxPYnUxZnhOLTJWUXZES1hJTzhYZ2RXR3dPMFAzWUhna09XMnd3dlhhOXFORDhVcmxLR2lWcVBWeUhvc1hBTGFiaS14ZVRBVy1oS1o0dDJWYnNCQ0tZRE9leHFMZjFuUHVwNW10UThLT19mbkxDY1NhelNBbWNRa3RVVzR4QVVfMU9QODAwbzRCYkFubFg4SURaVDJyZEFSYVdlcWpHeUdXN1M3aE5oOGZDc3o4WjRkbk80VWdmcUZxLXpGRVVuaWpjTFJodVYza2IxNUsySVpqd3ZkS2VFWjFyNkZZeF9GbnJMTGlUQVV0b0JyYk8wTVpqdzBVTFI3UEpoYWlGUDdXcFN6UUFsZ21MMWZ3RE5keUZGOTJTTkxzVDdEcU0wWnU2bDRB?oc=5",
    1,
@@ -1405,6 +1403,12 @@
    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNlRYeW84dGVTT0Ruc2RkM0N1b25ZVEM4Snl4SXBwWEF2YW13V2FjZkVUc1hMeEMtaHJOSDZUNkpHNXJYVTl4eHpUQ0d3bHZzWlVwMFBYYklFTmdaVzdPc0MzV09leGpTUENhSDRZMnNNN0tkcEJGNUt5RlVrNEtxUDI1RUJLamU3SVFiUTBYRzFTTlRCak5qVTVQWW1TTnJoOXNFYUlVOFI3TWc2UU9pWjc0cDhEOFh3OXppeThpcHZmejQxdDJZNXpuY1ZRaTI5Ync?oc=5",
    5,
    "12/12 17:22"
+  ],
+  [
+   "Nvidia Stock Tests Key Support as OpenAI Misses Revenue Targets - The Market Periodical",
+   "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaDBELXgyaW01cTcyOXRyYTBkNXA5M2MxcHBLcDBOMkY5UGJ4WnFkSkFrUFhaLUJwYWhSdlQ0dnFydnNKVXlHTFU0ODFvZjZfamNFd3NEQ3lOZ01TZUJVT2EyV2JXWG1SYTg2ZWdMbUlzay1leVVmc2Rzb09CNnZnMWFNNl9PZ3o4OEZGZFRUMnBwdDdmazJ0VC1lVGMwSFB6NG9ieVN1WUtFY0Zhb1Q2ZTNwcjFHN1dpVXpXMA?oc=5",
+   2,
+   "12/12 17:25"
   ]
  ],
  "avg_fh": null,
