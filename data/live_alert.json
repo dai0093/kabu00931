@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T19:33+09:00",
+ "at": "2026-12-12T19:36+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -495,6 +495,10 @@
   [
    "news",
    "nvidiashuangpledgesnewsafeguar"
+  ],
+  [
+   "news",
+   "nvidias27trillionmeltdownisfla"
   ],
   [
    "news",
@@ -1274,6 +1278,10 @@
   ],
   [
    "news",
+   "nvidiaflags130billionquarteras"
+  ],
+  [
+   "news",
    "aichiprevenuesurges245whilenan"
   ],
   [
@@ -1374,18 +1382,6 @@
   ]
  ],
  "night": [
-  [
-   "ARM Stock: drops 10.2% as OpenAI selloff spreads - El-Balad.com",
-   "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByak9PUWV2VzZfbVNJZDJWS3FqWmNWeHljWjRuc3dYM3ByVVlVd2J4LUxQSkVNeU51Wlc1dFhUcFJfajJzeHdqXw?oc=5",
-   8,
-   "12/12 17:31"
-  ],
-  [
-   "Nvidia and Tesla stocks lead Wall Street declines - Ticker News",
-   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT0RxNFlTaFFNTUkxQ0dZZHA3R3BBT3B2V1o0Z3c4UmZXTmxpZGZGVzNweEpsOUhjcjhMeFpzVUNwR1VPRDRxb25CSngwcm96SEJPT2JraVZjQ0tHMzM2YnJTeGV6aGpUUXBmc2NaTTJNMU5adENRWTNnV05BRDhEeEFJQktKeEV2WlJJ?oc=5",
-   1,
-   "12/12 17:31"
-  ],
   [
    "Arm Stock Drops 10% Amid OpenAI Revenue Concerns, but AI Growth Prospects Remain Strong - SSBCrack",
    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnJ3amctMl9pNGFFV2w0T2VMYmFjWDdtQ3MyVXVsZExwRThQZ3lGWjB5djc4Nkh6TWR1TFZNZ1pNOUxudm1fQ0syQV8xbGdLZk5oa01ZTlQ4M1pJUldRaER3TWJNY3Q1N2lfbUE4MjN5QUdFWVo2SHItR1JDNGV6WlFlTFBHaktTT0ZyVW1IclAzc0wwTGFKbGRhNmUzUGdvNVpBUXdMZF9OLUFjc0V3bFBR?oc=5",
@@ -1493,6 +1489,18 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FVXBCWDdYcTFDbDRXYTlveVVVTHhrV3l3WWNfekhvMHNLLWUyUE5rQnNFdDhTNEs3RkJDYXpKV0NEYlRDdDEyZmJhVFo2T1kyR1B0b09QamRtVkJLYzA5TXAtSjdwTG5SQnlTeUJCUVlxUDJ3?oc=5",
    8,
    "12/12 19:33"
+  ],
+  [
+   "Nvidia Flags $130 Billion Quarter as SEC, DOJ Probes Weigh on Shares - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GMTlPTTFEX2JfSVQ3RmpCQlFaSGI4TmQ5VjJzZU8zTkV6ZlBYdDhCV29xcXdNYUpzNUpELWh3S1RvU24zU2puUHo2Y2RwM3JhUllxSDEwRDlHdlVYOGdNMHlVeW5UaGd5S25nMFNxd3Z0TFhNZEE?oc=5",
+   11,
+   "12/12 19:36"
+  ],
+  [
+   "Nvidia’s $2.7 Trillion Meltdown Is Flashing a Warning That Retirement Investors Can’t Ignore - FinanceBuzz",
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IbUVPanpIUl82dHVkSG1JQm9RQWtMNUoxa05abTFDOUdzOGdrZnZWSml4Y3hJa2pldFhCQmJncHRkMmd2OGViVVZhTFZ0SlY0MUU4R1hldGM2OEhNOVZ2NzhFLTBta25yaThiZVlTd0JIRjYydllJOXY2ckk?oc=5",
+   6,
+   "12/12 19:36"
   ]
  ],
  "avg_fh": null,
