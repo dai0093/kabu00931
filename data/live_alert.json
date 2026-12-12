@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T15:55+09:00",
+ "at": "2026-12-12T15:58+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -163,6 +163,10 @@
   [
    "news",
    "caterpillarstockplunges8asanai"
+  ],
+  [
+   "news",
+   "nvidianasdaqnvdastockgetsdowng"
   ],
   [
    "news",
@@ -1259,12 +1263,6 @@
  ],
  "night": [
   [
-   "Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlook (DELL:NYSE) - Seeking Alpha",
-   "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnVzbkpqRDFnVmFQWmZRdExST05kZWZ3RTROdm9Ta3BkaDR4M1pvQzVnSGRieXljUlg5TkRmNzNqX1MxMnB3YXpzUVZTWmU4aTNQbENOYXF2WXUtRDBiTUlFM0VIM3Q1WnRFbVUtaXRLcWdwOGxHb3RHaTF4MTZTN2dJdjlMSU9LLVlXYktBUk9EampZd1BIR3F2VDdmLThERHZ5eVNEOENPam9aLWR3?oc=5",
-   4,
-   "12/12 01:35"
-  ],
-  [
    "ASML Holding stock: US chip restrictions delayed after House revolt - ad-hoc-news.de",
    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVpWZG92X2Y0MXlDblQyT0JWTkFwbHE3enhoUUR4S2Jybl9tNFZGVVRNRDZJUlhsZ1dEajdKZUJEbnRTM2FiSTVKYVJHdHFOVTBPdDZ2UlJzTkJOWHVMNHprMmtwWHF4YnI0MHdWd1Rzc3RrT2RXU1paZDhfT0NJemIzWWtlZDM0ODJIcVhpbDBfU2VZSjBZZ1JHckpDWTFiaHo5VHhVcWZ6X0l1bFJJWDM0S1dKYzZhR05uUk1lMHY2QnJiSExHVw?oc=5",
    5,
@@ -1377,6 +1375,12 @@
    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa09jN242bGgyQVVVVDBXaGwtUEtQZFJ2azJhYmpLWGRhbzRwbU5EcGhuYjhPUkFyakNtT3lSZzlpYnBwUDdJTDJRQlp1LTM1Q1o5TUZhcUdCWGRESWctVHlFclUwc2ZaLUdzeTV5azNibFlRbXhwZkVUa29iM0s2MnYyQlkzNFdIYXVtWEYyOUthWmhGTHVCV1BKOXJMT2FrWUkyU01YVFNCblFGX19kdw?oc=5",
    11,
    "12/12 15:20"
+  ],
+  [
+   "NVIDIA (NASDAQ:NVDA) Stock Gets Downgrade from Wall Street Zen - MarketBeat",
+   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVUhUS1JOTWsydFpuazNFdDNYWkk4TkR3Ym5VVlVnWTNtOFc2OW42cWxuUW0tdGJCbDhiZm8wbWotNUwzNVhKMDdpTVNKU3MzTWJTXzNfMGg1NHJ6UVY0LUwxSmFGekNzTUpmOTMxTkR4SlJQRS1qbS1hYXZqVjBzbWw1TU9ZRkNfd2QwX29GMWo4N09CaEh6NUJzSTZPMVVLZzBfaGdMQ2hrQ3dDY3U2cmlSUl9NTXdqc1JBc1MtUQ?oc=5",
+   1,
+   "12/12 15:58"
   ]
  ],
  "avg_fh": null,
