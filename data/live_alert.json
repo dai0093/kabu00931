@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T17:59+09:00",
+ "at": "2026-12-12T18:03+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -806,6 +806,10 @@
   ],
   [
    "news",
+   "memorypricescouldslowsmartphon"
+  ],
+  [
+   "news",
    "newchipsmugglingindictmentreve"
   ],
   [
@@ -1327,12 +1331,6 @@
  ],
  "night": [
   [
-   "OpenAI missed its Q4 product revenue goal by 42%: Report - The Economic Times",
-   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZlpsSWxIOFhGWEtlSEFoTXZzTHhuU0wzVkxUS1Ywdi12NGU5ckRVcFZ0UGtDNDBHc2xKZXo0OXdSOXlVbzAtZzJ1ZmtfU2x0bXNobmtQTm9OUGNybFR0S1NqRld0RXZocmlrQnFCdktkR3h4UlZQR3dNdzlkeFN3VXRUZEtLTENNdmVrSXRXdlpmVFhWUGRqVVY1V1pFRWhZeGRacjVxVFRIQ1preklISGIyWVdyeWoyZGN2WnM3amZFYTZmb21LTGQteE1vN210UnNZ0gHYAUFVX3lxTE5FTVlZRG1iS2RYNkpHMkV0Q3FsZEIzRnF6SXEwb2lhd2g2R2RDdXpScjVGdnN3UUgyc3dTTElqOWtuV2FfRFY5OTdXMGJ5QXVfaXdKLXpFeEE2U3RtTHFBZzQ1RG5MaXpiZ0hrelJmWVNNSDdiaFBUUlh2WVpLUnRPUnNXYk9sWmU3YTNVUS0tZXdreC1wTFFKLWhDNkwxbE1panF1R3hrb0EwMXN2NDA0V3U0dmVoaXRER09XVHJfTjUtQkt1cTlnbFlSZ1I4OHNQY1VYeE9ZdA?oc=5",
-   25,
-   "12/12 15:20"
-  ],
-  [
    "Jim Chanos Warns AI Spending May Not Match Corporate Profit Gains - www.tokenpost.com",
    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oVUFLSVQ0VWlCcEtGSUNnN2g0MnlJZ2xoU0J4d1puQUZ2OEVyVjBlN1AyQlp4bU9FdWZGdlA2OWc2RmM4YnljRG92NW55U0YxdUFNbm53?oc=5",
    13,
@@ -1445,6 +1443,12 @@
    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VdnE2TEZLWUx0Y1BWN29TbkRKZEtOeVdrd0NwZGYwSlFnMWRPcGxiTENzY084V09EaU9xczlhbkNtRVI5VG5TckQwTkt0NksySXZaM2pac1pLUkNjYUJ4YTdvSm1rR2doOEJiaw?oc=5",
    7,
    "12/12 17:56"
+  ],
+  [
+   "Memory prices could slow smartphone sales for the next two years, warns Huawei - Huawei Central",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQVlycXVfYzdFZHFHdF9YQm9CdEFtd2RWTTU0ajZTUmRzOTdlcURJckhndXZySldwY04zOFdHSHNSaWNzQjR0RnNpUHIzSTR6X1kwMjNLUkUxNHk3dEFKMXE4LW5yNFJfc1ZLcXpYVnZ0RzdnTjdvcmxSTjUxaTI2WUVCQjFCQUY1ZGxaVk9SeUxubXhGQ2I3YXd2WWNOQ0hKMDE2MF9OVXUzbE020gGyAUFVX3lxTE5NemozQ2xCNC1pNDVpQW9VX0NRQm9vYlhaVWJyc2dDVUhodTdQOVY0ZGpxYjhjZElNQ1NiM0dXbnR6Vmp4c1pNYThOYXF1S20tS3NBUlVVMVJUdDVnT3ZwcTlwLWMtRDQ4d3JUZi1makZnVU5GZnFFR0ozeXpaa3ItS3pVZnhkdVlWOGdJLXZCdjl6RFhqZkN6SjVOQjU1Yl9wTFdpaVZGWENyblcyTmN3RWc?oc=5",
+   5,
+   "12/12 18:03"
   ]
  ],
  "avg_fh": null,
