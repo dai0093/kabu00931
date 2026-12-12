@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T17:10+09:00",
+ "at": "2026-12-12T17:13+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -11,6 +11,10 @@
   [
    "news",
    "redflagsforusstockliquiditynvi"
+  ],
+  [
+   "news",
+   "keyfactsnvidiaposts1158brevenu"
   ],
   [
    "news",
@@ -1279,12 +1283,6 @@
  ],
  "night": [
   [
-   "Nvidia Stock Plunges 5% as $175 Billion in Market Value Vanishes - GuruFocus",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTzk2VGo5YzlmbG9GOGNoa0NKdUk2dmEweG5JQnpSby1zeVZCQ3ZWd2I2SmRFZEk1TUt6VUxqQ0lUcGxqeFBMUktMeGZJeHZWN0JJZUdVbDExZXJPLU16Y0lXRkY3dnZSNzZqdmdLcTItVDVZeFFLa09IeGZuTTg4cmN5ZjBKOGJ4Q1A5c0N5R0wtanROTGw1dVkxeEtvOGtNZ0p3?oc=5",
-   3,
-   "12/12 02:03"
-  ],
-  [
    "Neocloud Capex Cuts Are “the First Shoe to Drop,” per Sarah Hunt. CoreWeave and Nebius Exposed - TIKR.com",
    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR1JBb3kzc2ljX29ZLW0xVndKUWppRXRwblBWN3ZuNEFmVmZRRDdXUGdNTkswT2pNVFBPWjBkVnozcUhHeks2dUZoZ0VvdHV5UV9JWHN2ZmpHYUc1VS10d1VfQXotZWFlMmFraVVfNWMzSXVYQ2RpM3pNVklNN21XcC1KUmNMeWI4eFkzZi1vQUVvcTN0ajRUSkRuT3FqVVhXdnVLQnE1RW82NkRjY2JaM3dLcHUyUGpDTngwazNPbEN3U2NIeXluc2w0WlpmV0dOSGZDeHdxSHFWcGJ1OHRQM3FEWndzaHkyYTJhQVVB?oc=5",
    1,
@@ -1397,6 +1395,12 @@
    "https://news.google.com/rss/articles/CBMirgJBVV95cUxOWUZCaVdCYmM5VFpQM0dxWmJWTXFaVXJYNnFkNE04bjA0VTQwaXkxNGRSY1AtT29fZGFQd3FST2tKd1lGVkhDazYzUUQ3VXpBdm1UeTVDR2dyU2gydXdSMEhfWmJ4TDFVUEtNUFY2UFBtZ0dMWERnUi1mbUVsQl9rVmp6ZDdrR0tjb21ZMzRuVENwTXQ2c2FjTWRPdk9UeXhGVFBHZmtDTDg2dzZUSFBwSG9CSTdicDRFS2Vnb0R0UUFuTnhTdGtjSndsbjVLQTdaSHlqUTlyNlRTblpETHlJQW04S3JSQ2dhRFVJMWVwT1RFSzItaEF3aERyU25pSDJxeEpIc1M1VVhlYk9oeDh2bUNVTzNiTUY0cmNNYWcwYjJUQWRLVEFfSHBnanZPZ9IBswJBVV95cUxOT1hLck5uLUkyMmlWODlzYUg5MVA5cTB1RDVKZW5ocGFJaU9mb3VXbzBpV2NiQk9PcFhuMTZUa19tMVZ0cnN3TzBEZUVVaHZjZU5UeVpYN2lyenRpT2ZBUjZJOTZILXBkMWRwUG9Ucm5qX3kyczd2bzB3NWRGOUtQVkpZY0tERldWYnoxOTc3clNLck5WcW5sOHV4Y0U1VjNFMVNkN2NHM0lGaFFOZ1p0ZHllQmltMlRZZWJaLVctUGE3dG54bEVOWUk3N1ZDVF9XMkZEbFF3T0dTOVFFWFNmNE1wSkZITDFzNk12V1F0NXF2VzhxMnNfZzd4anV0WE8yT1Nnd1o1Y0xFVm5rM1hadDZtcVJwb2p2dmpubVBmMUtyQXBmWFFXM0tWdzEwUVJfWEtF?oc=5",
    13,
    "12/12 16:45"
+  ],
+  [
+   "Key facts: NVIDIA Posts $115.8B Revenue; StoneX, Peers Cut Targets - TradingView",
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeDBnTnptemJEaVJKWnMtSzlOV0piS1kwR0hwaEV6RzB1RFJoRFoxVkpJRmphLU9mbGVrbUlkb2NhVm5RYWRtSERUczh5eTV6QmpPdE1nOTNNOThpcDdBR0F5Ujk5ajdXQ0RPZUNDaWtHY1c0UlE4d1o5OGY1QXZaSEx4ZmVGak5YMnN5VXV0dVFkY3o5VHJsUWRyNFVSc0JpX2FCbHp1RzdOa3NTSHhkbENKbjRJLS0xRlRaRmxxRk1pZw?oc=5",
+   13,
+   "12/12 17:13"
   ]
  ],
  "avg_fh": null,
