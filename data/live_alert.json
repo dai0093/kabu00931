@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T17:50+09:00",
+ "at": "2026-12-12T17:53+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -587,6 +587,10 @@
   [
    "news",
    "nvidiachippricessurgeinchinabl"
+  ],
+  [
+   "news",
+   "openaimissesenterpriserevenuet"
   ],
   [
    "news",
@@ -1315,12 +1319,6 @@
  ],
  "night": [
   [
-   "Why Are Sandisk (NASDAQ:SNDK) Shares Sinking Alongside Other Memory Names After an 8.6% Plunge? - Kalkine",
-   "https://news.google.com/rss/articles/CBMixwFBVV95cUxORVY2VlE3Um9xNUlDd0docTNWLTZlSTlrVWFxSUJqc2ZnWmR6RktrU0xUcWJjVEhqdUVZWS1LRkl3SEVBLXIwdndrc1RWY0E3YjYzN3VTZ3prN0ZHQ2E0NS1GNldIMkNZdHFIS1dCQ2NxNkdjSzZuTDd1WjFMQnlETWR2eFFMS29ZRG1oZm80MVNCWGs3V0xXTWtlbWxVdkVjNGxzbUExQXFUdEZtd2ZDTHhhcUlmbFlhRDV6S1hKelVYdnZISV9j?oc=5",
-   8,
-   "12/12 02:44"
-  ],
-  [
    "AMD Shares Fall 6.9% to $407, a Steeper Drop Than Nvidia’s - FinanceFeeds",
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMVFlYndLcWZzNkEzVmYtWkJlRW9iTzF5bDJpeTJORm8xdl93TE9ZazNlYzVIN2w3QW5LQ2hOd0R2d0k0SW1aX2sxbzIwVW40SFFMbmVEVnRlaG95dzdoRjlyV3lQeHBScTNaa0R5emg5bUVXNFVQT0M2dGJQVGc5MUZ3RE1uLVE?oc=5",
    4,
@@ -1433,6 +1431,12 @@
    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45WEhubl9RU0lERkdFSklKSmotRmtUdzNvZWZMVkdVb0czMEk3LWNrWWdkTXNsRHg5M3NrRGN0dWNhdG13U3phQTM5S0FxSjNlb2l4Y0VfRU5zTG91MUE?oc=5",
    3,
    "12/12 17:44"
+  ],
+  [
+   "OpenAI Misses Enterprise Revenue Target by 42% in Q4 - Limapagi",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBUzBRbTNkTVJHdUtfN1ZtYXJ4b1paUklNYXU0Tmc1bFhkbnNsZ1pTQm9OUWllT1ZZSHBLcVNvZi0xV01WRjBpWjlqZFFmTzhkLVhKaXJBY1B2ZUNiMjdoczVIWFRJSXNpVjlMS3hiLWRtRVVD?oc=5",
+   11,
+   "12/12 17:53"
   ]
  ],
  "avg_fh": null,
