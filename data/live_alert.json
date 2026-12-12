@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T18:15+09:00",
+ "at": "2026-12-12T18:18+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -187,6 +187,10 @@
   [
    "news",
    "howamazoncouldbenefitfromrival"
+  ],
+  [
+   "news",
+   "openaimissedmostnovemberrevenu"
   ],
   [
    "news",
@@ -715,6 +719,10 @@
   [
    "news",
    "デル株安ネオクラウド支出削減とエヌビディアの販売体制見直しが"
+  ],
+  [
+   "news",
+   "aistocksfacefreshpressureasope"
   ],
   [
    "news",
@@ -1331,18 +1339,6 @@
  ],
  "night": [
   [
-   "Jim Chanos Warns AI Spending May Not Match Corporate Profit Gains - www.tokenpost.com",
-   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oVUFLSVQ0VWlCcEtGSUNnN2g0MnlJZ2xoU0J4d1puQUZ2OEVyVjBlN1AyQlp4bU9FdWZGdlA2OWc2RmM4YnljRG92NW55U0YxdUFNbm53?oc=5",
-   13,
-   "12/12 15:20"
-  ],
-  [
-   "Schiff and Warren Warn of AI Spending Bubble and Potential Taxpayer Bailouts - Meta Platforms (NASDAQ:MET - Benzinga",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa09jN242bGgyQVVVVDBXaGwtUEtQZFJ2azJhYmpLWGRhbzRwbU5EcGhuYjhPUkFyakNtT3lSZzlpYnBwUDdJTDJRQlp1LTM1Q1o5TUZhcUdCWGRESWctVHlFclUwc2ZaLUdzeTV5azNibFlRbXhwZkVUa29iM0s2MnYyQlkzNFdIYXVtWEYyOUthWmhGTHVCV1BKOXJMT2FrWUkyU01YVFNCblFGX19kdw?oc=5",
-   11,
-   "12/12 15:20"
-  ],
-  [
    "NVIDIA (NASDAQ:NVDA) Stock Gets Downgrade from Wall Street Zen - MarketBeat",
    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVUhUS1JOTWsydFpuazNFdDNYWkk4TkR3Ym5VVlVnWTNtOFc2OW42cWxuUW0tdGJCbDhiZm8wbWotNUwzNVhKMDdpTVNKU3MzTWJTXzNfMGg1NHJ6UVY0LUwxSmFGekNzTUpmOTMxTkR4SlJQRS1qbS1hYXZqVjBzbWw1TU9ZRkNfd2QwX29GMWo4N09CaEh6NUJzSTZPMVVLZzBfaGdMQ2hrQ3dDY3U2cmlSUl9NTXdqc1JBc1MtUQ?oc=5",
    1,
@@ -1449,6 +1445,18 @@
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQVlycXVfYzdFZHFHdF9YQm9CdEFtd2RWTTU0ajZTUmRzOTdlcURJckhndXZySldwY04zOFdHSHNSaWNzQjR0RnNpUHIzSTR6X1kwMjNLUkUxNHk3dEFKMXE4LW5yNFJfc1ZLcXpYVnZ0RzdnTjdvcmxSTjUxaTI2WUVCQjFCQUY1ZGxaVk9SeUxubXhGQ2I3YXd2WWNOQ0hKMDE2MF9OVXUzbE020gGyAUFVX3lxTE5NemozQ2xCNC1pNDVpQW9VX0NRQm9vYlhaVWJyc2dDVUhodTdQOVY0ZGpxYjhjZElNQ1NiM0dXbnR6Vmp4c1pNYThOYXF1S20tS3NBUlVVMVJUdDVnT3ZwcTlwLWMtRDQ4d3JUZi1makZnVU5GZnFFR0ozeXpaa3ItS3pVZnhkdVlWOGdJLXZCdjl6RFhqZkN6SjVOQjU1Yl9wTFdpaVZGWENyblcyTmN3RWc?oc=5",
    5,
    "12/12 18:03"
+  ],
+  [
+   "AI Stocks Face Fresh Pressure as OpenAI Misses Enterprise Revenue Target by 42% - FXLeaders",
+   "https://news.google.com/rss/articles/CBMivgFBVV95cUxPalY5YU9CeEZXRFE3ZkNXaVJQUmFMV3VUWFU3cnZWZ0ZpUTRsMFNlamVrWmtxZExYZmhNYXdJbVNXeW1Dc2U3THlKOWZmSFVSR2pRVFlmZmwwdmhiN3BEX2NoQlJheVlSazc3VWR0eGRCejJKSGNXSnlNQ2c5MEFyUzZicU1zSHRxRDR0cEFXSzZ2dng3VXdQdTByYkJDOHV3SlpwQUc4S2E5X2xGSzd4d3FoSUtzUUJ2SUlJZmF3?oc=5",
+   2,
+   "12/12 18:18"
+  ],
+  [
+   "OpenAI missed most November revenue targets, wh... - Pluang",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxORnZFbVlSQXY2MS0wNHhvdDV0T0hWdXB6MFNZbUQ3WmFvNENpUHRmeUwtT3o2U1hDa3BKcVc2THJlbjM3MnFDd1FlVmtraWNzc05pakRmbGNpSk9WRHhaRHV6bjNFM1pCbzRCVm44bXJEYmtCSjZWRVh6d2w0ZldmR09GcWtTU0s2amExMHNR?oc=5",
+   2,
+   "12/12 18:18"
   ]
  ],
  "avg_fh": null,
