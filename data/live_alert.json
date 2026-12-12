@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T17:53+09:00",
+ "at": "2026-12-12T17:56+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -338,6 +338,10 @@
   ],
   [
    "news",
+   "sandisksharesextenddeclineasna"
+  ],
+  [
+   "news",
    "deutschebankcutsmicronpricetar"
   ],
   [
@@ -515,6 +519,10 @@
   [
    "news",
    "stonexscodyacreejustcuthisnvid"
+  ],
+  [
+   "news",
+   "nvidiaandteslastocksfallaswall"
   ],
   [
    "news",
@@ -1319,18 +1327,6 @@
  ],
  "night": [
   [
-   "AMD Shares Fall 6.9% to $407, a Steeper Drop Than Nvidia’s - FinanceFeeds",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMVFlYndLcWZzNkEzVmYtWkJlRW9iTzF5bDJpeTJORm8xdl93TE9ZazNlYzVIN2w3QW5LQ2hOd0R2d0k0SW1aX2sxbzIwVW40SFFMbmVEVnRlaG95dzdoRjlyV3lQeHBScTNaa0R5emg5bUVXNFVQT0M2dGJQVGc5MUZ3RE1uLVE?oc=5",
-   4,
-   "12/12 02:47"
-  ],
-  [
-   "Musk Warns AI Data Center Debt Crisis Has Arrived - cwibc.co.id",
-   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZNjBnYUF4VklxYzJub3g5SnhSV0JBUjl1X3l1R2ZSTUUtX29raUpoZkdwYWpvQkhOeWJVZjk0cDZNbjZZdkh1QXhYQlFtcmJGUHVGVTFFS1RpeDE3ZzVialQ1Yy0?oc=5",
-   9,
-   "12/12 02:50"
-  ],
-  [
    "OpenAI missed its Q4 product revenue goal by 42%: Report - The Economic Times",
    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZlpsSWxIOFhGWEtlSEFoTXZzTHhuU0wzVkxUS1Ywdi12NGU5ckRVcFZ0UGtDNDBHc2xKZXo0OXdSOXlVbzAtZzJ1ZmtfU2x0bXNobmtQTm9OUGNybFR0S1NqRld0RXZocmlrQnFCdktkR3h4UlZQR3dNdzlkeFN3VXRUZEtLTENNdmVrSXRXdlpmVFhWUGRqVVY1V1pFRWhZeGRacjVxVFRIQ1preklISGIyWVdyeWoyZGN2WnM3amZFYTZmb21LTGQteE1vN210UnNZ0gHYAUFVX3lxTE5FTVlZRG1iS2RYNkpHMkV0Q3FsZEIzRnF6SXEwb2lhd2g2R2RDdXpScjVGdnN3UUgyc3dTTElqOWtuV2FfRFY5OTdXMGJ5QXVfaXdKLXpFeEE2U3RtTHFBZzQ1RG5MaXpiZ0hrelJmWVNNSDdiaFBUUlh2WVpLUnRPUnNXYk9sWmU3YTNVUS0tZXdreC1wTFFKLWhDNkwxbE1panF1R3hrb0EwMXN2NDA0V3U0dmVoaXRER09XVHJfTjUtQkt1cTlnbFlSZ1I4OHNQY1VYeE9ZdA?oc=5",
    25,
@@ -1437,6 +1433,18 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBUzBRbTNkTVJHdUtfN1ZtYXJ4b1paUklNYXU0Tmc1bFhkbnNsZ1pTQm9OUWllT1ZZSHBLcVNvZi0xV01WRjBpWjlqZFFmTzhkLVhKaXJBY1B2ZUNiMjdoczVIWFRJSXNpVjlMS3hiLWRtRVVD?oc=5",
    11,
    "12/12 17:53"
+  ],
+  [
+   "Nvidia and Tesla stocks fall as Wall Street faces turbulence - Ticker News",
+   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT0RxNFlTaFFNTUkxQ0dZZHA3R3BBT3B2V1o0Z3c4UmZXTmxpZGZGVzNweEpsOUhjcjhMeFpzVUNwR1VPRDRxb25CSngwcm96SEJPT2JraVZjQ0tHMzM2YnJTeGV6aGpUUXBmc2NaTTJNMU5adENRWTNnV05BRDhEeEFJQktKeEV2WlJJ?oc=5",
+   26,
+   "12/12 17:56"
+  ],
+  [
+   "SanDisk Shares Extend Decline as NAND Outlook Weakens - SuaraGarut.ID",
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VdnE2TEZLWUx0Y1BWN29TbkRKZEtOeVdrd0NwZGYwSlFnMWRPcGxiTENzY084V09EaU9xczlhbkNtRVI5VG5TckQwTkt0NksySXZaM2pac1pLUkNjYUJ4YTdvSm1rR2doOEJiaw?oc=5",
+   7,
+   "12/12 17:56"
   ]
  ],
  "avg_fh": null,
