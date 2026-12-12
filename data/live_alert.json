@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T16:07+09:00",
+ "at": "2026-12-12T16:10+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -1206,6 +1206,10 @@
   ],
   [
    "news",
+   "usministersclashovernvidiaaich"
+  ],
+  [
+   "news",
    "nvidiashareslittlechangedinasi"
   ],
   [
@@ -1266,12 +1270,6 @@
   ]
  ],
  "night": [
-  [
-   "OECD warns AI stock market crash and energy crisis threaten global growth - Beinsure",
-   "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GRTNXZmFiTklWTE4tN1JtRzBaTk1UVnpEa0MxNERidFpjWXhQQzgyWEc5RGpuRF9oZlJtQ1lxYU1HU2VpTjVFM2lJS25LcGtUendIWVRnUlUza0ZsblR0eXduMjZuSWhra2pV?oc=5",
-   3,
-   "12/12 01:44"
-  ],
   [
    "Nvidia Stock Loses Key Support as Nasdaq 100 Sinks Into a Correction on AI Bubble Fears - The Market Periodical",
    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYnpZUGZJWm1YdFBYV2czNG85WS00OVR3MlJQOFhhc2ZUWERGVTFxMTZKQTUwdG5GdFFreHJrcmw4NDZvb3NDWWpEUnVHVzRsZnZ2elJYN1MtMFRDaFUzdHJuQnNGOE5IUmVmcmlnQi1lZlVyNF8yTkhkNWxvSDFiS3hqRGhpV3Nfc2ZQUUd6blBSbXNHRTRXR0xZSEtRbWk2OFJHeG1DTVMycnY5RDVzSlhDQ21Qb2pIN3EwcEhmdGJCQQ?oc=5",
@@ -1385,6 +1383,12 @@
    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVENRSzg4ek1mbmlCQVNtdF9LOV9zTUpDeldTd0tFVnhpNGVQVlI0ODY3SDVZRVVvQi14N3p1NDNvVDZrTkR4QnpVX2xaRjJ4NmVWUXNQYUFZM3RyNnBDODhqazJBOXplREl1NlozRHU0Nm02SVlpdnRvZXd1RzRCdUt6aDZxdTFvczlZY1oyRUhDdXJ1Ymc2bS1va1Q?oc=5",
    24,
    "12/12 16:01"
+  ],
+  [
+   "US Ministers Clash Over Nvidia AI Chip Exports and Smuggling to China - Dailyhunt",
+   "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY2tqTnE2RWtrakdkT1JzQzloVnJTclNja2tpaC0zeWJ3MTNtY1FRRWFyVElGLUZUdHN3ZkxhcF9kUVNjUmI0QXJvSDJaZHJYYVNvVjg0Mm9CaTVwc0xEc1lQeTFhb3lKR1V1YXlNTU1sWURYSVF3UTgzQ05RQ1RQVEZfc3hRX1BsWUd2OTV2eDg4ZkdRWGliNUxhLTNqVkc3a05KSlhVclRzUzJvRENsOVJPOTNYQmlTUzEwQ0RsSlh3dk5KLXdTekthMzd5QnVNaXc4QTlVT2xlT3RSaDFkOVNGWkFwLVVSd242U2dDN2hraC01?oc=5",
+   0,
+   "12/12 16:10"
   ]
  ],
  "avg_fh": null,
