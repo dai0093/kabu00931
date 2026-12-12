@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T20:45+09:00",
+ "at": "2026-12-12T20:48+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -862,6 +862,10 @@
   ],
   [
    "news",
+   "nvidiagrantsnewhiresextrastock"
+  ],
+  [
+   "news",
    "memorypricescouldslowsmartphon"
   ],
   [
@@ -1411,12 +1415,6 @@
  ],
  "night": [
   [
-   "AI Stocks Face Fresh Pressure as OpenAI Misses Enterprise Revenue Target by 42% - FXLeaders",
-   "https://news.google.com/rss/articles/CBMivgFBVV95cUxPalY5YU9CeEZXRFE3ZkNXaVJQUmFMV3VUWFU3cnZWZ0ZpUTRsMFNlamVrWmtxZExYZmhNYXdJbVNXeW1Dc2U3THlKOWZmSFVSR2pRVFlmZmwwdmhiN3BEX2NoQlJheVlSazc3VWR0eGRCejJKSGNXSnlNQ2c5MEFyUzZicU1zSHRxRDR0cEFXSzZ2dng3VXdQdTByYkJDOHV3SlpwQUc4S2E5X2xGSzd4d3FoSUtzUUJ2SUlJZmF3?oc=5",
-   2,
-   "12/12 18:18"
-  ],
-  [
    "OpenAI missed most November revenue targets, wh... - Pluang",
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxORnZFbVlSQXY2MS0wNHhvdDV0T0hWdXB6MFNZbUQ3WmFvNENpUHRmeUwtT3o2U1hDa3BKcVc2THJlbjM3MnFDd1FlVmtraWNzc05pakRmbGNpSk9WRHhaRHV6bjNFM1pCbzRCVm44bXJEYmtCSjZWRVh6d2w0ZldmR09GcWtTU0s2amExMHNR?oc=5",
    2,
@@ -1529,6 +1527,12 @@
    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZHV0Qi0xaXJ5Z1RNSHhBSFBWXzZDVDQySnRoS0lLalBhTHJDbWM0bVk0YUNqMWItR1VwR1pQalYyTGQyaUpCY0dYWDNnMXc2d21BcFVTejRxbXNYVm1tSC05aG1lUVJYTEZ1bXpDOFBJcGtXMHAyQ0pPNU11anlVVFRlMnFpcDZUdlpUYTlIUVBuTHpkQXFWQ0lmeHVvY2FHTHhqN2ltWGJ5T1BPNkJwM0xvMEpFWFV1Z3JxYkhsTHdzVGxEaTZnWTI3bDdnWHFCQnhuNnhmZF9ZcUJnY2dEOVUtTdIB6AFBVV95cUxPOEFXaU5VYzlZSXF5RldDclliVjQ5OHEwUnVxbjBVdEd6VmRUY1l3SGpCZEhpTklhOGhfb2pOdGlITjVWZmp4cFRwdUlXYXdrSWRZMUdUOGEtRksxREJFdVQxR3hBVGRsYmFPRGUzYTJGWF9DOVdLSzFnZURjMWZ5UlVpX0ZYZWpYWGgwd0JzZ0tEX0V2RlQ5R1Z2UWlGNUVyVWRsOFRlN1RLdnM1TU5TT3B4MjlnT1NoT2J2Ni05T2xUQ3NxNVVVRnJGVjF1T01ndTI2MFdIMGVnbmFPQmhuSE4welQtR2dx?oc=5",
    16,
    "12/12 20:32"
+  ],
+  [
+   "Nvidia Grants New Hires Extra Stock After 32% Share Drop - Peradaban.id",
+   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xTVN6SkpuUTdyVTNnOHNfSmN5elNaRGs0WEhiLUhnV3lvbFdfTDdCNkpoWnAxM0JiVXRGek9FVmNUVzVGdlUzSnlpYlZ1SzE3VFVTd29UcnlReDNQQnZBd25sRkE?oc=5",
+   4,
+   "12/12 20:48"
   ]
  ],
  "avg_fh": null,
