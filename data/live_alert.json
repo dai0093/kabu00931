@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T19:27+09:00",
+ "at": "2026-12-12T19:30+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -91,6 +91,10 @@
   [
    "news",
    "oracleq2fy27resultsanalystscut"
+  ],
+  [
+   "news",
+   "anthropicsfirstmajorinvestorre"
   ],
   [
    "news",
@@ -1363,12 +1367,6 @@
  ],
  "night": [
   [
-   "Samsung, SK hynix, and Micron reportedly reconsider NAND expansion plans as prices tumble - TweakTown",
-   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNlRYeW84dGVTT0Ruc2RkM0N1b25ZVEM4Snl4SXBwWEF2YW13V2FjZkVUc1hMeEMtaHJOSDZUNkpHNXJYVTl4eHpUQ0d3bHZzWlVwMFBYYklFTmdaVzdPc0MzV09leGpTUENhSDRZMnNNN0tkcEJGNUt5RlVrNEtxUDI1RUJLamU3SVFiUTBYRzFTTlRCak5qVTVQWW1TTnJoOXNFYUlVOFI3TWc2UU9pWjc0cDhEOFh3OXppeThpcHZmejQxdDJZNXpuY1ZRaTI5Ync?oc=5",
-   5,
-   "12/12 17:22"
-  ],
-  [
    "Nvidia Stock Tests Key Support as OpenAI Misses Revenue Targets - The Market Periodical",
    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaDBELXgyaW01cTcyOXRyYTBkNXA5M2MxcHBLcDBOMkY5UGJ4WnFkSkFrUFhaLUJwYWhSdlQ0dnFydnNKVXlHTFU0ODFvZjZfamNFd3NEQ3lOZ01TZUJVT2EyV2JXWG1SYTg2ZWdMbUlzay1leVVmc2Rzb09CNnZnMWFNNl9PZ3o4OEZGZFRUMnBwdDdmazJ0VC1lVGMwSFB6NG9ieVN1WUtFY0Zhb1Q2ZTNwcjFHN1dpVXpXMA?oc=5",
    2,
@@ -1481,6 +1479,12 @@
    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2s5V3FueWdFaEtEaXBITHVyWUpGdmFCLUhqbXlwdFo0Q3h2OFgyanNVUXFxakZDMFgtX3FPNEpENnlGVWVGcHpzUG92OEZuTHpZU19JWEVGWUhXVnFiNXhXUTRqd3hRRF9ZaXIzLTFWVkQxdlRMT0w4cm1xSU1tb0VERTNLT3RKU0htTm9DLWJrajNvNjlRVW1ibS04N0xpZmc?oc=5",
    18,
    "12/12 19:21"
+  ],
+  [
+   "Anthropic’s First Major Investor Reportedly Warns AI Labs Are Putting Profits Over Safety — ‘We Just Need To Stop’ - Stocktwits",
+   "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTU9XRzhZNDBaNXVsZG9sTThhdjZxbll2NkthdUJBUlJfRUJxcUFKSVVfRF9ERHF1WmJqM2NES2hMSGpyaldqa1VlVzNWbzgtY09fX3A0d3FON0IxMG1xUERrQm1vZEIxel9xZkFuVjBKdWxYUmMzSjJjbW01MncyWW5zX2hfOHBiSGh0V1huWW1FY2RhUnRMaEh0ZE1CNUVURkhteVB5cnRZLXptdWxZWnNIRVVoRHhOLVBrcnZVWFZtZnlxeGxIdmR4RUZsTkc2NXRCeGJLRQ?oc=5",
+   3,
+   "12/12 19:30"
   ]
  ],
  "avg_fh": null,
