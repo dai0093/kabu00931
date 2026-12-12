@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T17:41+09:00",
+ "at": "2026-12-12T17:44+09:00",
  "date": "2026-12-12",
  "alerts": [],
  "stocks": [],
@@ -982,6 +982,10 @@
   ],
   [
    "news",
+   "tsmcsharesfaceselloffdespitest"
+  ],
+  [
+   "news",
    "armstockdrops102asopenaisellof"
   ],
   [
@@ -1311,12 +1315,6 @@
  ],
  "night": [
   [
-   "Midday Need to Know: Anthropic’s Brown donates shares to Trump Accounts, Bill Gates warns of cyberattacks, & more - Seeking Alpha",
-   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMzFUbkdnNk16NUVoSTJWTzdNMnJFT2JQVThCd184Y0xuUzE5a3lLV001S2UtT3drMlpTTVY5UkpiMm9XMUlRakl6QU5qdU1PVzJNOElNSThkb05zQWoxZ2JjRzYyTDJQNWhuR3ZQeURtR0NqV3VaTW5fT0lBQS1HSDMtUUIxejBraFpYTk96aUljeXZhVWpXSWgtLVcwQnlKbmdzalFsMVNNczhmZ1RNSlZfdmI4WXN2ZlZtOW9vUGplZlJscGhicU1TY3o2LW9OWjFNWjIxMmZDaXdDOFE?oc=5",
-   3,
-   "12/12 02:38"
-  ],
-  [
    "Why Are Sandisk (NASDAQ:SNDK) Shares Sinking Alongside Other Memory Names After an 8.6% Plunge? - Kalkine",
    "https://news.google.com/rss/articles/CBMixwFBVV95cUxORVY2VlE3Um9xNUlDd0docTNWLTZlSTlrVWFxSUJqc2ZnWmR6RktrU0xUcWJjVEhqdUVZWS1LRkl3SEVBLXIwdndrc1RWY0E3YjYzN3VTZ3prN0ZHQ2E0NS1GNldIMkNZdHFIS1dCQ2NxNkdjSzZuTDd1WjFMQnlETWR2eFFMS29ZRG1oZm80MVNCWGs3V0xXTWtlbWxVdkVjNGxzbUExQXFUdEZtd2ZDTHhhcUlmbFlhRDV6S1hKelVYdnZISV9j?oc=5",
    8,
@@ -1429,6 +1427,12 @@
    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MclNkSDlOMldCdWxwbm1fOVY3LVUxakdZd1VlWjRnd0JtMVNlOFY1RG96aHBxR1JXeFgyTkhsODRqZEZXSGplX2JVYXpUaDlMcW1GeURmR09LM1o2SHkyTkFPM29IcjJ6LXAwX3k3VnUwc2h6LUlLdVlR?oc=5",
    2,
    "12/12 17:41"
+  ],
+  [
+   "TSMC Shares Face Selloff Despite Strong AI Chip Demand - cwibc.co.id",
+   "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45WEhubl9RU0lERkdFSklKSmotRmtUdzNvZWZMVkdVb0czMEk3LWNrWWdkTXNsRHg5M3NrRGN0dWNhdG13U3phQTM5S0FxSjNlb2l4Y0VfRU5zTG91MUE?oc=5",
+   3,
+   "12/12 17:44"
   ]
  ],
  "avg_fh": null,
