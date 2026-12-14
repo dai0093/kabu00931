@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T21:25+09:00",
+ "at": "2026-12-14T21:28+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -7,6 +7,10 @@
   [
    "news",
    "anthropicsharesfallaheadofpart"
+  ],
+  [
+   "news",
+   "anthropicsharesfall3aheadofdec"
   ],
   [
    "news",
@@ -31,6 +35,10 @@
   [
    "news",
    "nvidiarevenueforecast2027guida"
+  ],
+  [
+   "news",
+   "theweekaheadinaiopenairevenuer"
   ],
   [
    "news",
@@ -78,18 +86,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia Grants New Hires Extra Stock After 32% Share Drop - Peradaban.id",
-   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xTVN6SkpuUTdyVTNnOHNfSmN5elNaRGs0WEhiLUhnV3lvbFdfTDdCNkpoWnAxM0JiVXRGek9FVmNUVzVGdlUzSnlpYlZ1SzE3VFVTd29UcnlReDNQQnZBd25sRkE?oc=5",
-   4,
-   "12/12 20:48"
-  ],
-  [
-   "Nvidia Issues Extra Stock Grants After 32 Percent Share Drop - Limapagi",
-   "https://news.google.com/rss/articles/CBMicEFVX3lxTE9USExYWUlUYlRRVktldWt2SkVRelBCMUc4VTRJMEFrQlN1MS1jZVJDeEJ1X1JQbjRmRjF0UE40cWsza0YwdndtdXhTMFNfaTN2dDVzR0pTNDlPdGI0OGpNTkRveTFaemM1Sm8taU4yZ3o?oc=5",
-   6,
-   "12/12 21:04"
-  ],
   [
    "Anthropic shares fall ahead of partial lifting of sales restrictions - LIGA.net",
    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQUlCbDZnQnAtQWxSemdJRkxEQkc4QmdzY1R5WkVlWEZGcDdUM1J4MWYyUnBkVjdqc1diUURMcnBUZ2NhVG1fckhmZEFpZDVoZXpDUzZ2RzJ1UUNsQ3BWLWsyR1RTdUdtZ1pENGNScTFYT05OTTRKLS1fNjFOZFc2NHdzcUV4OGhCcUxfWVE1RUJNanJpZmFEdEpQbWo5U1paTFHSAacBQVVfeXFMT3FNekZhTWtoTV9ZQU9wc1JuNlh0TDY3T1NLMmhlemJqY2ZEV1NZMkkzUWhBaWhMWTVZcFdkWmRNaVBNWkFuUzBsa0xoaWhiSnFCRFJCNXpmczRkUDZPdWx6ZS1jMjFtZFZkWGg1Y1ZUbDBfdHg4VTFMWmZwMTExZV8weXNsM2taVkpoM3UwS1pFQlZZQ0tYRVNoOFljZDhyZWdiVHlOUlU?oc=5",
@@ -197,6 +193,18 @@
    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uam01MFVJSFFCcFpteXJ3akdPb1VBVVBJakUxbjJMYnFod1hBejB6VU1zUmZWQ1R6N0pNVndWVGwxVl9HNjByNmVLUXVHMkdnSVJ0bzhxYWg4eWE2LWwxLW14MDF1NS1qMjViQlE3ejF2ZEpoUWd5eg?oc=5",
    4,
    "12/14 21:22"
+  ],
+  [
+   "The Week Ahead in AI: OpenAI Revenue Reportedly Slows, Amodei on 60 Minutes, Upcoming Micron Earnings, Plus Hearings and Events - AI Insider",
+   "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZDRoSldPdHR5WDdJTU15RFY0cmFBMTFROGNZaVBlcFNWNnZ4LTBOOHBfelIxSnR2aEw5bTRBM3VsQ1AzRnByMEtrN0ppd3FfZkZoX2p5ZF84bUZRZXkxclBnWDFGeVhIczR1YmFDNE56WnpvUEFYWmZDT0pFZGdnbnFUcV9ReUx2WkNMZzZ0NVhJVWVxbVkwMmJzS2FlQ3dBTVJzdEdCX2ZXV1hzbE42TnowOUllZlh4N2xZWE9YYTNUdXdOOXlTS3YwUjRSNjVSRnlBMC0zZGlkd0s4ZUtkVEpqSkJ5SEhNZGFBelVNRTFOams?oc=5",
+   28,
+   "12/14 21:28"
+  ],
+  [
+   "Anthropic shares fall 3% ahead of December 15 lockup expiry involving $37 billion in stock | Hindustan Times - Hindustan Times",
+   "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQeDBnWmpQZUM2cThmM3lLTC1TT3pNaDVNOUg3b3J6bXV6SklQRzdlN0hPZFh1b3UxOXgwRDRwWW1WeWZZTnNGRlN0bndFZEdGT2xkeWl4RHA3RDhXOFFpQ19IVzE2Vk1HM0pTb2VqamR2aUxMdDVoek11SzIxX0RIZ0llOEJrd2RDTENrZUMzVmp0QnlETkpaMVF3SHgwYkRnWm53MkczeXZRWFBpSW1mdjU1bEdEVDRZTmxBLXFnaFBmLTQtUnhQc0Vwakl2SW9KeXVRc094Qjc3VTRnR09Ha1J5ai1ncTV0Tm5NQ3pMY1LSAfYBQVVfeXFMT08yM2g3MTRRa3NoVE1CMHhLNDRZZG5WYmhZc29yRmNTbzkwOVYtQ2ZVc0pfb0hFcW1nUzc4ZFZPeG9uVC12bXppTXJNTG5Wam5MZXZmQW1WcWdfR0pZWlJKMDRhcHJ6ZWFOZU5WOWttdndWUURiM2RwS1R6MWFzRG9JTUJOU1Y5eTJoNXJyRHByQkI1OTJwRWRiVFF0S1NpSHp1Zl9PSUU3a2d5WWMyT1ZmX19uYU1XdkhUNEg0V3RhWmFWOVJqaVNldFJqWWZCNno4Z09xcTRkR051bzlzdzBUaENwSUJJUVVvM3M2bGp2RVY0Mi1B?oc=5",
+   7,
+   "12/14 21:28"
   ]
  ],
  "avg_fh": null,
