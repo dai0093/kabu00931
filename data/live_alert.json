@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T22:34+09:00",
+ "at": "2026-12-14T22:37+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -47,6 +47,10 @@
   [
    "news",
    "thesp500outlook2027recessionar"
+  ],
+  [
+   "news",
+   "nvidiastockevercorecutstargett"
   ],
   [
    "news",
@@ -154,12 +158,6 @@
   ]
  ],
  "night": [
-  [
-   "Apple CEO John Ternus Warns of 'Unprecedented' Memory Pricing as iPhone 18 Buyers Face Price Uncertainty - International Business Times UK",
-   "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uam01MFVJSFFCcFpteXJ3akdPb1VBVVBJakUxbjJMYnFod1hBejB6VU1zUmZWQ1R6N0pNVndWVGwxVl9HNjByNmVLUXVHMkdnSVJ0bzhxYWg4eWE2LWwxLW14MDF1NS1qMjViQlE3ejF2ZEpoUWd5eg?oc=5",
-   4,
-   "12/14 21:22"
-  ],
   [
    "The Week Ahead in AI: OpenAI Revenue Reportedly Slows, Amodei on 60 Minutes, Upcoming Micron Earnings, Plus Hearings and Events - AI Insider",
    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZDRoSldPdHR5WDdJTU15RFY0cmFBMTFROGNZaVBlcFNWNnZ4LTBOOHBfelIxSnR2aEw5bTRBM3VsQ1AzRnByMEtrN0ppd3FfZkZoX2p5ZF84bUZRZXkxclBnWDFGeVhIczR1YmFDNE56WnpvUEFYWmZDT0pFZGdnbnFUcV9ReUx2WkNMZzZ0NVhJVWVxbVkwMmJzS2FlQ3dBTVJzdEdCX2ZXV1hzbE42TnowOUllZlh4N2xZWE9YYTNUdXdOOXlTS3YwUjRSNjVSRnlBMC0zZGlkd0s4ZUtkVEpqSkJ5SEhNZGFBelVNRTFOams?oc=5",
@@ -273,6 +271,12 @@
    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWVhVdkFseHk5UDV5RkVfREpXd3V1WDkydnBOU3RkYXkwbmJnSlpVTnBzMC1SWnplYXhlb2Ita3B3ZGFvZWktVlhfQXdYSzRtYXVUVGloZGRFVHZYVmE3b0FtRUloSVE4cnYtTWhRVC12VFZkY1VBRGFsT2NpV0ZCLWR6UzBQS2FkMklOaVp1MmpDRms5UVpJWFJGX3lMdWtuQ0tNY2M4WGc?oc=5",
    4,
    "12/14 22:34"
+  ],
+  [
+   "Nvidia stock: Evercore cuts target to 151 US dollars on funding risks - ad-hoc-news.de",
+   "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd0JHRS1OTDZfc3hkVl9CNHZkYjhmaVc1emM5M1kwc2JINUJlMTdhUHAzLTFybXlpT2UwRVRQS2dDcTNOdGNJXzRqVXJJUE4yR3BDeDZ3cEluYjNoRF9iUjBGS1Rrajl2Vy16aGdkbWYxc0NkV0F4OE9zbVhnU1hTNFlUUXloNE1QVjFVRlB5VDRPYlN2Y0NWR0ZUVTJtdDJ1M1ZvZlBQOUlZVVA3Mnhpa2dVTVBiRjVicl8ybGRwNTg3ZnFZcFB3TVpNQQ?oc=5",
+   7,
+   "12/14 22:37"
   ]
  ],
  "avg_fh": null,
