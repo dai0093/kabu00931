@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T20:45+09:00",
+ "at": "2026-12-14T20:48+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -7,6 +7,10 @@
   [
    "news",
    "anthropicsharesfallaheadofpart"
+  ],
+  [
+   "news",
+   "usstockfuturesmutedasaistockss"
   ],
   [
    "news",
@@ -46,12 +50,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia’s $2.7 Trillion Meltdown Is Flashing a Warning That Retirement Investors Can’t Ignore - FinanceBuzz",
-   "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IbUVPanpIUl82dHVkSG1JQm9RQWtMNUoxa05abTFDOUdzOGdrZnZWSml4Y3hJa2pldFhCQmJncHRkMmd2OGViVVZhTFZ0SlY0MUU4R1hldGM2OEhNOVZ2NzhFLTBta25yaThiZVlTd0JIRjYydllJOXY2ckk?oc=5",
-   6,
-   "12/12 19:36"
-  ],
   [
    "Cloudflare Shares Page Data With AI Services by Default - www.thekeyword.co",
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DMjhfby1BWDFZODFPdjBoelhpSHRmS244S2VDaTM4Nk84Y1RyZzFFMWQ1OUFJdkI2WnFjcUNrc3VVNGtwRlV6d2ZKNk9Oa1dtejNMVmhBdGtwZmM2X09PU3JhN2w3ZmtVUTZqbDgzUWliTnZI?oc=5",
@@ -165,6 +163,12 @@
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZU9ELXhxcy13TXFSRm5WQ3YyZG1GdFVMbGpwcTRBbDFEdzZ1XzNMVWdoUk05TUprVjZTMklWSzF4TWtfMTFGWXNMMGYtOXd3UTVLM19JOXNtMmlDSkR4Z2g3ek9acUFENmNKa2Y3c3J4NmRZTHJrWHFiN2trb3h3NTg5TGpoeVVVVWZ4QXRfTWp1YVZKbXM1b19odnZ6V0E?oc=5",
    6,
    "12/14 20:45"
+  ],
+  [
+   "US stock futures muted as AI stocks steady after selloff - KELO-AM",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZXMwVlFXamZhU1lmTThna3pRTzhsQ1JvM09jZHl5UXhnUzQyVnBlNFlaMHV0UmN1azZVV0IwcWN6X1U4bWhYMTF3SGFOcS11UEt3RkQ3R05nRGkzLXhjd0owSjRpeXZDVHlRRUZPZHNqemlINUZLUWhVMm4wcnhiRmJOWEM3QjE1MzZ1VFp3?oc=5",
+   1,
+   "12/14 20:48"
   ]
  ],
  "avg_fh": null,
