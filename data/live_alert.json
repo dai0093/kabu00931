@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T22:19+09:00",
+ "at": "2026-12-14T22:22+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -134,16 +134,14 @@
   ],
   [
    "news",
+   "bankofamericacutsnvidianvdapri"
+  ],
+  [
+   "news",
    "nvidianasdaqnvdastockpricetarg"
   ]
  ],
  "night": [
-  [
-   "Oracle Earnings, Nvidia Scrutiny Put AI Stocks to the Test After Market Selloff - Dawan Africa",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX3FlQmtVeW1OVE1CQ2VyTDd6dE5QV0NuM01SQWdvOHFLSGRRV3BjX0FLWDllbm95R0lwTGZBRTNLa2t5RExxdzg0U3R6RWhQU2JRRHJweGdTeTlJZ2lNeUdyeGlDNFJ0Wk05X05JWTd1VFV3cHBsWlB1NEtjVXpCVHo1cjB3cFNLcGJJZmM5Zk1McjZsY2lCanZ5c2dDTFhGZ2laeUZTTG00Y2Ew?oc=5",
-   14,
-   "12/14 21:10"
-  ],
   [
    "Nvidia Price Target Cut to $151 by Top-Rated Analyst on Neocloud Funding Risks - TipRanks",
    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGtCX1RTOWk4WWpfNUN6dkZ5VDI3d0s5LWlHQkk3VFBWRTEzNDRYZUt0YkhVUVUyVkJSbWVxRHFyTGVXeldnbFJqR2tsRTVaM1BTaWZYNzA3QVFLOXVBTUEwSzh1bXZtWnlZdVhOWTRHSWItWTR3UWl3aDNTRTlUN2p5WnF4elJVOGR4ekVYcEYwa1FxYjhiaXpNalRUZlJTWWx0LXp1M0ZGcDA?oc=5",
@@ -257,6 +255,12 @@
    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLTVsNlMydktLY3pTMnZ5YlFTV0RNQ0wzR0RKTTF2bXFhOF9KdTE2WU4xY0pVbEdhNUZ0RVNGSkZqdzZZNGY3dE9ZWnlsV1NXeHRRUXlRMEhmUFludVE5Mzc4NTZWdjlYdVgzS0VJTUw0amJVbVFFWWFOVF9IbjBJbXc0bXRyeVpobXczMThqQXBZcU9ibFM0Qm9NRFZYQzBNeGR2MTVkY3k2V0pkMkpoSDBWVlRVMlo4ZWJjVV84QQ?oc=5",
    1,
    "12/14 22:19"
+  ],
+  [
+   "Bank of America Cuts Nvidia (NVDA) Price Target to $180, Keeps Buy Rating - GuruFocus",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV3I5TW9UVXFkU0lhNEpMTFFobHJVUjJmOVgzUzFvSTd2aU5SbDNfN1BsZFFOREVodnhkSVVDOU9MbTFFeVRfZkZ3dFZidXM1NU4wdkJweWVqeWpQYm5OSWpzODBwZTFKYjRYS1RlclY4ZzRxQjFlSnZqbDk3V3RYV0hXdVFBX3lSVXFlOVRRaGRnZkc3dXJLTWxieWdXZHVTSjY2OFNicm8wYmhV?oc=5",
+   1,
+   "12/14 22:22"
   ]
  ],
  "avg_fh": null,
