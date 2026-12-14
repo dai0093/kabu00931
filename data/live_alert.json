@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T00:30+09:00",
+ "at": "2026-12-15T00:33+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -43,6 +43,10 @@
   [
    "news",
    "nvidiasharesfall45percentasval"
+  ],
+  [
+   "news",
+   "senatorstargetnvidiaschinalice"
   ],
   [
    "news",
@@ -231,12 +235,6 @@
  ],
  "night": [
   [
-   "The S&P 500 Outlook 2027: Recessionary Bear Market With The AI Bubble Burst (SPY) - Seeking Alpha",
-   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWVhVdkFseHk5UDV5RkVfREpXd3V1WDkydnBOU3RkYXkwbmJnSlpVTnBzMC1SWnplYXhlb2Ita3B3ZGFvZWktVlhfQXdYSzRtYXVUVGloZGRFVHZYVmE3b0FtRUloSVE4cnYtTWhRVC12VFZkY1VBRGFsT2NpV0ZCLWR6UzBQS2FkMklOaVp1MmpDRms5UVpJWFJGX3lMdWtuQ0tNY2M4WGc?oc=5",
-   4,
-   "12/14 22:34"
-  ],
-  [
    "Nvidia stock: Evercore cuts target to 151 US dollars on funding risks - ad-hoc-news.de",
    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd0JHRS1OTDZfc3hkVl9CNHZkYjhmaVc1emM5M1kwc2JINUJlMTdhUHAzLTFybXlpT2UwRVRQS2dDcTNOdGNJXzRqVXJJUE4yR3BDeDZ3cEluYjNoRF9iUjBGS1Rrajl2Vy16aGdkbWYxc0NkV0F4OE9zbVhnU1hTNFlUUXloNE1QVjFVRlB5VDRPYlN2Y0NWR0ZUVTJtdDJ1M1ZvZlBQOUlZVVA3Mnhpa2dVTVBiRjVicl8ybGRwNTg3ZnFZcFB3TVpNQQ?oc=5",
    7,
@@ -349,6 +347,12 @@
    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMHJ5MVBxZ1Q3elBZZnU3Z19SWHF3YnFuaXd0YU85SDdMdm9JTG1hVDRMRGxCV19oa2ZiX25pYWFHbi1pQldvMVB2cjJXSGN6OEhtMVJaOU5qTW1DNjNsNlYxZFlnZzd3NWZLNkRoaHlsWU41dFhsSGgxeWMwaGlHb3ZzU083blRHd01BOVI1Y0c0SGlYcFd6OWRRc1RmcE9sWTlMSGJR?oc=5",
    8,
    "12/15 00:27"
+  ],
+  [
+   "Senators Target Nvidia’s China Licenses; Bets Fall to 17.5% - FourWeekMBA",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdVNhRmpHOGs4SnkzVUZHNkFxaWtUYjhRQUdrQUNpOV9oNXRXTmJmZjZweVFjcTItaTR3VmVTaEw2Y2pFVWpsQ2puRHZEVDkzaWN4Xzg1NDVnZWFsVHRKa0s0MXVnMEJpRDlyRUdFTzRTY0xuVW4wYllWc1BObkpZY2JfZy1hN18zYWhRMA?oc=5",
+   2,
+   "12/15 00:33"
   ]
  ],
  "avg_fh": null,
