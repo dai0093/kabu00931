@@ -1,10 +1,10 @@
 {
  "asOf": "2026-12-14",
- "updatedAt": "2026-12-15T06:25+09:00",
+ "updatedAt": "2026-12-15T06:32+09:00",
  "provisional": true,
  "policy": "C",
  "target": 0.0,
- "score_today": 1,
+ "score_today": 0,
  "hold10_max": 5,
  "hold_days": 20,
  "credit_cap": true,
@@ -114,7 +114,7 @@
   },
   {
    "date": "2026-12-14",
-   "score": 1
+   "score": 0
   }
  ],
  "dbg_nk": {
@@ -141,13 +141,13 @@
    "日経1日≤-3%": false,
    "日経5日≤-5%": false,
    "SOX前夜≤-4%": false,
-   "銀行群1日≤-4%": true,
+   "銀行群1日≤-4%": false,
    "金融機関基準": false
   },
   "nk1": 1.82,
   "nk5": -1.7,
   "sox_prev": 4.24,
-  "jp_d1": -4.4
+  "jp_d1": -0.5
  },
  "note": "",
  "loosen_warn": []
