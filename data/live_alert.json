@@ -1,21 +1,19 @@
 {
- "at": "2026-12-14T19:36+09:00",
+ "at": "2026-12-14T19:39+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
  "keys": [
   [
    "news",
+   "nvidiapartnerh3cgrouptocutvend"
+  ],
+  [
+   "news",
    "anthropicsharesfallaheadofpart"
   ]
  ],
  "night": [
-  [
-   "Nvidia CEO Jensen Huang Faces SEC Investigation Request as Trump-China Chip Controversy Grows - Hokanews",
-   "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WNy1fYlFldGNRczJWaFg5U09jV0NiMEh5MFZiR2JWTk9TUzU4QlMteUhsd0JnTUYzZ3NEVVdINW5tUUxzVGRyMmp2M3J5SmRIZ1RQbE5uMEZETUpyNGNGZVpUZ3cxOTJBNkZvQ1BmaXE1aHBweUx6Y3BUcw?oc=5",
-   2,
-   "12/12 18:52"
-  ],
   [
    "OpenAI misses product revenue goal by 42% - BusinessLine",
    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNamdHYVc1V1VnYml3NzcxLVY3eGFRb1hNZE1lT0ZDX2JGcldyYWRJWHdoMmZwbmlZaU96c2o0OEVPMEt5dmhiWDRhWWR4aGFXMmRvUUlobk4wVHJuS2x5S2wyNHlQZ2pFNWhYTDhsNG5kNXlHSDFET09DdTlIbTNRNVVXaG1QVkhnQjljRkVyX3ptT3RPUmY0MDlPZ0k3UGZDN2Q2aDVRYlA0SXPSAbIBQVVfeXFMT2VvV0xDNmtvLWxlTGxFLXVOOTAwOTNxdnJNU3NXUGU2UkRvTXIwV1BzS2czbkZqVkkyNWhTWVQyYUtqSUt0V2pHSTBtNnBpcmg3emJwQ1FOdVZzZlZoMU5UUG4zY1l3cWpCRFNkeW95dXNYY2l4THpOZVFmcVdHeUJWSTViakhaVlB4QjNBZ0hLTFBFQjExdk4tNnY5WXNkWVFfWEs4Q2twMDUzWTBNZXMwUQ?oc=5",
@@ -129,6 +127,12 @@
    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQUlCbDZnQnAtQWxSemdJRkxEQkc4QmdzY1R5WkVlWEZGcDdUM1J4MWYyUnBkVjdqc1diUURMcnBUZ2NhVG1fckhmZEFpZDVoZXpDUzZ2RzJ1UUNsQ3BWLWsyR1RTdUdtZ1pENGNScTFYT05OTTRKLS1fNjFOZFc2NHdzcUV4OGhCcUxfWVE1RUJNanJpZmFEdEpQbWo5U1paTFHSAacBQVVfeXFMT3FNekZhTWtoTV9ZQU9wc1JuNlh0TDY3T1NLMmhlemJqY2ZEV1NZMkkzUWhBaWhMWTVZcFdkWmRNaVBNWkFuUzBsa0xoaWhiSnFCRFJCNXpmczRkUDZPdWx6ZS1jMjFtZFZkWGg1Y1ZUbDBfdHg4VTFMWmZwMTExZV8weXNsM2taVkpoM3UwS1pFQlZZQ0tYRVNoOFljZDhyZWdiVHlOUlU?oc=5",
    29,
    "12/14 19:23"
+  ],
+  [
+   "Nvidia Partner H3C Group to Cut Vendor Credit Guarantee to $1 Billion - www.marketscreener.com",
+   "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMkJpU3lkNVRUU2E2LVExaTl3Q1RlWmJXWVltR2lFdVZmeEh1bFRObGhOTXRud0hkN0ZiLU1hZzV0d3JlalBXSTdpd0ZuczcxUjFHckZPVXBFX1ZlYjRRN3ZHSGVOaG9UaS03SklfSnNsX29WOTY0enBRaENvX0FrTk93amZEd3ZWMFI0eDBsTV9kUnlUS3BZWlQ1VnltVnFha3ZBZDNLdTlSNmJNZnpuUmZmaGdTby16Q3pDbzRR?oc=5",
+   3,
+   "12/14 19:39"
   ]
  ],
  "avg_fh": null,
