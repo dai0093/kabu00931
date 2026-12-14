@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T21:50+09:00",
+ "at": "2026-12-14T21:54+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -62,6 +62,10 @@
   ],
   [
    "news",
+   "bofacutnvidiaslate2027pricetar"
+  ],
+  [
+   "news",
    "nvidiastockpricetargetcutto180"
   ],
   [
@@ -106,12 +110,6 @@
   ]
  ],
  "night": [
-  [
-   "NVIDIA stock gains 1.56%, but remains below all three daily EMAs - The Cryptonomist",
-   "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd3Nzc2JYZ3pkYTlKckV2Vng2OFRjSGExWlFueF9ISGdwNXpQM0cybUtzY1hCYjZkeFlselUzd2o1WndkWW9zb0Nmc2pSUWZxZ3BsTnVXSGRrZUNCOVdMQlNNd1Zhbi05aTd4TkRESWVNUnk3RW80TXpsN3pWc0kzXzEzOA?oc=5",
-   8,
-   "12/14 20:10"
-  ],
   [
    "Anthropic Shares Decline Ahead of Major Lockup Expiry as BMO Initiates Coverage With $150 Price Target - Yahoo Finance",
    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaWlJZFRmajB6QkFia0YyVDE3S21CcDB6a3A5blpKSWYySlBVR0FYQThVOUp2ZWVJUEptaWJNMkREbjlucXRvNkdHSlpDWTB1U1ZkcFlYMUdCbjhDTjN6Q0VQSEQ0R0JqbnFGZzVVeExnWnpjcDNCclNrNDNwX19rTFRZbERoUXR4ZEd1V1Jicm1rdUhoRnVTbHlINWM2bzR1RWc?oc=5",
@@ -225,6 +223,12 @@
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLTE5YzU3VGphUnhfNGNBNjZJZk9fZWh6TmFIR3NjbEctRGtwbGlsNlRJT3FtclZiRzlPamJfZkRmNlc0WkQ4WmloTV9qSWkwcUQ5VGptRVZGbUQxMWk5UjNaTVI3YnU3ZjcxMFdzNERmTzJfWVZlMmVtWlMtQ2FITl8xWFdqZVZxUlJKRUlNWTYxbGJZam03dXNFSXl6TjRZRkRjSDBiVzFQR1QwU0E?oc=5",
    6,
    "12/14 21:50"
+  ],
+  [
+   "BofA cut Nvidia’s late-2027 price target by 35% to $180, citing recent scandals, but maintained its Buy rating. - Pluang",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEo5M1VpMjZ6SERoTWRFV2U0S1lUM3Bmb2NuX081MENGV3p1UTB3bWE5X05xNVViTDAyZnl4VkkwenBZd2N3bUt6amlkbHFwc1FLekt4VUtqcE1EQUtVU0xUdUhfallUTE1TcXB6QVR4SThzRzlzMzRrbzhQM0FwMWxWLWJTbms?oc=5",
+   4,
+   "12/14 21:54"
   ]
  ],
  "avg_fh": null,
