@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T00:15+09:00",
+ "at": "2026-12-15T00:18+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -7,6 +7,10 @@
   [
    "news",
    "anthropicsharesfall3aheadofdec"
+  ],
+  [
+   "news",
+   "evercorecutsitsnvidiapricetarg"
   ],
   [
    "news",
@@ -215,12 +219,6 @@
  ],
  "night": [
   [
-   "NVIDIA (NASDAQ:NVDA) Stock Price Target Cut by Bank of America - MarketBeat",
-   "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLTVsNlMydktLY3pTMnZ5YlFTV0RNQ0wzR0RKTTF2bXFhOF9KdTE2WU4xY0pVbEdhNUZ0RVNGSkZqdzZZNGY3dE9ZWnlsV1NXeHRRUXlRMEhmUFludVE5Mzc4NTZWdjlYdVgzS0VJTUw0amJVbVFFWWFOVF9IbjBJbXc0bXRyeVpobXczMThqQXBZcU9ibFM0Qm9NRFZYQzBNeGR2MTVkY3k2V0pkMkpoSDBWVlRVMlo4ZWJjVV84QQ?oc=5",
-   1,
-   "12/14 22:19"
-  ],
-  [
    "Bank of America Cuts Nvidia (NVDA) Price Target to $180, Keeps Buy Rating - GuruFocus",
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV3I5TW9UVXFkU0lhNEpMTFFobHJVUjJmOVgzUzFvSTd2aU5SbDNfN1BsZFFOREVodnhkSVVDOU9MbTFFeVRfZkZ3dFZidXM1NU4wdkJweWVqeWpQYm5OSWpzODBwZTFKYjRYS1RlclY4ZzRxQjFlSnZqbDk3V3RYV0hXdVFBX3lSVXFlOVRRaGRnZkc3dXJLTWxieWdXZHVTSjY2OFNicm8wYmhV?oc=5",
    1,
@@ -333,6 +331,12 @@
    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UbW84N3E0em9mZUxTMDgzaEV3cDNyU21wVVIzY1U2aFd5WVFZZEFIbEZfTGxVSUVwZ0tFTnN1b0Q3MnZBSERHc01GN2EzM1dBNF92MURIX1JZUXBsWUVOV1lB?oc=5",
    6,
    "12/15 00:15"
+  ],
+  [
+   "Evercore cuts its NVIDIA price target to $151. Here’s why - Blockspace Media",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE44cGZ1MFpRQUhlVDBNVGZRT1RJdXpyQlJVR291aldKR2pBSzFoQ0NqMXVSendWeVoyZlFQenhSenV1MXdSMDhQeXMzdmx2dGFLWVlZTGxCQ0FFMlRkaFB6SHpuUW9HX21HSHphZVBjRU1nZGY2?oc=5",
+   1,
+   "12/15 00:18"
   ]
  ],
  "avg_fh": null,
