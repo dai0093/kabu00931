@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T22:03+09:00",
+ "at": "2026-12-14T22:06+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -90,6 +90,10 @@
   ],
   [
    "news",
+   "bofacutsnvidiatarget36to180now"
+  ],
+  [
+   "news",
    "nvidiavsanthropicbofasees40ups"
   ],
   [
@@ -114,12 +118,6 @@
   ]
  ],
  "night": [
-  [
-   "NVIDIA stock price target cut to $180 from $280 by BofA Securities - Investing.com UK",
-   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMk1DeTltT3NYbVF3YjhwV2N5YjFFOWFQUGtDV3BLbVZfNXh2d3RwSEtpZGQ1bGpnWlJSUGxoWWdrREFSS19fNVZBNzF5ODFhaGY2WjN2eC12QzgxdXlBV1gxSGR4VkZEQW5qSmZLajZWZk9wMHFtaGRJTVAyZmUxTEVLcFhHN3cwc1VLRm9ua0dtZlAzaU5FQ1RKbnBuVzE3WUg5S3dkVGFxVVdXeUxhUnU0UmlqMW5ka0RuNUhZTzlSUk0?oc=5",
-   5,
-   "12/14 20:45"
-  ],
   [
    "Nvidia Revenue Forecast 2027: Guidance Cut Urged - The Cryptonomist",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mcVZ4TmlPT3NOdTRybFh4NGxjUkZ4TzgzM3NBNGRvS3NtOEl2U25qZERIekdHMUpObl8wZEduZFIxTG1JY21mQlYtb3pDbVJrQUdZVGZHRVltYUhac0pZUkVuX0RYUUp3Q2Q5NHM3SVFnekI4Q3c?oc=5",
@@ -233,6 +231,12 @@
    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aMnp4aHRyeXN3U2lXeS1lS3N5WGlEa3ZuTmRHUnQ5d29XSXJvSVhZMlhjdFdtdldfNEYyOEIwbDJuZmFQckdhNTBBU09IQVNLUmgtVGd3WFZRcGdJMVVWSTZqS3A0SXpIZ2xCd2ZNU3JqTFE?oc=5",
    4,
    "12/14 22:03"
+  ],
+  [
+   "BofA Cuts Nvidia Target 36% to $180, Now Below Citi’s $190 - FourWeekMBA",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZWJvY2NqYk1wdVpIMWVJOWNjNlh6S0FsVWRUNW0tNnVyYmVQV0twYmhJMURJa3V5SDFKdzNNYjN0MVp6aGJIQXJLSlNZSVZudEhFX0VwemMyMGRYa0xMT0d4blAyaTVrcjg2RnJHZmVhcVcxV1RfdURkVFRiMXNGRzZFRmN2RUhu?oc=5",
+   4,
+   "12/14 22:06"
   ]
  ],
  "avg_fh": null,
