@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T20:20+09:00",
+ "at": "2026-12-14T20:23+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -22,6 +22,10 @@
   ],
   [
    "news",
+   "anthropicsharesdeclineaheadofm"
+  ],
+  [
+   "news",
    "nvidiapartnerh3cgrouptocutvend"
   ],
   [
@@ -30,12 +34,6 @@
   ]
  ],
  "night": [
-  [
-   "Anthropic’s First Major Investor Reportedly Warns AI Labs Are Putting Profits Over Safety — ‘We Just Need To Stop’ - Stocktwits",
-   "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTU9XRzhZNDBaNXVsZG9sTThhdjZxbll2NkthdUJBUlJfRUJxcUFKSVVfRF9ERHF1WmJqM2NES2hMSGpyaldqa1VlVzNWbzgtY09fX3A0d3FON0IxMG1xUERrQm1vZEIxel9xZkFuVjBKdWxYUmMzSjJjbW01MncyWW5zX2hfOHBiSGh0V1huWW1FY2RhUnRMaEh0ZE1CNUVURkhteVB5cnRZLXptdWxZWnNIRVVoRHhOLVBrcnZVWFZtZnlxeGxIdmR4RUZsTkc2NXRCeGJLRQ?oc=5",
-   3,
-   "12/12 19:30"
-  ],
   [
    "Nvidia stock falls 7.97% as AI chip rentals reshape strategy - ad-hoc-news.de",
    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWTBmdFNFZ0JTRnZ6NUVPZi1FdWN0d3E5bS1OcVVoR1k4OVpjVk8yUkRPbV9va2R5NjNiZUJnNzBmc2JteUM3Y0NKOURMR09XQ2RFZXBCLWJxQ0R0VlhpTkRFdEJnaDdCTzFkUE1BWmNHU1dRUkVSQ09pcXh2Z25pZEM1YzhBUnIza1pnaGU3UW96Ml9LQjByMDJHNC1pTEVMSjk5QmtEUXNzRThKU0VjMWtXc0ZOSGc0bDRfUVVZc0N2WThhWHJpRzR3?oc=5",
@@ -149,6 +147,12 @@
    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd3Nzc2JYZ3pkYTlKckV2Vng2OFRjSGExWlFueF9ISGdwNXpQM0cybUtzY1hCYjZkeFlselUzd2o1WndkWW9zb0Nmc2pSUWZxZ3BsTnVXSGRrZUNCOVdMQlNNd1Zhbi05aTd4TkRESWVNUnk3RW80TXpsN3pWc0kzXzEzOA?oc=5",
    8,
    "12/14 20:10"
+  ],
+  [
+   "Anthropic Shares Decline Ahead of Major Lockup Expiry as BMO Initiates Coverage With $150 Price Target - Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaWlJZFRmajB6QkFia0YyVDE3S21CcDB6a3A5blpKSWYySlBVR0FYQThVOUp2ZWVJUEptaWJNMkREbjlucXRvNkdHSlpDWTB1U1ZkcFlYMUdCbjhDTjN6Q0VQSEQ0R0JqbnFGZzVVeExnWnpjcDNCclNrNDNwX19rTFRZbERoUXR4ZEd1V1Jicm1rdUhoRnVTbHlINWM2bzR1RWc?oc=5",
+   23,
+   "12/14 20:23"
   ]
  ],
  "avg_fh": null,
