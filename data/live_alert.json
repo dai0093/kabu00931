@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T21:07+09:00",
+ "at": "2026-12-14T21:10+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -42,7 +42,15 @@
   ],
   [
    "news",
+   "nvidiapricetargetcutto151bytop"
+  ],
+  [
+   "news",
    "openaireportedlymissesmostnove"
+  ],
+  [
+   "news",
+   "oracleearningsnvidiascrutinypu"
   ],
   [
    "news",
@@ -58,18 +66,6 @@
   ]
  ],
  "night": [
-  [
-   "OpenAI Q4 Revenue: 42% Miss as GPT-6.3 Astra Ships - shattered.io",
-   "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVXg1d0F2T0tHcXhHYjRhaHBEaFBfRkYyWnNpZURUSGlLMXM3WUpRdXRHd1ZBQVo5a0tReXFYQUFyb0FGZGpwS3I0YlVRd3pjTHZoRXhJX29lVUFpSnpMdC02SnRycFBsMldMbFZsSFdpQUJmcXlNUk5jaDJ2NmY0RE1KSWU5VUlOUzZBV0Z4a190Tlo5THpHbA?oc=5",
-   1,
-   "12/12 20:07"
-  ],
-  [
-   "OpenAI misses quarterly product sales target by 42 pc: Report - Social News XYZ",
-   "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTURYb09oVjViRjdhVS1GQkxhQVd1MGpXTkNPUUpCeWNXV0d3R0tRZUQtV3l0OWd2dEQ1RXdKU2x0b3dub3E1WWtGVGtDRmdhaTBvbG9Db3RsX0h4dUR2WVJ2MzROTF9qc2QycHpQbl9Pck5LQmk2Z0IwV3UtbjFwZHRQNnVDZlRaQXc0WmVrd0E3cUYwanZ0Q2xWN1JHRlha0gGgAUFVX3lxTE1NRFhvT2hWNWJGN2FVLUZCTGFBV3UwaldOQ09RSkJ5Y1dXR3dHS1FlRC1XeXQ5Z3Z0RDVFd0pTbHRvd25vcTVZa0ZUa0NGZ2FpMG9sb0NvdGxfSHh1RHZZUnYzNE5MX2pzZDJwelBuX09yTktCaTZnQjBXdS1uMXBkdFA2dUNmVFpBdzRaZWt3QTdxRjBqdnRDbFY3UkdGWFo?oc=5",
-   18,
-   "12/12 20:07"
-  ],
   [
    "Jensen Huang's ties with Trump slowed US probes into Nvidia chip smuggling: Report - The Times of India",
    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcFctejJWZFE5OGdINWZqSW1VWHA4LXZSYm1IVVZVaEd4NGFyOUdUTHN6WEVobEN5WUVuVFIyaF9HYlZHNFYtNjJNSjBvVGd1RmpLWkxPdUIyRjRxQnl5ckRoeUUtUzJia2U2WVFtUnBnTG9EdkRNS0llUkRUbWZUU0gzLVl1S09RU2pIb0ZCak5scnFVT2NTQnFnUzV3T0FHcUdHRC1CaGNoVHJxNV9qWFJuWURqZUFWMjZURDl1LWI5YklUZ2RYTVNZVXV3ZVljWlBGZVl6djBfeFdHOWFTd0Fn0gHnAUFVX3lxTE5qQ3d4cEdTaWZwSWQxdmpwaXl3TlNzNkpMR3JfMEh4YTc5TkpCb1ptbzBoVlBDSzB0c2VENThZNk1xc2VkSlhwV0VMTmFubklUY0FNMHpoc3pORlBPQnh3eDBya3Z1R2NUWW5WeFVyU3NsSFlUSUhKTGJsc0ZLbGl6em1pZ2ZTeTZiRWdjN2xRZjRGb2R1b2tHRmIxdFlVcVlWU0NzUUQ2Z3NjM2VleVRSaElBS0pINzhOUmN3TFVNcGVOR0JIbmN4OG01QzlWb2tRUkF4Q191RjM3OWFWd21PV3dIb0xlOA?oc=5",
@@ -177,6 +173,18 @@
    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNazdRZ3pmV2x3XzJ3SFlRYVN6V2NaOFc2WFo4RzBySkdVY2JjWXlqRm9nV3F1cERkTG9QRm5Va2w5d1RWZDNDaWprcEFYbGlyREhaTFg5WGh6Q3BvZUhQOC01R1EwTUtaQnUxb1o4bGZoTlJBMnVXTmh0NFg4MU9sVkhfWW1VWW5ZUDBhSFQ4UTZYVi1fYm45Yy1MbFA1NGNvNVhJMHRRaTgyQ0s3YVVjSjF3SnhPX2JVRVN6OHNRWldPZw?oc=5",
    3,
    "12/14 21:03"
+  ],
+  [
+   "Oracle Earnings, Nvidia Scrutiny Put AI Stocks to the Test After Market Selloff - Dawan Africa",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX3FlQmtVeW1OVE1CQ2VyTDd6dE5QV0NuM01SQWdvOHFLSGRRV3BjX0FLWDllbm95R0lwTGZBRTNLa2t5RExxdzg0U3R6RWhQU2JRRHJweGdTeTlJZ2lNeUdyeGlDNFJ0Wk05X05JWTd1VFV3cHBsWlB1NEtjVXpCVHo1cjB3cFNLcGJJZmM5Zk1McjZsY2lCanZ5c2dDTFhGZ2laeUZTTG00Y2Ew?oc=5",
+   14,
+   "12/14 21:10"
+  ],
+  [
+   "Nvidia Price Target Cut to $151 by Top-Rated Analyst on Neocloud Funding Risks - TipRanks",
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGtCX1RTOWk4WWpfNUN6dkZ5VDI3d0s5LWlHQkk3VFBWRTEzNDRYZUt0YkhVUVUyVkJSbWVxRHFyTGVXeldnbFJqR2tsRTVaM1BTaWZYNzA3QVFLOXVBTUEwSzh1bXZtWnlZdVhOWTRHSWItWTR3UWl3aDNTRTlUN2p5WnF4elJVOGR4ekVYcEYwa1FxYjhiaXpNalRUZlJTWWx0LXp1M0ZGcDA?oc=5",
+   3,
+   "12/14 21:10"
   ]
  ],
  "avg_fh": null,
