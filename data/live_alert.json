@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T23:40+09:00",
+ "at": "2026-12-14T23:43+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -70,6 +70,10 @@
   ],
   [
    "news",
+   "nvidiafacescallstocut2027reven"
+  ],
+  [
+   "news",
    "nvidiastockgains156butremainsb"
   ],
   [
@@ -107,6 +111,10 @@
   [
    "news",
    "nvidiapartnerh3cgrouptocutvend"
+  ],
+  [
+   "news",
+   "scotiabankranksnvidia1stof879s"
   ],
   [
    "news",
@@ -186,18 +194,6 @@
   ]
  ],
  "night": [
-  [
-   "BofA cut Nvidia’s late-2027 price target by 35% to $180, citing recent scandals, but maintained its Buy rating. - Pluang",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEo5M1VpMjZ6SERoTWRFV2U0S1lUM3Bmb2NuX081MENGV3p1UTB3bWE5X05xNVViTDAyZnl4VkkwenBZd2N3bUt6amlkbHFwc1FLekt4VUtqcE1EQUtVU0xUdUhfallUTE1TcXB6QVR4SThzRzlzMzRrbzhQM0FwMWxWLWJTbms?oc=5",
-   4,
-   "12/14 21:54"
-  ],
-  [
-   "Wedbush cuts Micron Technology price target to $1,200 from $1,400 - Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aMnp4aHRyeXN3U2lXeS1lS3N5WGlEa3ZuTmRHUnQ5d29XSXJvSVhZMlhjdFdtdldfNEYyOEIwbDJuZmFQckdhNTBBU09IQVNLUmgtVGd3WFZRcGdJMVVWSTZqS3A0SXpIZ2xCd2ZNU3JqTFE?oc=5",
-   4,
-   "12/14 22:03"
-  ],
   [
    "BofA Cuts Nvidia Target 36% to $180, Now Below Citi’s $190 - FourWeekMBA",
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZWJvY2NqYk1wdVpIMWVJOWNjNlh6S0FsVWRUNW0tNnVyYmVQV0twYmhJMURJa3V5SDFKdzNNYjN0MVp6aGJIQXJLSlNZSVZudEhFX0VwemMyMGRYa0xMT0d4blAyaTVrcjg2RnJHZmVhcVcxV1RfdURkVFRiMXNGRzZFRmN2RUhu?oc=5",
@@ -305,6 +301,18 @@
    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPckgzek0weU11TVRQVUFPcXRxNmtnWDVLUjRYQzlMRWNTU2lITmtvekFFRVV3ckpncWNOMXgwd1gyU0l0SURzamdIX2tQZFVtZ29GTkp5MFdHQndCeXRrdmlacV9FczJYYm5wWEVlVm9tdjJaejlZcl9tcG1DU0RHOFRmN0tPZ2ZhTTNQMmx3TlJjeW1rWTdBdUkyd1NrQ0g5YmtsMGFDRGJ3ZmYtWUl2aDJuMERzRElzbWtOblJPWQ?oc=5",
    4,
    "12/14 23:24"
+  ],
+  [
+   "Scotiabank Ranks Nvidia 1st of 879 Stocks; Microsoft Cut 65% - FourWeekMBA",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSkVHX3BfcVg5VmtfYWltazdXb3FidnVBYUxNbDBzWDlYM0p6anFUU1k3NEJBRUYwdnlMUDJCMmNrUk1BUUFSQ1NvM2lVLU81cWE3UDBoZ1ZMck42a2xoUlQ1QVFYZ0l0c2gxdHEyOUVGM18xSzVaaE5vTUxIemZYRzJ6QWdlTnh2NFk1UnpXTQ?oc=5",
+   3,
+   "12/14 23:43"
+  ],
+  [
+   "NVIDIA Faces Calls to Cut 2027 Revenue Forecast as Chip Stocks Struggle - Analytics Insight",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxORldwTGlTZHhCSlJXZEhJUE9hSl8ySmdwQkV4UW90WmY1V3N5Q0dXMkEycy12WWNNZHJEbkxDR0o5TExzczdGTnhDSWtXY0NBQXN6c2ZwYXBSVmhXWG0xeG1jZ3g3Ti1XTnBfZjZZUUc0dHR2WmZTcE94RllQcjZMcFFVTE85YVpXaEJNSjV0dkRJWm4wVWdzMUNYYlJfT3g4a1dtWGlPTWZ2SnJyNGfSAbsBQVVfeXFMT1RtUGNmZzZyQUF3UHI3LXF0ZHhmLWp5SFg2dmVaQVVnUXdOZXdQd3o4MkxTMDZwLWhPeXotTWdsVzlHdDVfVm9tcDh3U0FoNlI3a0kxVlVmLVktakFod0luYWJnOWZ1bFd0dmxqSy1ZZWVDNWhWSW81emsxdnFVNmhOMGVCU05tWWdHbERDYmNCVWFDRW51N0xqcTVQUzRyNEZuYmNqNHdPOVUtM2txVmN3RzdDdHFhd005UQ?oc=5",
+   28,
+   "12/14 23:43"
   ]
  ],
  "avg_fh": null,
