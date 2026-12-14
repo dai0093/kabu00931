@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T00:49+09:00",
+ "at": "2026-12-15T00:52+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -218,6 +218,10 @@
   ],
   [
    "news",
+   "opinionsandiskisatrilliondolla"
+  ],
+  [
+   "news",
    "bofacutsnvidiatarget36to180now"
   ],
   [
@@ -242,12 +246,6 @@
   ]
  ],
  "night": [
-  [
-   "Anthropic Shares Fall 4% Ahead of $37 Billion Stock Unlock - BeritaJejaring.co.id",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE03NVJQdUxKakcydG1pMERfUDI4SXB1bXJnZVdGVzdXN3NqUEFOaUwwRnlCSVBYNnJZQXdLc3B2UkZPRU5ydkVxMHBuSDYwSkN1cnh6b05GdzMtakJ1ZGxxMDMzSU1ocUR1bXNBQlhDcjdFaGds?oc=5",
-   7,
-   "12/14 22:44"
-  ],
   [
    "Nvidia Shifts Overseas GPUs to \"Rent-Only, No-Sale\" Model; Revenue Could Fall by $24.6 Billion Next Fiscal Year - BigGo Finance",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uanRjY1RLUk45Tzg1TllMWnFJeF9wd05KRGg5UFZOWGhfSFJUNkoyTkZBenJtZ0M3RFdMSUpuTGpKTDhNSFJRVy1rakl3aFlENVE5UGNTb0kxa3c0Wmx1bktQMVhfb0RFLU1hOW53cjRYMllrc3c?oc=5",
@@ -361,6 +359,12 @@
    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVUFUeXFIWDd4b25EYUJCMEFQdE5kWnNtN0sxZFNwQXU1TjdjNnpKZ0dlZVRBeUR2WHNLUGdzX0VqR3ZqdWNZQ1J4WnltcjExTTRJMGVhcnpiYlgwdjUxeWhYMnVOVElqd3JzWmhyRmo5TWpMYU5WYnBndlVtMEFiX21hVWtkQ0Y4NVBYTXNaQnhueUZZSUx5Y3dMNWpQSkkwaEhGWW9hSGg?oc=5",
    0,
    "12/15 00:46"
+  ],
+  [
+   "Opinion: Sandisk Is “a Trillion Dollar Company” in Quarters, Not Years, per @thelonginvest. The Math Needs Peak Prices to Last - TIKR.com",
+   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZFdoT0pKcGJfS19CNHA1Z3RvaFRIcFBwN1B2WVRzZlVMYUZpLXRreExtTjhIZ3U2dlVDWUhidDFNdWJJSk9mRjNhalpUcml2Vzg3ZnhwOHc1M016MlUxemZKRmdud3hvTnM0OEo2a0JoZ3VDN3JuU2hNRlhidml1enB0U1BGTjZ3eUxnUWdsZzF0UF9pSTBFbWZtX3I1Q0t3bnJfWDBFTjdqZjZxT1J3ME1tQ29Rb0QycXJxd1RTUGVoQmVsa3BoV0NyZExDUjJNeEd4TVhGaWdQcGxiMmc?oc=5",
+   3,
+   "12/15 00:52"
   ]
  ],
  "avg_fh": null,
