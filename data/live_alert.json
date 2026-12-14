@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T20:54+09:00",
+ "at": "2026-12-14T20:57+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -30,6 +30,10 @@
   ],
   [
    "news",
+   "tdbankranksnvidia1stof1886stoc"
+  ],
+  [
+   "news",
    "nvidiacorpanalystseyeguidancec"
   ],
   [
@@ -50,12 +54,6 @@
   ]
  ],
  "night": [
-  [
-   "Cloudflare Shares Page Data With AI Services by Default - www.thekeyword.co",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DMjhfby1BWDFZODFPdjBoelhpSHRmS244S2VDaTM4Nk84Y1RyZzFFMWQ1OUFJdkI2WnFjcUNrc3VVNGtwRlV6d2ZKNk9Oa1dtejNMVmhBdGtwZmM2X09PU3JhN2w3ZmtVUTZqbDgzUWliTnZI?oc=5",
-   27,
-   "12/12 20:01"
-  ],
   [
    "These 3 Funds (VDC, VB, and VYM) Could Be the Antidote to Another AI Stock Sell-off. Should You Invest? - The Motley Fool",
    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLUhMaDBERXB2eVJqaEZyQWE3TmhyelpmRTQ4eVF5RkxobTI4Qk5zWUtTaHZpX1BUeXVVajNqV01YNHBCbzFUSkd4a09ZVXFQaWExdWNVUk9RVkt6bm5BZS1Yc3ZBZng0aDNNWVYwc0ZMYWxqRXRIRXRWMkNfd2J4SEpvcXIxWnZaNDdWcTFneXZPMFNXTnc1aldnVVFwQUdmaWw2WE9GWk5PRHRCNkRReURSOTl1TGRFNnpORWIzeWhGZDJxeXNSd2NGbkxSYlpDQnF2c21SOA?oc=5",
@@ -169,6 +167,12 @@
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZXMwVlFXamZhU1lmTThna3pRTzhsQ1JvM09jZHl5UXhnUzQyVnBlNFlaMHV0UmN1azZVV0IwcWN6X1U4bWhYMTF3SGFOcS11UEt3RkQ3R05nRGkzLXhjd0owSjRpeXZDVHlRRUZPZHNqemlINUZLUWhVMm4wcnhiRmJOWEM3QjE1MzZ1VFp3?oc=5",
    1,
    "12/14 20:48"
+  ],
+  [
+   "TD Bank Ranks Nvidia 1st of 1,886 Stocks; Microsoft Cut 27% - FourWeekMBA",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRzVzMWNfSGtKc2dWcWZNRzFOcmxScmFDdFREMzhXRFhpQ3pHVEhNUXlwU0dYbklyYk9PSFh0ejhzRFVma0I2WW1acWk0N2Q1VUtSX3d2ZjQ5RVRxb1dhOXg1bUdfX19ITlZIaTNsTF9KQ1VpWGVlWHdFc2hDcG9yVEhXaGRVclVhaWphZg?oc=5",
+   3,
+   "12/14 20:57"
   ]
  ],
  "avg_fh": null,
