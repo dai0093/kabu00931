@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T22:15+09:00",
+ "at": "2026-12-14T22:19+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -131,15 +131,13 @@
   [
    "news",
    "nvidiasharesfall45percentasval"
+  ],
+  [
+   "news",
+   "nvidianasdaqnvdastockpricetarg"
   ]
  ],
  "night": [
-  [
-   "NVDA: Fed Official Revisits Dot-Com Bubble to Deliver a Surprising Message on AI Stocks - GuruFocus",
-   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNazdRZ3pmV2x3XzJ3SFlRYVN6V2NaOFc2WFo4RzBySkdVY2JjWXlqRm9nV3F1cERkTG9QRm5Va2w5d1RWZDNDaWprcEFYbGlyREhaTFg5WGh6Q3BvZUhQOC01R1EwTUtaQnUxb1o4bGZoTlJBMnVXTmh0NFg4MU9sVkhfWW1VWW5ZUDBhSFQ4UTZYVi1fYm45Yy1MbFA1NGNvNVhJMHRRaTgyQ0s3YVVjSjF3SnhPX2JVRVN6OHNRWldPZw?oc=5",
-   3,
-   "12/14 21:03"
-  ],
   [
    "Oracle Earnings, Nvidia Scrutiny Put AI Stocks to the Test After Market Selloff - Dawan Africa",
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX3FlQmtVeW1OVE1CQ2VyTDd6dE5QV0NuM01SQWdvOHFLSGRRV3BjX0FLWDllbm95R0lwTGZBRTNLa2t5RExxdzg0U3R6RWhQU2JRRHJweGdTeTlJZ2lNeUdyeGlDNFJ0Wk05X05JWTd1VFV3cHBsWlB1NEtjVXpCVHo1cjB3cFNLcGJJZmM5Zk1McjZsY2lCanZ5c2dDTFhGZ2laeUZTTG00Y2Ew?oc=5",
@@ -253,6 +251,12 @@
    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmMGVxNHc4SUMwdUd2VFdwTEthby10SEl2OF85MVhmN0J0bTA2MjFfMUJRR2hRRlI0U1Bpd2NKLUFxTm5nOXczLTJGMnp4NEhoTWtLX0xQS2xUeFlVdWx5YkVnTFhDS2FfVUY1bm0xcUM2SlFnTGtTUkdVSQ?oc=5",
    5,
    "12/14 22:12"
+  ],
+  [
+   "NVIDIA (NASDAQ:NVDA) Stock Price Target Cut by Bank of America - MarketBeat",
+   "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLTVsNlMydktLY3pTMnZ5YlFTV0RNQ0wzR0RKTTF2bXFhOF9KdTE2WU4xY0pVbEdhNUZ0RVNGSkZqdzZZNGY3dE9ZWnlsV1NXeHRRUXlRMEhmUFludVE5Mzc4NTZWdjlYdVgzS0VJTUw0amJVbVFFWWFOVF9IbjBJbXc0bXRyeVpobXczMThqQXBZcU9ibFM0Qm9NRFZYQzBNeGR2MTVkY3k2V0pkMkpoSDBWVlRVMlo4ZWJjVV84QQ?oc=5",
+   1,
+   "12/14 22:19"
   ]
  ],
  "avg_fh": null,
