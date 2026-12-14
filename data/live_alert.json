@@ -1,25 +1,23 @@
 {
- "at": "2026-12-14T19:42+09:00",
+ "at": "2026-12-14T19:45+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
  "keys": [
   [
    "news",
-   "nvidiapartnerh3cgrouptocutvend"
+   "anthropicsharesfallaheadofpart"
   ],
   [
    "news",
-   "anthropicsharesfallaheadofpart"
+   "uscongresspushesspeedoflightlo"
+  ],
+  [
+   "news",
+   "nvidiapartnerh3cgrouptocutvend"
   ]
  ],
  "night": [
-  [
-   "OpenAI misses product revenue goal by 42% - BusinessLine",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNamdHYVc1V1VnYml3NzcxLVY3eGFRb1hNZE1lT0ZDX2JGcldyYWRJWHdoMmZwbmlZaU96c2o0OEVPMEt5dmhiWDRhWWR4aGFXMmRvUUlobk4wVHJuS2x5S2wyNHlQZ2pFNWhYTDhsNG5kNXlHSDFET09DdTlIbTNRNVVXaG1QVkhnQjljRkVyX3ptT3RPUmY0MDlPZ0k3UGZDN2Q2aDVRYlA0SXPSAbIBQVVfeXFMT2VvV0xDNmtvLWxlTGxFLXVOOTAwOTNxdnJNU3NXUGU2UkRvTXIwV1BzS2czbkZqVkkyNWhTWVQyYUtqSUt0V2pHSTBtNnBpcmg3emJwQ1FOdVZzZlZoMU5UUG4zY1l3cWpCRFNkeW95dXNYY2l4THpOZVFmcVdHeUJWSTViakhaVlB4QjNBZ0hLTFBFQjExdk4tNnY5WXNkWVFfWEs4Q2twMDUzWTBNZXMwUQ?oc=5",
-   15,
-   "12/12 18:59"
-  ],
   [
    "Report: OpenAI falls 42% short of its product revenue target - FlipItMoney",
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNVVfb0YwRFJKTWVoNVlDNjI0cS11YUhSV1gwQ1MxSVlCN0otTkw1bHRYZVRxeWhOc012U05BNDA4TmVDOE9JUGl6RG5zX3dtQzkxN0F5V0laSTFGNHlRVFJmSW1PV0Z0S3cwY1Z4a21NUHgyWFdEVkJabUxzLUhGNGhaMDRXa3VnLUhzeUVn?oc=5",
@@ -133,6 +131,12 @@
    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMkJpU3lkNVRUU2E2LVExaTl3Q1RlWmJXWVltR2lFdVZmeEh1bFRObGhOTXRud0hkN0ZiLU1hZzV0d3JlalBXSTdpd0ZuczcxUjFHckZPVXBFX1ZlYjRRN3ZHSGVOaG9UaS03SklfSnNsX29WOTY0enBRaENvX0FrTk93amZEd3ZWMFI0eDBsTV9kUnlUS3BZWlQ1VnltVnFha3ZBZDNLdTlSNmJNZnpuUmZmaGdTby16Q3pDbzRR?oc=5",
    3,
    "12/14 19:39"
+  ],
+  [
+   "US Congress Pushes 'Speed-of-Light Location Verification' to Block AI Chip Smuggling…Nvidia Reverses Stance - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE42UEswd2xxMWx4Wm1VdDVvYVBKVnc5MWxLR3diR2U1TTY5NzVBdllzQmU2WmNRejFEUWl1SDdCaS1vSF80WERPMktBYVRPaERzWTRiR2YzRHZBSy1JbWtnNENQeFBzd3BXeFV2WGFWZTI2MWpLTXc?oc=5",
+   20,
+   "12/14 19:45"
   ]
  ],
  "avg_fh": null,
