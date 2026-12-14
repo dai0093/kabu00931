@@ -1,24 +1,92 @@
 {
- "at": "2026-12-14T22:41+09:00",
+ "at": "2026-12-14T22:44+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
  "keys": [
   [
    "news",
-   "anthropicsharesfallaheadofpart"
-  ],
-  [
-   "news",
    "anthropicsharesfall3aheadofdec"
   ],
   [
    "news",
-   "cathiewoodsarksellsanother69mi"
+   "wedbushcutsmicrontechnologypri"
+  ],
+  [
+   "news",
+   "nvidiarevenueforecast2027guida"
+  ],
+  [
+   "news",
+   "bofacutnvidiaslate2027pricetar"
+  ],
+  [
+   "news",
+   "エバコアエヌビディア目標株価を151ドルに引き下げネオクラウ"
+  ],
+  [
+   "news",
+   "oracleearningsnvidiascrutinypu"
+  ],
+  [
+   "news",
+   "anthropicsharesfall4aheadofmaj"
+  ],
+  [
+   "news",
+   "nvidiasharesfall45percentasval"
+  ],
+  [
+   "news",
+   "anthropicsharesfallaheadofpart"
   ],
   [
    "news",
    "usstockfuturesmutedasaistockss"
+  ],
+  [
+   "news",
+   "thesp500outlook2027recessionar"
+  ],
+  [
+   "news",
+   "aiinfrastructurebuildoutmights"
+  ],
+  [
+   "news",
+   "tdbankranksnvidia1stof1886stoc"
+  ],
+  [
+   "news",
+   "nvidiacorpanalystseyeguidancec"
+  ],
+  [
+   "news",
+   "nvidiastockevercorecutstargett"
+  ],
+  [
+   "news",
+   "nvidiapricetargetcutto151bytop"
+  ],
+  [
+   "news",
+   "nvidiastockgains156butremainsb"
+  ],
+  [
+   "news",
+   "jpmorganseesmemorypricespeakin"
+  ],
+  [
+   "news",
+   "openaisenterpriserevenuefalls4"
+  ],
+  [
+   "news",
+   "bankofamericacutsnvidianvdapri"
+  ],
+  [
+   "news",
+   "nvidianasdaqnvdastockpricetarg"
   ],
   [
    "news",
@@ -38,51 +106,7 @@
   ],
   [
    "news",
-   "appleceojohnternuswarnsofunpre"
-  ],
-  [
-   "news",
-   "wedbushcutsmicrontechnologypri"
-  ],
-  [
-   "news",
-   "thesp500outlook2027recessionar"
-  ],
-  [
-   "news",
-   "nvidiastockevercorecutstargett"
-  ],
-  [
-   "news",
-   "nvidiarevenueforecast2027guida"
-  ],
-  [
-   "news",
-   "theweekaheadinaiopenairevenuer"
-  ],
-  [
-   "news",
-   "aiinfrastructurebuildoutmights"
-  ],
-  [
-   "news",
-   "uscongresspushesspeedoflightlo"
-  ],
-  [
-   "news",
-   "tdbankranksnvidia1stof1886stoc"
-  ],
-  [
-   "news",
-   "エバコアエヌビディア目標株価を151ドルに引き下げネオクラウ"
-  ],
-  [
-   "news",
-   "nvidiacorpanalystseyeguidancec"
-  ],
-  [
-   "news",
-   "bofacutnvidiaslate2027pricetar"
+   "nvidiashiftsoverseasgpustorent"
   ],
   [
    "news",
@@ -90,23 +114,7 @@
   ],
   [
    "news",
-   "sandiskstocksusquehannacutspri"
-  ],
-  [
-   "news",
-   "howthespeedoflightcouldhelpthe"
-  ],
-  [
-   "news",
-   "nvidiapricetargetcutto151bytop"
-  ],
-  [
-   "news",
    "openaireportedlymissesmostnove"
-  ],
-  [
-   "news",
-   "oracleearningsnvidiascrutinypu"
   ],
   [
    "news",
@@ -114,7 +122,35 @@
   ],
   [
    "news",
-   "nvidiastockgains156butremainsb"
+   "nvdafedofficialrevisitsdotcomb"
+  ],
+  [
+   "news",
+   "evercoreslashesnvidiatargetto1"
+  ],
+  [
+   "news",
+   "cathiewoodsarksellsanother69mi"
+  ],
+  [
+   "news",
+   "appleceojohnternuswarnsofunpre"
+  ],
+  [
+   "news",
+   "theweekaheadinaiopenairevenuer"
+  ],
+  [
+   "news",
+   "uscongresspushesspeedoflightlo"
+  ],
+  [
+   "news",
+   "howthespeedoflightcouldhelpthe"
+  ],
+  [
+   "news",
+   "sandiskstocksusquehannacutspri"
   ],
   [
    "news",
@@ -126,56 +162,14 @@
   ],
   [
    "news",
-   "nvdafedofficialrevisitsdotcomb"
-  ],
-  [
-   "news",
    "anthropicstockantfallsinpremar"
   ],
   [
    "news",
-   "evercoreslashesnvidiatargetto1"
-  ],
-  [
-   "news",
-   "jpmorganseesmemorypricespeakin"
-  ],
-  [
-   "news",
-   "openaisenterpriserevenuefalls4"
-  ],
-  [
-   "news",
-   "nvidiasharesfall45percentasval"
-  ],
-  [
-   "news",
-   "bankofamericacutsnvidianvdapri"
-  ],
-  [
-   "news",
-   "nvidianasdaqnvdastockpricetarg"
+   "anthropicsharesfall4aheadof37b"
   ]
  ],
  "night": [
-  [
-   "The Week Ahead in AI: OpenAI Revenue Reportedly Slows, Amodei on 60 Minutes, Upcoming Micron Earnings, Plus Hearings and Events - AI Insider",
-   "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZDRoSldPdHR5WDdJTU15RFY0cmFBMTFROGNZaVBlcFNWNnZ4LTBOOHBfelIxSnR2aEw5bTRBM3VsQ1AzRnByMEtrN0ppd3FfZkZoX2p5ZF84bUZRZXkxclBnWDFGeVhIczR1YmFDNE56WnpvUEFYWmZDT0pFZGdnbnFUcV9ReUx2WkNMZzZ0NVhJVWVxbVkwMmJzS2FlQ3dBTVJzdEdCX2ZXV1hzbE42TnowOUllZlh4N2xZWE9YYTNUdXdOOXlTS3YwUjRSNjVSRnlBMC0zZGlkd0s4ZUtkVEpqSkJ5SEhNZGFBelVNRTFOams?oc=5",
-   28,
-   "12/14 21:28"
-  ],
-  [
-   "Anthropic shares fall 3% ahead of December 15 lockup expiry involving $37 billion in stock | Hindustan Times - Hindustan Times",
-   "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQeDBnWmpQZUM2cThmM3lLTC1TT3pNaDVNOUg3b3J6bXV6SklQRzdlN0hPZFh1b3UxOXgwRDRwWW1WeWZZTnNGRlN0bndFZEdGT2xkeWl4RHA3RDhXOFFpQ19IVzE2Vk1HM0pTb2VqamR2aUxMdDVoek11SzIxX0RIZ0llOEJrd2RDTENrZUMzVmp0QnlETkpaMVF3SHgwYkRnWm53MkczeXZRWFBpSW1mdjU1bEdEVDRZTmxBLXFnaFBmLTQtUnhQc0Vwakl2SW9KeXVRc094Qjc3VTRnR09Ha1J5ai1ncTV0Tm5NQ3pMY1LSAfYBQVVfeXFMT08yM2g3MTRRa3NoVE1CMHhLNDRZZG5WYmhZc29yRmNTbzkwOVYtQ2ZVc0pfb0hFcW1nUzc4ZFZPeG9uVC12bXppTXJNTG5Wam5MZXZmQW1WcWdfR0pZWlJKMDRhcHJ6ZWFOZU5WOWttdndWUURiM2RwS1R6MWFzRG9JTUJOU1Y5eTJoNXJyRHByQkI1OTJwRWRiVFF0S1NpSHp1Zl9PSUU3a2d5WWMyT1ZmX19uYU1XdkhUNEg0V3RhWmFWOVJqaVNldFJqWWZCNno4Z09xcTRkR051bzlzdzBUaENwSUJJUVVvM3M2bGp2RVY0Mi1B?oc=5",
-   7,
-   "12/14 21:28"
-  ],
-  [
-   "JPMorgan Sees Memory Prices Peaking in H1 2027 Before Micron - FourWeekMBA",
-   "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMVpaemN3SGgwOWpZSmZ0VngxaGhjYUxMM3B2eExoMERjZG0zZ25YNHZLUFJmczRPUTROcUlYNTBHb1BJLXRiSmE5RElOSXdpZ21heE03YnRiaUJTVnJLQUdMeWp5eG9DVW94TXpsSUlpS3NkSnNvbzJFWUl5VGszeVlqS0R6b2Jxb3JzdmJGT1hLZw?oc=5",
-   1,
-   "12/14 21:35"
-  ],
   [
    "Evercore Slashes Nvidia Target to $151, Warns Neocloud Funding Woes Threaten 2028 Sales - BigGo Finance",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4S3FBa0ExRWpKQURXMWdvZ1Eyc2tlclVwWUlTMXljY25vb3lQVXlhZ0dTcm9nLS1mYWpTYkIzMTBkYUwwR0pleU96UW1IWGRKYzRrUmFqbnNZSUFkR1doWDBLTjhFTzVGWkxmb2U5R20tSkpFbEE?oc=5",
@@ -277,6 +271,24 @@
    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd0JHRS1OTDZfc3hkVl9CNHZkYjhmaVc1emM5M1kwc2JINUJlMTdhUHAzLTFybXlpT2UwRVRQS2dDcTNOdGNJXzRqVXJJUE4yR3BDeDZ3cEluYjNoRF9iUjBGS1Rrajl2Vy16aGdkbWYxc0NkV0F4OE9zbVhnU1hTNFlUUXloNE1QVjFVRlB5VDRPYlN2Y0NWR0ZUVTJtdDJ1M1ZvZlBQOUlZVVA3Mnhpa2dVTVBiRjVicl8ybGRwNTg3ZnFZcFB3TVpNQQ?oc=5",
    7,
    "12/14 22:37"
+  ],
+  [
+   "Anthropic Shares Fall 4% Ahead of Major Stock Unlock - cwibc.co.id",
+   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VNlNGUUFsbHJCWUZtcnc4Q2R2RWtZVWxfckxFYlBMc1hZUTV1S0JkZGk5amNqWnBNUG9uOTVqelphRmZGM3d3b3NydGQ0aHZCYUZLQ3gwckxWYTNWV0dfMzB3?oc=5",
+   6,
+   "12/14 22:44"
+  ],
+  [
+   "Anthropic Shares Fall 4% Ahead of $37 Billion Stock Unlock - BeritaJejaring.co.id",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE03NVJQdUxKakcydG1pMERfUDI4SXB1bXJnZVdGVzdXN3NqUEFOaUwwRnlCSVBYNnJZQXdLc3B2UkZPRU5ydkVxMHBuSDYwSkN1cnh6b05GdzMtakJ1ZGxxMDMzSU1ocUR1bXNBQlhDcjdFaGds?oc=5",
+   7,
+   "12/14 22:44"
+  ],
+  [
+   "Nvidia Shifts Overseas GPUs to \"Rent-Only, No-Sale\" Model; Revenue Could Fall by $24.6 Billion Next Fiscal Year - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uanRjY1RLUk45Tzg1TllMWnFJeF9wd05KRGg5UFZOWGhfSFJUNkoyTkZBenJtZ0M3RFdMSUpuTGpKTDhNSFJRVy1rakl3aFlENVE5UGNTb0kxa3c0Wmx1bktQMVhfb0RFLU1hOW53cjRYMllrc3c?oc=5",
+   8,
+   "12/14 22:44"
   ]
  ],
  "avg_fh": null,
