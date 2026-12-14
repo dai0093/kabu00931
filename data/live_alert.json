@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T22:44+09:00",
+ "at": "2026-12-14T22:47+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -79,6 +79,10 @@
   [
    "news",
    "openaisenterpriserevenuefalls4"
+  ],
+  [
+   "news",
+   "anthropicsharesfallas303millio"
   ],
   [
    "news",
@@ -166,22 +170,14 @@
   ],
   [
    "news",
+   "anthropicsharesfall4percentahe"
+  ],
+  [
+   "news",
    "anthropicsharesfall4aheadof37b"
   ]
  ],
  "night": [
-  [
-   "Evercore Slashes Nvidia Target to $151, Warns Neocloud Funding Woes Threaten 2028 Sales - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4S3FBa0ExRWpKQURXMWdvZ1Eyc2tlclVwWUlTMXljY25vb3lQVXlhZ0dTcm9nLS1mYWpTYkIzMTBkYUwwR0pleU96UW1IWGRKYzRrUmFqbnNZSUFkR1doWDBLTjhFTzVGWkxmb2U5R20tSkpFbEE?oc=5",
-   6,
-   "12/14 21:41"
-  ],
-  [
-   "Nvidia Shares Fall 45 Percent as Valuation Hits Decade Low - cwibc.co.id",
-   "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DaW1ueVotQmRSSDdWWkdpZFpVQ1ZKTXVSR2otNVpfTmQxYS16dVZXaENjM2ozRnVnak8teWk4TFRoMmFGOEZZT1Nqa0N6N3pCTHBNdEd3LUpoQmVFMGFOV29sRWVQRDZ3a2NwU1ZUbw?oc=5",
-   11,
-   "12/14 21:44"
-  ],
   [
    "エバコア、エヌビディア目標株価を151ドルに引き下げ ネオクラウドの資金調達難が2028年売上を脅かすと警告 - BigGo ファイナンス",
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IUHpOc0FHZUtBQk1XMW56a0YyWUN3UTAyNWJDR0dGOHVnbGxOZk9GY3VWeGowOElveXA1VDdXc1g4bW9KNnB0V3Boa2llWXItc1JYVkM0ckEzTG5hRlhJZXJ6NmJMcE9VdUFKRk1BZGlIdUdi?oc=5",
@@ -289,6 +285,18 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uanRjY1RLUk45Tzg1TllMWnFJeF9wd05KRGg5UFZOWGhfSFJUNkoyTkZBenJtZ0M3RFdMSUpuTGpKTDhNSFJRVy1rakl3aFlENVE5UGNTb0kxa3c0Wmx1bktQMVhfb0RFLU1hOW53cjRYMllrc3c?oc=5",
    8,
    "12/14 22:44"
+  ],
+  [
+   "Anthropic Shares Fall 4 Percent Ahead of Lockup Release - Limapagi",
+   "https://news.google.com/rss/articles/CBMiakFVX3lxTE55UkttUWg5aDA0R0xXcXBkMHprMHR5TExuNXFNa1ZfemttMm42MGZGNjdpTjdaZzJoVHhBa2pvckh5MkNxQk5yYXE1cmwtLTE0MTZFZXp3c1ZHVVhpTzUzS09rQ1ZVdkF1SFE?oc=5",
+   11,
+   "12/14 22:47"
+  ],
+  [
+   "Anthropic Shares Fall as 303 Million Shares Near Unlock - Demokratis.co.id",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mTEk4Tmp5NWp6OGJ6RktaOGtsMGpZNkNLZFE5WGdkaF9pcEhsd1RYbUp5ZW9fNmRjZHI1V08xNVY2SHBtM1NWMmE1bjZhcTlmTTdLUG9yVHlsQnlka2MzNUNfeUF3bkZPdE00?oc=5",
+   9,
+   "12/14 22:47"
   ]
  ],
  "avg_fh": null,
