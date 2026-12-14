@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T23:43+09:00",
+ "at": "2026-12-14T23:46+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -70,6 +70,10 @@
   ],
   [
    "news",
+   "kioxiastockjpmorgancutstargett"
+  ],
+  [
+   "news",
    "nvidiafacescallstocut2027reven"
   ],
   [
@@ -95,6 +99,10 @@
   [
    "news",
    "nvidianasdaqnvdastockpricetarg"
+  ],
+  [
+   "news",
+   "jpmorganmachiefsaysaiinfrastru"
   ],
   [
    "news",
@@ -194,18 +202,6 @@
   ]
  ],
  "night": [
-  [
-   "BofA Cuts Nvidia Target 36% to $180, Now Below Citi’s $190 - FourWeekMBA",
-   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZWJvY2NqYk1wdVpIMWVJOWNjNlh6S0FsVWRUNW0tNnVyYmVQV0twYmhJMURJa3V5SDFKdzNNYjN0MVp6aGJIQXJLSlNZSVZudEhFX0VwemMyMGRYa0xMT0d4blAyaTVrcjg2RnJHZmVhcVcxV1RfdURkVFRiMXNGRzZFRmN2RUhu?oc=5",
-   4,
-   "12/14 22:06"
-  ],
-  [
-   "OpenAI's enterprise revenue falls 42% short of its internal target - qz.com",
-   "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zdHNodFZLNXNtWFpiWks1QnNwZzZ2OXhjcE5xMDBkdFFwNHd4UUhCVjJUXzZUWC0xOXd4TXphaDJZZVp1a19uZkFRS0FqZzBmZ050X2otTVRoTk11bU5kTjBVd2trQWZRZEtGcjhFdkdvWDJYUzNvMWxR?oc=5",
-   2,
-   "12/14 22:09"
-  ],
   [
    "Anthropic stock falls ahead of lockup release as OpenAI closes the gap - Yahoo Finance Singapore",
    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMGtiTFhmSVB4V0dtWjVWVE9FNk15UEx5TzFhUmFKNmhuWTkyN2ZDRW1Ua0Q0bndYNzloSTZ2M09mRTAzS25HS01wMGdMS1JTTVY0ai1wcEpsUEEtNXR3R2FUV3dyT3pOTER2SUY4VWlzTkN6X1hjSFYteWhEdWdwMzhndERDS3RLclEwX2RMYi13RTB5RFVsR0hzbTA0cWEtbXg2SjlSaUZ1Q29DMEFvLVgycXYwemVKbmZF?oc=5",
@@ -313,6 +309,18 @@
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxORldwTGlTZHhCSlJXZEhJUE9hSl8ySmdwQkV4UW90WmY1V3N5Q0dXMkEycy12WWNNZHJEbkxDR0o5TExzczdGTnhDSWtXY0NBQXN6c2ZwYXBSVmhXWG0xeG1jZ3g3Ti1XTnBfZjZZUUc0dHR2WmZTcE94RllQcjZMcFFVTE85YVpXaEJNSjV0dkRJWm4wVWdzMUNYYlJfT3g4a1dtWGlPTWZ2SnJyNGfSAbsBQVVfeXFMT1RtUGNmZzZyQUF3UHI3LXF0ZHhmLWp5SFg2dmVaQVVnUXdOZXdQd3o4MkxTMDZwLWhPeXotTWdsVzlHdDVfVm9tcDh3U0FoNlI3a0kxVlVmLVktakFod0luYWJnOWZ1bFd0dmxqSy1ZZWVDNWhWSW81emsxdnFVNmhOMGVCU05tWWdHbERDYmNCVWFDRW51N0xqcTVQUzRyNEZuYmNqNHdPOVUtM2txVmN3RzdDdHFhd005UQ?oc=5",
    28,
    "12/14 23:43"
+  ],
+  [
+   "JPMorgan M&A chief says AI infrastructure spending could peak in 2027, then plateau - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzSGItcFprQjBscGtMbncxOFBPc0lseUl2WENUZHU0dkdYeHp0SU85aDhsQUp4am5wR2hfZWo0dDRoN1VZMWpkTzZURHRiaERreWFVNEw5cGREMWtSZDBtMW1ESHVSZDN1NzVBNVcwTjNWZ1NFdlAwVWgwOE9nQQ?oc=5",
+   13,
+   "12/14 23:46"
+  ],
+  [
+   "Kioxia stock: JPMorgan cuts target to 21,000 yen - ad-hoc-news.de",
+   "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmdoTUFHWExYTFF2aFBMN2lRSmRvbGxwNjFabFhvZXVKeVI1LUs2WGM3MXZmSEF0TDczUEJiWmEtTFdqZTJXTWxtUkVZNUJwTmFzNGlMZ0llNzFIXzVPRXNleGtDdDRkVERobzhwU2hhRVdvQ0ZmNGZhNFJmazlGMjF3T05abExGUjJUVjVYOVl1cHlkY1BSOHpHYUJzX1ZLRnZZa0ZzSkRhQWtiM0VR?oc=5",
+   11,
+   "12/14 23:46"
   ]
  ],
  "avg_fh": null,
