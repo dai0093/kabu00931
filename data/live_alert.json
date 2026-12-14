@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T21:41+09:00",
+ "at": "2026-12-14T21:44+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -91,15 +91,13 @@
   [
    "news",
    "jpmorganseesmemorypricespeakin"
+  ],
+  [
+   "news",
+   "nvidiasharesfall45percentasval"
   ]
  ],
  "night": [
-  [
-   "US Congress Pushes 'Speed-of-Light Location Verification' to Block AI Chip Smuggling…Nvidia Reverses Stance - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE42UEswd2xxMWx4Wm1VdDVvYVBKVnc5MWxLR3diR2U1TTY5NzVBdllzQmU2WmNRejFEUWl1SDdCaS1vSF80WERPMktBYVRPaERzWTRiR2YzRHZBSy1JbWtnNENQeFBzd3BXeFV2WGFWZTI2MWpLTXc?oc=5",
-   20,
-   "12/14 19:45"
-  ],
   [
    "OpenAI Reportedly Misses Most November Revenue Targets as Growth Slows - AI Insider",
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaTZHdElSTlhMelJEWFhsZnNtVG14c3I0VW5IRE00dzQ1VVQ0Z2pBR0doNmhaMG1ORERUbk5IdE9KWXoyV3ZWY1dCelRTYVAyWjRxcHFsRHpuZXM5RWJZSUI4bmdMdHM5dk9meEtsTnRaNzNrRC1IQjB5UVY3RXlLUHY3ckFwWkhRdDl4QkpFajREa2hTeW9JMTJBc3BTaTBCZVBCaElLVktYOURv?oc=5",
@@ -213,6 +211,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4S3FBa0ExRWpKQURXMWdvZ1Eyc2tlclVwWUlTMXljY25vb3lQVXlhZ0dTcm9nLS1mYWpTYkIzMTBkYUwwR0pleU96UW1IWGRKYzRrUmFqbnNZSUFkR1doWDBLTjhFTzVGWkxmb2U5R20tSkpFbEE?oc=5",
    6,
    "12/14 21:41"
+  ],
+  [
+   "Nvidia Shares Fall 45 Percent as Valuation Hits Decade Low - cwibc.co.id",
+   "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DaW1ueVotQmRSSDdWWkdpZFpVQ1ZKTXVSR2otNVpfTmQxYS16dVZXaENjM2ozRnVnak8teWk4TFRoMmFGOEZZT1Nqa0N6N3pCTHBNdEd3LUpoQmVFMGFOV29sRWVQRDZ3a2NwU1ZUbw?oc=5",
+   11,
+   "12/14 21:44"
   ]
  ],
  "avg_fh": null,
