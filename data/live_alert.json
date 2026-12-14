@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T19:45+09:00",
+ "at": "2026-12-14T19:48+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -15,15 +15,13 @@
   [
    "news",
    "nvidiapartnerh3cgrouptocutvend"
+  ],
+  [
+   "news",
+   "openaireportedlymissesmostnove"
   ]
  ],
  "night": [
-  [
-   "Report: OpenAI falls 42% short of its product revenue target - FlipItMoney",
-   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNVVfb0YwRFJKTWVoNVlDNjI0cS11YUhSV1gwQ1MxSVlCN0otTkw1bHRYZVRxeWhOc012U05BNDA4TmVDOE9JUGl6RG5zX3dtQzkxN0F5V0laSTFGNHlRVFJmSW1PV0Z0S3cwY1Z4a21NUHgyWFdEVkJabUxzLUhGNGhaMDRXa3VnLUhzeUVn?oc=5",
-   2,
-   "12/12 18:59"
-  ],
   [
    "Nvidia issues new stock grants to staff and execs following share slump - FlipItMoney",
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNGJxTFUzbE1BX29zc0tHZkxxRXJxSnloTjh0UTRpZHg2QWIzdTNWenJkeW9iSG4weDJpSkpMRm9PTEtfU1BZb0pyMjRMU1VmTnZTc2lzRTZXYnpReXVKSXdRb1o3bUNFQWo3QWdLdWRHRzJGTXo3QjhLalNxMmo4cU50UU9oeXJDNU1LaVBaTzBCa0w5UnhabnM0emRBdEU?oc=5",
@@ -137,6 +135,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE42UEswd2xxMWx4Wm1VdDVvYVBKVnc5MWxLR3diR2U1TTY5NzVBdllzQmU2WmNRejFEUWl1SDdCaS1vSF80WERPMktBYVRPaERzWTRiR2YzRHZBSy1JbWtnNENQeFBzd3BXeFV2WGFWZTI2MWpLTXc?oc=5",
    20,
    "12/14 19:45"
+  ],
+  [
+   "OpenAI Reportedly Misses Most November Revenue Targets as Growth Slows - AI Insider",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaTZHdElSTlhMelJEWFhsZnNtVG14c3I0VW5IRE00dzQ1VVQ0Z2pBR0doNmhaMG1ORERUbk5IdE9KWXoyV3ZWY1dCelRTYVAyWjRxcHFsRHpuZXM5RWJZSUI4bmdMdHM5dk9meEtsTnRaNzNrRC1IQjB5UVY3RXlLUHY3ckFwWkhRdDl4QkpFajREa2hTeW9JMTJBc3BTaTBCZVBCaElLVktYOURv?oc=5",
+   4,
+   "12/14 19:48"
   ]
  ],
  "avg_fh": null,
