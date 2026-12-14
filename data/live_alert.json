@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T00:11+09:00",
+ "at": "2026-12-15T00:15+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -67,6 +67,10 @@
   [
    "news",
    "nvidiastockevercorecutstargett"
+  ],
+  [
+   "news",
+   "jpmorganseesaiinfrastructuresp"
   ],
   [
    "news",
@@ -211,12 +215,6 @@
  ],
  "night": [
   [
-   "Cathie Wood’s ARK Sells Another $6.9 Million in Nvidia Shares as Stock Retreats From October Peak - Hokanews",
-   "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmMGVxNHc4SUMwdUd2VFdwTEthby10SEl2OF85MVhmN0J0bTA2MjFfMUJRR2hRRlI0U1Bpd2NKLUFxTm5nOXczLTJGMnp4NEhoTWtLX0xQS2xUeFlVdWx5YkVnTFhDS2FfVUY1bm0xcUM2SlFnTGtTUkdVSQ?oc=5",
-   5,
-   "12/14 22:12"
-  ],
-  [
    "NVIDIA (NASDAQ:NVDA) Stock Price Target Cut by Bank of America - MarketBeat",
    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLTVsNlMydktLY3pTMnZ5YlFTV0RNQ0wzR0RKTTF2bXFhOF9KdTE2WU4xY0pVbEdhNUZ0RVNGSkZqdzZZNGY3dE9ZWnlsV1NXeHRRUXlRMEhmUFludVE5Mzc4NTZWdjlYdVgzS0VJTUw0amJVbVFFWWFOVF9IbjBJbXc0bXRyeVpobXczMThqQXBZcU9ibFM0Qm9NRFZYQzBNeGR2MTVkY3k2V0pkMkpoSDBWVlRVMlo4ZWJjVV84QQ?oc=5",
    1,
@@ -329,6 +327,12 @@
    "https://news.google.com/rss/articles/CBMilgJBVV95cUxQb2lCcVJNQVQtcDl0QU5aeXpaSWZMYXNZakRJOTZid1VVdnExSkc5eW80WWhxWGdBRnFjVUJNRUh1LVEwczBzS21lTkFaUzZYcjhZVXFIX2dvR25SVkZPa2p1OTZHZ3kxZmxJNlZxalJuM2c4SDF4Z2YwUHFUaGhxTHcwT2lSLURWZi1NbGZHdWZxVDdxOG5CQkxpbFdRTHpNYkhtTXhYSFluUm9zcTFjTXc3VlBTTjREZ0pxTWpOeTFzWGZJdzNoQndkRHBKN2Y1ZTBjemltVVZOeVFOQllfb3E0T1ZLRlBxbkR1Y0N4TWgxeE1sa3laMW92NlU1WDVCcVVqNFhxUjdvdjVTSmVULUdEVjBDQQ?oc=5",
    2,
    "12/14 23:59"
+  ],
+  [
+   "JPMorgan Sees AI Infrastructure Spending Peaking in 2027 - Limapagi",
+   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UbW84N3E0em9mZUxTMDgzaEV3cDNyU21wVVIzY1U2aFd5WVFZZEFIbEZfTGxVSUVwZ0tFTnN1b0Q3MnZBSERHc01GN2EzM1dBNF92MURIX1JZUXBsWUVOV1lB?oc=5",
+   6,
+   "12/15 00:15"
   ]
  ],
  "avg_fh": null,
