@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T23:56+09:00",
+ "at": "2026-12-14T23:59+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -23,6 +23,10 @@
   [
    "news",
    "エバコアエヌビディア目標株価を151ドルに引き下げネオクラウ"
+  ],
+  [
+   "news",
+   "nvidiapricetargetcutovergrowin"
   ],
   [
    "news",
@@ -190,6 +194,10 @@
   ],
   [
    "news",
+   "susquehannasmehdihosseinicuthi"
+  ],
+  [
+   "news",
    "anthropicstockantfallsinpremar"
   ],
   [
@@ -202,18 +210,6 @@
   ]
  ],
  "night": [
-  [
-   "Anthropic stock falls ahead of lockup release as OpenAI closes the gap - Yahoo Finance Singapore",
-   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMGtiTFhmSVB4V0dtWjVWVE9FNk15UEx5TzFhUmFKNmhuWTkyN2ZDRW1Ua0Q0bndYNzloSTZ2M09mRTAzS25HS01wMGdMS1JTTVY0ai1wcEpsUEEtNXR3R2FUV3dyT3pOTER2SUY4VWlzTkN6X1hjSFYteWhEdWdwMzhndERDS3RLclEwX2RMYi13RTB5RFVsR0hzbTA0cWEtbXg2SjlSaUZ1Q29DMEFvLVgycXYwemVKbmZF?oc=5",
-   5,
-   "12/14 22:09"
-  ],
-  [
-   "OpenAI enterprise revenue falls 42% short of internal target - Quartz",
-   "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zdHNodFZLNXNtWFpiWks1QnNwZzZ2OXhjcE5xMDBkdFFwNHd4UUhCVjJUXzZUWC0xOXd4TXphaDJZZVp1a19uZkFRS0FqZzBmZ050X2otTVRoTk11bU5kTjBVd2trQWZRZEtGcjhFdkdvWDJYUzNvMWxR?oc=5",
-   6,
-   "12/14 22:12"
-  ],
   [
    "Cathie Wood’s ARK Sells Another $6.9 Million in Nvidia Shares as Stock Retreats From October Peak - Hokanews",
    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmMGVxNHc4SUMwdUd2VFdwTEthby10SEl2OF85MVhmN0J0bTA2MjFfMUJRR2hRRlI0U1Bpd2NKLUFxTm5nOXczLTJGMnp4NEhoTWtLX0xQS2xUeFlVdWx5YkVnTFhDS2FfVUY1bm0xcUM2SlFnTGtTUkdVSQ?oc=5",
@@ -321,6 +317,18 @@
    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmdoTUFHWExYTFF2aFBMN2lRSmRvbGxwNjFabFhvZXVKeVI1LUs2WGM3MXZmSEF0TDczUEJiWmEtTFdqZTJXTWxtUkVZNUJwTmFzNGlMZ0llNzFIXzVPRXNleGtDdDRkVERobzhwU2hhRVdvQ0ZmNGZhNFJmazlGMjF3T05abExGUjJUVjVYOVl1cHlkY1BSOHpHYUJzX1ZLRnZZa0ZzSkRhQWtiM0VR?oc=5",
    11,
    "12/14 23:46"
+  ],
+  [
+   "Nvidia Price Target Cut Over Growing AI Financing Risks - GuruFocus",
+   "https://news.google.com/rss/articles/CBMimgFBVV95cUxPazFBcHhfQ0FqbVBFYWhjMVg0dUlIaFJrY1N5dzVnLThxTkV2bW8yWERCQWV1QnBudnVHVmhsaEJKNFRvaXRWOTdVRGlwSm1rUWlFbk94YVFuZFdOM0hFNjNmNG1UaGh3R1JiV0VXYWVFWDVFcF9SV2V2UVJNZ3lxb0dwTDZGVi1yenBqS3lFVUN0aTJscGJYcVNR?oc=5",
+   3,
+   "12/14 23:59"
+  ],
+  [
+   "Susquehanna's Mehdi Hosseini Cut His Micron Target to $1,750. Today the Stock Is Rising 6% Anyway as JPMorgan Reportedly Sees 40%-Plus Memory Returns - 24/7 Wall St.",
+   "https://news.google.com/rss/articles/CBMilgJBVV95cUxQb2lCcVJNQVQtcDl0QU5aeXpaSWZMYXNZakRJOTZid1VVdnExSkc5eW80WWhxWGdBRnFjVUJNRUh1LVEwczBzS21lTkFaUzZYcjhZVXFIX2dvR25SVkZPa2p1OTZHZ3kxZmxJNlZxalJuM2c4SDF4Z2YwUHFUaGhxTHcwT2lSLURWZi1NbGZHdWZxVDdxOG5CQkxpbFdRTHpNYkhtTXhYSFluUm9zcTFjTXc3VlBTTjREZ0pxTWpOeTFzWGZJdzNoQndkRHBKN2Y1ZTBjemltVVZOeVFOQllfb3E0T1ZLRlBxbkR1Y0N4TWgxeE1sa3laMW92NlU1WDVCcVVqNFhxUjdvdjVTSmVULUdEVjBDQQ?oc=5",
+   2,
+   "12/14 23:59"
   ]
  ],
  "avg_fh": null,
