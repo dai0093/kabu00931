@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T22:31+09:00",
+ "at": "2026-12-14T22:34+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -46,6 +46,10 @@
   ],
   [
    "news",
+   "thesp500outlook2027recessionar"
+  ],
+  [
+   "news",
    "nvidiarevenueforecast2027guida"
   ],
   [
@@ -83,6 +87,10 @@
   [
    "news",
    "sandiskstocksusquehannacutspri"
+  ],
+  [
+   "news",
+   "howthespeedoflightcouldhelpthe"
   ],
   [
    "news",
@@ -146,18 +154,6 @@
   ]
  ],
  "night": [
-  [
-   "BofA Securities cuts Nvidia price target to $180, keeps Buy rating - Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMibkFVX3lxTFByR2Z0Q0lqMnc1UElId1pGdFpBXzROajBDUGxjZGIya3dWa1B5ck91c084Rk44VmJyWUFodkFyNnlDYWduY01seXQzRHBMalUwNm5OWTA0SHhneHRXeERKQ2UxeE42bGw2dXFiU0xR?oc=5",
-   17,
-   "12/14 21:19"
-  ],
-  [
-   "AI Infrastructure Buildout Might Slow But Won’t Stop, Yardeni Research Says — Flags Debt Financing Risks - Stocktwits",
-   "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPX1JYMS1wWnBNVGtGZHFtdm5nREVfeVR5RzhiaGE5OUluZGZXRmNaOUpZMWNONFlhRGllckxOeWpIaXFZLTdvTi1TT3FDWUJSQndVSHNzVmg3NG92TTN1d3pDWEFMdndHUDhUZDZSeFlYOEpNZ0U1NV9vWlN2X1d1NnRRRnZ6RkgtUUxMTklpdVpUYzFmMkdneVgxRGJfYThHYTBCWllJZEhuejBhelhYWnQxdERrTEVGckFRMy1yMFdlWWVybGtXTXBHZzlNR1NUUGVjR2t5RWIzVVJzTEswUVlXMjVZZDZBTHpMSXVvYVBzalMtR3pUMg?oc=5",
-   2,
-   "12/14 21:22"
-  ],
   [
    "Apple CEO John Ternus Warns of 'Unprecedented' Memory Pricing as iPhone 18 Buyers Face Price Uncertainty - International Business Times UK",
    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uam01MFVJSFFCcFpteXJ3akdPb1VBVVBJakUxbjJMYnFod1hBejB6VU1zUmZWQ1R6N0pNVndWVGwxVl9HNjByNmVLUXVHMkdnSVJ0bzhxYWg4eWE2LWwxLW14MDF1NS1qMjViQlE3ejF2ZEpoUWd5eg?oc=5",
@@ -265,6 +261,18 @@
    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMDlEYjA3QkI5RzBBWFl2ZnNWSWd4U1U0ellTWjY1ejh5c2MzVmNMb254R0RtRUJTYlZEWUJaX25pVmpfMDFJVWVqWGp1eXk2M2tqUl90dEI5bHJxWEh5N241UU9UZHZKNlZRQ1QzSWF2Sy1jTXR3TWtCdVJqTElsRE02OXFhb1hkbHQxNzc4X041MktNWW02bWZqcGRhOTJxbkdSR3pzajg2alh1RTdjZTJZSEFibmxtMXR6NkhZM0Judw?oc=5",
    10,
    "12/14 22:31"
+  ],
+  [
+   "How the speed of light could help the US catch Nvidia chips smuggled into China - The Times of India",
+   "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNajNPN1BUc015OXdOamE5NFNjRHVIV0FfNW02Tno4cnBvU0huRVlYZDlwcXFCOWc0NTFMN1g3UEw2NEVXWk1PM1Zyek5OYnRabWNXNTYzZmJCT1Fkei1nTlNjVFZQUlpKOHRJR1dUaFJnVTAtenhCQ3BIXzJ5ckI4MWo1QXBiTGxlMlZWNEIxUXN4QkZKOFJZX2daNkJZSkQyTWhiR05PUzlLRUtLZzE3S3hFWFVKbjNKOE8zTDVna2NKYU9PVl9YWC1INDFYVWZhX3YtaXotZG1HcENOdVZCSU5VY2xIYTkyNkVoMjd1QzdTaHRl0gH6AUFVX3lxTE1GLXJabXE1azdTamhYVG9xdlFyM1c5OHhYeXdCeWxGVHQ4WDFJVV9LSmdYVmExZi1GSkhCa1hWbmZPYXo3dkpDNERCY0g4cTcxcHotSnhhXzNlRmJ2ZE1FT3ZQTEdva1N0aW1TdjlMWkI5LWIweDVPeWt0ck1RNTlsSlJmRkJrRVRONWFZdmMxZnFad2c0bDVwZDdUREs1amhnZ09QQUVsTVZvSjF2OFo4TklJMTFNX0ltZGVqZndnVVZOTkJpc05USVA0X3prVUlfXy01VmxCYjJ4Y3pzU1FZODFPMkpqMWtmVmVGVW5yUGNNdXdFQU50VlE?oc=5",
+   15,
+   "12/14 22:34"
+  ],
+  [
+   "The S&P 500 Outlook 2027: Recessionary Bear Market With The AI Bubble Burst (SPY) - Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWVhVdkFseHk5UDV5RkVfREpXd3V1WDkydnBOU3RkYXkwbmJnSlpVTnBzMC1SWnplYXhlb2Ita3B3ZGFvZWktVlhfQXdYSzRtYXVUVGloZGRFVHZYVmE3b0FtRUloSVE4cnYtTWhRVC12VFZkY1VBRGFsT2NpV0ZCLWR6UzBQS2FkMklOaVp1MmpDRms5UVpJWFJGX3lMdWtuQ0tNY2M4WGc?oc=5",
+   4,
+   "12/14 22:34"
   ]
  ],
  "avg_fh": null,
