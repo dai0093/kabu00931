@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T21:19+09:00",
+ "at": "2026-12-14T21:22+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -26,7 +26,15 @@
   ],
   [
    "news",
+   "appleceojohnternuswarnsofunpre"
+  ],
+  [
+   "news",
    "nvidiarevenueforecast2027guida"
+  ],
+  [
+   "news",
+   "aiinfrastructurebuildoutmights"
   ],
   [
    "news",
@@ -70,18 +78,6 @@
   ]
  ],
  "night": [
-  [
-   "Dell Shares Fall 8.85% as Nvidia Plans to Change Chip Sales Model - AskTraders.com",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUNtQVFZd3k1Y3JtVWlVbHg1MWNzUHd2dVRVV2lsbE5HUGlzd29JOGdQMzJDaExvd0ltNmZlbEpocGVKMjAyX3JHZmE1el9GdlktWDB5cnU1S2dXMmFqQl9fSmFFVkxjclRmUEwtUGhkWlVzc1JuMGV3SzZOa2pXQmNILWJYS3pNbm9MVlc4cGtua1l0QldwWDFBc1htY2pXenNV?oc=5",
-   21,
-   "12/12 20:11"
-  ],
-  [
-   "Nvidia chip-smuggling probe: Alice Huang remained involved in Megaspeed operations after exit - Moneycontrol.com",
-   "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZHV0Qi0xaXJ5Z1RNSHhBSFBWXzZDVDQySnRoS0lLalBhTHJDbWM0bVk0YUNqMWItR1VwR1pQalYyTGQyaUpCY0dYWDNnMXc2d21BcFVTejRxbXNYVm1tSC05aG1lUVJYTEZ1bXpDOFBJcGtXMHAyQ0pPNU11anlVVFRlMnFpcDZUdlpUYTlIUVBuTHpkQXFWQ0lmeHVvY2FHTHhqN2ltWGJ5T1BPNkJwM0xvMEpFWFV1Z3JxYkhsTHdzVGxEaTZnWTI3bDdnWHFCQnhuNnhmZF9ZcUJnY2dEOVUtTdIB6AFBVV95cUxPOEFXaU5VYzlZSXF5RldDclliVjQ5OHEwUnVxbjBVdEd6VmRUY1l3SGpCZEhpTklhOGhfb2pOdGlITjVWZmp4cFRwdUlXYXdrSWRZMUdUOGEtRksxREJFdVQxR3hBVGRsYmFPRGUzYTJGWF9DOVdLSzFnZURjMWZ5UlVpX0ZYZWpYWGgwd0JzZ0tEX0V2RlQ5R1Z2UWlGNUVyVWRsOFRlN1RLdnM1TU5TT3B4MjlnT1NoT2J2Ni05T2xUQ3NxNVVVRnJGVjF1T01ndTI2MFdIMGVnbmFPQmhuSE4welQtR2dx?oc=5",
-   16,
-   "12/12 20:32"
-  ],
   [
    "Nvidia Grants New Hires Extra Stock After 32% Share Drop - Peradaban.id",
    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xTVN6SkpuUTdyVTNnOHNfSmN5elNaRGs0WEhiLUhnV3lvbFdfTDdCNkpoWnAxM0JiVXRGek9FVmNUVzVGdlUzSnlpYlZ1SzE3VFVTd29UcnlReDNQQnZBd25sRkE?oc=5",
@@ -189,6 +185,18 @@
    "https://news.google.com/rss/articles/CBMibkFVX3lxTFByR2Z0Q0lqMnc1UElId1pGdFpBXzROajBDUGxjZGIya3dWa1B5ck91c084Rk44VmJyWUFodkFyNnlDYWduY01seXQzRHBMalUwNm5OWTA0SHhneHRXeERKQ2UxeE42bGw2dXFiU0xR?oc=5",
    17,
    "12/14 21:19"
+  ],
+  [
+   "AI Infrastructure Buildout Might Slow But Won’t Stop, Yardeni Research Says — Flags Debt Financing Risks - Stocktwits",
+   "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPX1JYMS1wWnBNVGtGZHFtdm5nREVfeVR5RzhiaGE5OUluZGZXRmNaOUpZMWNONFlhRGllckxOeWpIaXFZLTdvTi1TT3FDWUJSQndVSHNzVmg3NG92TTN1d3pDWEFMdndHUDhUZDZSeFlYOEpNZ0U1NV9vWlN2X1d1NnRRRnZ6RkgtUUxMTklpdVpUYzFmMkdneVgxRGJfYThHYTBCWllJZEhuejBhelhYWnQxdERrTEVGckFRMy1yMFdlWWVybGtXTXBHZzlNR1NUUGVjR2t5RWIzVVJzTEswUVlXMjVZZDZBTHpMSXVvYVBzalMtR3pUMg?oc=5",
+   2,
+   "12/14 21:22"
+  ],
+  [
+   "Apple CEO John Ternus Warns of 'Unprecedented' Memory Pricing as iPhone 18 Buyers Face Price Uncertainty - International Business Times UK",
+   "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uam01MFVJSFFCcFpteXJ3akdPb1VBVVBJakUxbjJMYnFod1hBejB6VU1zUmZWQ1R6N0pNVndWVGwxVl9HNjByNmVLUXVHMkdnSVJ0bzhxYWg4eWE2LWwxLW14MDF1NS1qMjViQlE3ejF2ZEpoUWd5eg?oc=5",
+   4,
+   "12/14 21:22"
   ]
  ],
  "avg_fh": null,
