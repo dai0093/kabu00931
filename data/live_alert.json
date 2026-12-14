@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T01:02+09:00",
+ "at": "2026-12-15T01:05+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -98,11 +98,19 @@
   ],
   [
    "news",
+   "samsungelectronicsstockkiwoomc"
+  ],
+  [
+   "news",
    "nvidiafacescallstocut2027reven"
   ],
   [
    "news",
    "nvidiastockgains156butremainsb"
+  ],
+  [
+   "news",
+   "senatorsdemandlutnickrevokenvi"
   ],
   [
    "news",
@@ -247,18 +255,6 @@
  ],
  "night": [
   [
-   "Nvidia Shifts Overseas GPUs to \"Rent-Only, No-Sale\" Model; Revenue Could Fall by $24.6 Billion Next Fiscal Year - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uanRjY1RLUk45Tzg1TllMWnFJeF9wd05KRGg5UFZOWGhfSFJUNkoyTkZBenJtZ0M3RFdMSUpuTGpKTDhNSFJRVy1rakl3aFlENVE5UGNTb0kxa3c0Wmx1bktQMVhfb0RFLU1hOW53cjRYMllrc3c?oc=5",
-   8,
-   "12/14 22:44"
-  ],
-  [
-   "Anthropic Shares Fall 4 Percent Ahead of Lockup Release - Limapagi",
-   "https://news.google.com/rss/articles/CBMiakFVX3lxTE55UkttUWg5aDA0R0xXcXBkMHprMHR5TExuNXFNa1ZfemttMm42MGZGNjdpTjdaZzJoVHhBa2pvckh5MkNxQk5yYXE1cmwtLTE0MTZFZXp3c1ZHVVhpTzUzS09rQ1ZVdkF1SFE?oc=5",
-   11,
-   "12/14 22:47"
-  ],
-  [
    "Anthropic Shares Fall as 303 Million Shares Near Unlock - Demokratis.co.id",
    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mTEk4Tmp5NWp6OGJ6RktaOGtsMGpZNkNLZFE5WGdkaF9pcEhsd1RYbUp5ZW9fNmRjZHI1V08xNVY2SHBtM1NWMmE1bjZhcTlmTTdLUG9yVHlsQnlka2MzNUNfeUF3bkZPdE00?oc=5",
    9,
@@ -365,6 +361,18 @@
    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZFdoT0pKcGJfS19CNHA1Z3RvaFRIcFBwN1B2WVRzZlVMYUZpLXRreExtTjhIZ3U2dlVDWUhidDFNdWJJSk9mRjNhalpUcml2Vzg3ZnhwOHc1M016MlUxemZKRmdud3hvTnM0OEo2a0JoZ3VDN3JuU2hNRlhidml1enB0U1BGTjZ3eUxnUWdsZzF0UF9pSTBFbWZtX3I1Q0t3bnJfWDBFTjdqZjZxT1J3ME1tQ29Rb0QycXJxd1RTUGVoQmVsa3BoV0NyZExDUjJNeEd4TVhGaWdQcGxiMmc?oc=5",
    3,
    "12/15 00:52"
+  ],
+  [
+   "Senators demand Lutnick revoke Nvidia licenses and investigate smuggling - The Washington Post",
+   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYmhHWXB2T0RPc0NvWFczTE1vR1BfZGdXTkFDNUJCQzFOeWota29mUkY3bHZJaFlUcXpqQW1BSzdueEJQd1FKendiWkRTZGFVdzkwR04tRkVhTmcwTEdia1F2WVk4RmRadC0wR1g3RFJxelNsWXZHM0dLNVMtSDlhQUFmeElmN2xTS3hOa2hjSjAzTk9TMUZ2SkswTTQ1cnBpMDNiSHl6Qm40dE5oMWd6cFAyWURWQ19VaUJR?oc=5",
+   2,
+   "12/15 01:05"
+  ],
+  [
+   "Samsung Electronics stock: Kiwoom cuts target to 270,000 won - ad-hoc-news.de",
+   "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdzgyV1dnOW96c0xCZFpRRjVjZ3BFaW5NbGFDV2VqMU96eXByd1FuN0cxaHF5M2dCYVcxLTBMS0pPWXhRQ3dLMFg2MTJReGphRDZYczc1SGR0U0xFZm9hb3BxOFZoYl9LLTJ2MHBDZklXYjYzbE85QU9wS05jVGhSa3FWeUxFd3ZBRERCLUVIZU9ETzA3LUhpY3E5QnBTRkdlSmM0WUVweGs2RnlRYThxQnpvSVY2T081ODBuSG5fWQ?oc=5",
+   9,
+   "12/15 01:05"
   ]
  ],
  "avg_fh": null,
