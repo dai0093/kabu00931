@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T21:38+09:00",
+ "at": "2026-12-14T21:41+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -86,16 +86,14 @@
   ],
   [
    "news",
+   "evercoreslashesnvidiatargetto1"
+  ],
+  [
+   "news",
    "jpmorganseesmemorypricespeakin"
   ]
  ],
  "night": [
-  [
-   "Nvidia Partner H3C Group to Cut Vendor Credit Guarantee to $1 Billion - www.marketscreener.com",
-   "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMkJpU3lkNVRUU2E2LVExaTl3Q1RlWmJXWVltR2lFdVZmeEh1bFRObGhOTXRud0hkN0ZiLU1hZzV0d3JlalBXSTdpd0ZuczcxUjFHckZPVXBFX1ZlYjRRN3ZHSGVOaG9UaS03SklfSnNsX29WOTY0enBRaENvX0FrTk93amZEd3ZWMFI0eDBsTV9kUnlUS3BZWlQ1VnltVnFha3ZBZDNLdTlSNmJNZnpuUmZmaGdTby16Q3pDbzRR?oc=5",
-   3,
-   "12/14 19:39"
-  ],
   [
    "US Congress Pushes 'Speed-of-Light Location Verification' to Block AI Chip Smuggling…Nvidia Reverses Stance - BigGo Finance",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE42UEswd2xxMWx4Wm1VdDVvYVBKVnc5MWxLR3diR2U1TTY5NzVBdllzQmU2WmNRejFEUWl1SDdCaS1vSF80WERPMktBYVRPaERzWTRiR2YzRHZBSy1JbWtnNENQeFBzd3BXeFV2WGFWZTI2MWpLTXc?oc=5",
@@ -209,6 +207,12 @@
    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMVpaemN3SGgwOWpZSmZ0VngxaGhjYUxMM3B2eExoMERjZG0zZ25YNHZLUFJmczRPUTROcUlYNTBHb1BJLXRiSmE5RElOSXdpZ21heE03YnRiaUJTVnJLQUdMeWp5eG9DVW94TXpsSUlpS3NkSnNvbzJFWUl5VGszeVlqS0R6b2Jxb3JzdmJGT1hLZw?oc=5",
    1,
    "12/14 21:35"
+  ],
+  [
+   "Evercore Slashes Nvidia Target to $151, Warns Neocloud Funding Woes Threaten 2028 Sales - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4S3FBa0ExRWpKQURXMWdvZ1Eyc2tlclVwWUlTMXljY25vb3lQVXlhZ0dTcm9nLS1mYWpTYkIzMTBkYUwwR0pleU96UW1IWGRKYzRrUmFqbnNZSUFkR1doWDBLTjhFTzVGWkxmb2U5R20tSkpFbEE?oc=5",
+   6,
+   "12/14 21:41"
   ]
  ],
  "avg_fh": null,
