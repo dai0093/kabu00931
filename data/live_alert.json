@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T00:18+09:00",
+ "at": "2026-12-15T00:21+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -114,6 +114,10 @@
   ],
   [
    "news",
+   "memorystocksextendrallyasjpmor"
+  ],
+  [
+   "news",
    "jpmorganmachiefsaysaiinfrastru"
   ],
   [
@@ -218,12 +222,6 @@
   ]
  ],
  "night": [
-  [
-   "Bank of America Cuts Nvidia (NVDA) Price Target to $180, Keeps Buy Rating - GuruFocus",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV3I5TW9UVXFkU0lhNEpMTFFobHJVUjJmOVgzUzFvSTd2aU5SbDNfN1BsZFFOREVodnhkSVVDOU9MbTFFeVRfZkZ3dFZidXM1NU4wdkJweWVqeWpQYm5OSWpzODBwZTFKYjRYS1RlclY4ZzRxQjFlSnZqbDk3V3RYV0hXdVFBX3lSVXFlOVRRaGRnZkc3dXJLTWxieWdXZHVTSjY2OFNicm8wYmhV?oc=5",
-   1,
-   "12/14 22:22"
-  ],
   [
    "Sandisk stock: Susquehanna cuts price target to 275 US dollars - ad-hoc-news.de",
    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMDlEYjA3QkI5RzBBWFl2ZnNWSWd4U1U0ellTWjY1ejh5c2MzVmNMb254R0RtRUJTYlZEWUJaX25pVmpfMDFJVWVqWGp1eXk2M2tqUl90dEI5bHJxWEh5N241UU9UZHZKNlZRQ1QzSWF2Sy1jTXR3TWtCdVJqTElsRE02OXFhb1hkbHQxNzc4X041MktNWW02bWZqcGRhOTJxbkdSR3pzajg2alh1RTdjZTJZSEFibmxtMXR6NkhZM0Judw?oc=5",
@@ -337,6 +335,12 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE44cGZ1MFpRQUhlVDBNVGZRT1RJdXpyQlJVR291aldKR2pBSzFoQ0NqMXVSendWeVoyZlFQenhSenV1MXdSMDhQeXMzdmx2dGFLWVlZTGxCQ0FFMlRkaFB6SHpuUW9HX21HSHphZVBjRU1nZGY2?oc=5",
    1,
    "12/15 00:18"
+  ],
+  [
+   "Memory Stocks Extend Rally as JPMorgan Sees Earnings Resilience After Prices Peak - TradingKey",
+   "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMFdmRWJyOGxITXdaZWI0dFE0aFRLWnA4Rm9TNHdBUkRERlRTcndjQkVXamNNRjdRTjluMGRvVVFKbDVteWR6RXF2c3Y3TWM4VXNCWkRUV1RDTHlqeEI5Z0pnbk5POE51T2JQSDlzR2h0UGpBMk5idDJQMXluaTUxb1IxVzZCTmJfT3ZXeXIxRnYtWVJLVnV0ZlNNQnhidFdhLTlvV3BPVGs1dGxsaE55eTc0ZDZGRWpPYURuS0JRUzE0ZGlERjc3a0dpaw?oc=5",
+   2,
+   "12/15 00:21"
   ]
  ],
  "avg_fh": null,
