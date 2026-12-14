@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T22:28+09:00",
+ "at": "2026-12-14T22:31+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -82,6 +82,10 @@
   ],
   [
    "news",
+   "sandiskstocksusquehannacutspri"
+  ],
+  [
+   "news",
    "nvidiapricetargetcutto151bytop"
   ],
   [
@@ -142,12 +146,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia Price Target Cut to $151 by Top-Rated Analyst on Neocloud Funding Risks - TipRanks",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGtCX1RTOWk4WWpfNUN6dkZ5VDI3d0s5LWlHQkk3VFBWRTEzNDRYZUt0YkhVUVUyVkJSbWVxRHFyTGVXeldnbFJqR2tsRTVaM1BTaWZYNzA3QVFLOXVBTUEwSzh1bXZtWnlZdVhOWTRHSWItWTR3UWl3aDNTRTlUN2p5WnF4elJVOGR4ekVYcEYwa1FxYjhiaXpNalRUZlJTWWx0LXp1M0ZGcDA?oc=5",
-   3,
-   "12/14 21:10"
-  ],
   [
    "BofA Securities cuts Nvidia price target to $180, keeps Buy rating - Crypto Briefing",
    "https://news.google.com/rss/articles/CBMibkFVX3lxTFByR2Z0Q0lqMnc1UElId1pGdFpBXzROajBDUGxjZGIya3dWa1B5ck91c084Rk44VmJyWUFodkFyNnlDYWduY01seXQzRHBMalUwNm5OWTA0SHhneHRXeERKQ2UxeE42bGw2dXFiU0xR?oc=5",
@@ -261,6 +259,12 @@
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV3I5TW9UVXFkU0lhNEpMTFFobHJVUjJmOVgzUzFvSTd2aU5SbDNfN1BsZFFOREVodnhkSVVDOU9MbTFFeVRfZkZ3dFZidXM1NU4wdkJweWVqeWpQYm5OSWpzODBwZTFKYjRYS1RlclY4ZzRxQjFlSnZqbDk3V3RYV0hXdVFBX3lSVXFlOVRRaGRnZkc3dXJLTWxieWdXZHVTSjY2OFNicm8wYmhV?oc=5",
    1,
    "12/14 22:22"
+  ],
+  [
+   "Sandisk stock: Susquehanna cuts price target to 275 US dollars - ad-hoc-news.de",
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMDlEYjA3QkI5RzBBWFl2ZnNWSWd4U1U0ellTWjY1ejh5c2MzVmNMb254R0RtRUJTYlZEWUJaX25pVmpfMDFJVWVqWGp1eXk2M2tqUl90dEI5bHJxWEh5N241UU9UZHZKNlZRQ1QzSWF2Sy1jTXR3TWtCdVJqTElsRE02OXFhb1hkbHQxNzc4X041MktNWW02bWZqcGRhOTJxbkdSR3pzajg2alh1RTdjZTJZSEFibmxtMXR6NkhZM0Judw?oc=5",
+   10,
+   "12/14 22:31"
   ]
  ],
  "avg_fh": null,
