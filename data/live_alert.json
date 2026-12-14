@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T21:44+09:00",
+ "at": "2026-12-14T21:47+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -54,6 +54,10 @@
   ],
   [
    "news",
+   "エバコアエヌビディア目標株価を151ドルに引き下げネオクラウ"
+  ],
+  [
+   "news",
    "nvidiacorpanalystseyeguidancec"
   ],
   [
@@ -98,12 +102,6 @@
   ]
  ],
  "night": [
-  [
-   "OpenAI Reportedly Misses Most November Revenue Targets as Growth Slows - AI Insider",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaTZHdElSTlhMelJEWFhsZnNtVG14c3I0VW5IRE00dzQ1VVQ0Z2pBR0doNmhaMG1ORERUbk5IdE9KWXoyV3ZWY1dCelRTYVAyWjRxcHFsRHpuZXM5RWJZSUI4bmdMdHM5dk9meEtsTnRaNzNrRC1IQjB5UVY3RXlLUHY3ckFwWkhRdDl4QkpFajREa2hTeW9JMTJBc3BTaTBCZVBCaElLVktYOURv?oc=5",
-   4,
-   "12/14 19:48"
-  ],
   [
    "Nvidia Corp Analysts Eye Guidance Cut and $31 Billion Revenue Shift - scanx.trade",
    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRjJfblBxa2NzUjNzRFBibGl4bTlYRmp2SFBwcWN5V3NuVENLRF94dUFpWVM5LWFTem1ZaHdfRXV3c0E5M251ZFVjLVgtWTVOSU1vZWJHMG82VmRkVHhPSzByOTV2RUNIM1dWQ1NkNmRSbkswWUdxTzFsMjBzclhNdDQ0VXF4d0hfY0tIRTRaUG9NcXhzWFBTOC1TQWlKdm9vejh2TmVtejdOWnlvODNPNjItSzJHRms5dmI4?oc=5",
@@ -217,6 +215,12 @@
    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DaW1ueVotQmRSSDdWWkdpZFpVQ1ZKTXVSR2otNVpfTmQxYS16dVZXaENjM2ozRnVnak8teWk4TFRoMmFGOEZZT1Nqa0N6N3pCTHBNdEd3LUpoQmVFMGFOV29sRWVQRDZ3a2NwU1ZUbw?oc=5",
    11,
    "12/14 21:44"
+  ],
+  [
+   "エバコア、エヌビディア目標株価を151ドルに引き下げ ネオクラウドの資金調達難が2028年売上を脅かすと警告 - BigGo ファイナンス",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IUHpOc0FHZUtBQk1XMW56a0YyWUN3UTAyNWJDR0dGOHVnbGxOZk9GY3VWeGowOElveXA1VDdXc1g4bW9KNnB0V3Boa2llWXItc1JYVkM0ckEzTG5hRlhJZXJ6NmJMcE9VdUFKRk1BZGlIdUdi?oc=5",
+   12,
+   "12/14 21:47"
   ]
  ],
  "avg_fh": null,
