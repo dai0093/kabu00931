@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T21:32+09:00",
+ "at": "2026-12-14T21:35+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -83,15 +83,13 @@
   [
    "news",
    "anthropicstockantfallsinpremar"
+  ],
+  [
+   "news",
+   "jpmorganseesmemorypricespeakin"
   ]
  ],
  "night": [
-  [
-   "Anthropic shares fall ahead of partial lifting of sales restrictions - LIGA.net",
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQUlCbDZnQnAtQWxSemdJRkxEQkc4QmdzY1R5WkVlWEZGcDdUM1J4MWYyUnBkVjdqc1diUURMcnBUZ2NhVG1fckhmZEFpZDVoZXpDUzZ2RzJ1UUNsQ3BWLWsyR1RTdUdtZ1pENGNScTFYT05OTTRKLS1fNjFOZFc2NHdzcUV4OGhCcUxfWVE1RUJNanJpZmFEdEpQbWo5U1paTFHSAacBQVVfeXFMT3FNekZhTWtoTV9ZQU9wc1JuNlh0TDY3T1NLMmhlemJqY2ZEV1NZMkkzUWhBaWhMWTVZcFdkWmRNaVBNWkFuUzBsa0xoaWhiSnFCRFJCNXpmczRkUDZPdWx6ZS1jMjFtZFZkWGg1Y1ZUbDBfdHg4VTFMWmZwMTExZV8weXNsM2taVkpoM3UwS1pFQlZZQ0tYRVNoOFljZDhyZWdiVHlOUlU?oc=5",
-   29,
-   "12/14 19:23"
-  ],
   [
    "Nvidia Partner H3C Group to Cut Vendor Credit Guarantee to $1 Billion - www.marketscreener.com",
    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMkJpU3lkNVRUU2E2LVExaTl3Q1RlWmJXWVltR2lFdVZmeEh1bFRObGhOTXRud0hkN0ZiLU1hZzV0d3JlalBXSTdpd0ZuczcxUjFHckZPVXBFX1ZlYjRRN3ZHSGVOaG9UaS03SklfSnNsX29WOTY0enBRaENvX0FrTk93amZEd3ZWMFI0eDBsTV9kUnlUS3BZWlQ1VnltVnFha3ZBZDNLdTlSNmJNZnpuUmZmaGdTby16Q3pDbzRR?oc=5",
@@ -205,6 +203,12 @@
    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQeDBnWmpQZUM2cThmM3lLTC1TT3pNaDVNOUg3b3J6bXV6SklQRzdlN0hPZFh1b3UxOXgwRDRwWW1WeWZZTnNGRlN0bndFZEdGT2xkeWl4RHA3RDhXOFFpQ19IVzE2Vk1HM0pTb2VqamR2aUxMdDVoek11SzIxX0RIZ0llOEJrd2RDTENrZUMzVmp0QnlETkpaMVF3SHgwYkRnWm53MkczeXZRWFBpSW1mdjU1bEdEVDRZTmxBLXFnaFBmLTQtUnhQc0Vwakl2SW9KeXVRc094Qjc3VTRnR09Ha1J5ai1ncTV0Tm5NQ3pMY1LSAfYBQVVfeXFMT08yM2g3MTRRa3NoVE1CMHhLNDRZZG5WYmhZc29yRmNTbzkwOVYtQ2ZVc0pfb0hFcW1nUzc4ZFZPeG9uVC12bXppTXJNTG5Wam5MZXZmQW1WcWdfR0pZWlJKMDRhcHJ6ZWFOZU5WOWttdndWUURiM2RwS1R6MWFzRG9JTUJOU1Y5eTJoNXJyRHByQkI1OTJwRWRiVFF0S1NpSHp1Zl9PSUU3a2d5WWMyT1ZmX19uYU1XdkhUNEg0V3RhWmFWOVJqaVNldFJqWWZCNno4Z09xcTRkR051bzlzdzBUaENwSUJJUVVvM3M2bGp2RVY0Mi1B?oc=5",
    7,
    "12/14 21:28"
+  ],
+  [
+   "JPMorgan Sees Memory Prices Peaking in H1 2027 Before Micron - FourWeekMBA",
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMVpaemN3SGgwOWpZSmZ0VngxaGhjYUxMM3B2eExoMERjZG0zZ25YNHZLUFJmczRPUTROcUlYNTBHb1BJLXRiSmE5RElOSXdpZ21heE03YnRiaUJTVnJLQUdMeWp5eG9DVW94TXpsSUlpS3NkSnNvbzJFWUl5VGszeVlqS0R6b2Jxb3JzdmJGT1hLZw?oc=5",
+   1,
+   "12/14 21:35"
   ]
  ],
  "avg_fh": null,
