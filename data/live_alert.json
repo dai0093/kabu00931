@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T21:16+09:00",
+ "at": "2026-12-14T21:19+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -15,6 +15,10 @@
   [
    "news",
    "anthropicsharesdeclineaheadofm"
+  ],
+  [
+   "news",
+   "bofasecuritiescutsnvidiapricet"
   ],
   [
    "news",
@@ -66,12 +70,6 @@
   ]
  ],
  "night": [
-  [
-   "Jensen Huang's ties with Trump slowed US probes into Nvidia chip smuggling: Report - The Times of India",
-   "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcFctejJWZFE5OGdINWZqSW1VWHA4LXZSYm1IVVZVaEd4NGFyOUdUTHN6WEVobEN5WUVuVFIyaF9HYlZHNFYtNjJNSjBvVGd1RmpLWkxPdUIyRjRxQnl5ckRoeUUtUzJia2U2WVFtUnBnTG9EdkRNS0llUkRUbWZUU0gzLVl1S09RU2pIb0ZCak5scnFVT2NTQnFnUzV3T0FHcUdHRC1CaGNoVHJxNV9qWFJuWURqZUFWMjZURDl1LWI5YklUZ2RYTVNZVXV3ZVljWlBGZVl6djBfeFdHOWFTd0Fn0gHnAUFVX3lxTE5qQ3d4cEdTaWZwSWQxdmpwaXl3TlNzNkpMR3JfMEh4YTc5TkpCb1ptbzBoVlBDSzB0c2VENThZNk1xc2VkSlhwV0VMTmFubklUY0FNMHpoc3pORlBPQnh3eDBya3Z1R2NUWW5WeFVyU3NsSFlUSUhKTGJsc0ZLbGl6em1pZ2ZTeTZiRWdjN2xRZjRGb2R1b2tHRmIxdFlVcVlWU0NzUUQ2Z3NjM2VleVRSaElBS0pINzhOUmN3TFVNcGVOR0JIbmN4OG01QzlWb2tRUkF4Q191RjM3OWFWd21PV3dIb0xlOA?oc=5",
-   10,
-   "12/12 20:07"
-  ],
   [
    "Dell Shares Fall 8.85% as Nvidia Plans to Change Chip Sales Model - AskTraders.com",
    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUNtQVFZd3k1Y3JtVWlVbHg1MWNzUHd2dVRVV2lsbE5HUGlzd29JOGdQMzJDaExvd0ltNmZlbEpocGVKMjAyX3JHZmE1el9GdlktWDB5cnU1S2dXMmFqQl9fSmFFVkxjclRmUEwtUGhkWlVzc1JuMGV3SzZOa2pXQmNILWJYS3pNbm9MVlc4cGtua1l0QldwWDFBc1htY2pXenNV?oc=5",
@@ -185,6 +183,12 @@
    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGtCX1RTOWk4WWpfNUN6dkZ5VDI3d0s5LWlHQkk3VFBWRTEzNDRYZUt0YkhVUVUyVkJSbWVxRHFyTGVXeldnbFJqR2tsRTVaM1BTaWZYNzA3QVFLOXVBTUEwSzh1bXZtWnlZdVhOWTRHSWItWTR3UWl3aDNTRTlUN2p5WnF4elJVOGR4ekVYcEYwa1FxYjhiaXpNalRUZlJTWWx0LXp1M0ZGcDA?oc=5",
    3,
    "12/14 21:10"
+  ],
+  [
+   "BofA Securities cuts Nvidia price target to $180, keeps Buy rating - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMibkFVX3lxTFByR2Z0Q0lqMnc1UElId1pGdFpBXzROajBDUGxjZGIya3dWa1B5ck91c084Rk44VmJyWUFodkFyNnlDYWduY01seXQzRHBMalUwNm5OWTA0SHhneHRXeERKQ2UxeE42bGw2dXFiU0xR?oc=5",
+   17,
+   "12/14 21:19"
   ]
  ],
  "avg_fh": null,
