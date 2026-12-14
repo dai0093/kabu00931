@@ -1,24 +1,12 @@
 {
- "at": "2026-12-14T20:42+09:00",
+ "at": "2026-12-14T20:45+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
  "keys": [
   [
    "news",
-   "nvidiastockgains156butremainsb"
-  ],
-  [
-   "news",
    "anthropicsharesfallaheadofpart"
-  ],
-  [
-   "news",
-   "uscongresspushesspeedoflightlo"
-  ],
-  [
-   "news",
-   "nvidiacorpanalystseyeguidancec"
   ],
   [
    "news",
@@ -30,28 +18,34 @@
   ],
   [
    "news",
+   "nvidiarevenueforecast2027guida"
+  ],
+  [
+   "news",
+   "uscongresspushesspeedoflightlo"
+  ],
+  [
+   "news",
+   "nvidiacorpanalystseyeguidancec"
+  ],
+  [
+   "news",
+   "nvidiastockpricetargetcutto180"
+  ],
+  [
+   "news",
    "openaireportedlymissesmostnove"
+  ],
+  [
+   "news",
+   "nvidiastockgains156butremainsb"
+  ],
+  [
+   "news",
+   "anthropicstockantfallsinpremar"
   ]
  ],
  "night": [
-  [
-   "Nvidia stock falls 7.97% as AI chip rentals reshape strategy - ad-hoc-news.de",
-   "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWTBmdFNFZ0JTRnZ6NUVPZi1FdWN0d3E5bS1OcVVoR1k4OVpjVk8yUkRPbV9va2R5NjNiZUJnNzBmc2JteUM3Y0NKOURMR09XQ2RFZXBCLWJxQ0R0VlhpTkRFdEJnaDdCTzFkUE1BWmNHU1dRUkVSQ09pcXh2Z25pZEM1YzhBUnIza1pnaGU3UW96Ml9LQjByMDJHNC1pTEVMSjk5QmtEUXNzRThKU0VjMWtXc0ZOSGc0bDRfUVVZc0N2WThhWHJpRzR3?oc=5",
-   21,
-   "12/12 19:33"
-  ],
-  [
-   "エヌビディア、1,300億ドル規模の四半期を予告 SEC・司法省の調査が株価の重荷に - BigGo ファイナンス",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FVXBCWDdYcTFDbDRXYTlveVVVTHhrV3l3WWNfekhvMHNLLWUyUE5rQnNFdDhTNEs3RkJDYXpKV0NEYlRDdDEyZmJhVFo2T1kyR1B0b09QamRtVkJLYzA5TXAtSjdwTG5SQnlTeUJCUVlxUDJ3?oc=5",
-   8,
-   "12/12 19:33"
-  ],
-  [
-   "Nvidia Flags $130 Billion Quarter as SEC, DOJ Probes Weigh on Shares - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GMTlPTTFEX2JfSVQ3RmpCQlFaSGI4TmQ5VjJzZU8zTkV6ZlBYdDhCV29xcXdNYUpzNUpELWh3S1RvU24zU2puUHo2Y2RwM3JhUllxSDEwRDlHdlVYOGdNMHlVeW5UaGd5S25nMFNxd3Z0TFhNZEE?oc=5",
-   11,
-   "12/12 19:36"
-  ],
   [
    "Nvidia’s $2.7 Trillion Meltdown Is Flashing a Warning That Retirement Investors Can’t Ignore - FinanceBuzz",
    "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IbUVPanpIUl82dHVkSG1JQm9RQWtMNUoxa05abTFDOUdzOGdrZnZWSml4Y3hJa2pldFhCQmJncHRkMmd2OGViVVZhTFZ0SlY0MUU4R1hldGM2OEhNOVZ2NzhFLTBta25yaThiZVlTd0JIRjYydllJOXY2ckk?oc=5",
@@ -153,6 +147,24 @@
    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaWlJZFRmajB6QkFia0YyVDE3S21CcDB6a3A5blpKSWYySlBVR0FYQThVOUp2ZWVJUEptaWJNMkREbjlucXRvNkdHSlpDWTB1U1ZkcFlYMUdCbjhDTjN6Q0VQSEQ0R0JqbnFGZzVVeExnWnpjcDNCclNrNDNwX19rTFRZbERoUXR4ZEd1V1Jicm1rdUhoRnVTbHlINWM2bzR1RWc?oc=5",
    23,
    "12/14 20:23"
+  ],
+  [
+   "NVIDIA stock price target cut to $180 from $280 by BofA Securities - Investing.com UK",
+   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMk1DeTltT3NYbVF3YjhwV2N5YjFFOWFQUGtDV3BLbVZfNXh2d3RwSEtpZGQ1bGpnWlJSUGxoWWdrREFSS19fNVZBNzF5ODFhaGY2WjN2eC12QzgxdXlBV1gxSGR4VkZEQW5qSmZLajZWZk9wMHFtaGRJTVAyZmUxTEVLcFhHN3cwc1VLRm9ua0dtZlAzaU5FQ1RKbnBuVzE3WUg5S3dkVGFxVVdXeUxhUnU0UmlqMW5ka0RuNUhZTzlSUk0?oc=5",
+   5,
+   "12/14 20:45"
+  ],
+  [
+   "Nvidia Revenue Forecast 2027: Guidance Cut Urged - The Cryptonomist",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mcVZ4TmlPT3NOdTRybFh4NGxjUkZ4TzgzM3NBNGRvS3NtOEl2U25qZERIekdHMUpObl8wZEduZFIxTG1JY21mQlYtb3pDbVJrQUdZVGZHRVltYUhac0pZUkVuX0RYUUp3Q2Q5NHM3SVFnekI4Q3c?oc=5",
+   6,
+   "12/14 20:45"
+  ],
+  [
+   "Anthropic Stock (ANT) Falls in Pre-Market Even as Top Analysts Say Buy - TipRanks",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZU9ELXhxcy13TXFSRm5WQ3YyZG1GdFVMbGpwcTRBbDFEdzZ1XzNMVWdoUk05TUprVjZTMklWSzF4TWtfMTFGWXNMMGYtOXd3UTVLM19JOXNtMmlDSkR4Z2g3ek9acUFENmNKa2Y3c3J4NmRZTHJrWHFiN2trb3h3NTg5TGpoeVVVVWZ4QXRfTWp1YVZKbXM1b19odnZ6V0E?oc=5",
+   6,
+   "12/14 20:45"
   ]
  ],
  "avg_fh": null,
