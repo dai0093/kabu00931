@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T00:43+09:00",
+ "at": "2026-12-15T00:46+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -71,6 +71,10 @@
   [
    "news",
    "tdbankranksnvidia1stof1886stoc"
+  ],
+  [
+   "news",
+   "nvidiarevenueestimatescutasneo"
   ],
   [
    "news",
@@ -239,12 +243,6 @@
  ],
  "night": [
   [
-   "Anthropic Shares Fall 4% Ahead of Major Stock Unlock - cwibc.co.id",
-   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VNlNGUUFsbHJCWUZtcnc4Q2R2RWtZVWxfckxFYlBMc1hZUTV1S0JkZGk5amNqWnBNUG9uOTVqelphRmZGM3d3b3NydGQ0aHZCYUZLQ3gwckxWYTNWV0dfMzB3?oc=5",
-   6,
-   "12/14 22:44"
-  ],
-  [
    "Anthropic Shares Fall 4% Ahead of $37 Billion Stock Unlock - BeritaJejaring.co.id",
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE03NVJQdUxKakcydG1pMERfUDI4SXB1bXJnZVdGVzdXN3NqUEFOaUwwRnlCSVBYNnJZQXdLc3B2UkZPRU5ydkVxMHBuSDYwSkN1cnh6b05GdzMtakJ1ZGxxMDMzSU1ocUR1bXNBQlhDcjdFaGds?oc=5",
    7,
@@ -357,6 +355,12 @@
    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MNU96c3BRTkVzWHR3c3hfa2pIVkJQQmVsb0ZFRlh2RmdzdU1qYXRiSkc5Ymt1N0hvRVF3dkswcGh3bkRXMzd3SHlETDhscHdweTZzQzNVUUw?oc=5",
    8,
    "12/15 00:43"
+  ],
+  [
+   "Nvidia revenue estimates cut as neocloud partners face financing woes: analyst - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVUFUeXFIWDd4b25EYUJCMEFQdE5kWnNtN0sxZFNwQXU1TjdjNnpKZ0dlZVRBeUR2WHNLUGdzX0VqR3ZqdWNZQ1J4WnltcjExTTRJMGVhcnpiYlgwdjUxeWhYMnVOVElqd3JzWmhyRmo5TWpMYU5WYnBndlVtMEFiX21hVWtkQ0Y4NVBYTXNaQnhueUZZSUx5Y3dMNWpQSkkwaEhGWW9hSGg?oc=5",
+   0,
+   "12/15 00:46"
   ]
  ],
  "avg_fh": null,
