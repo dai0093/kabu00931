@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T00:40+09:00",
+ "at": "2026-12-15T00:43+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -202,6 +202,10 @@
   ],
   [
    "news",
+   "usindictschineseexecutiveforsm"
+  ],
+  [
+   "news",
    "howthespeedoflightcouldhelpthe"
   ],
   [
@@ -234,12 +238,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia stock: Evercore cuts target to 151 US dollars on funding risks - ad-hoc-news.de",
-   "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd0JHRS1OTDZfc3hkVl9CNHZkYjhmaVc1emM5M1kwc2JINUJlMTdhUHAzLTFybXlpT2UwRVRQS2dDcTNOdGNJXzRqVXJJUE4yR3BDeDZ3cEluYjNoRF9iUjBGS1Rrajl2Vy16aGdkbWYxc0NkV0F4OE9zbVhnU1hTNFlUUXloNE1QVjFVRlB5VDRPYlN2Y0NWR0ZUVTJtdDJ1M1ZvZlBQOUlZVVA3Mnhpa2dVTVBiRjVicl8ybGRwNTg3ZnFZcFB3TVpNQQ?oc=5",
-   7,
-   "12/14 22:37"
-  ],
   [
    "Anthropic Shares Fall 4% Ahead of Major Stock Unlock - cwibc.co.id",
    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VNlNGUUFsbHJCWUZtcnc4Q2R2RWtZVWxfckxFYlBMc1hZUTV1S0JkZGk5amNqWnBNUG9uOTVqelphRmZGM3d3b3NydGQ0aHZCYUZLQ3gwckxWYTNWV0dfMzB3?oc=5",
@@ -353,6 +351,12 @@
    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdVNhRmpHOGs4SnkzVUZHNkFxaWtUYjhRQUdrQUNpOV9oNXRXTmJmZjZweVFjcTItaTR3VmVTaEw2Y2pFVWpsQ2puRHZEVDkzaWN4Xzg1NDVnZWFsVHRKa0s0MXVnMEJpRDlyRUdFTzRTY0xuVW4wYllWc1BObkpZY2JfZy1hN18zYWhRMA?oc=5",
    2,
    "12/15 00:33"
+  ],
+  [
+   "US Indicts Chinese Executive for Smuggling Nvidia AI Chips to China - Israel Defense",
+   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MNU96c3BRTkVzWHR3c3hfa2pIVkJQQmVsb0ZFRlh2RmdzdU1qYXRiSkc5Ymt1N0hvRVF3dkswcGh3bkRXMzd3SHlETDhscHdweTZzQzNVUUw?oc=5",
+   8,
+   "12/15 00:43"
   ]
  ],
  "avg_fh": null,
