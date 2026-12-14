@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T22:09+09:00",
+ "at": "2026-12-14T22:12+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -11,6 +11,10 @@
   [
    "news",
    "anthropicsharesfall3aheadofdec"
+  ],
+  [
+   "news",
+   "cathiewoodsarksellsanother69mi"
   ],
   [
    "news",
@@ -90,6 +94,10 @@
   ],
   [
    "news",
+   "openaienterpriserevenuefalls42"
+  ],
+  [
+   "news",
    "nvidiastockgains156butremainsb"
   ],
   [
@@ -126,18 +134,6 @@
   ]
  ],
  "night": [
-  [
-   "US stock futures muted as AI stocks steady after selloff - KELO-AM",
-   "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZXMwVlFXamZhU1lmTThna3pRTzhsQ1JvM09jZHl5UXhnUzQyVnBlNFlaMHV0UmN1azZVV0IwcWN6X1U4bWhYMTF3SGFOcS11UEt3RkQ3R05nRGkzLXhjd0owSjRpeXZDVHlRRUZPZHNqemlINUZLUWhVMm4wcnhiRmJOWEM3QjE1MzZ1VFp3?oc=5",
-   1,
-   "12/14 20:48"
-  ],
-  [
-   "TD Bank Ranks Nvidia 1st of 1,886 Stocks; Microsoft Cut 27% - FourWeekMBA",
-   "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRzVzMWNfSGtKc2dWcWZNRzFOcmxScmFDdFREMzhXRFhpQ3pHVEhNUXlwU0dYbklyYk9PSFh0ejhzRFVma0I2WW1acWk0N2Q1VUtSX3d2ZjQ5RVRxb1dhOXg1bUdfX19ITlZIaTNsTF9KQ1VpWGVlWHdFc2hDcG9yVEhXaGRVclVhaWphZg?oc=5",
-   3,
-   "12/14 20:57"
-  ],
   [
    "NVDA: Fed Official Revisits Dot-Com Bubble to Deliver a Surprising Message on AI Stocks - GuruFocus",
    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNazdRZ3pmV2x3XzJ3SFlRYVN6V2NaOFc2WFo4RzBySkdVY2JjWXlqRm9nV3F1cERkTG9QRm5Va2w5d1RWZDNDaWprcEFYbGlyREhaTFg5WGh6Q3BvZUhQOC01R1EwTUtaQnUxb1o4bGZoTlJBMnVXTmh0NFg4MU9sVkhfWW1VWW5ZUDBhSFQ4UTZYVi1fYm45Yy1MbFA1NGNvNVhJMHRRaTgyQ0s3YVVjSjF3SnhPX2JVRVN6OHNRWldPZw?oc=5",
@@ -245,6 +241,18 @@
    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMGtiTFhmSVB4V0dtWjVWVE9FNk15UEx5TzFhUmFKNmhuWTkyN2ZDRW1Ua0Q0bndYNzloSTZ2M09mRTAzS25HS01wMGdMS1JTTVY0ai1wcEpsUEEtNXR3R2FUV3dyT3pOTER2SUY4VWlzTkN6X1hjSFYteWhEdWdwMzhndERDS3RLclEwX2RMYi13RTB5RFVsR0hzbTA0cWEtbXg2SjlSaUZ1Q29DMEFvLVgycXYwemVKbmZF?oc=5",
    5,
    "12/14 22:09"
+  ],
+  [
+   "OpenAI enterprise revenue falls 42% short of internal target - Quartz",
+   "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zdHNodFZLNXNtWFpiWks1QnNwZzZ2OXhjcE5xMDBkdFFwNHd4UUhCVjJUXzZUWC0xOXd4TXphaDJZZVp1a19uZkFRS0FqZzBmZ050X2otTVRoTk11bU5kTjBVd2trQWZRZEtGcjhFdkdvWDJYUzNvMWxR?oc=5",
+   6,
+   "12/14 22:12"
+  ],
+  [
+   "Cathie Wood’s ARK Sells Another $6.9 Million in Nvidia Shares as Stock Retreats From October Peak - Hokanews",
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmMGVxNHc4SUMwdUd2VFdwTEthby10SEl2OF85MVhmN0J0bTA2MjFfMUJRR2hRRlI0U1Bpd2NKLUFxTm5nOXczLTJGMnp4NEhoTWtLX0xQS2xUeFlVdWx5YkVnTFhDS2FfVUY1bm0xcUM2SlFnTGtTUkdVSQ?oc=5",
+   5,
+   "12/14 22:12"
   ]
  ],
  "avg_fh": null,
