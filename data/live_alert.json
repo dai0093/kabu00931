@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T21:47+09:00",
+ "at": "2026-12-14T21:50+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -82,6 +82,10 @@
   ],
   [
    "news",
+   "nvidiavsanthropicbofasees40ups"
+  ],
+  [
+   "news",
    "nvdafedofficialrevisitsdotcomb"
   ],
   [
@@ -102,12 +106,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia Corp Analysts Eye Guidance Cut and $31 Billion Revenue Shift - scanx.trade",
-   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRjJfblBxa2NzUjNzRFBibGl4bTlYRmp2SFBwcWN5V3NuVENLRF94dUFpWVM5LWFTem1ZaHdfRXV3c0E5M251ZFVjLVgtWTVOSU1vZWJHMG82VmRkVHhPSzByOTV2RUNIM1dWQ1NkNmRSbkswWUdxTzFsMjBzclhNdDQ0VXF4d0hfY0tIRTRaUG9NcXhzWFBTOC1TQWlKdm9vejh2TmVtejdOWnlvODNPNjItSzJHRms5dmI4?oc=5",
-   1,
-   "12/14 20:01"
-  ],
   [
    "NVIDIA stock gains 1.56%, but remains below all three daily EMAs - The Cryptonomist",
    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd3Nzc2JYZ3pkYTlKckV2Vng2OFRjSGExWlFueF9ISGdwNXpQM0cybUtzY1hCYjZkeFlselUzd2o1WndkWW9zb0Nmc2pSUWZxZ3BsTnVXSGRrZUNCOVdMQlNNd1Zhbi05aTd4TkRESWVNUnk3RW80TXpsN3pWc0kzXzEzOA?oc=5",
@@ -221,6 +219,12 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IUHpOc0FHZUtBQk1XMW56a0YyWUN3UTAyNWJDR0dGOHVnbGxOZk9GY3VWeGowOElveXA1VDdXc1g4bW9KNnB0V3Boa2llWXItc1JYVkM0ckEzTG5hRlhJZXJ6NmJMcE9VdUFKRk1BZGlIdUdi?oc=5",
    12,
    "12/14 21:47"
+  ],
+  [
+   "Nvidia vs. Anthropic: BofA Sees 40%+ Upside in One Stock, but Warns of Hurdles Ahead - TipRanks",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLTE5YzU3VGphUnhfNGNBNjZJZk9fZWh6TmFIR3NjbEctRGtwbGlsNlRJT3FtclZiRzlPamJfZkRmNlc0WkQ4WmloTV9qSWkwcUQ5VGptRVZGbUQxMWk5UjNaTVI3YnU3ZjcxMFdzNERmTzJfWVZlMmVtWlMtQ2FITl8xWFdqZVZxUlJKRUlNWTYxbGJZam03dXNFSXl6TjRZRkRjSDBiVzFQR1QwU0E?oc=5",
+   6,
+   "12/14 21:50"
   ]
  ],
  "avg_fh": null,
