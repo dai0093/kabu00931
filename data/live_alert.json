@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T22:06+09:00",
+ "at": "2026-12-14T22:09+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -19,6 +19,10 @@
   [
    "news",
    "anthropicsharesdeclineaheadofm"
+  ],
+  [
+   "news",
+   "anthropicstockfallsaheadoflock"
   ],
   [
    "news",
@@ -114,22 +118,14 @@
   ],
   [
    "news",
+   "openaisenterpriserevenuefalls4"
+  ],
+  [
+   "news",
    "nvidiasharesfall45percentasval"
   ]
  ],
  "night": [
-  [
-   "Nvidia Revenue Forecast 2027: Guidance Cut Urged - The Cryptonomist",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mcVZ4TmlPT3NOdTRybFh4NGxjUkZ4TzgzM3NBNGRvS3NtOEl2U25qZERIekdHMUpObl8wZEduZFIxTG1JY21mQlYtb3pDbVJrQUdZVGZHRVltYUhac0pZUkVuX0RYUUp3Q2Q5NHM3SVFnekI4Q3c?oc=5",
-   6,
-   "12/14 20:45"
-  ],
-  [
-   "Anthropic Stock (ANT) Falls in Pre-Market Even as Top Analysts Say Buy - TipRanks",
-   "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZU9ELXhxcy13TXFSRm5WQ3YyZG1GdFVMbGpwcTRBbDFEdzZ1XzNMVWdoUk05TUprVjZTMklWSzF4TWtfMTFGWXNMMGYtOXd3UTVLM19JOXNtMmlDSkR4Z2g3ek9acUFENmNKa2Y3c3J4NmRZTHJrWHFiN2trb3h3NTg5TGpoeVVVVWZ4QXRfTWp1YVZKbXM1b19odnZ6V0E?oc=5",
-   6,
-   "12/14 20:45"
-  ],
   [
    "US stock futures muted as AI stocks steady after selloff - KELO-AM",
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZXMwVlFXamZhU1lmTThna3pRTzhsQ1JvM09jZHl5UXhnUzQyVnBlNFlaMHV0UmN1azZVV0IwcWN6X1U4bWhYMTF3SGFOcS11UEt3RkQ3R05nRGkzLXhjd0owSjRpeXZDVHlRRUZPZHNqemlINUZLUWhVMm4wcnhiRmJOWEM3QjE1MzZ1VFp3?oc=5",
@@ -237,6 +233,18 @@
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZWJvY2NqYk1wdVpIMWVJOWNjNlh6S0FsVWRUNW0tNnVyYmVQV0twYmhJMURJa3V5SDFKdzNNYjN0MVp6aGJIQXJLSlNZSVZudEhFX0VwemMyMGRYa0xMT0d4blAyaTVrcjg2RnJHZmVhcVcxV1RfdURkVFRiMXNGRzZFRmN2RUhu?oc=5",
    4,
    "12/14 22:06"
+  ],
+  [
+   "OpenAI's enterprise revenue falls 42% short of its internal target - qz.com",
+   "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zdHNodFZLNXNtWFpiWks1QnNwZzZ2OXhjcE5xMDBkdFFwNHd4UUhCVjJUXzZUWC0xOXd4TXphaDJZZVp1a19uZkFRS0FqZzBmZ050X2otTVRoTk11bU5kTjBVd2trQWZRZEtGcjhFdkdvWDJYUzNvMWxR?oc=5",
+   2,
+   "12/14 22:09"
+  ],
+  [
+   "Anthropic stock falls ahead of lockup release as OpenAI closes the gap - Yahoo Finance Singapore",
+   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMGtiTFhmSVB4V0dtWjVWVE9FNk15UEx5TzFhUmFKNmhuWTkyN2ZDRW1Ua0Q0bndYNzloSTZ2M09mRTAzS25HS01wMGdMS1JTTVY0ai1wcEpsUEEtNXR3R2FUV3dyT3pOTER2SUY4VWlzTkN6X1hjSFYteWhEdWdwMzhndERDS3RLclEwX2RMYi13RTB5RFVsR0hzbTA0cWEtbXg2SjlSaUZ1Q29DMEFvLVgycXYwemVKbmZF?oc=5",
+   5,
+   "12/14 22:09"
   ]
  ],
  "avg_fh": null,
