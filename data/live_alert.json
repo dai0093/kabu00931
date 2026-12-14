@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T22:00+09:00",
+ "at": "2026-12-14T22:03+09:00",
  "date": "2026-12-14",
  "alerts": [],
  "stocks": [],
@@ -31,6 +31,10 @@
   [
    "news",
    "appleceojohnternuswarnsofunpre"
+  ],
+  [
+   "news",
+   "wedbushcutsmicrontechnologypri"
   ],
   [
    "news",
@@ -110,12 +114,6 @@
   ]
  ],
  "night": [
-  [
-   "Anthropic Shares Decline Ahead of Major Lockup Expiry as BMO Initiates Coverage With $150 Price Target - Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaWlJZFRmajB6QkFia0YyVDE3S21CcDB6a3A5blpKSWYySlBVR0FYQThVOUp2ZWVJUEptaWJNMkREbjlucXRvNkdHSlpDWTB1U1ZkcFlYMUdCbjhDTjN6Q0VQSEQ0R0JqbnFGZzVVeExnWnpjcDNCclNrNDNwX19rTFRZbERoUXR4ZEd1V1Jicm1rdUhoRnVTbHlINWM2bzR1RWc?oc=5",
-   23,
-   "12/14 20:23"
-  ],
   [
    "NVIDIA stock price target cut to $180 from $280 by BofA Securities - Investing.com UK",
    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMk1DeTltT3NYbVF3YjhwV2N5YjFFOWFQUGtDV3BLbVZfNXh2d3RwSEtpZGQ1bGpnWlJSUGxoWWdrREFSS19fNVZBNzF5ODFhaGY2WjN2eC12QzgxdXlBV1gxSGR4VkZEQW5qSmZLajZWZk9wMHFtaGRJTVAyZmUxTEVLcFhHN3cwc1VLRm9ua0dtZlAzaU5FQ1RKbnBuVzE3WUg5S3dkVGFxVVdXeUxhUnU0UmlqMW5ka0RuNUhZTzlSUk0?oc=5",
@@ -229,6 +227,12 @@
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEo5M1VpMjZ6SERoTWRFV2U0S1lUM3Bmb2NuX081MENGV3p1UTB3bWE5X05xNVViTDAyZnl4VkkwenBZd2N3bUt6amlkbHFwc1FLekt4VUtqcE1EQUtVU0xUdUhfallUTE1TcXB6QVR4SThzRzlzMzRrbzhQM0FwMWxWLWJTbms?oc=5",
    4,
    "12/14 21:54"
+  ],
+  [
+   "Wedbush cuts Micron Technology price target to $1,200 from $1,400 - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aMnp4aHRyeXN3U2lXeS1lS3N5WGlEa3ZuTmRHUnQ5d29XSXJvSVhZMlhjdFdtdldfNEYyOEIwbDJuZmFQckdhNTBBU09IQVNLUmgtVGd3WFZRcGdJMVVWSTZqS3A0SXpIZ2xCd2ZNU3JqTFE?oc=5",
+   4,
+   "12/14 22:03"
   ]
  ],
  "avg_fh": null,
