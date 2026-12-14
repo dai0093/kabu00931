@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-14",
- "updatedAt": "2026-12-15T06:05+09:00",
+ "updatedAt": "2026-12-15T06:25+09:00",
  "provisional": true,
  "policy": "C",
  "target": 0.0,
@@ -8,7 +8,7 @@
  "hold10_max": 5,
  "hold_days": 20,
  "credit_cap": true,
- "credit_d20": -3.07,
+ "credit_d20": -3.05,
  "rebound": {
   "sox5": -1.18,
   "on": false,
