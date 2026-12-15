@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T01:28+09:00",
+ "at": "2026-12-16T01:31+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -103,6 +103,10 @@
   [
    "news",
    "bankofamericasurveyshows56offu"
+  ],
+  [
+   "news",
+   "nvidiastockholdyourbreathandse"
   ],
   [
    "news",
@@ -503,12 +507,6 @@
  ],
  "night": [
   [
-   "Cathie Wood Makes Bold Nvidia Stock Move After 48% Plunge - GuruFocus",
-   "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNT09kMzBTRGo4WHdwQU92TXNoVHQzQkpPTHRodkpGN09EYV92ckM1N3RsajNpRW01Z3dYRHFicHA1QlBjQUM0cWJLd2tCUlV6V0FPMklkaEVPaGw0bm1zOUplSlktVnlrNVFyeUs4cURSNW1OWUxYcmI3M2RBY2RrOV9Ob0h2TFNUdHFsTFFlaTlQalVzVWhoQ0xHV2I2dkdwSzF2OHd6Nm5LSDFFVEpPcUwxaFByNjk4Y1FyOWNTbHIyMXh2cnBZeVR2UWtveUJSb1dLbDdpTDdWVlpvUnpQRjF0ajlGQlJCRGFWdVFyRGNEeDJad1RrT3NwVTNaSEtPcDhseUtJQV96NzBESVNPRWxhSzRKcXJvTnMyNXJfVmgtdDF3aWxyQQ?oc=5",
-   1,
-   "12/15 23:10"
-  ],
-  [
    "Qualcomm Is Down 13% in 2026 as Its Phone Chips Slump. Time to Buy the “Non-Handset Revenue Inflection”? - TIKR.com",
    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMFkwd0k0UENTSG1xR29vMHRZNTVvdHltaURydERVZmE1c3ZWdkVIaG5fVVE5Yk8wcGY1YktBZjVYTENXRnRZSlBWVkR5Vkd3bk52dHFIb0Zxa1RsRjlzbmZRV1dBY1hCLTVLeHJJVXF4cjZLUm1yUkJDWUJDTGR1SWtrQlZmRl9teVkwMFVCMnZJODUtMEtYN3BXNld5Z0prbEoxU3V2N2o4VHk4UHl2QW5PNWpQaUhWbV84dmpFY3RpQ2JCakRuNlpZcnhOeTBlUDhNWWY5MWNpSkdVRTdSVXQ3RV9NUlh4RXU5SEVlODgxU3hsaHA1ZnB3?oc=5",
    1,
@@ -621,6 +619,12 @@
    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQczN2TE5FdW5FUnVyWW9TeHRPNlBCOGRpWEVZRFRIenhfdlZweHRTWG8yWEtsZnFkT1ZidVBHenpIaS1Fc1RrVDdKX2tJTlNXaVF0RERfTGRVT0NtYmhhMnFaSFd4OWpTbjBWY2c1dU54YWpuUDNyamY2cEdPN1Bqdks1NlBzTXdUYUE?oc=5",
    24,
    "12/16 01:10"
+  ],
+  [
+   "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100. - Barron's",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUDAtZTByeUxEVTBMcVVYZDhCNU5fYVFHQmhYNWVpQlZoMENBejBZcUd1M0p6NDdtTnh6UWswUUlNeUdkbjQwUHNFUjJ5UzJLQzJ2eEVBSU5KSmwwQzhqblRZcDgwdVBpdkUzN1hhZ01QZjBVYlFXandMVWRQRzNEdVUwTDJjX1NObktETQ?oc=5",
+   1,
+   "12/16 01:31"
   ]
  ],
  "avg_fh": null,
