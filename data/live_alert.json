@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T22:38+09:00",
+ "at": "2026-12-15T22:41+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -250,6 +250,10 @@
   ],
   [
    "news",
+   "nvidiatargetcutsexposeafunding"
+  ],
+  [
+   "news",
    "evercoreslashesnvidiatargetto1"
   ],
   [
@@ -411,12 +415,6 @@
  ],
  "night": [
   [
-   "Jefferies Cut Its Micron Target to $1,000. That Still Prices Micron at Just 4.9x Fiscal 2028 Earnings - TIKR.com",
-   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeEE4Y3BUVjUxdjkyRTgwbk9MZmZ1NTh3UmtpQ0RwSGhvWE5UNWdLVzJFWmZsUzVqN09PUFdMaml3VGhDVjc0ZXJ5RlowMFdBUEZYQnMyTkpFdGVaTDJ5aUVHU3hPS0RtRGpib3Aza09ieGJPX0VrUUhlc3ViMmN3RHBlUXBRWm5YUVZycll1OVdsQ0hPSVEtajZCWWdtbVRDbTJYUTd0OENZZnNPRENTMnJ2UmdGbk1QNjZoZncyTU5yNjA?oc=5",
-   3,
-   "12/15 20:38"
-  ],
-  [
    "Nvidia Shares Fall as Leadership and Export Risks Mount - Limapagi",
    "https://news.google.com/rss/articles/CBMickFVX3lxTE05YmM0RHpRN19NMVFsZklDYXh5VVRoREdkaFoxNnNXRVE2aEVnNy1Vdl9ZQm5ENGdOMldBUkVlQTRnZG04T2o4VnZCczJESjFLMXZVUnJxVkczc2h2b2ZFbEhsYktGRGhxYktCMEpLSGN4Zw?oc=5",
    7,
@@ -529,6 +527,12 @@
    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBERXJtX196Q29DaUFMdUxaRnRJVzhfYnpmRW56WERmODFXQnh6Rk42eVNyMVljRWFTaWg3cUVjN1l1OTc5aTZfY2RBTk5HM0ZHcVp3NG0tNlU?oc=5",
    1,
    "12/15 22:26"
+  ],
+  [
+   "Nvidia Target Cuts Expose a Funding Fault Line Running Through Its Cloud Customers - AD HOC NEWS",
+   "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMFFoemJoemtwQVJVb3FHUmpnVXI2eWtHMzZKWjdLRDJ5MnBsMm5LdHFHdDJYakhuUTVzQ1VFbUlZUk13SUpKMHZPM3pRZ0tldVdFOHpnVW9LWWxIeDlSQVpzaDExbXUxYlNqOWtVbXRvY3FidGtyQ0JMMmVzRmhEVW9hV2ZIUmRGTlF4ZjNFejMxMWE0Z3BnUHN1dGpqM09IVnRNbUYtdmlNR2FncVVqdUlaN2c3LXMtX2FCUTVTU3kwMmM0cVF0dmczOHUtVHo1RTF6LUFZeE40bm8tdmdSWmdqZDYtY3ZTQXc?oc=5",
+   8,
+   "12/15 22:41"
   ]
  ],
  "avg_fh": null,
