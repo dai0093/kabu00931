@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T05:02+09:00",
+ "at": "2026-12-16T05:05+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -558,6 +558,10 @@
   ],
   [
    "news",
+   "hsbcranksnvidia1stof2168stocks"
+  ],
+  [
+   "news",
    "nvidiapricetargetcutovergrowin"
   ],
   [
@@ -602,12 +606,6 @@
   ]
  ],
  "night": [
-  [
-   "Microsoft (NASDAQ:MSFT) Slumps As Worries Grow Over Its Big OpenAI Revenue - Kalkine Media",
-   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMVZYTFFEQTJ2UDNWX000azluTXdkRE5URDFteUZYNHRaUlJZLVV2WFBlaThYRHNVcWZTZi1iXzV2N3d1OWxndEY5SnJETFZ4VFRabURZWTdmM1gzTFBicENza0RNQXBUV1kxRU1WbTRFcV9SN0drZWstWGIxX20wcDJmV2xKNVFOZXpTdEpJaVNpY0dUT3M0TlBwam1nemZTUFJ5Y2szMWpsMVQ5T2I4Z1U2RzJ2QQ?oc=5",
-   6,
-   "12/16 02:15"
-  ],
   [
    "Alphabet: Nvidia's Woes May Slow Capex Growth For 2027 (Upgrade) (NASDAQ:GOOG) - Seeking Alpha",
    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV2xVcjBrUWQ2RExUbEtrXy1nYmt0dEVSOVd0WFZ6YnFfbzZXcEc4ODBhX3dsLWVxcG1tQTJuWExMcEZpT2k5VFNGSlZKYTBMbEVLWVh6WU1wNkp3a2lzRFFmdmxCbUVJMHFGSDRnRUJDRmJBSlBBcmd2RE1MUmNJdUgxTkV5bXp3WnRjYm8wOUdvMU1LNlNFUS1UUEcyeGktOHI4?oc=5",
@@ -721,6 +719,12 @@
    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ1dlUjJYRnNDS1hPY1V2enlTa1FxSkdfTU9yMy1iaE1QTS1Id2NJUzVuX0U0dEJ3T3ZySWV4VWZJZi05NDZ2MkVLSlJDWG1zZGxIeGJNcHRGSGhndndkTER2UklVNV9Hang2Z3YzS0lRenFldk42ak9IYThGVkVSMDJnMmRTZzJaSDk3SEh4VnFpMnNacldmZDVONHdDZ2dCdkdxZVhtdDEwWWp3b0I1a1BJWF9pWHFoQV9kWV9WWHBWTFRZTTltTmRLTUFQTzAzeWtF?oc=5",
    10,
    "12/16 04:55"
+  ],
+  [
+   "HSBC Ranks Nvidia 1st of 2,168 Stocks; Tesla Cut 20% - FourWeekMBA",
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxPODFDLTAxWjNHUm1lQXVqNUNKOWNDbm1KakpDX0pPdFU1dEFJM0JRNmtKSkFjMnhFaHctb2lIb1dKYXpSeHVYaTRNWkM0VFNuOVp1QXdCWTdtQU0yZm5ZUDgxelgxbGtzV2c3dXE3dmtha0JmNXNGem9xOThhRWU0MWxhYw?oc=5",
+   3,
+   "12/16 05:05"
   ]
  ],
  "avg_fh": null,
