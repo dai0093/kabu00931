@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T06:45+09:00",
+ "at": "2026-12-16T06:48+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -670,6 +670,10 @@
   ],
   [
    "news",
+   "nvidiasharesdown50almost29tril"
+  ],
+  [
+   "news",
    "chineseexecutiveshuweishaoresi"
   ],
   [
@@ -686,12 +690,6 @@
   ]
  ],
  "night": [
-  [
-   "Xiaomi's Rating Outlook Cut to Stable as Memory Costs and New-Venture Losses Cloud Earnings - AD HOC NEWS",
-   "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTUlJZkkwYlFxR1QwVlZGWEJaV2FpalN0bjJjVFlVZFRTZ0pDS2oyN1dKNDk3NVdyOHVNWFlYRjRpcG1vMHQ5cWxlbWhPNTdmUGdmWmE5R2RMUHUydFpGMkdnelpBQlI3Q2tDVDlDbFpwY2Z3YzdRTkN0T2MzQi1jS01US1E4M0kteU45Wl9JZzVBa1hFRDBDVk9IVGQ3TW4xdFhjb1NxSThzbm5SMXZtMmpMR2hXVkQ0SXd0c1ZGcmVLT0tiS1pFVnpoamtSZWM4aXBHalhhMVR5YVh4WDFsZGdPbXpOQTRiZzR6LU0yUXhfSHB5YXc?oc=5",
-   14,
-   "12/16 05:27"
-  ],
   [
    "Hold Your Breath and Hit Sell? Market Braces as Nvidia ( NVDA) Faces a Potential Plunge to $100 Mark - FXLeaders",
    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX0xmd2Rrb05hMXFVekFRbnRyRlRNcDh5ZnZucnFtR2lkME5SRGVqQjk4N0RlME1mV0J6a2lvUVdubm9zR0FjMDBTVUpTTkFIaXNMTDZ1OW5OTDJ0YlJpRGJBVzNjZFlXTTZiMkZEZ0dNOEgyaUVreG04Y1Q2aDgtMnBlT0lQaDFmaGdiNFBOYUdMbFpnUmtLazh1QzhmR1Nzd3cybDN6WGhWWnFvM2xVR0t2QzRNdkhqckR3TnFxZEdKdGRTeWF1eUdUZVhLc240bXlEUQ?oc=5",
@@ -805,6 +803,12 @@
    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03VmdVdlRtNTZabnFjUklkcVAwMC16RF9aeFl3bGlNb2xvV0ZtVXVTU1ZITkVaX0JqdjRSTWtiQ25rYnJIMFppSUpSQzEzMXFjaHN0VnhSSXY?oc=5",
    12,
    "12/16 06:39"
+  ],
+  [
+   "Nvidia shares down 50%, almost $2.9 trillion, from peak - Roya News English",
+   "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5vaTFNTnp4eS1CeUM4RVVrNURkeWlnckpyMkdyM1Vxdi1ReU5HREhlSjRtOGt1VzF3OTlLQVg3YzhjT1NrUDE3TQ?oc=5",
+   5,
+   "12/16 06:48"
   ]
  ],
  "avg_fh": null,
