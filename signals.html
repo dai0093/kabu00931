@@ -901,9 +901,10 @@ window.renderV2=()=>{
   const npre=pre.filter(x=>x[1]!=null&&x[2](x[1])).length;
   const clm=[['VIX ≥ 45 で翌日から低下',cr.vix!=null&&cr.vix_prev!=null&&cr.vix_prev>=45&&cr.vix<cr.vix_prev,`今 ${cr.vix??'—'}（前日 ${cr.vix_prev??'—'}）`],['日経1日 ≤ −5%',DF&&DF.today&&DF.today.nk1!=null&&DF.today.nk1<=-5,`今日 ${DF&&DF.today&&DF.today.nk1!=null?pc(DF.today.nk1,2):'—'}`],['社債20日 ≤ −2%',cr.hy20!=null&&cr.hy20<=-2,`今 ${cr.hy20!=null?pc(cr.hy20,2):'—'}`]];
   const nclm=clm.filter(x=>x[1]).length;
-  let dt='';if(FAN&&FAN.idx){Object.entries(FAN.idx).forEach(([nm,d])=>{const T=[...d.trough_days].sort((a,b)=>a-b),q=p=>T[Math.floor(p*(T.length-1))];const L=nm==='日経平均'?NKD:IXD&&IXD[nm];if(!L)return;const hk=Object.keys(L).sort(),ld=hk[hk.length-1],sc=L[ld]/d.last,t=Math.max(1,q(.5));dt+=`<div class="row"><span>${nm}</span><b style="color:#ffb84d">${md(bd(ld,t))}ごろ</b></div><div class="note">時期の幅：${md(bd(ld,Math.max(1,q(.25))))}〜${md(bd(ld,q(.75)))}。底の値の目安：下側（25%の線）の最安 ${f(Math.min(...d.q.p25)*sc)}（今から${pc((Math.min(...d.q.p25)*sc/L[ld]-1)*100,0)}）</div>`})}
-  if(SFN&&SFN.stocks)Object.entries(SFN.stocks).forEach(([nm,d])=>{dt+=`<div class="row"><span>${nm}</span><b style="color:#ffb84d">${md(bd(SFN.anchor,d.trough_day[1]))}ごろ ${f(d.trough_px[1])}円</b></div><div class="note">厳しめ ${f(d.trough_px[0])}円／軽め ${f(d.trough_px[2])}円</div>`});
-  el.innerHTML=`<div class="ttl"><span class="nm">② 暴落の合図とセリングクライマックスの日付</span><span class="tag" style="background:${npre>=2?'#ff5555':npre?'#e8b04b':'#3fb950'}">リーマン型 ${npre}/5</span></div>
+  let dt='<div class="note"><b>底の日付と値の一点予測は出しません。</b>11月の予測（過去11局面をなぞる方法）は、日経・3銘柄とも上に外れました（検証109：例の8/11が1997〜2002年に偏っていた）。代わりに、今と同じ下げの深さ・同じ長期の流れの日を全部集めた『この先の幅』を出します（検証110）。向き（上か下か）は時代で逆になり、予測出来ません。</div>';
+  if(FAN&&FAN.idx){Object.entries(FAN.idx).forEach(([nm,d])=>{const L=nm==='日経平均'?NKD:IXD&&IXD[nm];if(!L)return;const hk=Object.keys(L).sort(),ld=hk[hk.length-1],c=L[ld],sc=c/d.last,a=k=>d.q.p10[k]*sc,b=k=>d.q.p90[k]*sc;
+   dt+=`<div class="row"><span>${nm}（今 ${f(c)}）</span><b>60日後 ${f(a(60))}〜${f(b(60))}</b></div><div class="note">90%の例が入る幅。20日後 ${f(a(20))}〜${f(b(20))}・120日後 ${f(a(120))}〜${f(b(120))}（${d.n}例）</div>`})}
+  el.innerHTML=`<div class="ttl"><span class="nm">② 暴落の合図とこの先の幅</span><span class="tag" style="background:${npre>=2?'#ff5555':npre?'#e8b04b':'#3fb950'}">リーマン型 ${npre}/5</span></div>
   <div class="ttl" style="margin-top:6px"><span class="nm">防御の信号（今日）</span></div>
   ${Object.entries(fl).map(([n,v])=>`<div class="row"><span>${esc(n)}</span><b style="color:${v?'#ff5555':'#3fb950'}">${v?'点灯':'未点灯'}</b></div>`).join('')||'<div class="note">取得待ち</div>'}
   <div class="note">直近20営業日の最大点灯数で持ち高を決めます（防御方針C）。判定日 ${DD?esc(DD.asOf):'—'}（今日 ${Object.values(fl).filter(Boolean).length}本点灯）</div>
@@ -912,7 +913,7 @@ window.renderV2=()=>{
   <div class="ttl" style="margin-top:10px"><span class="nm">セリングクライマックスの目印（そろった日が頂点の候補）</span></div>
   ${clm.map(([n,ok,now])=>`<div class="row"><span>${n}</span><b style="color:${ok?'#ff5555':'var(--sub)'}">${ok?'点灯':'未'}</b></div><div class="note">${now}</div>`).join('')}
   <div class="note">点灯 ${nclm}/3。2つ以上そろった日に「今が頂点の候補」と判断します。</div>
-  <div class="ttl" style="margin-top:10px"><span class="nm">セリングクライマックスの日付（予測）</span></div>${dt}
+  <div class="ttl" style="margin-top:10px"><span class="nm">この先の幅（日付の一点予測はしない）</span></div>${dt}
   <div class="note">今日と同じ形の過去11局面から出した予測（検証91・93）。日付と値段をピンポイントで当てることは予測出来なかった側です。私の見方は2027年1〜3月（巨大IT企業の来年の投資計画が出る時期）。</div>`}catch(e){console.log('sigdate',e)}
  /* ③ 過去ショック */
  try{document.getElementById('shock').innerHTML=`<div class="ttl"><span class="nm">③ 過去のショックとの連動</span></div><div class="note">下の2つのグラフで、今回の日経を過去の暴落に重ねています。「暴落の型との比較」は高値6/25から重ねた実際の推移（時間の伸び縮みも可）、「今後1年の予測の幅」は今日と同じ形の過去11局面から出した幅です。2つが食い違うのは例の選び方の違いで、どちらが正しいかは予測出来なかった側です。形が最も近いのはリーマン前（2007年）でした（検証67・80）。</div>`}catch(e){}
