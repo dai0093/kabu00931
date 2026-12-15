@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T02:06+09:00",
+ "at": "2026-12-16T02:09+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -227,6 +227,10 @@
   [
    "news",
    "alibabaexecutivesfirmwasaclien"
+  ],
+  [
+   "news",
+   "anthropicsfirstlockupexpiratio"
   ],
   [
    "news",
@@ -519,12 +523,6 @@
  ],
  "night": [
   [
-   "Oracle stock price target cut to $160 by Stifel on conservative FY27 guide - Investing.com Canada",
-   "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeEVvdEVDTEVxTUxpdFBLV1JxQ0pGbURvTXk2ZGxoQUR6bUhFS2sxQ25KOGdmU2tEcnRpOFQxSTFId1ZsQUNOUnBnOWVGZG9US1lkX2c0UGVoOVhfZ3Y2ZWwtcjdrdGRmQjFuTzV0U1pva1F5WHFMVUhJdzRfLVlEajAxQ1NybFoxWEVIbkFkcmtmSTljbUxSU194RmJHSGx2TWJsYTdwSHRTRXZ5cTh1bl9sLWF6T1VBWGExdmRZeUNXbkpPVUZsV0dXa2VSQjg?oc=5",
-   1,
-   "12/15 23:13"
-  ],
-  [
    "Pullback in AI spending could drag US growth below zero, economist warns - Fox Business",
    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94SmhOdkNfNlVzYXZnTm9xTEstNW1fYTVYb0tDMmY0WlM2ODQyclhvdFFyckJzNzNQbUZmNzQ4d2NRcXd5Smd4MElzdzBVWlU2cUdqeVE0S25BbjA?oc=5",
    10,
@@ -637,6 +635,12 @@
    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd2lzRXFSXzl6dHJPY0pkYmVDZ2JqbTZ1a1hqUE1wSFVZVXRpcEJQQ2JrUV9qMVVqTDVWamtBa2lVVXFqZVViNjVqTGdNaTVSZ1dZM25OTXpTbWRONU95X1o2Vkp0T0JMR3hydXhJa1FhanExMWpJLXNGdFNSb1ZiRlpuSlhTSlRpY2hOVw?oc=5",
    2,
    "12/16 02:06"
+  ],
+  [
+   "Anthropic's First Lockup Expiration Passes Without a Selloff as Shares Hit Record - finance.biggo.com",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE82U0pvdkg4MnNfQ2J0Z2IzMXJOZHd4V2dlZE9PVjUyaDc1aGdYcHN2TFRMT1E2bGFVekpoWUVPZkoxT1pOcHhqVmJhYndROWVQcUpFUzctOUFaOWpzdkNwVXlDaUU1WWp3TkZoRVdZa3NyaVpJUFE?oc=5",
+   4,
+   "12/16 02:09"
   ]
  ],
  "avg_fh": null,
