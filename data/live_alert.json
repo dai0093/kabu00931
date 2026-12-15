@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T02:03+09:00",
+ "at": "2026-12-16T02:06+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -67,6 +67,10 @@
   [
    "news",
    "hepullshis900000401koutofstock"
+  ],
+  [
+   "news",
+   "sumitomotrustranksnvidia1stof9"
   ],
   [
    "news",
@@ -515,12 +519,6 @@
  ],
  "night": [
   [
-   "Oracle beats earnings estimates, but warns of ‘bumps along the way’ - Semafor",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYnRISTF4SW1xUmdtaVFqMXhrT3ZpeGZ1dVhSZU9yeV8xd21nWG81RkJXZzNlenQzdzNEUDNMRm1KcEVDVU5NVUg5MVdPamNTTEN6R25UYmZFeEtMNDh3OHVZNVE4SzN6WENKOVVrVTVVVGpCWXRWcDdHbU1kUlpka0Y2cHNJS2N6Tjc4VEV5QjlDNmdFczBKU2NNS2dmTVhOR0R6UkdiYUVNLWs?oc=5",
-   5,
-   "12/15 23:13"
-  ],
-  [
    "Oracle stock price target cut to $160 by Stifel on conservative FY27 guide - Investing.com Canada",
    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeEVvdEVDTEVxTUxpdFBLV1JxQ0pGbURvTXk2ZGxoQUR6bUhFS2sxQ25KOGdmU2tEcnRpOFQxSTFId1ZsQUNOUnBnOWVGZG9US1lkX2c0UGVoOVhfZ3Y2ZWwtcjdrdGRmQjFuTzV0U1pva1F5WHFMVUhJdzRfLVlEajAxQ1NybFoxWEVIbkFkcmtmSTljbUxSU194RmJHSGx2TWJsYTdwSHRTRXZ5cTh1bl9sLWF6T1VBWGExdmRZeUNXbkpPVUZsV0dXa2VSQjg?oc=5",
    1,
@@ -633,6 +631,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xMHdac04ySkxqaTlIZzQ5dXZtbmJERDkwU2UyVGdjVTh5NHlXdEtKMEVNaUJJUTVfS1JRdlhaRFJiU3FYMnZYeERjck5WRGF4ZFl1TzJ6aDB0ay1vY05VT3pIVmZtU1dxZFJXbEJmbWxxUzhmQlE?oc=5",
    4,
    "12/16 02:00"
+  ],
+  [
+   "Sumitomo Trust Ranks Nvidia 1st of 989 Stocks; AMD Cut 11% - FourWeekMBA",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd2lzRXFSXzl6dHJPY0pkYmVDZ2JqbTZ1a1hqUE1wSFVZVXRpcEJQQ2JrUV9qMVVqTDVWamtBa2lVVXFqZVViNjVqTGdNaTVSZ1dZM25OTXpTbWRONU95X1o2Vkp0T0JMR3hydXhJa1FhanExMWpJLXNGdFNSb1ZiRlpuSlhTSlRpY2hOVw?oc=5",
+   2,
+   "12/16 02:06"
   ]
  ],
  "avg_fh": null,
