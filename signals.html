@@ -143,6 +143,7 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 <div class="panel" id="guard"></div>
 <div class="panel" id="shock"></div>
 <div class="panel" id="crashcmp"></div>
+<div class="panel alert" id="fscore"></div>
 <div id="fan" hidden></div>
 <div id="stkfan" hidden></div>
 <div class="panel" id="half" data-fold></div>
@@ -1200,6 +1201,15 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
    <div class="note">更新 ${J.updatedAt.slice(5,16).replace('T',' ')}（引け後に採点）</div>`;
   el.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{open[d.dataset.c]=d.open}))}
  upd();setInterval(upd,300000)})();
+</script>
+<script>
+/* 予測の成績（data/forecast_score.json） */
+fetch('data/forecast_score.json?'+Date.now()).then(r=>r.json()).then(S=>{const e=document.getElementById('fscore');if(!e||!S.items)return;
+ const m=S.items.filter(x=>x.miss).length;e.className='panel'+(m?' alert':'');
+ e.innerHTML=`<div class="ttl"><span class="nm">予測の成績：${m?`${m}/${S.items.length} 外れ`:'範囲内'}</span></div>
+ <div class="note">11月に出した予測の幅に、実績が何日入ったか（毎日更新）。幅の外が続く予測は「外れ」とし、売買の判断には使いません。</div>
+ ${S.items.map(x=>`<div class="row"><span>${x.name}（${x.start.slice(5).replace('-','/')}起点・${x.n}日）</span><b class="${x.miss?'up':''}">${x.miss?'予測出来なかった':'予測出来た'}</b></div>
+ <div class="note">${x.band}の幅に入った日 ${x.inside}/${x.n}・上に外れ ${x.above}・下に外れ ${x.below}。最新 ${x.last[1].toLocaleString()}（予測の真ん中 ${x.last[2].toLocaleString()}、${((x.last[1]/x.last[2]-1)*100).toFixed(1)}%）</div>`).join('')}`;}).catch(()=>{});
 </script>
 </body>
 </html>
