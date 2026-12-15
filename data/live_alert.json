@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T19:50+09:00",
+ "at": "2026-12-15T19:54+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -206,6 +206,10 @@
   ],
   [
    "news",
+   "alibabaexecutivesfirmwasacusto"
+  ],
+  [
+   "news",
    "nvidiapricetargetcutto151bytop"
   ],
   [
@@ -286,12 +290,6 @@
   ]
  ],
  "night": [
-  [
-   "Susquehanna's Mehdi Hosseini Cut His Micron Target to $1,750. Today the Stock Is Rising 6% Anyway as JPMorgan Reportedly Sees 40%-Plus Memory Returns - 24/7 Wall St.",
-   "https://news.google.com/rss/articles/CBMilgJBVV95cUxQb2lCcVJNQVQtcDl0QU5aeXpaSWZMYXNZakRJOTZid1VVdnExSkc5eW80WWhxWGdBRnFjVUJNRUh1LVEwczBzS21lTkFaUzZYcjhZVXFIX2dvR25SVkZPa2p1OTZHZ3kxZmxJNlZxalJuM2c4SDF4Z2YwUHFUaGhxTHcwT2lSLURWZi1NbGZHdWZxVDdxOG5CQkxpbFdRTHpNYkhtTXhYSFluUm9zcTFjTXc3VlBTTjREZ0pxTWpOeTFzWGZJdzNoQndkRHBKN2Y1ZTBjemltVVZOeVFOQllfb3E0T1ZLRlBxbkR1Y0N4TWgxeE1sa3laMW92NlU1WDVCcVVqNFhxUjdvdjVTSmVULUdEVjBDQQ?oc=5",
-   2,
-   "12/14 23:59"
-  ],
   [
    "JPMorgan Sees AI Infrastructure Spending Peaking in 2027 - Limapagi",
    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UbW84N3E0em9mZUxTMDgzaEV3cDNyU21wVVIzY1U2aFd5WVFZZEFIbEZfTGxVSUVwZ0tFTnN1b0Q3MnZBSERHc01GN2EzM1dBNF92MURIX1JZUXBsWUVOV1lB?oc=5",
@@ -405,6 +403,12 @@
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOFhWOElENlZUcW5JNnoyVnFRZ283Ykc2aDhMTVNfSzUxOVN3RXUzX3lOa0FuNlpETW9RR1Q2dXlOdzNwS1Y5XzJpVmdtMXNrYjNnai1QMXFUR3hPbmJ3bkhKSFkwa3dnVDlNMHJ2TzRaNVEyNVk1SzY5LVFyckxTZUYzaUhQRWPSAYcBQVVfeXFMTlBGRVh6cm1zSlVfVXIxcU5Vdlp1ald6Vmdtc2FsUVg2ck9YcXg3WDhDa1c5NW5FcTd6aDZxUE9XYjk3Qk5QR21zQlljMzVWMFVSbnZFUzZnbTR2eE1FRmt0NUtkTXNQWi1jRV9BMC03MlE3V3lnOFZCTHJhTS15cDI2LWpJMlZZ?oc=5",
    3,
    "12/15 19:50"
+  ],
+  [
+   "Alibaba executive’s firm was a customer of alleged Nvidia smuggler: report (BABA) - Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYXJxcmNIa1pUNl9IZGNpMWlkTWwwY056ZjFib3hrZl9tc2g3TGp6LTAyUTliclY1U1ZQaVFBYUJjSUNMRk5xSjJxd2RzTXVGYWJ6QTh3SUZxamk2bW1mRFlpR2NrLVphUklFeG0wNEVFRjZQYlBBUzlKUWF3TU5aNG51RmlZVVpCb0hqU0dnN0RjZk5mRXFXLTRQZDJGcXlNSGc1THQ1cXNxSkc2LVgw?oc=5",
+   3,
+   "12/15 19:54"
   ]
  ],
  "avg_fh": null,
