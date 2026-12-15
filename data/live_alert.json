@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T22:19+09:00",
+ "at": "2026-12-15T22:22+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -199,6 +199,10 @@
   [
    "news",
    "below130asharenvidiatradesatle"
+  ],
+  [
+   "news",
+   "bankofamericasurveyfinds56expe"
   ],
   [
    "news",
@@ -403,12 +407,6 @@
  ],
  "night": [
   [
-   "Nvidia Stock Price Hits 19-Month Low as Market Cap Slips Below $3T - The Market Periodical",
-   "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZU9mcWlpR0dqQnNSdnFlSUN1T0NjdklwOWM2WkFSY1JtTDVDeWo4WFU0UXZuMF9vdmctQ1JXTDQ3OEp2WmMtTFZzMzczcmJGc0IyQzdDajNtWm1aeVdQTWk0c3FDZ25ZNHQyNXVydVZFYXhPcHRmdktyZzhRbGJRS2hscjI0NHN1WXgtUld0OUZmZTF3NGNTRUhPQmljMUtveE5BelhpSFBNRmpVcGc?oc=5",
-   8,
-   "12/15 20:38"
-  ],
-  [
    "Nvidia Shares Fall to Lowest Close Since May 2025 - cwibc.co.id",
    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KeTlTaXptSnJwSHhvYmFJek1iRUpmaWVDMXBwVjk2VERDT1JkR1U4eUQ2UklxclRqUTNVZmJZN2FUVEpPdzBCVnVBLWpJbVd1YUxTYmJqV0VOUnlnUmc?oc=5",
    3,
@@ -521,6 +519,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DdkNJMUJGQ203UTctdmFvNVBNVGE4eXFDaHhxby1yekRVNXdUZ090VENGOXlFdzBiLXhhaFV0bEZ4R2M4VjZ1MnpWa3VfOG1sNlhNbHFRYnJtaXczQllhajg1dDhoMmJzMnA4dFZxTy03ckxxMXc?oc=5",
    13,
    "12/15 22:19"
+  ],
+  [
+   "Bank of America Survey Finds 56% Expect AI Hyperscaler Capex Cut - www.tokenpost.com",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnUEZfV3VIX3hWeUtoeDZDRjhpMGZOZ0FtS1VsVnNXZnVmRDBRaldrRjUwS2xGY2JLVzFLT3V2Wkx0Q0V0UjVUX3VtNjVLaEx0cUJXRi1SbFlKdw?oc=5",
+   10,
+   "12/15 22:22"
   ]
  ],
  "avg_fh": null,
