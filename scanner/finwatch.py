@@ -250,6 +250,10 @@ try:
     target = 0.0 if sh >= 3 else 0.25 if sh >= 2 else 0.5 if sh >= 1 else 1.0
     _cd20 = ((out.get("credit") or {}).get("HYG") or {}).get("d20")
     _ccap = _cd20 is not None and _cd20 <= -2.0   # 検証44：社債(HYG÷IEF)20日≤−2%の間は0%
+    try:  # 検証111：社債が戻っても地銀株が戻っていなければ見せかけの戻り＝0%を続ける
+        import creditcheck; _fake = creditcheck.check()
+        if _fake.get("fake"): _ccap = True
+    except Exception as _e: _fake = {"err": str(_e)}
     if _ccap: target = 0.0
     stale_us = [x for x in stale if not x.endswith((".T", ".SS", ".HK"))]
     _sox5 = float((sx_s.iloc[-1] / sx_s.iloc[-6] - 1) * 100)
@@ -278,7 +282,7 @@ try:
     except Exception as _eb:
         _bt = {"error": repr(_eb)[:80]}
     dfn = {"asOf": _hist[-1]["date"], "updatedAt": datetime.now(JST).isoformat(timespec="minutes"), "provisional": bool(INTRA), "policy": "C", "target": target,
-           "score_today": _hist[-1]["score"], "hold10_max": sh, "hold_days": 20, "credit_cap": bool(_ccap), "credit_d20": _cd20, "rebound": _reb, "bottom": _bt, "history": _hist, "dbg_nk": {str(k.date()): round(float(v), 2) for k, v in nk_s.tail(8).items()}, "dbg_sox": {str(k.date()): round(float(v), 2) for k, v in sx_s.tail(6).items()}, "today": _today,
+           "score_today": _hist[-1]["score"], "hold10_max": sh, "hold_days": 20, "credit_cap": bool(_ccap), "credit_d20": _cd20, "credit_fake": _fake, "rebound": _reb, "bottom": _bt, "history": _hist, "dbg_nk": {str(k.date()): round(float(v), 2) for k, v in nk_s.tail(8).items()}, "dbg_sox": {str(k.date()): round(float(v), 2) for k, v in sx_s.tail(6).items()}, "today": _today,
            "note": ("米欧の一部が未更新（" + str(len(stale_us)) + "銘柄）。金融機関の信号が実際より弱く出ている可能性" if stale_us else "")}
     if (not INTRA) or (datetime.now(JST).hour*60+datetime.now(JST).minute >= 15*60+20):
         try:  # 分布予測の実測表示用（大引け後は速報モードでも書く）：日経の日々の終値（2年分）
