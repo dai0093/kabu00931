@@ -1,33 +1,34 @@
-"""検証110：下値の線（openlines_core）は、狙いどおりの割合で安値を内側に収めるか。5年・7銘柄、毎日その日より前のデータだけで計算。
-事前に決めた合格条件（2026-12-10、結果を見る前に固定。計算方法は1通りだけで、調整しない）：
- 銘柄ごとに ①80%の線の内側が74〜86% ②50%の線の内側が44〜56% ③2%以上高く始まった日だけでも80%の線の内側が72〜88%（30日以上ある時）。
- 3つとも満たした銘柄だけ画面に出す。参考として、幅を固定した場合（過去の下落率の80%点そのもの）との損失比較も出す。"""
-import json, sys
-import numpy as np, pandas as pd, yfinance as yf
-sys.path.insert(0, "scanner")
-from openlines_core import CODES, table, quant
-T = {}
-for c in CODES:
-    d = yf.download(f"{c}.T", period="5y", progress=False, auto_adjust=False)
-    d.columns = [x[0] if isinstance(x, tuple) else x for x in d.columns]; d.index = pd.to_datetime(d.index).tz_localize(None)
-    d = d[d.index < "2026-12-10"]; T[c] = table(d); print(c, CODES[c], len(d), d.index[0].date(), d.index[-1].date())
-R = []
-raw = pd.concat([t["drop"] for t in T.values()])
-for day in sorted(set().union(*[set(t.index) for t in T.values()])):
-    q = quant(T, day)
-    if not q: continue
-    p = raw[raw.index < day]; p = p[p.index >= sorted(p.index.unique())[-250:][0]]; fx = p.quantile(.8)
-    for c, t in T.items():
-        if day in t.index and t.at[day, "base"] > 0:
-            r = t.loc[day]; R.append((day, c, r["gap"], r["drop"], r["base"] * q[0], r["base"] * q[1], fx))
-W = pd.DataFrame(R, columns=["d", "c", "gap", "y", "l50", "l80", "fx"])
-pin = lambda y, f, q=.8: float(np.maximum(q * (y - f), (q - 1) * (y - f)).mean())
-out = {}
-for c in list(CODES) + ["全体"]:
-    w = W if c == "全体" else W[W.c == c]; g = w[w.gap >= 2]
-    a, b, e = (w.y <= w.l80).mean() * 100, (w.y <= w.l50).mean() * 100, (g.y <= g.l80).mean() * 100
-    ok = 74 <= a <= 86 and 44 <= b <= 56 and (len(g) < 30 or 72 <= e <= 88)
-    r6 = w[w.d >= w.d.max() - pd.Timedelta(days=182)]
-    print(f"{CODES.get(c, c)}：{len(w)}日 80%線の内側{a:.1f}% 50%線の内側{b:.1f}% ／2%以上高く始まった{len(g)}日 {e:.1f}% ／直近半年{(r6.y <= r6.l80).mean()*100:.1f}% ／損失 今回{pin(w.y,w.l80):.3f} 固定幅{pin(w.y,w.fx):.3f} → {'合格' if ok else '不合格'}")
-    if c != "全体": out[c] = {"ok": bool(ok), "n": len(w), "in80": round(a, 1), "in50": round(b, 1), "gap_n": len(g), "gap80": round(e, 1)}
-json.dump(out, open("data/openlines_check.json", "w"), ensure_ascii=False, indent=1)
+# 検証110：作り直す予測方法の検証。『今と同じ下げの深さ』の日を広く集め、長期の流れ（3年線の上か下か）で分ける。
+import yfinance as yf,pandas as pd,numpy as np
+def g(t):
+    d=yf.download(t,period="max",progress=False,auto_adjust=True)["Close"].squeeze().dropna();d.index=pd.to_datetime(d.index).tz_localize(None);return d
+H=[5,10,20,40,60,120]
+def build(s):
+    dd=(s/s.rolling(252).max()-1)*100;ma=s.rolling(750).mean();up=s>ma
+    F={h:(s.shift(-h)/s-1)*100 for h in H}
+    return pd.DataFrame({"dd":dd,"up":up,**{f"f{h}":F[h] for h in H}})
+for t,nm in (("^N225","日経平均"),("^SOX","SOX")):
+    s=g(t);B=build(s);now=B.iloc[-1];print(f"\n==== {nm}：今 高値から{now.dd:.1f}%・3年線の{'上' if now.up else '下'}")
+    sel=B[(B.dd<=now.dd+6)&(B.dd>=now.dd-6)].dropna(subset=["f60"])
+    for lab,m in (("3年線の上",sel.up),("3年線の下",~sel.up)):
+        x=sel[m];print(f"  {lab} {len(x)}日：60日後 中央値{x.f60.median():+.1f}%・10〜90% {x.f60.quantile(.1):+.1f}〜{x.f60.quantile(.9):+.1f}%・120日後 中央値{x.f120.median():+.1f}%")
+        print("    5年ごと60日後の中央値:",{y:round(x[x.index.year//5*5==y].f60.median(),1) for y in range(1975,2026,5) if (x.index.year//5*5==y).sum()>20})
+    # 5年区間を1つずつ外して作った幅（今と同じ流れの側だけ）に、外した区間の実績が入った割合
+    side=sel[sel.up==now.up];cov=[]
+    for y in range(1975,2026,5):
+        te=side[side.index.year//5*5==y];tr=side[side.index.year//5*5!=y]
+        if len(te)<20: continue
+        for h in (20,60):
+            lo,hi=tr[f"f{h}"].quantile(.1),tr[f"f{h}"].quantile(.9);c=((te[f"f{h}"]>=lo)&(te[f"f{h}"]<=hi)).mean()*100
+            cov.append((y,h,round(c)))
+    print("  区間を外した検証（80%の幅に入った割合、目標80%）：",cov)
+    # 11/20に新しい方法で出していたら
+    if nm=="日経平均":
+        a=s.index.get_indexer([pd.Timestamp("2026-11-20")])[0];B0=build(s.iloc[:a+1]);n0=B0.iloc[-1]
+        side0=B0[(B0.dd<=n0.dd+6)&(B0.dd>=n0.dd-6)&(B0.up==n0.up)]
+        P=[];ok=0;tot=0
+        for k in range(1,len(s)-a):
+            fk=(s.shift(-k)/s-1)*100;v=fk.reindex(side0.index).dropna()
+            lo,hi=np.percentile(v,10),np.percentile(v,90);act=(s.iloc[a+k]/s.iloc[a]-1)*100;tot+=1;ok+=lo<=act<=hi
+            P.append(f"{s.index[a+k].strftime('%m/%d')}:{act:+.1f}({lo:+.1f}〜{hi:+.1f})")
+        print(f"  11/20にこの方法で出していたら：80%の幅に入った日 {ok}/{tot}");print("   ",", ".join(P))
