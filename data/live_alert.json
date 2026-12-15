@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T01:56+09:00",
+ "at": "2026-12-16T02:00+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -298,6 +298,10 @@
   ],
   [
    "news",
+   "nvidiasharesslumpto2026lowas28"
+  ],
+  [
+   "news",
    "nvidiapartnersupermicrostepsup"
   ],
   [
@@ -511,12 +515,6 @@
  ],
  "night": [
   [
-   "Margin Debt Plunged As Semiconductor Stocks Crashed Amid Forced Selling Due To Sky-High Leverage - Seeking Alpha",
-   "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYVg4S1NOeXNTV0FZenZJSVJmNFdPXzhvRUJNSVlOcGJlWmxLUm1wa2tUYzQ0Qm5hdlJJLW1jVTdjWG9qQWZFS1ZuS2lrWHJQMXY0TzlZbzdmdjZuZFZDSHFaTXQ4VHdkSkxCN19MbEJOTkZleGU1bkNheE44X3RlaFplODM1TTluTnVkZkJ1MWF0OTJQSkxBMWg0eVdESUZ3ekdTRi1ZdUMtLTJVelJ4ZXI1bnpNLUgySDRqY1NjTFA5UWtORnZhVzNIWFJxbG8?oc=5",
-   8,
-   "12/15 23:13"
-  ],
-  [
    "Oracle beats earnings estimates, but warns of ‘bumps along the way’ - Semafor",
    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYnRISTF4SW1xUmdtaVFqMXhrT3ZpeGZ1dVhSZU9yeV8xd21nWG81RkJXZzNlenQzdzNEUDNMRm1KcEVDVU5NVUg5MVdPamNTTEN6R25UYmZFeEtMNDh3OHVZNVE4SzN6WENKOVVrVTVVVGpCWXRWcDdHbU1kUlpka0Y2cHNJS2N6Tjc4VEV5QjlDNmdFczBKU2NNS2dmTVhOR0R6UkdiYUVNLWs?oc=5",
    5,
@@ -629,6 +627,12 @@
    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RdUxEZ3oxeVc5b000R2FxczRaYzJEM05CS1RBcVNyMjM1Q3ZYcWEzWVlFWGlDazg1dFdYRVRiTXFmbmQ5N3BmSDZNNnYxaTV1ZlkyRW81d3JQeFd4Q2lrX2I3bzQ?oc=5",
    8,
    "12/16 01:53"
+  ],
+  [
+   "Nvidia Shares Slump to 2026 Low as $2.8 Trillion Wiped Out Since October - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xMHdac04ySkxqaTlIZzQ5dXZtbmJERDkwU2UyVGdjVTh5NHlXdEtKMEVNaUJJUTVfS1JRdlhaRFJiU3FYMnZYeERjck5WRGF4ZFl1TzJ6aDB0ay1vY05VT3pIVmZtU1dxZFJXbEJmbWxxUzhmQlE?oc=5",
+   4,
+   "12/16 02:00"
   ]
  ],
  "avg_fh": null,
