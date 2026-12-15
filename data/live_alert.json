@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T20:00+09:00",
+ "at": "2026-12-15T20:03+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -39,6 +39,10 @@
   [
    "news",
    "usindictschineseexecutiveforsm"
+  ],
+  [
+   "news",
+   "shuweisamshaochineseexecutiver"
   ],
   [
    "news",
@@ -299,12 +303,6 @@
  ],
  "night": [
   [
-   "Memory Stocks Extend Rally as JPMorgan Sees Earnings Resilience After Prices Peak - TradingKey",
-   "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMFdmRWJyOGxITXdaZWI0dFE0aFRLWnA4Rm9TNHdBUkRERlRTcndjQkVXamNNRjdRTjluMGRvVVFKbDVteWR6RXF2c3Y3TWM4VXNCWkRUV1RDTHlqeEI5Z0pnbk5POE51T2JQSDlzR2h0UGpBMk5idDJQMXluaTUxb1IxVzZCTmJfT3ZXeXIxRnYtWVJLVnV0ZlNNQnhidFdhLTlvV3BPVGs1dGxsaE55eTc0ZDZGRWpPYURuS0JRUzE0ZGlERjc3a0dpaw?oc=5",
-   2,
-   "12/15 00:21"
-  ],
-  [
    "Nvidia Shares Try To Steady Near 52-Week Low After 8% Weekly Plunge On Delayed Filing, China Probe Worries - International Business Times Australia",
    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU1lxS2RaVnBJLXVwYmhER3ZZQ3VFaVZJVWs5aEJHSEI0eF9WVC01N2NoN0ZoQjhnRWxLZlZzeTVHR2t0cWJRb3hMck5HbklwYm9HR2tUSXR1T0xLUEJLRTBxeVBpVTdGQVhwUE53SWtHV0QteS1jb2ZpZkwyTVVMSDVXMS1LVHJVTWc?oc=5",
    7,
@@ -417,6 +415,12 @@
    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbDM0NzY3eDFYMlhIeUN1WWZhQW13aklyam12UEV2em5VTXBKeS10ZkZlaVpqU1FDV1ZUbDh0Z1gtMWIwSEdhMHBvVllDYzlMeklpdlZJd3p6a0p6bzhCMkdyeTRVamhzTDd5eUtvRXpLS3ZSTldYS19aU3B1VXNEZUNoaHFncktPdm84NkJId1Uxall2aEVEX3pVR20xVkhCdDl1dDhzV3BUV0xydW9xdjhhZTNkQWpWd01mclRvaGlOQlpELXlHUWl2WDZIMU4zTU1obVhORnpWYUdFTmN2T1Qwci1rTnJHRF9TUzVR?oc=5",
    6,
    "12/15 20:00"
+  ],
+  [
+   "Shuwei Sam Shao: Chinese executive resigns from Jiangsu Lettall Electronic amid US Nvidia chip smuggling allegations | Hindustan Times - Hindustan Times",
+   "https://news.google.com/rss/articles/CBMilAJBVV95cUxPWG1jX19oM2JLbUF1U0xZLWZHNlhsWUNYZTE5SXlkRkswWEhfTDRNUlNCQ3l6ZEJJRDBCUHpVSlZaNkpZbkk0VHpCeVREZDBzb0txZDQweTJXT0Y4NjZldF9vRUpLN3pzNU54ODkwemlpdHRocGhIVXVhaXduZGdGbjNGLUlMQTNzV0VPSzFmMDJXb3QybmpkUlZnRzNGc2Vwc2plbXM0VzFmOG5NUWVXbFVUdnJjWE14QzB5dVZrYkdod3lSZ19BcDdVWW90VHN4WUgyVlhtTzdvU2UxNTU5aEJyZFZPbXhsRkF1V25PN0V3Qi1sNlN1STh4aEpiMVFEQXB1aTktd1VFRDBnbURJbEV1OW7SAZoCQVVfeXFMUDlYakhUVG16Y0hndmFkWU40ejlxc01PZWVpT1Q4RGc3aUd0eFNoNzJwYXhaSkM5Rl9LajktSjBFUmx3QWpCWEU3S1EwRzRsV1JnR0pOY01oc0RMTHZKUl9sWTNPbms3ZHBYQm9YYURVbGpuS3NCUlB0cXRUd25VUFRkMk1Saml3TWZ4eWlzYlBSVEFhWi13czRyckJRY3NyMUg1dlF1eDdYQ3RkbXVOdkZEbTVzQlR1aUlGMTN0aGVEc0hxNjZqdEdnYkh2Q1RTTEhpdkFROWh1aDJvS1ZaZlQzMW5pTVJ1TzV0UlpabklaVGtxdHNvSXg1YXdxUVlzMEpqZm81QTFWZXFvWXNXY1NBNmZfOF9rV3J3?oc=5",
+   8,
+   "12/15 20:03"
   ]
  ],
  "avg_fh": null,
