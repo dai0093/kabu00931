@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T20:22+09:00",
+ "at": "2026-12-15T20:25+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -214,6 +214,10 @@
   ],
   [
    "news",
+   "susquehannacutsmicrontargetto1"
+  ],
+  [
+   "news",
    "thesp500outlook2027recessionar"
   ],
   [
@@ -318,12 +322,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia revenue estimates cut as neocloud partners face financing woes: analyst - Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVUFUeXFIWDd4b25EYUJCMEFQdE5kWnNtN0sxZFNwQXU1TjdjNnpKZ0dlZVRBeUR2WHNLUGdzX0VqR3ZqdWNZQ1J4WnltcjExTTRJMGVhcnpiYlgwdjUxeWhYMnVOVElqd3JzWmhyRmo5TWpMYU5WYnBndlVtMEFiX21hVWtkQ0Y4NVBYTXNaQnhueUZZSUx5Y3dMNWpQSkkwaEhGWW9hSGg?oc=5",
-   0,
-   "12/15 00:46"
-  ],
   [
    "Opinion: Sandisk Is “a Trillion Dollar Company” in Quarters, Not Years, per @thelonginvest. The Math Needs Peak Prices to Last - TIKR.com",
    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZFdoT0pKcGJfS19CNHA1Z3RvaFRIcFBwN1B2WVRzZlVMYUZpLXRreExtTjhIZ3U2dlVDWUhidDFNdWJJSk9mRjNhalpUcml2Vzg3ZnhwOHc1M016MlUxemZKRmdud3hvTnM0OEo2a0JoZ3VDN3JuU2hNRlhidml1enB0U1BGTjZ3eUxnUWdsZzF0UF9pSTBFbWZtX3I1Q0t3bnJfWDBFTjdqZjZxT1J3ME1tQ29Rb0QycXJxd1RTUGVoQmVsa3BoV0NyZExDUjJNeEd4TVhGaWdQcGxiMmc?oc=5",
@@ -437,6 +435,12 @@
    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CVUdxYnc4NkszQ1lMQ2FtTUswa1QtNWl5SURta092RFAwMzFWQ083TTIxajlSTTh6SklaM21uUTE2c0o2UVkwNXlpZmNiTXprMUhv?oc=5",
    3,
    "12/15 20:19"
+  ],
+  [
+   "Susquehanna cuts Micron target to $1,750 from $2,000 and SanDisk to $275 from $340 on December 14, keeps Positive on both — AI Agent Update - Howl.Link",
+   "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5TU0p4SmhrbUhmTXRxT2dBYmE2VmstekY1THI0eTBoVkJMYVE3VUtneDc2OGxGdG9uOVFr?oc=5",
+   2,
+   "12/15 20:25"
   ]
  ],
  "avg_fh": null,
