@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T22:22+09:00",
+ "at": "2026-12-15T22:26+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -246,6 +246,10 @@
   ],
   [
    "news",
+   "jpmorganexecutivewarnsslowinga"
+  ],
+  [
+   "news",
    "evercoreslashesnvidiatargetto1"
   ],
   [
@@ -407,12 +411,6 @@
  ],
  "night": [
   [
-   "Nvidia Shares Fall to Lowest Close Since May 2025 - cwibc.co.id",
-   "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KeTlTaXptSnJwSHhvYmFJek1iRUpmaWVDMXBwVjk2VERDT1JkR1U4eUQ2UklxclRqUTNVZmJZN2FUVEpPdzBCVnVBLWpJbVd1YUxTYmJqV0VOUnlnUmc?oc=5",
-   3,
-   "12/15 20:38"
-  ],
-  [
    "Jefferies Cut Its Micron Target to $1,000. That Still Prices Micron at Just 4.9x Fiscal 2028 Earnings - TIKR.com",
    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeEE4Y3BUVjUxdjkyRTgwbk9MZmZ1NTh3UmtpQ0RwSGhvWE5UNWdLVzJFWmZsUzVqN09PUFdMaml3VGhDVjc0ZXJ5RlowMFdBUEZYQnMyTkpFdGVaTDJ5aUVHU3hPS0RtRGpib3Aza09ieGJPX0VrUUhlc3ViMmN3RHBlUXBRWm5YUVZycll1OVdsQ0hPSVEtajZCWWdtbVRDbTJYUTd0OENZZnNPRENTMnJ2UmdGbk1QNjZoZncyTU5yNjA?oc=5",
    3,
@@ -525,6 +523,12 @@
    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnUEZfV3VIX3hWeUtoeDZDRjhpMGZOZ0FtS1VsVnNXZnVmRDBRaldrRjUwS2xGY2JLVzFLT3V2Wkx0Q0V0UjVUX3VtNjVLaEx0cUJXRi1SbFlKdw?oc=5",
    10,
    "12/15 22:22"
+  ],
+  [
+   "JPMorgan executive warns slowing AI investment growth could pressure stock valuations - Cryptonews.net",
+   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBERXJtX196Q29DaUFMdUxaRnRJVzhfYnpmRW56WERmODFXQnh6Rk42eVNyMVljRWFTaWg3cUVjN1l1OTc5aTZfY2RBTk5HM0ZHcVp3NG0tNlU?oc=5",
+   1,
+   "12/15 22:26"
   ]
  ],
  "avg_fh": null,
