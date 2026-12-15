@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T02:12+09:00",
+ "at": "2026-12-16T02:15+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -354,6 +354,10 @@
   ],
   [
    "news",
+   "microsoftnasdaqmsftslumpsaswor"
+  ],
+  [
+   "news",
    "howtheusandnvidiaaretacklingai"
   ],
   [
@@ -371,6 +375,10 @@
   [
    "news",
    "nvidiapricetargetcutto151bytop"
+  ],
+  [
+   "news",
+   "dramchippricesforecasttofall12"
   ],
   [
    "news",
@@ -415,6 +423,10 @@
   [
    "news",
    "scotiabankranksnvidia1stof879s"
+  ],
+  [
+   "news",
+   "alphabetnvidiaswoesmayslowcape"
   ],
   [
    "news",
@@ -523,24 +535,6 @@
  ],
  "night": [
   [
-   "Pullback in AI spending could drag US growth below zero, economist warns - Fox Business",
-   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94SmhOdkNfNlVzYXZnTm9xTEstNW1fYTVYb0tDMmY0WlM2ODQyclhvdFFyckJzNzNQbUZmNzQ4d2NRcXd5Smd4MElzdzBVWlU2cUdqeVE0S25BbjA?oc=5",
-   10,
-   "12/15 23:13"
-  ],
-  [
-   "NVDA ALERT: Hagens Berman Updates NVIDIA Corporation (NASDAQ: NVDA) Investors After Delayed Form 10-Q Reveals Possible Material Export Fines, Multi-Agency Probes, and Restatement Risk Amid Securities Class Action - PR Newswire",
-   "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPeUI4U2VVbUR6LU45eWhMSENOVVRjamxidnJhX1ZWOV9PcnFjZ0x4aTV4dDlpRGgyTHZSZlI0NENGdmZpbW80bnEyemhuYnFIRFR6aFlKU1F0bkN4WWwzZ1pRX3FrSUtBdlJ4MG4xNWtLVmdZX2NhZWw0d2RjNC04R1FRR2t1bThvQ2ZCYUdONXFUNy13WWliTmNNcnlfWUZQVVNLZE43Vm9PWkZYcldFU2RDdVVLcG1vR3ZadTQzbGZxbWRjYzM5UFZvSExFSzdEMjVxU0tCV2RCaHl5N0wzMkZjY2VfWGJCckZWam10WE9abDFJNHZGNWNRejlNZ0cyX0YtM3hNRG8wMWxGXzVxNkdRY2dDcFdPdWxsblh4SXJ0bDgwNEJ4YmlEZkt5SXFLaUlzbzdxci03MmlhTUtvVjlKWTU1NEMzMlBLb2RsQXJQbmEzN25pMUNJZDVIMnhxSkQybmZSdUpjNWJteEJ1MlhRS2NUWkVVSlE?oc=5",
-   16,
-   "12/15 23:16"
-  ],
-  [
-   "'I Think This Stock Would Soar' if Jensen Huang Steps Aside as CEO, Says Jim Cramer. NVIDIA Has Tumbled 24% in a Month. Here's What It Means for a 65-Year-Old With $200,000 in NVIDIA - 24/7 Wall St.",
-   "https://news.google.com/rss/articles/CBMivgJBVV95cUxNWnNDdlA5M0xnTVJicUtPcXFmbXdZMDNkeTZNTmJEQkdCOGk4STF0VlNHemNoSVpSRWEzMy1VTld6UXh0X3FlUG84akIyZ21rQ0VGSUJKTUpSb2Rkbkl5RHN3alNDajRULVlfa3JPTUREd1FKTWQxSk9mc1F0dXhwU3NXd3RobzlmV2drX2NqZFVsd1hpTlJ5aWR0VERZU3VnSHYydHJCeG01N3VwWmdNbFFhVzliV2R3NEJ5SDVPUmw4TThFalFMZ2lNY3pfYW1ITUVTTGQzOFN5V0txWE5FVzVlaEVtZzkzRmJkQ1d1OTZuR0RjemdpbUpEYmVIY1Z1bGctYUlkOGhyZ2o2dlZ2M1VwR1FlODZtNTRWNXJ5T0h0LWEzbG5xMXBXVEVOT1J3ZmhELU9uZ2FlMnFZR1E?oc=5",
-   3,
-   "12/15 23:22"
-  ],
-  [
    "Alibaba executive's firm linked to companies in Nvidia chip smuggling probe: Report - Anadolu Ajansı",
    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1pBbklBaWJ1VlZXMC1NQURxNjV3aGFRRk0yYkJPcFpVVktKR0NydWswbTMzZDQzOGlJdkdVMTVDUk9hcEY5cDRuLVQ2S1BGa0lNY0lNaXJoQ0hpamdjREN5NWIzbS1JNHAxUHF1a0JkU0FrWlJ5V1RYazhqU1psQ2RxMGhCV0pUQzVTYkpYSXVkbko1ZV9RTmFYd3ZtZ3pEVFdDNXRoeDVBU21BckpJZW5FWVdQdUZZdEFQOHdkWQ?oc=5",
    4,
@@ -641,6 +635,24 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE82U0pvdkg4MnNfQ2J0Z2IzMXJOZHd4V2dlZE9PVjUyaDc1aGdYcHN2TFRMT1E2bGFVekpoWUVPZkoxT1pOcHhqVmJhYndROWVQcUpFUzctOUFaOWpzdkNwVXlDaUU1WWp3TkZoRVdZa3NyaVpJUFE?oc=5",
    4,
    "12/16 02:09"
+  ],
+  [
+   "Microsoft (NASDAQ:MSFT) Slumps As Worries Grow Over Its Big OpenAI Revenue - Kalkine Media",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMVZYTFFEQTJ2UDNWX000azluTXdkRE5URDFteUZYNHRaUlJZLVV2WFBlaThYRHNVcWZTZi1iXzV2N3d1OWxndEY5SnJETFZ4VFRabURZWTdmM1gzTFBicENza0RNQXBUV1kxRU1WbTRFcV9SN0drZWstWGIxX20wcDJmV2xKNVFOZXpTdEpJaVNpY0dUT3M0TlBwam1nemZTUFJ5Y2szMWpsMVQ5T2I4Z1U2RzJ2QQ?oc=5",
+   6,
+   "12/16 02:15"
+  ],
+  [
+   "Alphabet: Nvidia's Woes May Slow Capex Growth For 2027 (Upgrade) (NASDAQ:GOOG) - Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV2xVcjBrUWQ2RExUbEtrXy1nYmt0dEVSOVd0WFZ6YnFfbzZXcEc4ODBhX3dsLWVxcG1tQTJuWExMcEZpT2k5VFNGSlZKYTBMbEVLWVh6WU1wNkp3a2lzRFFmdmxCbUVJMHFGSDRnRUJDRmJBSlBBcmd2RE1MUmNJdUgxTkV5bXp3WnRjYm8wOUdvMU1LNlNFUS1UUEcyeGktOHI4?oc=5",
+   6,
+   "12/16 02:15"
+  ],
+  [
+   "DRAM chip prices forecast to fall 12% in 2028 and 30% in 2029: Omdia - Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNzNhM29wdWNObHhaYng0Z3lTUmRWZzFoQkM4cWtNY2wxNzZqOUFhQW5yVjBWaFYxSW5HdVBVX0V4YW93cXh5cVMtMlJmYXFvWmY0d2VBbUstOVp1TkM5MXhiSkhMbGtobU9lS0IwTEJRbDRKWDdxbDVjblRTRmlMZVVUb0ZQTERSWXRnaDd0aTRuMHlqa2RRZW9pQWtQTGJfQ053OGxlMFVjb2RzT1ZFbE1SbDM1X0NRUzhn?oc=5",
+   2,
+   "12/16 02:15"
   ]
  ],
  "avg_fh": null,
