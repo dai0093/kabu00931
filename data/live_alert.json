@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T21:00+09:00",
+ "at": "2026-12-15T21:03+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -127,6 +127,10 @@
   [
    "news",
    "nvidiapricetargetcutovergrowin"
+  ],
+  [
+   "news",
+   "memorychippricessettofallin202"
   ],
   [
    "news",
@@ -355,12 +359,6 @@
  ],
  "night": [
   [
-   "Alibaba Executive's Firm Was a Client of Alleged Nvidia Smuggler - Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFhtblRscU54Y2VhcE1yZUpRUmUweV9RQ3ByZTRIV1hnQWhXdFQ2OEJmaVBQQ2ZNVzI2MEs0SVNIRFFKa2ZUZFFmVTBxbDhrbkZsb0s4NUJwU1ZJZUNGcFo2dVV6cUJSSGtrNGN6SEhwT3JXdXhQUjZIY1dLM2MzY3plaERuekM1LWNQQkVmb2tUTDJoa05KZV9vYzFzVEJhbEdN?oc=5",
-   9,
-   "12/15 19:44"
-  ],
-  [
    "Slowing AI investment and capacity expansion create dual pressures! Omdia predicts that memory chip prices will begin to decline in 2028. - Moomoo",
    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWRuMnBZbGlKY3FJMDBWbmlFb2N0MVhiVFY3UVNvX19yZFloZG01QnJEaThLSU8wNUlqZFBVVHlzMnZrY3Znd1kycXNaS3NHaVU2eGZUeF9haXI3SHRLbGVVWkEyRzNlekhlVlUydHZDS3pZdk9JOWd6QUROcDJHZEd1VTJjdHl4Vl8xV0tMX2VIVmM4UlRIWVp3YTdhSG5PNmFZVF9Ba2gyY182WHNjOGtiOEdPUTg?oc=5",
    20,
@@ -473,6 +471,12 @@
    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa3B1VVhTOHNfZGZaLU5PbzN1UHgtVjVtRE1SUTBUYVpuaW5pbktBQ0RBeE8yamJodnF6UXVkbFZNX3JZTDRUMDNKcFJyM2EzSFFNcWVMeWtVNWRKUG9iN2xhSDFvOHBsUVVuMERvYTE3eklsM1Q0SEsyT3g1dHdWM21LcTRFUVVNcmREbkhyN0J5MUdxUlY2Sm1Vam5xeTNYMFRwNHpVUGJJa01YQnVQQzlrb21oZmVRUVE?oc=5",
    27,
    "12/15 21:00"
+  ],
+  [
+   "Memory chip prices set to fall in 2028 - Inshorts",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHBNa2Z2azFDNkdWRTJZM0wzeC1YWXBCUnJoamNKdk5UTG05djBYMmNtVlJpVldaQ0FzSkdkSzZubTRRZ3BmSkp0aXpkQ0tuWDJxYUNSaWpaTHliYUliNEZieGxDVTV2VXFqX3BHbk96bkYyRnpQQ0dxa2JZUy15Ymo5YmFONUdn?oc=5",
+   4,
+   "12/15 21:03"
   ]
  ],
  "avg_fh": null,
