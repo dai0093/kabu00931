@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T00:48+09:00",
+ "at": "2026-12-16T00:51+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -195,6 +195,10 @@
   [
    "news",
    "oraclestockpricetargetcutto160"
+  ],
+  [
+   "news",
+   "nvidiastockforecast2027wallstr"
   ],
   [
    "news",
@@ -491,12 +495,6 @@
  ],
  "night": [
   [
-   "Nvidia Target Cuts Expose a Funding Fault Line Running Through Its Cloud Customers - AD HOC NEWS",
-   "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMFFoemJoemtwQVJVb3FHUmpnVXI2eWtHMzZKWjdLRDJ5MnBsMm5LdHFHdDJYakhuUTVzQ1VFbUlZUk13SUpKMHZPM3pRZ0tldVdFOHpnVW9LWWxIeDlSQVpzaDExbXUxYlNqOWtVbXRvY3FidGtyQ0JMMmVzRmhEVW9hV2ZIUmRGTlF4ZjNFejMxMWE0Z3BnUHN1dGpqM09IVnRNbUYtdmlNR2FncVVqdUlaN2c3LXMtX2FCUTVTU3kwMmM0cVF0dmczOHUtVHo1RTF6LUFZeE40bm8tdmdSWmdqZDYtY3ZTQXc?oc=5",
-   8,
-   "12/15 22:41"
-  ],
-  [
    "Nvidia stock forecast 2027: Why did Bank of America cut its target 36% yet keep a buy rating? Guess how mu - The Economic Times",
    "https://news.google.com/rss/articles/CBMioAJBVV95cUxQUnczanBjNG5kVU1GaFc3NHRCYldhZzZqR185TGNDZzk2ZzQxd3dPOUphNXFCMnFfbGFZYVFXbXZILUk0bGQ5aUkyYmpDOWttMlA5U1I0VThMb2hNTklXR2ZnR1FBWjVSRmk4RWFqTEFHWVhjWFk4dnR6NENiUFpTcmFUNHBmYmVEZ0k1Z3dPTVBLZzA3TGVleHVrSHNIYUxXeDI3Q053Y1V1NG9ydmFWdWs0T2lFaVp6RG00dDZnZV80WGZWdTd1bTZZeTJuZlNEaWc5a3VIQ2FPZVVxWVlydmlaUXFhQ1JUSS1Bb0FyUkZ2SW41TXhRaXowT1VvTUJ1N2FxREJPRkkxbllmMWY2alByOXM3ZTViUkdDbGpmWmLSAaYCQVVfeXFMT1Ftd09Oc29JLWFnX1B0azk2cDZUREtOVHFpaDBOTXhIbW5QbE15ZlVQRHJKQ3JneGJaLVpCdndEbUtjT0F2Nm1uS205RUE3cjVzYUdtYU1wU2VESkhQZXRBcWJSQ0ZQZmpUbFBQMDZNdDI4ZGY3QmdoQ1ZLcG9tcGMzQVNMNmVIQ0NNZFlOamY2UWNNZVlIRjJoT1AwNi1FOGRQT2tycmFERFpxaEZaNy1ESnYzRTdIRkVWdmdYOVF1b1ROb0VTeDY2UXU4dTN6QXEzS2ZDTFJVLUQzajEwYV9mUTAwTXJ6NkJta1M5WTFTOU4yOFE0WFBFVm5RWDRReElEYVVZVFRPUHo2SzA2QVU0ejJQb3hsUnktVjZqaERrd2pSQVR3?oc=5",
    7,
@@ -609,6 +607,12 @@
    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZW1DTHZWZWF2MzVOU0Z1TkJ2NTltUXMzYzA2RThPczJYc09jTGZhcm9KeUo4TEdSclQ2R3RBRzBzR1hlbUZ0ZjBLSF9aMVJQSEtJZjNnOGZhOG9aT1FLSmc5d3dKdnpZTDdpUTYyNDZxZXlVck8xdzVmQmttemg4VFRWaFJ4Q19wYnF6YnVweHE1ejVZRGpaYUh6V0RoYlQ4bFBrRU4wNnBPdEtZZTFSNHhKMG5xTUpnczR3eFR5TXA?oc=5",
    6,
    "12/16 00:38"
+  ],
+  [
+   "Nvidia stock forecast 2027: Wall Street cuts targets as NVDA hits new lows - Beinsure",
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWVhRlJ6VDMxbC1rbkZjYktpQzhlTURKUzRKV1VaYmFWUHJlRkJjTDdrek80UGEwanlfdWM0UVh1OXN0bWhCMThiNHYzVmpoWHR4cVV6dmNSRTdSQmZTTHhJd2dlQV93S2pYTVZaMzZTeXkydGctMWdGcHMxMUlMMmpfbi05cVlSbUNMMUdsVWE1MFlzSHlOanQ2TXc5Vml6Z1E?oc=5",
+   3,
+   "12/16 00:51"
   ]
  ],
  "avg_fh": null,
