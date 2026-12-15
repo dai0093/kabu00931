@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T20:06+09:00",
+ "at": "2026-12-15T20:09+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -7,6 +7,10 @@
   [
    "news",
    "bankofamericacutsnvidianvdapri"
+  ],
+  [
+   "news",
+   "smuggledblackwellsareanirrelev"
   ],
   [
    "news",
@@ -303,12 +307,6 @@
  ],
  "night": [
   [
-   "Nvidia Shares Try To Steady Near 52-Week Low After 8% Weekly Plunge On Delayed Filing, China Probe Worries - International Business Times Australia",
-   "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU1lxS2RaVnBJLXVwYmhER3ZZQ3VFaVZJVWs5aEJHSEI0eF9WVC01N2NoN0ZoQjhnRWxLZlZzeTVHR2t0cWJRb3hMck5HbklwYm9HR2tUSXR1T0xLUEJLRTBxeVBpVTdGQVhwUE53SWtHV0QteS1jb2ZpZkwyTVVMSDVXMS1LVHJVTWc?oc=5",
-   7,
-   "12/15 00:24"
-  ],
-  [
    "Sandisk Has Plunged 71% From Its Peak — Can $94B in Contracts Shield It From a Memory Price Crash? - Benzinga",
    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMHJ5MVBxZ1Q3elBZZnU3Z19SWHF3YnFuaXd0YU85SDdMdm9JTG1hVDRMRGxCV19oa2ZiX25pYWFHbi1pQldvMVB2cjJXSGN6OEhtMVJaOU5qTW1DNjNsNlYxZFlnZzd3NWZLNkRoaHlsWU41dFhsSGgxeWMwaGlHb3ZzU083blRHd01BOVI1Y0c0SGlYcFd6OWRRc1RmcE9sWTlMSGJR?oc=5",
    8,
@@ -421,6 +419,12 @@
    "https://news.google.com/rss/articles/CBMilAJBVV95cUxPWG1jX19oM2JLbUF1U0xZLWZHNlhsWUNYZTE5SXlkRkswWEhfTDRNUlNCQ3l6ZEJJRDBCUHpVSlZaNkpZbkk0VHpCeVREZDBzb0txZDQweTJXT0Y4NjZldF9vRUpLN3pzNU54ODkwemlpdHRocGhIVXVhaXduZGdGbjNGLUlMQTNzV0VPSzFmMDJXb3QybmpkUlZnRzNGc2Vwc2plbXM0VzFmOG5NUWVXbFVUdnJjWE14QzB5dVZrYkdod3lSZ19BcDdVWW90VHN4WUgyVlhtTzdvU2UxNTU5aEJyZFZPbXhsRkF1V25PN0V3Qi1sNlN1STh4aEpiMVFEQXB1aTktd1VFRDBnbURJbEV1OW7SAZoCQVVfeXFMUDlYakhUVG16Y0hndmFkWU40ejlxc01PZWVpT1Q4RGc3aUd0eFNoNzJwYXhaSkM5Rl9LajktSjBFUmx3QWpCWEU3S1EwRzRsV1JnR0pOY01oc0RMTHZKUl9sWTNPbms3ZHBYQm9YYURVbGpuS3NCUlB0cXRUd25VUFRkMk1Saml3TWZ4eWlzYlBSVEFhWi13czRyckJRY3NyMUg1dlF1eDdYQ3RkbXVOdkZEbTVzQlR1aUlGMTN0aGVEc0hxNjZqdEdnYkh2Q1RTTEhpdkFROWh1aDJvS1ZaZlQzMW5pTVJ1TzV0UlpabklaVGtxdHNvSXg1YXdxUVlzMEpqZm81QTFWZXFvWXNXY1NBNmZfOF9rV3J3?oc=5",
    8,
    "12/15 20:03"
+  ],
+  [
+   "Smuggled Blackwells Are an “Irrelevant Amount of Compute,” Says Gavin Baker. Nvidia’s Bigger Problem Is Washington - TIKR.com",
+   "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWF9tVTBDanphZmlIRVYzRVduQVpvNDFRZnM5SW1SakFnX2NXdV9KZGNDeTloUlJ5akdKRjI1emdkTXhlaDQ4Sl9uVlpBME1HVEtKU05kYVB5WHMyemlwcnVsUHJocUlrX05hNEc4ZWNGRF91MF83RkY0cWFjY0QwVjQxU0pCX3NfUGwzSXUxV0doTXE1ZVJ6UTFyOUl4VEU2LUhTWmpxdE9rY3VsWjUtWWZiRHB4WFd3Q3hGdGVHZVZFWjVlOVpad01qUFhHT2I4dmN6SXhFSTBlUUJBdFh2R1k5MjJFWUdvVWc0R2w5SWpVMWVGbWJoQTMybHMxY1FIaDZXdkw5Zw?oc=5",
+   2,
+   "12/15 20:09"
   ]
  ],
  "avg_fh": null,
