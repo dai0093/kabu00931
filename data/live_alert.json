@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T22:16+09:00",
+ "at": "2026-12-15T22:19+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -31,6 +31,10 @@
   [
    "news",
    "micronsstockmaybeheadingforano"
+  ],
+  [
+   "news",
+   "bankofamericasurveyshows56offu"
   ],
   [
    "news",
@@ -399,12 +403,6 @@
  ],
  "night": [
   [
-   "Susquehanna cuts Micron target to $1,750 from $2,000 and SanDisk to $275 from $340 on December 14, keeps Positive on both — AI Agent Update - Howl.Link",
-   "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5TU0p4SmhrbUhmTXRxT2dBYmE2VmstekY1THI0eTBoVkJMYVE3VUtneDc2OGxGdG9uOVFr?oc=5",
-   2,
-   "12/15 20:25"
-  ],
-  [
    "Nvidia Stock Price Hits 19-Month Low as Market Cap Slips Below $3T - The Market Periodical",
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZU9mcWlpR0dqQnNSdnFlSUN1T0NjdklwOWM2WkFSY1JtTDVDeWo4WFU0UXZuMF9vdmctQ1JXTDQ3OEp2WmMtTFZzMzczcmJGc0IyQzdDajNtWm1aeVdQTWk0c3FDZ25ZNHQyNXVydVZFYXhPcHRmdktyZzhRbGJRS2hscjI0NHN1WXgtUld0OUZmZTF3NGNTRUhPQmljMUtveE5BelhpSFBNRmpVcGc?oc=5",
    8,
@@ -517,6 +515,12 @@
    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSFRNeDFrTG1NMnlDNWhUSnZEMWxPM2Q2Yy1RN1h3N3FOczZpT1IydDAzaVFSeS1hSVZyM1RiRWxaUjc4UjVyM0FjVVZuVkJ2OTRBZTI3bmhzczk2Q3NqTk1EajJKYWhFbzllWW1zNk1HbW5JNzgySVlUc3A2eTE4aVJCVnpwNkFXMkdNbF9hbzhvYV9oeEhQc2pDQVVmc3RqVGFGQ1VLZHpYalJpYTBCSkdLZTNScnFfUUdvNzJpQVZIdmF5cklXMXdBWHE?oc=5",
    6,
    "12/15 22:13"
+  ],
+  [
+   "Bank of America survey shows 56% of fund managers expect an AI capex cut - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DdkNJMUJGQ203UTctdmFvNVBNVGE4eXFDaHhxby1yekRVNXdUZ090VENGOXlFdzBiLXhhaFV0bEZ4R2M4VjZ1MnpWa3VfOG1sNlhNbHFRYnJtaXczQllhajg1dDhoMmJzMnA4dFZxTy03ckxxMXc?oc=5",
+   13,
+   "12/15 22:19"
   ]
  ],
  "avg_fh": null,
