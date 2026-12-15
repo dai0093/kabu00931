@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T03:56+09:00",
+ "at": "2026-12-16T03:59+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -494,6 +494,10 @@
   ],
   [
    "news",
+   "oraclejumps11ascloudinfrastruc"
+  ],
+  [
+   "news",
    "anthropicsharesfall4aheadof37b"
   ],
   [
@@ -574,12 +578,6 @@
   ]
  ],
  "night": [
-  [
-   "Jamie Dimon: JPMorgan Has “Walked Away From a Lot of Data Center Deals.” Its Bank-Stock Slump Looks Misplaced - TIKR.com",
-   "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcFRvN3BKV0ZBOEFleE12NlpSM1IwVGpkOU9FcWRIZkpVYVdscnE0cmd2ZndZdWIwYl9TODVhWXZvQWsyMjc3MmEzblVhQTB6ZVhsZFU1Zi1ES0g0Z09UV2tVSDNXcGFnallqaE12SGZuZXlmdHRzcnZrUE5BRlV3Mlo1WUl1RTF2TkRIYm02d3YwN1Z5YmN6S1N0WGJNNzVXX0hqekxfTzlPU3Viam1HdVJzVkowblhmZ0haeC1WdmlIM2NEOVREdVlRbw?oc=5",
-   1,
-   "12/16 00:54"
-  ],
   [
    "Nvidia price prediction: Shay Boloor says NVDA needs to bounce; 50-month SMA held nearly every selloff since 2013 - Traders Union",
    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQczN2TE5FdW5FUnVyWW9TeHRPNlBCOGRpWEVZRFRIenhfdlZweHRTWG8yWEtsZnFkT1ZidVBHenpIaS1Fc1RrVDdKX2tJTlNXaVF0RERfTGRVT0NtYmhhMnFaSFd4OWpTbjBWY2c1dU54YWpuUDNyamY2cEdPN1Bqdks1NlBzTXdUYUE?oc=5",
@@ -693,6 +691,12 @@
    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSGMxdUJTRGxaZVR2NEtCY1NTcXNoazdjY0pKVGwtQ2oxZWk3blhBbUwxS19QalU0N1FTX1RUOF9DN3pwUE9UbWo4YjNwbjF1MGxudGRCaEdQdlNjYk9VTmN1bFJvdnlwYTJPbWw4Nm1QNEtKdXFoSGNnTExtOG52bzJfNWZ5c2xOdFE?oc=5",
    3,
    "12/16 03:40"
+  ],
+  [
+   "Oracle Jumps 11% as Cloud Infrastructure Revenue Surges 146%, Even as the Market Falls. The Stock Is Still Down 43% This Year - 24/7 Wall St.",
+   "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSXE5NkFhcEpMSVhsbEFXX19WSVhWYTNyREdVZjNyUEpFM2JpMExlSU81MjJPemd4ZmwtREFEcWJSeEJod29uT200YVg5TlJ6ZXV3akstblQ4Mkw4dFBSVlB1LVgyQS1ZRUxsVGUtc3JuWTg3OVZiU1NrTEZQSGRyS0FBUHk1d1d5QlhtNGFQdUlvckFpaFdBV0ZwTEo4NEhtcDRXZ2pkdTQ1dVI5cUpSdDdNcW9ybnVNb0JWel9FQ2tVbEpYYUFueFBjRnhaYU1PbDdRR0MyWjB6S1RTdmE4T05MdVMzYk1tcGdMLXJCdk1hODJVZkFZ?oc=5",
+   5,
+   "12/16 03:59"
   ]
  ],
  "avg_fh": null,
