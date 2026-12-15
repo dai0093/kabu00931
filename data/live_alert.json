@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T21:06+09:00",
+ "at": "2026-12-15T21:09+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -91,6 +91,10 @@
   [
    "news",
    "nvidiafacescallstocut2027reven"
+  ],
+  [
+   "news",
+   "asiastocksfellasnvidiapausedso"
   ],
   [
    "news",
@@ -230,6 +234,10 @@
   ],
   [
    "news",
+   "daxfalls066atmiddayasaiconcern"
+  ],
+  [
+   "news",
    "thesp500outlook2027recessionar"
   ],
   [
@@ -359,18 +367,6 @@
  ],
  "night": [
   [
-   "Slowing AI investment and capacity expansion create dual pressures! Omdia predicts that memory chip prices will begin to decline in 2028. - Moomoo",
-   "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWRuMnBZbGlKY3FJMDBWbmlFb2N0MVhiVFY3UVNvX19yZFloZG01QnJEaThLSU8wNUlqZFBVVHlzMnZrY3Znd1kycXNaS3NHaVU2eGZUeF9haXI3SHRLbGVVWkEyRzNlekhlVlUydHZDS3pZdk9JOWd6QUROcDJHZEd1VTJjdHl4Vl8xV0tMX2VIVmM4UlRIWVp3YTdhSG5PNmFZVF9Ba2gyY182WHNjOGtiOEdPUTg?oc=5",
-   20,
-   "12/15 19:44"
-  ],
-  [
-   "How the US and Nvidia are tackling AI chip smuggling to China - DW.com",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOFhWOElENlZUcW5JNnoyVnFRZ283Ykc2aDhMTVNfSzUxOVN3RXUzX3lOa0FuNlpETW9RR1Q2dXlOdzNwS1Y5XzJpVmdtMXNrYjNnai1QMXFUR3hPbmJ3bkhKSFkwa3dnVDlNMHJ2TzRaNVEyNVk1SzY5LVFyckxTZUYzaUhQRWPSAYcBQVVfeXFMTlBGRVh6cm1zSlVfVXIxcU5Vdlp1ald6Vmdtc2FsUVg2ck9YcXg3WDhDa1c5NW5FcTd6aDZxUE9XYjk3Qk5QR21zQlljMzVWMFVSbnZFUzZnbTR2eE1FRmt0NUtkTXNQWi1jRV9BMC03MlE3V3lnOFZCTHJhTS15cDI2LWpJMlZZ?oc=5",
-   3,
-   "12/15 19:50"
-  ],
-  [
    "Alibaba executive’s firm was a customer of alleged Nvidia smuggler: report (BABA) - Seeking Alpha",
    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYXJxcmNIa1pUNl9IZGNpMWlkTWwwY056ZjFib3hrZl9tc2g3TGp6LTAyUTliclY1U1ZQaVFBYUJjSUNMRk5xSjJxd2RzTXVGYWJ6QTh3SUZxamk2bW1mRFlpR2NrLVphUklFeG0wNEVFRjZQYlBBUzlKUWF3TU5aNG51RmlZVVpCb0hqU0dnN0RjZk5mRXFXLTRQZDJGcXlNSGc1THQ1cXNxSkc2LVgw?oc=5",
    3,
@@ -477,6 +473,18 @@
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHBNa2Z2azFDNkdWRTJZM0wzeC1YWXBCUnJoamNKdk5UTG05djBYMmNtVlJpVldaQ0FzSkdkSzZubTRRZ3BmSkp0aXpkQ0tuWDJxYUNSaWpaTHliYUliNEZieGxDVTV2VXFqX3BHbk96bkYyRnpQQ0dxa2JZUy15Ymo5YmFONUdn?oc=5",
    4,
    "12/15 21:03"
+  ],
+  [
+   "Asia Stocks Fell As Nvidia Paused Some AI Chip Shipments To China - Finimize",
+   "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOGV5ZWt3SXJJdU9wVU1PcjlKdkZMbU5weUxuNWEwaEZxQVl1bXN3LWh6eUw1YXJNOURUWVk2N05oLTVMaHo3WUgwVFJ1V2tNajhvaU9qbnJBQ09ReVVYMGpVSHNrX3lSaDFwcUlwendGX0Nfa2lKalRPM21uejY4OFBxNUpnSlhxdGlTRllCOEtiU3U5QVRFMU1n?oc=5",
+   14,
+   "12/15 21:09"
+  ],
+  [
+   "DAX Falls 0.66% at Midday as AI Concerns Weigh on Stocks - AD HOC NEWS",
+   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNVZfUmNsYVg2bnRRLVVVb04tNUhGbVBuNnRLOFMtU0VjQjlTN0pvZlNKS3Q3M0VaTEljdDZpS0xxY2E4Y3psLVd3Zk9ET3BnQ2NKdHcweEE3ZkNLdG9HSmdQbVZjbFIzZEhDSnJ4dnRIcXlaUmt6cDBJWjNFTUNVaHVTTU9JM1FoZUhYNGdmdG1kMWhqeHBkd3RxTmRVLURtMVN0NlU4cjdvZzNoc3ZHWG1ZaTlEM2xYLWV0b1FNUFdfZ1U?oc=5",
+   6,
+   "12/15 21:09"
   ]
  ],
  "avg_fh": null,
