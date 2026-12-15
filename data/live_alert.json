@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T23:41+09:00",
+ "at": "2026-12-15T23:45+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -59,6 +59,10 @@
   [
    "news",
    "shuweisamshaochineseexecutiver"
+  ],
+  [
+   "news",
+   "explainedhowaonemillisecondtes"
   ],
   [
    "news",
@@ -463,12 +467,6 @@
  ],
  "night": [
   [
-   "Micron's Stock May Be Heading For Another Post-Earnings Plunge (NASDAQ:MU) - Seeking Alpha",
-   "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTVKcVNGcHE0UDF5WFpNRzdGZFlpY0oyaXNfRzlWazdFQTVLR3V0TTB0SXJwVkZ1cUU1bFgzZTBlMktUc1B6X3FVS1NBRlBKX19tNkhUZFIxSzVLd1NZekJoRGcxa0JUcm5KUG5kWk1US01rVG4tc2c2ZG4xVkJTeEViaGMyeVgwckhYMjlJUTJ2T3pXcll1ek1hVEh1SkhWS2JEUQ?oc=5",
-   9,
-   "12/15 21:35"
-  ],
-  [
    "Micron Stock’s New Resilience Defies Memory Warning - Barron's",
    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MMk1KcGpXZHRDYUlUUERtb3huRERvMy1wMk9xbkpwdnhYZDlDT2xNWFdaM2dDbzY3M0tEVUFxRHBWLS1mazJSODlUcTNHNGlyQXUtdEhUNmR6Mk9JQW4wLWs5Z2pPYWljS2d1M21nbjJOX213Sm1Qc2E4OXN2dw?oc=5",
    2,
@@ -581,6 +579,12 @@
    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVzlJbmZXa2pXSXFsU3g3OVhxbXhUal9VNnNDeS13bFVDd1R1NXpwaWd6am5BZ2lRMW83d0hXN3dmNzVFZHNXc2kwSGVFd2d1VXdkRWo1OTdYWXN4VG5vM19OXzZ0ZDh0YkRVbHV0LVlVSDl3RUJlRHh3ME4weVRTeUI1M1h2TlVUaDNtSko1ZVZuaWNyeTZ4ZVBDU2pNenVZa3E1ZkNtSXAxdm11TUJ0VUZpdXZkOFNKWjBCdDhmQXQ1VzQ?oc=5",
    1,
    "12/15 23:38"
+  ],
+  [
+   "Explained: How A 'One-Millisecond Test' Could Stop Nvidia AI Chips From Being Smuggled To China - NDTV",
+   "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTnVjR2dKQmprTDRFOG9qcHo4N19KblZyLU9Da3k4R1poWnRPNEY0NTBYMUxkSHZvYUlzb3FueVFWSTNiUXlzRWlCR2NMZlRXamxDUXgtUWtibXh2TXU0NEp4VjFfZWNoOVF1Rm5Ud0x1ME5CVFJnN3EzM3Nia1FXVHVhN0ZBaVZqWV9HMHdZakVTcTQtMEg4TFFpSjNzWGI0SER1cFlIV0tGbnBveFRuUUEyNmdjMHV3YlhMb2hucmQ4US1pNVl0OW9R0gHSAUFVX3lxTFBZOFZsY2M2dE9BeXZFSGxSOXV3T3VkLXdZWE1OdkpJd1VnODBPdjA5TWdxMkxMMmJXRVlfYjZKeENkaFdMZmRLVUFoNkc5LXVydEVfRWhkclRSck9mTi1mOEp4a0JRM05ySm0wS0ZSazlhY0dtVUg1Z0pwMTRQd3Y1M0RKUmxRZi1NN003M2lzR0hWaDhwbFBzdWlvTUhURENUU25sVjNVVlFBLV9UZDloM0tsUnhhby04RHdUdGNnUTc3U3lPZjdZSERuNzVkMGpHUQ?oc=5",
+   15,
+   "12/15 23:45"
   ]
  ],
  "avg_fh": null,
