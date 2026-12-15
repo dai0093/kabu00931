@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T21:32+09:00",
+ "at": "2026-12-15T21:35+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -27,6 +27,10 @@
   [
    "news",
    "anthropicsharesfallas303millio"
+  ],
+  [
+   "news",
+   "micronsstockmaybeheadingforano"
   ],
   [
    "news",
@@ -183,6 +187,10 @@
   [
    "news",
    "nvidiastockhits52weeklowwhytwo"
+  ],
+  [
+   "news",
+   "below130asharenvidiatradesatle"
   ],
   [
    "news",
@@ -379,18 +387,6 @@
  ],
  "night": [
   [
-   "Shuwei Sam Shao: Chinese executive resigns from Jiangsu Lettall Electronic amid US Nvidia chip smuggling allegations | Hindustan Times - Hindustan Times",
-   "https://news.google.com/rss/articles/CBMilAJBVV95cUxPWG1jX19oM2JLbUF1U0xZLWZHNlhsWUNYZTE5SXlkRkswWEhfTDRNUlNCQ3l6ZEJJRDBCUHpVSlZaNkpZbkk0VHpCeVREZDBzb0txZDQweTJXT0Y4NjZldF9vRUpLN3pzNU54ODkwemlpdHRocGhIVXVhaXduZGdGbjNGLUlMQTNzV0VPSzFmMDJXb3QybmpkUlZnRzNGc2Vwc2plbXM0VzFmOG5NUWVXbFVUdnJjWE14QzB5dVZrYkdod3lSZ19BcDdVWW90VHN4WUgyVlhtTzdvU2UxNTU5aEJyZFZPbXhsRkF1V25PN0V3Qi1sNlN1STh4aEpiMVFEQXB1aTktd1VFRDBnbURJbEV1OW7SAZoCQVVfeXFMUDlYakhUVG16Y0hndmFkWU40ejlxc01PZWVpT1Q4RGc3aUd0eFNoNzJwYXhaSkM5Rl9LajktSjBFUmx3QWpCWEU3S1EwRzRsV1JnR0pOY01oc0RMTHZKUl9sWTNPbms3ZHBYQm9YYURVbGpuS3NCUlB0cXRUd25VUFRkMk1Saml3TWZ4eWlzYlBSVEFhWi13czRyckJRY3NyMUg1dlF1eDdYQ3RkbXVOdkZEbTVzQlR1aUlGMTN0aGVEc0hxNjZqdEdnYkh2Q1RTTEhpdkFROWh1aDJvS1ZaZlQzMW5pTVJ1TzV0UlpabklaVGtxdHNvSXg1YXdxUVlzMEpqZm81QTFWZXFvWXNXY1NBNmZfOF9rV3J3?oc=5",
-   8,
-   "12/15 20:03"
-  ],
-  [
-   "Smuggled Blackwells Are an “Irrelevant Amount of Compute,” Says Gavin Baker. Nvidia’s Bigger Problem Is Washington - TIKR.com",
-   "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWF9tVTBDanphZmlIRVYzRVduQVpvNDFRZnM5SW1SakFnX2NXdV9KZGNDeTloUlJ5akdKRjI1emdkTXhlaDQ4Sl9uVlpBME1HVEtKU05kYVB5WHMyemlwcnVsUHJocUlrX05hNEc4ZWNGRF91MF83RkY0cWFjY0QwVjQxU0pCX3NfUGwzSXUxV0doTXE1ZVJ6UTFyOUl4VEU2LUhTWmpxdE9rY3VsWjUtWWZiRHB4WFd3Q3hGdGVHZVZFWjVlOVpad01qUFhHT2I4dmN6SXhFSTBlUUJBdFh2R1k5MjJFWUdvVWc0R2w5SWpVMWVGbWJoQTMybHMxY1FIaDZXdkw5Zw?oc=5",
-   2,
-   "12/15 20:09"
-  ],
-  [
    "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny - Northern Public Radio",
    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRXJSMDNNaGI0eUFYMDNMRkJHanE1Ul9Zam5UelFvSV9uU2hHdmxEZzlwYWJDc1lOUTZHLXdGZXlUY0NseTBoMkc1MUx2VlRKb3pGX1JYN3gtY3FSQkhtRFIyeDBIdVNkLUluLXV3ZHl2VjUtTDdaLWRaYnN4WEdndTdTVDV6cC1MalBGdUptTE5oVUdESFJTTnpwVF83LXZPUDhJU2FsckNkSEU4U1p0dVZfd1c4bWZscXFwVw?oc=5",
    0,
@@ -497,6 +493,18 @@
    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOckNEaUdUbzFYejd4YUZCWWxoRkZXZERrMHVVTnBDTjVGZ240WEI0RmdxbjBXOEtYLTlmUTl4SWdGanBDeXVNMFJ5UnFRejlCQmRyWjNwTzRkQXVHTVJ5R1ZIRjZzZFFtcWd6QkRnT1JaQ2dOeDJLdkxNNDBjNXloX0Z3cFgtYmRLMjdhVmczWFMzeVZaNnlobTJmS1gzZnAzXzZj?oc=5",
    24,
    "12/15 21:32"
+  ],
+  [
+   "Below $130 a Share, Nvidia Trades at “Less Than 10 Times Next Year’s” Earnings. What’s Priced In? - TIKR.com",
+   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUXNiTHZ6eDVHTkt3T1A1ZE0wbFV2M1doMkZTX0pBM1JlWXRJOVBHaHhBRUp0dmI4X3VsMzZXaW5tRFBlVkZMU2VDUlRHdzdQUTdfREhjOC1rRXgzU1c3ZUJuQjV5TE9FcS00a3ViTHNCNTdrUWtjMFA2bEhTVmFTQVZDVXJTMmZQcURDSk5nR3lTTEpfc2ZzTFJlODZRV1gzQlBKcVViWkxRSVRGeGd4b2FGRGZURjg?oc=5",
+   1,
+   "12/15 21:35"
+  ],
+  [
+   "Micron's Stock May Be Heading For Another Post-Earnings Plunge (NASDAQ:MU) - Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTVKcVNGcHE0UDF5WFpNRzdGZFlpY0oyaXNfRzlWazdFQTVLR3V0TTB0SXJwVkZ1cUU1bFgzZTBlMktUc1B6X3FVS1NBRlBKX19tNkhUZFIxSzVLd1NZekJoRGcxa0JUcm5KUG5kWk1US01rVG4tc2c2ZG4xVkJTeEViaGMyeVgwckhYMjlJUTJ2T3pXcll1ek1hVEh1SkhWS2JEUQ?oc=5",
+   9,
+   "12/15 21:35"
   ]
  ],
  "avg_fh": null,
