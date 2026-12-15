@@ -3,9 +3,12 @@ import yfinance as yf,pandas as pd,numpy as np,io,urllib.request
 def g(t):
     d=yf.download(t,period="max",progress=False,auto_adjust=True)["Close"].squeeze().dropna();d.index=pd.to_datetime(d.index).tz_localize(None);return d
 def fred(i):
-    r=urllib.request.urlopen(urllib.request.Request(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={i}",headers={"User-Agent":"Mozilla/5.0"}),timeout=60).read()
+    import time
+    for k in range(4):
+        try: r=urllib.request.urlopen(urllib.request.Request(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={i}&cosd=1988-01-01",headers={"User-Agent":"Mozilla/5.0"}),timeout=180).read();break
+        except Exception as e: print("FRED再試行",k,e);time.sleep(20)
     d=pd.read_csv(io.BytesIO(r));d.columns=["d","v"];d["d"]=pd.to_datetime(d.d);d["v"]=pd.to_numeric(d.v,errors="coerce");return d.set_index("d").v.dropna()
-sp,vix,oil=g("^GSPC"),g("^VIX"),g("CL=F")
+sp,vix,oil,tnx,sox=g("^GSPC"),g("^VIX"),g("CL=F"),g("^TNX"),g("^SOX")
 baa=fred("BAA10Y")                      # 社債スプレッド（Baa−10年国債）1986年〜
 hyg,ief=g("HYG"),g("IEF")
 # 信用悪化の閾値：HYG÷IEF 20日≤−2% と同じ頻度になるBaa拡大幅を重なる期間で決める
@@ -37,11 +40,11 @@ for i in ep:
     gv=g5=None
     if gpr is not None:
         m=gpr[gpr.index<=t];gv=m.iloc[-3:].max();g5=m.iloc[-63:-3].median()
-    oc=o60.asof(t)
-    rows.append(dict(t=t.date(),mn=mn,heat=heat,gr=(gv/g5 if gv else np.nan),oil=oc))
+    oc=o60.asof(t);ty=tnx.asof(t)-tnx.asof(t-pd.Timedelta(days=30));sx=(sox.asof(t)/sox[:t].iloc[-756:].min()-1)*100 if t>pd.Timestamp("1995-01-01") else np.nan
+    rows.append(dict(t=t.date(),mn=mn,heat=heat,gr=(gv/g5 if gv else np.nan),oil=oc,ty=ty,dec=t.month==12,f20=(D.sp.iloc[i+20]/D.sp.iloc[i]-1)*100))
 R=pd.DataFrame(rows);R["hit"]=R.mn<=-15
 print(f"\n警戒点灯の代わり（1990年〜）：{len(R)}回 → 90日内にS&P−15%以上 {R.hit.sum()}/{len(R)}・最安中央値 {R.mn.median():+.1f}%")
-for _,r in R.iterrows(): print(f" {r.t} 最安{r.mn:+.1f}% {'★危機' if r.hit else ''}  過熱(高値時3年上昇){r.heat:+.0f}%  紛争(GPR÷5年中央){r.gr:.2f}  原油60日{r.oil:+.0f}%")
+for _,r in R.iterrows(): print(f" {r.t} 最安{r.mn:+.1f}% {'★危機' if r.hit else ''}  過熱(高値時3年上昇){r.heat:+.0f}%  紛争(GPR÷5年中央){r.gr:.2f}  原油60日{r.oil:+.0f}%  米10年30日{r.ty:+.2f}pt")
 def grp(nm,m):
     a,b=R[m],R[~m]
     print(f"\n■{nm}\n  あり：{len(a)}回 → 危機 {a.hit.sum()}/{len(a)}・最安中央値 {a.mn.median():+.1f}%\n  なし：{len(b)}回 → 危機 {b.hit.sum()}/{len(b)}・最安中央値 {b.mn.median():+.1f}%")
@@ -50,8 +53,13 @@ grp("紛争あり（地政学リスク指数が5年中央の1.3倍以上）",R.g
 grp("原油急騰（60日+20%以上）",R.oil>=20)
 grp("過熱あり かつ 紛争あり",(R.heat>=50)&(R.gr>=1.3))
 grp("過熱あり または 紛争あり",(R.heat>=50)|(R.gr>=1.3))
+grp("金利低下（米10年30日で−0.25pt以下）＝信用悪化と同時なので景気後退型の低下",R.ty<=-0.25)
+grp("金利上昇（米10年30日で+0.15pt以上）＝タカ派・インフレ型",R.ty>=0.15)
+grp("過熱あり かつ 金利低下",(R.heat>=50)&(R.ty<=-0.25))
+d=R[R.dec];print(f"\n12月に点灯した例：{len(d)}回 " + ", ".join(f"{r.t} 20日後{r.f20:+.1f}%・90日内最安{r.mn:+.1f}%" for _,r in d.iterrows()))
 # 今
 t=sp.index[-1];pk=sp[-252:].idxmax()
 print(f"\n今 {t.date()}：直前の高値 {pk.date()} {sp[pk]:.0f}、その時点の3年上昇 {r3.asof(pk):+.0f}%、原油60日 {o60.iloc[-1]:+.0f}%")
 if gpr is not None: print(f"  地政学リスク指数 直近3か月最大 {gpr.iloc[-3:].max():.1f} ÷ 5年中央 {gpr.iloc[-63:-3].median():.1f} = {gpr.iloc[-3:].max()/gpr.iloc[-63:-3].median():.2f}")
+print(f"  米10年 30日変化 {tnx.iloc[-1]-tnx.asof(tnx.index[-1]-pd.Timedelta(days=30)):+.2f}pt（今 {tnx.iloc[-1]:.2f}%）")
 print(f"  今日の代わり判定：Baa20日 {b20.iloc[-1]:+.2f}pt・S&P高値から {D.dd.iloc[-1]:.1f}%・VIX {vix.iloc[-1]:.1f} → {'点灯' if alarm.iloc[-1] else '未点灯'}")
