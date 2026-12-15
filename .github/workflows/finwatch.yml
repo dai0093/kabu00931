@@ -19,7 +19,7 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-      - run: pip install yfinance pandas scikit-learn jpholiday holidays
+      - run: pip install yfinance pandas scikit-learn jpholiday holidays xlrd
       - run: python3 scanner/series_refresh.py || echo "系列更新失敗"
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
