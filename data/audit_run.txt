@@ -1,3 +1,4 @@
+Crumb fetch rate-limited (HTTP 429), continuing without crumb
 日経 Toolの最終日 2026-12-15 58289.65 Yahoo 2026-12-14 58683.56
 再計算：日経1日 -0.67% 5日 -2.87% SOX前夜 -3.07%（2026-12-14）
 
