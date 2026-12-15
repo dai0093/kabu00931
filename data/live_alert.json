@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T07:01+09:00",
+ "at": "2026-12-16T07:04+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -243,6 +243,10 @@
   [
    "news",
    "nvidiahaslost29trillioninmarke"
+  ],
+  [
+   "news",
+   "nvidiachipschinasmugglingrowtr"
   ],
   [
    "news",
@@ -510,6 +514,10 @@
   ],
   [
    "news",
+   "theaiselloffhasgonetoofar3tops"
+  ],
+  [
+   "news",
    "usstockfuturesmutedasaistockss"
   ],
   [
@@ -563,6 +571,10 @@
   [
    "news",
    "polymarkettradersprice86oddsof"
+  ],
+  [
+   "news",
+   "nvidiadrops3as25bchipsmuggling"
   ],
   [
    "news",
@@ -699,24 +711,6 @@
  ],
  "night": [
   [
-   "Nvidia investors may be mistaking a warning for an opportunity - TheStreet",
-   "https://news.google.com/rss/articles/CBMid0FVX3lxTFBURTZ5SHc1TzQ4b2ozYURnU2RreXYxX3pUc1daUnNCZ1N0SEc0VkpWVmtKaU9KVnAxS1NBU19Ndl9ERjRNdzlIbjRZSURONEVSWkxzTThHcW9qbWpvZ0VqVmttbndsb1dDRmswYXl4ODgzY2sxOWE0?oc=5",
-   3,
-   "12/16 05:36"
-  ],
-  [
-   "Five Resilient Dow Jones Stocks Flash Warning As Nvidia Hits A New Low - Investor's Business Daily",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaUxUQ0xjUUs4UWVyLWdrZTFFbEpRTHVWT3pVTVpmbkc3ZHl0WHR5c29sQjZxaTVKbzA0ZXFTN1p6dVE5WGMzWFVQOE5hZkdScXlHbF94OERxSGtxUFR6TWJZUjdmbFhZTm9DcWxjeW85VVljcE5La19UT21Ub0xuSTNNZzZMby1HdUJ3OER0WWw?oc=5",
-   5,
-   "12/16 05:39"
-  ],
-  [
-   "History Suggests This Is What Happens to Nvidia Stock After a 47% Plunge - The Motley Fool",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUFdrTDl3UjlkbmItVU1Yb1NfelVvaDhPMlZXdGkzdmNYQTZ0b2gwT3ZaVXQ3TldpYlhKVUtoNkhVbFpVMTI5NE04anNhSEY1a091eURsbzk5eUNfYXk5Ync1emFGTl95bDY0cGJxdURMSFVLY2JLMUlIWnlJdVF1QkVxclNWZEV2VlBtc195NXo1Wk04MGNBUm1HbXYxTDBaR0NN?oc=5",
-   9,
-   "12/16 05:42"
-  ],
-  [
    "Gold Could Rally 10%-20% if AI Stock Bubble Bursts in 2027, World Gold Council Says - BigGo Finance",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJVExETHNJb0c5dFpLZ0FpNkU4SkJjcG4tbTI5OElxSWRidTZ4UzE2dkdRcXJaSmxQYjhsT0kwUFZfN2VxZnBqOEVSXzQwZzN4a3N4Yi15bmN4X0V3TFAtdlV6RDdVODlPSGhxcDM1alRzRlJKSGc?oc=5",
    7,
@@ -817,6 +811,24 @@
    "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdHZRTVhzU2Y0QUtrZ2VHU21ZYnNLQ1R2MUVIc283QmVFeUgzbDFjczRFSFhBVnNibTlDZWU3cTl3SnlIRnVGRW5LSmVRMkRfcElMeXlqWWhQUkdQMG5zckFsSUQtVXJpNVRYa3ZfX2xSVzhwOVQ4YWxYSEtYQ0Z5UXBCdWlXQlF6bUdPX3RWRWRfN1NRUnpYOGcwVTFYY0QwYnhZOW9WQWJUd3MtRWFqTTk2YzlvTWREOXhKcW9hWUY2ekZPQV9EY0lMZ3c4RU5GNEM5RFZGVElNd00wZzdPcjllYVZ6SjQ4aXlSNUNablB6bFpmXzBHZFdEa0JDRmdM?oc=5",
    6,
    "12/16 06:58"
+  ],
+  [
+   "Nvidia Drops 3% as $2.5B Chip Smuggling Claims Hit - NVIDIA (NASDAQ:NVDA) - Benzinga",
+   "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5cTJXVzhpR0xNUUlzcDdaaUNCTmRaQm5wM3NwUVdIZGhSQ1pRSGdScmlzanl1SWd5LXdkektUTGlvcFUwOXpXNllSNW80VUltUHdYOHFVT09JS1BxZUJnMFh1TmgzVEEtNlowSGZQbzVoZkpLbXRuNDBXbnAtQQ?oc=5",
+   4,
+   "12/16 07:04"
+  ],
+  [
+   "Nvidia Chips, China Smuggling Row: Trump Commerce Chief Lutnick Faces Senate Heat - Times Now",
+   "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTGhnNHhDbjJIRlltSmYxcENlajJSNDhYb3FsYXVpeWs4cklMY2NFaWVzazk0WmFCUW9NeGo2WEdoc21XT2U4RkdnLVVMYWFsNGN5Q25lam1TN0ZnMjVic1B6WHlyVHpLa1BUSnFNUTVfbWl2alZyX2l4UDBGTWFoVzBvNGs4dUhQc2dOMktKaGlBRlY1dzA2bDZ4ZEY4RnNXaHdXLVJaVnV2WWdobzFfZ1pLa25xUXJBS3FOUHpvaUpZSS1fSHBZd3VuMm9IcEUtS2NuYUtZUXpxdGPSAeABQVVfeXFMT0o2TF9IZU9UeHY2ZjBRLWZYQURlSmFxWXltMF9qb1JoT09ScFMycHEtYWt4TnI0MFJOUnF6N01Cdy10RTF5UVBQNHBkX2tCR3NoYmtscUZCd2RFMHVjQlRGQXFVLUhHdXllVU9QU3FyOXE3X3p6SGdWODJZQVRYVDNDODVoQWVITmY5cWp3Y2tPUFNUT1NIM2REdDhRcXVBMDk0NjlCWFFIOTM3ZjFVVTRwajY4VE5oUlJubjdEUWFuZkpTdzJMQXNqQWVvNWlEWVBmS2prOENyRUpVWFJIX0U?oc=5",
+   13,
+   "12/16 07:04"
+  ],
+  [
+   "The AI Selloff Has Gone Too Far: 3 Top Stocks To Buy - Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc3RHYUxXWmplMkxTVHBhd0F5bmtBS2N4eDA2WWZad2hYSjJabVRzS0hnbkR0YzA0a3QySG9xTzRicFJnSmNveTdudVdValR2b083TnRxOHUzNzgtZy1qNVViXzRsQjRodFl2bnBJNzh4cXROTEJqc0FGNERYSW1RbGFvRDV5V3JUVER6V05fLWVnMWo2T2JF?oc=5",
+   2,
+   "12/16 07:04"
   ]
  ],
  "avg_fh": null,
