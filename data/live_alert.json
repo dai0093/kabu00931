@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T05:24+09:00",
+ "at": "2026-12-16T05:27+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -135,6 +135,10 @@
   [
    "news",
    "ithinkthisstockwouldsoarifjens"
+  ],
+  [
+   "news",
+   "xiaomisratingoutlookcuttostabl"
   ],
   [
    "news",
@@ -607,12 +611,6 @@
  ],
  "night": [
   [
-   "Alphabet: Nvidia's Woes May Slow Capex Growth For 2027 (Upgrade) (NASDAQ:GOOG) - Seeking Alpha",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV2xVcjBrUWQ2RExUbEtrXy1nYmt0dEVSOVd0WFZ6YnFfbzZXcEc4ODBhX3dsLWVxcG1tQTJuWExMcEZpT2k5VFNGSlZKYTBMbEVLWVh6WU1wNkp3a2lzRFFmdmxCbUVJMHFGSDRnRUJDRmJBSlBBcmd2RE1MUmNJdUgxTkV5bXp3WnRjYm8wOUdvMU1LNlNFUS1UUEcyeGktOHI4?oc=5",
-   6,
-   "12/16 02:15"
-  ],
-  [
    "DRAM chip prices forecast to fall 12% in 2028 and 30% in 2029: Omdia - Seeking Alpha",
    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNzNhM29wdWNObHhaYng0Z3lTUmRWZzFoQkM4cWtNY2wxNzZqOUFhQW5yVjBWaFYxSW5HdVBVX0V4YW93cXh5cVMtMlJmYXFvWmY0d2VBbUstOVp1TkM5MXhiSkhMbGtobU9lS0IwTEJRbDRKWDdxbDVjblRTRmlMZVVUb0ZQTERSWXRnaDd0aTRuMHlqa2RRZW9pQWtQTGJfQ053OGxlMFVjb2RzT1ZFbE1SbDM1X0NRUzhn?oc=5",
    2,
@@ -725,6 +723,12 @@
    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPODFDLTAxWjNHUm1lQXVqNUNKOWNDbm1KakpDX0pPdFU1dEFJM0JRNmtKSkFjMnhFaHctb2lIb1dKYXpSeHVYaTRNWkM0VFNuOVp1QXdCWTdtQU0yZm5ZUDgxelgxbGtzV2c3dXE3dmtha0JmNXNGem9xOThhRWU0MWxhYw?oc=5",
    3,
    "12/16 05:05"
+  ],
+  [
+   "Xiaomi's Rating Outlook Cut to Stable as Memory Costs and New-Venture Losses Cloud Earnings - AD HOC NEWS",
+   "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTUlJZkkwYlFxR1QwVlZGWEJaV2FpalN0bjJjVFlVZFRTZ0pDS2oyN1dKNDk3NVdyOHVNWFlYRjRpcG1vMHQ5cWxlbWhPNTdmUGdmWmE5R2RMUHUydFpGMkdnelpBQlI3Q2tDVDlDbFpwY2Z3YzdRTkN0T2MzQi1jS01US1E4M0kteU45Wl9JZzVBa1hFRDBDVk9IVGQ3TW4xdFhjb1NxSThzbm5SMXZtMmpMR2hXVkQ0SXd0c1ZGcmVLT0tiS1pFVnpoamtSZWM4aXBHalhhMVR5YVh4WDFsZGdPbXpOQTRiZzR6LU0yUXhfSHB5YXc?oc=5",
+   14,
+   "12/16 05:27"
   ]
  ],
  "avg_fh": null,
