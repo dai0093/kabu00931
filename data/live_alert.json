@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T06:55+09:00",
+ "at": "2026-12-16T06:58+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -283,6 +283,10 @@
   [
    "news",
    "broadcomtradesbelow350asalexsi"
+  ],
+  [
+   "news",
+   "stockmarkettodaydec15whynvidia"
   ],
   [
    "news",
@@ -695,12 +699,6 @@
  ],
  "night": [
   [
-   "5 Resilient Dow Giants Flash Warning As Nvidia Hits New Low - Investor's Business Daily",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaUxUQ0xjUUs4UWVyLWdrZTFFbEpRTHVWT3pVTVpmbkc3ZHl0WHR5c29sQjZxaTVKbzA0ZXFTN1p6dVE5WGMzWFVQOE5hZkdScXlHbF94OERxSGtxUFR6TWJZUjdmbFhZTm9DcWxjeW85VVljcE5La19UT21Ub0xuSTNNZzZMby1HdUJ3OER0WWw?oc=5",
-   2,
-   "12/16 05:36"
-  ],
-  [
    "Nvidia investors may be mistaking a warning for an opportunity - TheStreet",
    "https://news.google.com/rss/articles/CBMid0FVX3lxTFBURTZ5SHc1TzQ4b2ozYURnU2RreXYxX3pUc1daUnNCZ1N0SEc0VkpWVmtKaU9KVnAxS1NBU19Ndl9ERjRNdzlIbjRZSURONEVSWkxzTThHcW9qbWpvZ0VqVmttbndsb1dDRmswYXl4ODgzY2sxOWE0?oc=5",
    3,
@@ -813,6 +811,12 @@
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUHF1Y1BnSTVnb0FmYkNQNGV0cG94ZVM2Y0hlSjdGSmI5MXNTajk5RWpMVWJDN3kzeVNLVW1mYnZWbXVKTG0waDBkTU5BQ3Z0Z2p1NmsybFlCU01SelZ1OUs1dFk2YUZ5em1fR1puNGFzZ1BQZnpVUFpENXJNSzNXT3I1cFFJNGZxaDZneU5oNEZraUVNak5GZS1ub0pIQnQ2Z2lTZXRhYTgzWUZYLXc?oc=5",
    20,
    "12/16 06:52"
+  ],
+  [
+   "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - The Motley Fool",
+   "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdHZRTVhzU2Y0QUtrZ2VHU21ZYnNLQ1R2MUVIc283QmVFeUgzbDFjczRFSFhBVnNibTlDZWU3cTl3SnlIRnVGRW5LSmVRMkRfcElMeXlqWWhQUkdQMG5zckFsSUQtVXJpNVRYa3ZfX2xSVzhwOVQ4YWxYSEtYQ0Z5UXBCdWlXQlF6bUdPX3RWRWRfN1NRUnpYOGcwVTFYY0QwYnhZOW9WQWJUd3MtRWFqTTk2YzlvTWREOXhKcW9hWUY2ekZPQV9EY0lMZ3c4RU5GNEM5RFZGVElNd00wZzdPcjllYVZ6SjQ4aXlSNUNablB6bFpmXzBHZFdEa0JDRmdM?oc=5",
+   6,
+   "12/16 06:58"
   ]
  ],
  "avg_fh": null,
