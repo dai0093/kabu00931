@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T00:35+09:00",
+ "at": "2026-12-16T00:38+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -111,6 +111,10 @@
   [
    "news",
    "ithinkthisstockwouldsoarifjens"
+  ],
+  [
+   "news",
+   "microntechnologystocksusquehan"
   ],
   [
    "news",
@@ -434,6 +438,10 @@
   ],
   [
    "news",
+   "速報エヌビディア株が急落3近く安の120031ドル終値ベース"
+  ],
+  [
+   "news",
    "asmlandlamresearchstockfallasc"
   ],
   [
@@ -482,18 +490,6 @@
   ]
  ],
  "night": [
-  [
-   "Bank of America Survey Finds 56% Expect AI Hyperscaler Capex Cut - www.tokenpost.com",
-   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnUEZfV3VIX3hWeUtoeDZDRjhpMGZOZ0FtS1VsVnNXZnVmRDBRaldrRjUwS2xGY2JLVzFLT3V2Wkx0Q0V0UjVUX3VtNjVLaEx0cUJXRi1SbFlKdw?oc=5",
-   10,
-   "12/15 22:22"
-  ],
-  [
-   "JPMorgan executive warns slowing AI investment growth could pressure stock valuations - Cryptonews.net",
-   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBERXJtX196Q29DaUFMdUxaRnRJVzhfYnpmRW56WERmODFXQnh6Rk42eVNyMVljRWFTaWg3cUVjN1l1OTc5aTZfY2RBTk5HM0ZHcVp3NG0tNlU?oc=5",
-   1,
-   "12/15 22:26"
-  ],
   [
    "Nvidia Target Cuts Expose a Funding Fault Line Running Through Its Cloud Customers - AD HOC NEWS",
    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMFFoemJoemtwQVJVb3FHUmpnVXI2eWtHMzZKWjdLRDJ5MnBsMm5LdHFHdDJYakhuUTVzQ1VFbUlZUk13SUpKMHZPM3pRZ0tldVdFOHpnVW9LWWxIeDlSQVpzaDExbXUxYlNqOWtVbXRvY3FidGtyQ0JMMmVzRmhEVW9hV2ZIUmRGTlF4ZjNFejMxMWE0Z3BnUHN1dGpqM09IVnRNbUYtdmlNR2FncVVqdUlaN2c3LXMtX2FCUTVTU3kwMmM0cVF0dmczOHUtVHo1RTF6LUFZeE40bm8tdmdSWmdqZDYtY3ZTQXc?oc=5",
@@ -601,6 +597,18 @@
    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45Y2RyYWk3Tlo3Y3prbHYxNGEwOVFkM3gtVWRZV0lnLXZ0QWdqWHlaRmxxYlMxTkFCUXpZazR1OUtOUGd0YjZ1bGROZ19oUUIwWVI2VlAzX0J0Zw?oc=5",
    7,
    "12/16 00:22"
+  ],
+  [
+   "【速報】エヌビディア株が急落、3％近く安の120.031ドル 終値ベースの過去最高値から約50％下落 - Moomoo",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wcDJIeEtlVkVTcU1xSWVtMU5Kb0x5b2pZMzAyZmF0Rl94UktOVmlIZ29abjI2dHhfM3FaSG5OdDhGaWJGRlJwc2swUmJ1OVI2Tk9YYXROSEFpdw?oc=5",
+   10,
+   "12/16 00:38"
+  ],
+  [
+   "Micron Technology stock: Susquehanna cuts target to USD 1,750 - AD HOC NEWS",
+   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZW1DTHZWZWF2MzVOU0Z1TkJ2NTltUXMzYzA2RThPczJYc09jTGZhcm9KeUo4TEdSclQ2R3RBRzBzR1hlbUZ0ZjBLSF9aMVJQSEtJZjNnOGZhOG9aT1FLSmc5d3dKdnpZTDdpUTYyNDZxZXlVck8xdzVmQmttemg4VFRWaFJ4Q19wYnF6YnVweHE1ejVZRGpaYUh6V0RoYlQ4bFBrRU4wNnBPdEtZZTFSNHhKMG5xTUpnczR3eFR5TXA?oc=5",
+   6,
+   "12/16 00:38"
   ]
  ],
  "avg_fh": null,
