@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T02:37+09:00",
+ "at": "2026-12-16T02:40+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -454,6 +454,10 @@
   ],
   [
    "news",
+   "asmls2028outlookdentedbymemory"
+  ],
+  [
+   "news",
    "nvidiasharesfell31erasinggains"
   ],
   [
@@ -542,12 +546,6 @@
   ]
  ],
  "night": [
-  [
-   "Explained: How A 'One-Millisecond Test' Could Stop Nvidia AI Chips From Being Smuggled To China - NDTV",
-   "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTnVjR2dKQmprTDRFOG9qcHo4N19KblZyLU9Da3k4R1poWnRPNEY0NTBYMUxkSHZvYUlzb3FueVFWSTNiUXlzRWlCR2NMZlRXamxDUXgtUWtibXh2TXU0NEp4VjFfZWNoOVF1Rm5Ud0x1ME5CVFJnN3EzM3Nia1FXVHVhN0ZBaVZqWV9HMHdZakVTcTQtMEg4TFFpSjNzWGI0SER1cFlIV0tGbnBveFRuUUEyNmdjMHV3YlhMb2hucmQ4US1pNVl0OW9R0gHSAUFVX3lxTFBZOFZsY2M2dE9BeXZFSGxSOXV3T3VkLXdZWE1OdkpJd1VnODBPdjA5TWdxMkxMMmJXRVlfYjZKeENkaFdMZmRLVUFoNkc5LXVydEVfRWhkclRSck9mTi1mOEp4a0JRM05ySm0wS0ZSazlhY0dtVUg1Z0pwMTRQd3Y1M0RKUmxRZi1NN003M2lzR0hWaDhwbFBzdWlvTUhURENUU25sVjNVVlFBLV9UZDloM0tsUnhhby04RHdUdGNnUTc3U3lPZjdZSERuNzVkMGpHUQ?oc=5",
-   15,
-   "12/15 23:45"
-  ],
   [
    "Nvidia shares slip 0.7%, sitting nearly 50% below record close - Crypto Briefing",
    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WNzhlMS0wUmVsTERSNWx3ckRsckhRQ25nTTA4Ym1WTXo0VERwTGtPQW5MaFFrVnlGVllwbzhFTDcxTGJ1YzRMUmowdnNxYlRCWWZUeWVlYzVDMVlLWlVKYmhKc21pV2NENDdKbkFRN0xzT0xGMWlHUA?oc=5",
@@ -661,6 +659,12 @@
    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR3ZJR2VaYVFOdWN0aldUOGNkN29NSlp2alNvaEtrak9FXzZKcDNFTXJWQVpHMjl6UERyLW1MNWtvMm9QczVqQjlUZFBpeEllcmRkbnUwUERRMV82SE9hVmxucXRJeFl0QXk3MUJVTEtHZU14QzNXM3BPY3Niek0yRi1NUzJiaGl2QlFiUUF3VmcxVHlfbmNZbUxjRUtURHVhUFJNZUw1REo1NlN6QmpSRA?oc=5",
    4,
    "12/16 02:37"
+  ],
+  [
+   "ASML's 2028 Outlook Dented by Memory Spending Cuts as Washington Weighs Curbs on China Service Work - AD HOC NEWS",
+   "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcTR3MGl1b19lR1VGM252bE5haWJpOExsS1NXa0hLNzk0SjZhV1lqZFFRSWxaN3hLdVRXb1otSnAtNndDU3pjcVRFX1dzQmxyUmlNZzNwYU1aMC1yTnBwMllaOS1IVU9EdzU0aUlzTlR2dEtyWjRoeFFSZlRTOFE0SGpBWmhMQ1VaZTEwLXc0Qlc5ZWNnSTFvN1V4a0JnRDV2dFBhQTZCNlZHcHV5dU91d0pibDF5NWdsWlRMTUhYWG9UZXVMdVRtS00tNU9KeWhiY1NoTjBWa0RHZ19OOFVJZ2p2THh1MFM5cURXTU5CdTVkOW5KWVpiSmdkaWc0ZGdQ?oc=5",
+   7,
+   "12/16 02:40"
   ]
  ],
  "avg_fh": null,
