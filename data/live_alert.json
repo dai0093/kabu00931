@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T23:22+09:00",
+ "at": "2026-12-15T23:26+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -378,6 +378,10 @@
   ],
   [
    "news",
+   "alibabaexecutivesfirmlinkedtoc"
+  ],
+  [
+   "news",
    "omdiaforecastsgeneralpurposedr"
   ],
   [
@@ -454,12 +458,6 @@
   ]
  ],
  "night": [
-  [
-   "Chinese Executive Resigns After US Accusations of Chip Smuggling - Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxOckNEaUdUbzFYejd4YUZCWWxoRkZXZERrMHVVTnBDTjVGZ240WEI0RmdxbjBXOEtYLTlmUTl4SWdGanBDeXVNMFJ5UnFRejlCQmRyWjNwTzRkQXVHTVJ5R1ZIRjZzZFFtcWd6QkRnT1JaQ2dOeDJLdkxNNDBjNXloX0Z3cFgtYmRLMjdhVmczWFMzeVZaNnlobTJmS1gzZnAzXzZj?oc=5",
-   24,
-   "12/15 21:32"
-  ],
   [
    "Below $130 a Share, Nvidia Trades at “Less Than 10 Times Next Year’s” Earnings. What’s Priced In? - TIKR.com",
    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUXNiTHZ6eDVHTkt3T1A1ZE0wbFV2M1doMkZTX0pBM1JlWXRJOVBHaHhBRUp0dmI4X3VsMzZXaW5tRFBlVkZMU2VDUlRHdzdQUTdfREhjOC1rRXgzU1c3ZUJuQjV5TE9FcS00a3ViTHNCNTdrUWtjMFA2bEhTVmFTQVZDVXJTMmZQcURDSk5nR3lTTEpfc2ZzTFJlODZRV1gzQlBKcVViWkxRSVRGeGd4b2FGRGZURjg?oc=5",
@@ -573,6 +571,12 @@
    "https://news.google.com/rss/articles/CBMivgJBVV95cUxNWnNDdlA5M0xnTVJicUtPcXFmbXdZMDNkeTZNTmJEQkdCOGk4STF0VlNHemNoSVpSRWEzMy1VTld6UXh0X3FlUG84akIyZ21rQ0VGSUJKTUpSb2Rkbkl5RHN3alNDajRULVlfa3JPTUREd1FKTWQxSk9mc1F0dXhwU3NXd3RobzlmV2drX2NqZFVsd1hpTlJ5aWR0VERZU3VnSHYydHJCeG01N3VwWmdNbFFhVzliV2R3NEJ5SDVPUmw4TThFalFMZ2lNY3pfYW1ITUVTTGQzOFN5V0txWE5FVzVlaEVtZzkzRmJkQ1d1OTZuR0RjemdpbUpEYmVIY1Z1bGctYUlkOGhyZ2o2dlZ2M1VwR1FlODZtNTRWNXJ5T0h0LWEzbG5xMXBXVEVOT1J3ZmhELU9uZ2FlMnFZR1E?oc=5",
    3,
    "12/15 23:22"
+  ],
+  [
+   "Alibaba executive's firm linked to companies in Nvidia chip smuggling probe: Report - Anadolu Ajansı",
+   "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1pBbklBaWJ1VlZXMC1NQURxNjV3aGFRRk0yYkJPcFpVVktKR0NydWswbTMzZDQzOGlJdkdVMTVDUk9hcEY5cDRuLVQ2S1BGa0lNY0lNaXJoQ0hpamdjREN5NWIzbS1JNHAxUHF1a0JkU0FrWlJ5V1RYazhqU1psQ2RxMGhCV0pUQzVTYkpYSXVkbko1ZV9RTmFYd3ZtZ3pEVFdDNXRoeDVBU21BckpJZW5FWVdQdUZZdEFQOHdkWQ?oc=5",
+   4,
+   "12/15 23:26"
   ]
  ],
  "avg_fh": null,
