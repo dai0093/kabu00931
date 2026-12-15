@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T23:35+09:00",
+ "at": "2026-12-15T23:38+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -187,6 +187,10 @@
   [
    "news",
    "pullbackinaispendingcoulddragu"
+  ],
+  [
+   "news",
+   "alibabaexecutivesfirmlinkedtoa"
   ],
   [
    "news",
@@ -459,12 +463,6 @@
  ],
  "night": [
   [
-   "Below $130 a Share, Nvidia Trades at “Less Than 10 Times Next Year’s” Earnings. What’s Priced In? - TIKR.com",
-   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUXNiTHZ6eDVHTkt3T1A1ZE0wbFV2M1doMkZTX0pBM1JlWXRJOVBHaHhBRUp0dmI4X3VsMzZXaW5tRFBlVkZMU2VDUlRHdzdQUTdfREhjOC1rRXgzU1c3ZUJuQjV5TE9FcS00a3ViTHNCNTdrUWtjMFA2bEhTVmFTQVZDVXJTMmZQcURDSk5nR3lTTEpfc2ZzTFJlODZRV1gzQlBKcVViWkxRSVRGeGd4b2FGRGZURjg?oc=5",
-   1,
-   "12/15 21:35"
-  ],
-  [
    "Micron's Stock May Be Heading For Another Post-Earnings Plunge (NASDAQ:MU) - Seeking Alpha",
    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTVKcVNGcHE0UDF5WFpNRzdGZFlpY0oyaXNfRzlWazdFQTVLR3V0TTB0SXJwVkZ1cUU1bFgzZTBlMktUc1B6X3FVS1NBRlBKX19tNkhUZFIxSzVLd1NZekJoRGcxa0JUcm5KUG5kWk1US01rVG4tc2c2ZG4xVkJTeEViaGMyeVgwckhYMjlJUTJ2T3pXcll1ek1hVEh1SkhWS2JEUQ?oc=5",
    9,
@@ -577,6 +575,12 @@
    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1pBbklBaWJ1VlZXMC1NQURxNjV3aGFRRk0yYkJPcFpVVktKR0NydWswbTMzZDQzOGlJdkdVMTVDUk9hcEY5cDRuLVQ2S1BGa0lNY0lNaXJoQ0hpamdjREN5NWIzbS1JNHAxUHF1a0JkU0FrWlJ5V1RYazhqU1psQ2RxMGhCV0pUQzVTYkpYSXVkbko1ZV9RTmFYd3ZtZ3pEVFdDNXRoeDVBU21BckpJZW5FWVdQdUZZdEFQOHdkWQ?oc=5",
    4,
    "12/15 23:26"
+  ],
+  [
+   "Alibaba executive’s firm linked to alleged Nvidia chip smuggling case — Anadolu - UA.NEWS",
+   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVzlJbmZXa2pXSXFsU3g3OVhxbXhUal9VNnNDeS13bFVDd1R1NXpwaWd6am5BZ2lRMW83d0hXN3dmNzVFZHNXc2kwSGVFd2d1VXdkRWo1OTdYWXN4VG5vM19OXzZ0ZDh0YkRVbHV0LVlVSDl3RUJlRHh3ME4weVRTeUI1M1h2TlVUaDNtSko1ZVZuaWNyeTZ4ZVBDU2pNenVZa3E1ZkNtSXAxdm11TUJ0VUZpdXZkOFNKWjBCdDhmQXQ1VzQ?oc=5",
+   1,
+   "12/15 23:38"
   ]
  ],
  "avg_fh": null,
