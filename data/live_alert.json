@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T06:14+09:00",
+ "at": "2026-12-16T06:17+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -554,6 +554,10 @@
   ],
   [
    "news",
+   "nvidiastockdeclines3erasing50o"
+  ],
+  [
+   "news",
    "nvidiasharesfalltolowestcloses"
   ],
   [
@@ -658,12 +662,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia Stocks Fall 2.69% After Reuters Reports Halt to China-Compliant AI Chip Shipments - GuruFocus",
-   "https://news.google.com/rss/articles/CBMizwJBVV95cUxObVVfQ0pfMzZJSVlKZFh2enNrd2I4MURnSDhzNHc2RXBFaDBXWDdoZW1DSXMtWDNBeUtkR21sRnJNY1Zoc21xRE83QUY1eGdwekJMZkFSQjJCY0FsQU5VX2h1Ri13dWVGYXBtMFRGTXdfbkJ5azJwZTZRMjEyZzZCOHZuRlM3dVQ4bUpFV3lTdmJBVG45UWJKWjRVOW9JYWxUS1NSazlkdVpQME12OThfcURBUU5mTjJJUVpWZ1N5VlpJaXZIek10c3FzcWFsNlo0bGl5THJzODdoSElBOWFNMldYRGNhM3N2dGo1cDdIN1ZiTmY1alV3cERHWXo2Z2NGN3J5Vjc1bFQ5M2F3ZVRCcl8yb3diWGZYaHMtNEw4aE5aOU9jRzUzQ3lSVXgyLXpGR2NsQ1pBUWxkVnk5VVQxblN6LVFoTXJIMmZ1dlBBTQ?oc=5",
-   2,
-   "12/16 04:08"
-  ],
   [
    "TSMC Stocks Fall 1.21% as Nvidia China Shipment Report Hits Taiwan Chip Shares - GuruFocus",
    "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNdUY4V2xfV3ZZcUV2U2xZOTAyU2E5WWpZNFNWNWZlR01idXdFel9LQTZrVDk3ckkweTNaZWg3SXpramRRZTZOQzdBQ29JSFNSZ19lM0FOOWczZDRqTTVqaTZsTVI2cmFTS3REU3NoMjF6VFpjOWN1c2dndW9waWI5TUUyVG5fMjB3WW5lODBfazh0V281eERSbEV2dzdJSERsWlJCSW4wbnY5VVQ2NGczU2RBd2hhWkR2VnBHZUprYkRBaFAxSzJLTWZ5bnNqcy1iSXdnQ0FHUkg1YnpWeWZPaGhnQWRyNFVDdHlYNWluLXNnWjhMUk9iUndpYWxBNXBDRVlXanFSeVRkRldKR204bk0wbXlCU2lCbjdCX2I5TnlvM2xaekJHUEJvdmNyOUhUbXIteUZydDg3T2pqdVlhaDlXaw?oc=5",
@@ -777,6 +775,12 @@
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWFh5UGdwTDBCaVk1SEx3cWJ6dnNNMV9ieXpqaVpjc09BRmYzcm52NVg4Sk45aEVzX2VGVzRZcDYxV3gtMGljVTE5VDVkbVNoOWtMemx6YWJUaWV3VTMzUjVSSVJpQVZBcDBmU1ZydmFBVDBNdy1aN2NITVRXUVp1ZE1XZHJGY1BJ?oc=5",
    5,
    "12/16 06:11"
+  ],
+  [
+   "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak - Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5",
+   5,
+   "12/16 06:17"
   ]
  ],
  "avg_fh": null,
