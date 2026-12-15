@@ -52,6 +52,12 @@ try:
         x=pd.read_excel("https://www.matteoiacoviello.com/gpr_files/data_gpr_export.xls");x["month"]=pd.to_datetime(x["month"]);gp=x.set_index("month")["GPR"].dropna()
         c["gpr"]=round(float(gp.iloc[-3:].max()/gp.iloc[-63:-3].median()),2);c["gpr_m"]=str(gp.index[-1].date())[:7]
     except Exception as e: print("GPR失敗",e)
+    try:  # 検証115・116：プライベートクレジットを上場物で測る
+        q=yf.download(["BX","KKR","APO","BIZD","HYG","CRWV"],period="2y",progress=False,auto_adjust=True)["Close"]
+        b=(q[["BX","KKR","APO"]].dropna().pct_change().mean(axis=1)+1).cumprod();c["pc_mgr_dd"]=round(float((b.iloc[-1]/b[-252:].max()-1)*100),1)
+        r=(q.BIZD/q.HYG).dropna();c["bdc_hy20"]=round(float((r.iloc[-1]/r.iloc[-21]-1)*100),2)
+        w=q.CRWV.dropna();c["crwv_dd"]=round(float((w.iloc[-1]/w[-252:].max()-1)*100),1)
+    except Exception as e: print("PC失敗",e)
     out["credit"]=c
 except Exception as e: print("credit失敗",e)
 # 履歴
