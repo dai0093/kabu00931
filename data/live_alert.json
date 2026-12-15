@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T21:09+09:00",
+ "at": "2026-12-15T21:13+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -31,6 +31,10 @@
   [
    "news",
    "jpmorganseesaiinfrastructuresp"
+  ],
+  [
+   "news",
+   "copperfallstooneyearlowasaispe"
   ],
   [
    "news",
@@ -367,12 +371,6 @@
  ],
  "night": [
   [
-   "Alibaba executive’s firm was a customer of alleged Nvidia smuggler: report (BABA) - Seeking Alpha",
-   "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYXJxcmNIa1pUNl9IZGNpMWlkTWwwY056ZjFib3hrZl9tc2g3TGp6LTAyUTliclY1U1ZQaVFBYUJjSUNMRk5xSjJxd2RzTXVGYWJ6QTh3SUZxamk2bW1mRFlpR2NrLVphUklFeG0wNEVFRjZQYlBBUzlKUWF3TU5aNG51RmlZVVpCb0hqU0dnN0RjZk5mRXFXLTRQZDJGcXlNSGc1THQ1cXNxSkc2LVgw?oc=5",
-   3,
-   "12/15 19:54"
-  ],
-  [
    "Memory chip prices may fall in 2028 as supply improves - NewsBytes",
    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNXQ4YVRKR0pBYXlRX3drNENMZ0lOVTR1SFFkUHhoMWE2TGR0TFNKemhYUUpmMHRicF9CdThITE5lU2lzbXktU1lfYmZHMFREVjloQ0NxLVJCcHcxcF96bEVvSnBFRjMwT09Db0VaLVYtSlJLZXFsb0J0ZVFIUHBqc2l4bUkweHZhdHc1UGE1aURmZ29ZNlhmOHhaRERWTFo2T1IxRQ?oc=5",
    2,
@@ -485,6 +483,12 @@
    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNVZfUmNsYVg2bnRRLVVVb04tNUhGbVBuNnRLOFMtU0VjQjlTN0pvZlNKS3Q3M0VaTEljdDZpS0xxY2E4Y3psLVd3Zk9ET3BnQ2NKdHcweEE3ZkNLdG9HSmdQbVZjbFIzZEhDSnJ4dnRIcXlaUmt6cDBJWjNFTUNVaHVTTU9JM1FoZUhYNGdmdG1kMWhqeHBkd3RxTmRVLURtMVN0NlU4cjdvZzNoc3ZHWG1ZaTlEM2xYLWV0b1FNUFdfZ1U?oc=5",
    6,
    "12/15 21:09"
+  ],
+  [
+   "Copper Falls to One-Year Low as AI Spending Doubts and Fed Signals Weigh - Briefs Finance",
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxQejVtV2NnTk01TXJzcmZ0MVNkTGctTy1XbUVsZWZXNkg5SV83VVo3c2xGR0pYYXg5RzFjR0xxQmViR0tyZFVBVmZKQ0NMUVdhcWdhSGo1NjhQSFNwaE9uc3hYdzJ4aWU0dlFtdG14QjEyTjNuV3lMUlVfTHo2QV9VZWIyeW1MV0pTSWgxUmFrN24xdw?oc=5",
+   13,
+   "12/15 21:13"
   ]
  ],
  "avg_fh": null,
