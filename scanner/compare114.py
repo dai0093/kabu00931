@@ -9,12 +9,12 @@ def fred(i):
         except Exception as e: print("FRED再試行",k,e);time.sleep(20)
     d=pd.read_csv(io.BytesIO(r));d.columns=["d","v"];d["d"]=pd.to_datetime(d.d);d["v"]=pd.to_numeric(d.v,errors="coerce");return d.set_index("d").v.dropna()
 sp,vix,oil,tnx,sox=g("^GSPC"),g("^VIX"),g("CL=F"),g("^TNX"),g("^SOX")
-baa=fred("BAA10Y")                      # 社債スプレッド（Baa−10年国債）1986年〜
+hyf,trf=g("VWEHX"),g("VFITX")           # 米ハイイールド債投信÷米国債投信（1991年〜）
 hyg,ief=g("HYG"),g("IEF")
 # 信用悪化の閾値：HYG÷IEF 20日≤−2% と同じ頻度になるBaa拡大幅を重なる期間で決める
-h20=(hyg/ief).pct_change(20)*100;b20=baa.diff(20)
+h20=(hyg/ief).pct_change(20)*100;b20=-((hyf/trf).dropna().pct_change(20)*100)
 ov=pd.concat([h20,b20],axis=1).dropna();freq=(ov.iloc[:,0]<=-2).mean();thr=ov.iloc[:,1].quantile(1-freq)
-print(f"社債悪化の代わり：Baaスプレッド20日で +{thr:.2f}pt以上（HYG≤−2%と同じ頻度 {freq*100:.1f}%）")
+print(f"社債悪化の代わり：ハイイールド投信÷国債投信 20日で −{thr:.2f}%以下（HYG≤−2%と同じ頻度 {freq*100:.1f}%）")
 D=pd.DataFrame({"sp":sp,"v":vix,"b20":b20}).dropna();D=D[D.index>="1990-01-01"]
 D["dd"]=(D.sp/D.sp.rolling(252,min_periods=60).max()-1)*100
 alarm=(D.b20>=thr)&(D.dd<=-8)&(D.v>=20)   # 警戒点灯の代わり：社債悪化＋株が高値から−8%以下＋VIX20以上
@@ -62,4 +62,4 @@ t=sp.index[-1];pk=sp[-252:].idxmax()
 print(f"\n今 {t.date()}：直前の高値 {pk.date()} {sp[pk]:.0f}、その時点の3年上昇 {r3.asof(pk):+.0f}%、原油60日 {o60.iloc[-1]:+.0f}%")
 if gpr is not None: print(f"  地政学リスク指数 直近3か月最大 {gpr.iloc[-3:].max():.1f} ÷ 5年中央 {gpr.iloc[-63:-3].median():.1f} = {gpr.iloc[-3:].max()/gpr.iloc[-63:-3].median():.2f}")
 print(f"  米10年 30日変化 {tnx.iloc[-1]-tnx.asof(tnx.index[-1]-pd.Timedelta(days=30)):+.2f}pt（今 {tnx.iloc[-1]:.2f}%）")
-print(f"  今日の代わり判定：Baa20日 {b20.iloc[-1]:+.2f}pt・S&P高値から {D.dd.iloc[-1]:.1f}%・VIX {vix.iloc[-1]:.1f} → {'点灯' if alarm.iloc[-1] else '未点灯'}")
+print(f"  今日の代わり判定：HY投信÷国債投信20日 {-b20.iloc[-1]:+.2f}%・S&P高値から {D.dd.iloc[-1]:.1f}%・VIX {vix.iloc[-1]:.1f} → {'点灯' if alarm.iloc[-1] else '未点灯'}")
