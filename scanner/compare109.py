@@ -1,44 +1,37 @@
-"""検証109：「戻してよい合図」（SOX5日≥+5%・当日の信号0本・直近20営業日に信号あり）は、日経が高値から深く下げている局面（250日高値から−15%以下）でも効くか。
-きっかけ：2026-11-30・12-02・12-03に合図が出たが、日経は高値から−15〜−18%、12-04に−2.8%。
-事前に決めた判定：前半(〜2011)・後半(2012〜)の両方で、深い下げの局面の合図の後20営業日に「一度でも−5%以下」になる率が、同じ局面の合図なしの防御日より高い（または20日後平均が低い）なら「深い下げでは合図は危うい」＝予測出来た。片方だけなら予測出来なかった。
-数え方：日ごとと、合図の連続の初日だけ（重複を減らす）。"""
-import warnings; warnings.filterwarnings("ignore")
-import numpy as np, pandas as pd
-G = {}; exec(open("scanner/compare28.py").read().split("hold = pd.Series(1.0, index=cal)")[0], G)
-cal, score, nk, sox, mid = G["cal"], G["score"], G["nk"], G["sox"], G["mid"]
-sc = pd.Series(np.asarray(score), index=cal)
-nkc = nk.reindex(cal).ffill(); soxc = sox.reindex(cal).ffill()
-sox5 = soxc.pct_change(5)
-f20 = nkc.shift(-20) / nkc - 1
-c = nkc.values; n = len(c); pm = np.full(n, np.nan)
-for i in range(n - 20): pm[i] = np.nanmin(c[i + 1:i + 21]) / c[i] - 1
-pm = pd.Series(pm, index=cal)
-f1 = nkc.shift(-1) / nkc - 1
-dd = nkc / nkc.rolling(250, min_periods=60).max() - 1
-defence = (sc.rolling(20, min_periods=1).max() > 0) & (sc == 0)
-sig = defence & (sox5 >= 0.05)
-ok = f20.notna() & pm.notna()
-def line(m):
-    m = m & ok
-    if m.sum() == 0: return "0日"
-    return f"{int(m.sum())}日 20日後 平均{f20[m].mean()*100:+.2f}% 中央{f20[m].median()*100:+.2f}% | 途中で−5%以下 {(pm[m]<=-0.05).mean()*100:.0f}% 途中で−10%以下 {(pm[m]<=-0.10).mean()*100:.0f}% | 翌日 平均{f1[m].mean()*100:+.2f}%"
-res = {}
-for half, hm in (("前半（〜2011）", cal < mid), ("後半（2012〜）", cal >= mid)):
-    print(f"\n== {half}")
-    for lab, zm in (("深い下げ（250日高値から−15%以下）", dd <= -0.15), ("浅い下げ（−15%より上）", dd > -0.15)):
-        s = sig & hm & zm; s0 = defence & ~sig & hm & zm
-        first = s & ~s.shift(1, fill_value=False)
-        print(f"{lab}\n  合図あり {line(s)}\n  （連続の初日だけ）{line(first)}\n  合図なし（防御中）{line(s0)}")
-        m1, m0 = s & ok, s0 & ok
-        if lab.startswith("深い"): res[half] = (float((pm[m1] <= -0.05).mean()) if m1.sum() else np.nan, float((pm[m0] <= -0.05).mean()) if m0.sum() else np.nan, float(f20[m1].mean()) if m1.sum() else np.nan, float(f20[m0].mean()) if m0.sum() else np.nan, int(m1.sum()))
-print("\n深い下げの局面の合図の一覧（連続の初日）")
-s = sig & (dd <= -0.15); first = s & ~s.shift(1, fill_value=False)
-for d in cal[first.values]:
-    print(f"  {d.date()} 高値から{dd[d]*100:.0f}% SOX5日{sox5[d]*100:+.1f}% → 翌日{f1[d]*100:+.1f}% 20日後{f20[d]*100:+.1f}% 途中の最安{pm[d]*100:+.1f}%")
-print("\n判定（事前に決めた基準）")
-bad = []
-for half, (p1, p0, a1, a0, k) in res.items():
-    b = (p1 > p0) or (a1 < a0)
-    bad.append(b); print(f"  {half}: 途中で−5%以下 合図あり{p1*100:.0f}% vs なし{p0*100:.0f}% / 20日後平均 {a1*100:+.2f}% vs {a0*100:+.2f}% （{k}日）→ {'合図が劣る' if b else '合図が劣らない'}")
-print("結論:", "予測出来た（深い下げでは合図は危うい：前半・後半とも）" if all(bad) else "予測出来なかった（前半・後半で一致せず、深い下げで合図が危ういとは言えない）" if any(bad) else "予測出来なかった（深い下げでも合図は劣らない＝合図の弱点は確認できず）")
-print("今日:", cal[-1].date(), f"高値から{dd.iloc[-1]*100:.1f}% SOX5日{sox5.iloc[-1]*100:+.1f}% 信号{int(sc.iloc[-1])}本")
+# 検証109：11月の予測が上に外れた原因の調査
+import yfinance as yf,pandas as pd,numpy as np,requests,io
+def g(t):
+    d=yf.download(t,period="max",progress=False,auto_adjust=True)["Close"].squeeze().dropna();d.index=pd.to_datetime(d.index).tz_localize(None);return d
+sp=g("^GSPC");sx=g("^SOX").reindex(sp.index).ffill();vx=g("^VIX").reindex(sp.index).ffill();nk=g("^N225")
+r=requests.get("https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAA10Y",timeout=60).text
+t=pd.read_csv(io.StringIO(r));t.index=pd.to_datetime(t.iloc[:,0]);baa=pd.to_numeric(t.iloc[:,1],errors="coerce").dropna()
+b60=(baa-baa.shift(60))  # 社債の上乗せ金利の60営業日変化（ポイント）
+EP=['1997-10-27','1998-08-31','2000-04-14','2000-10-12','2001-04-02','2001-09-18','2002-08-05','2002-12-09','2008-10-07','2020-03-12','2025-04-04']
+def at(s,d):
+    i=s.index.get_indexer([pd.Timestamp(d)],method="ffill")[0];return s.iloc[i]
+def fwd(s,d,k):
+    i=s.index.get_indexer([pd.Timestamp(d)],method="bfill")[0];return (s.iloc[i+k]/s.iloc[i]-1)*100 if i+k<len(s) else np.nan
+print("== A：11局面の中身（予測の元にした例）")
+for e in EP:
+    sp200=(at(sp,e)/sp[:e].iloc[-200:].mean()-1)*100;p1y=(at(sp,e)/sp[:e].iloc[-252]-1)*100
+    print(f"  {e} 社債上乗せ金利60日変化 {at(b60,e):+.2f}pt・S&P1年 {p1y:+.0f}%・200日線{sp200:+.0f}% → 日経20日{fwd(nk,e,20):+.1f}% 60日{fwd(nk,e,60):+.1f}% 120日{fwd(nk,e,120):+.1f}%")
+yrs=[e[:4] for e in EP];print("  年の偏り:",{y:yrs.count(y) for y in sorted(set(yrs))},"→ 1997〜2002年が",sum(1 for y in yrs if y<='2002'),"/11")
+now="2026-11-20";print(f"\n  今回 {now}：社債上乗せ金利60日変化 {at(b60,now):+.2f}pt（最新 {baa.index[-1].date()} {baa.iloc[-1]:.2f}%）")
+print("\n== B：1局面ずつ外して作った予測の幅（p10〜p90）に、外した局面の最初の20日が入った割合")
+P={e:(nk[pd.Timestamp(e):].iloc[:61].values/nk[pd.Timestamp(e):].iloc[0]-1)*100 for e in EP}
+for e in EP:
+    o=np.array([P[x][:61] for x in EP if x!=e]);lo,hi=np.percentile(o,10,axis=0),np.percentile(o,90,axis=0)
+    a=P[e][:21];ins=np.mean((a>=lo[:21])&(a<=hi[:21]))*100;print(f"  {e}：{ins:.0f}%（上に外れ {np.mean(a>hi[:21])*100:.0f}%・下に外れ {np.mean(a<lo[:21])*100:.0f}%）")
+cur=nk["2026-11-20":].iloc[:21];c=(cur.values/cur.iloc[0]-1)*100;o=np.array([P[x][:len(c)] for x in EP])
+print(f"  今回：{np.mean((c>=np.percentile(o,10,axis=0))&(c<=np.percentile(o,90,axis=0)))*100:.0f}%")
+print("\n== C：社債の状態で分ける（60日変化 +0.3pt未満＝落ち着き／以上＝悪化）")
+for lab,f in (("落ち着き",lambda e:at(b60,e)<0.3),("悪化",lambda e:at(b60,e)>=0.3)):
+    s=[e for e in EP if f(e)];print(f"  {lab} {len(s)}例 {s}：日経60日 中央値 {np.median([fwd(nk,e,60) for e in s]):+.1f}%・120日 {np.nanmedian([fwd(nk,e,120) for e in s]):+.1f}%")
+print("\n== D：もっと広い比較：日経が1年高値から−12〜−25%の日（1990年〜）を社債の状態で分ける")
+dd=(nk/nk.rolling(252).max()-1)*100;bb=b60.reindex(nk.index,method="ffill")
+base=pd.DataFrame({"dd":dd,"b":bb,"f20":(nk.shift(-20)/nk-1)*100,"f60":(nk.shift(-60)/nk-1)*100}).dropna()
+base=base[(base.dd<=-12)&(base.dd>=-25)&(base.index>="1990-01-01")]
+for lab,m in (("落ち着き(<+0.3pt)",base.b<0.3),("悪化(≥+0.3pt)",base.b>=0.3)):
+    x=base[m];print(f"  {lab} {len(x)}日：60日後 中央値{x.f60.median():+.1f}%・10%点{x.f60.quantile(.1):+.1f}%・90%点{x.f60.quantile(.9):+.1f}%・−10%以上下げた割合{(x.f60<=-10).mean()*100:.0f}%")
+print("  5年ごと（落ち着き側の60日後の中央値）：",{f"{y}":round(base[(base.b<0.3)&(base.index.year//5*5==y)].f60.median(),1) for y in range(1990,2026,5) if len(base[(base.b<0.3)&(base.index.year//5*5==y)])})
+print("  5年ごと（悪化側の60日後の中央値）：",{f"{y}":round(base[(base.b>=0.3)&(base.index.year//5*5==y)].f60.median(),1) for y in range(1990,2026,5) if len(base[(base.b>=0.3)&(base.index.year//5*5==y)])})

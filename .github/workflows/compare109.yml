@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
-      - run: pip install yfinance pandas xlrd openpyxl scikit-learn
+      - run: pip install requests yfinance pandas xlrd openpyxl scikit-learn
       - run: python scanner/compare109.py 2>&1 | tee data/compare109_run.txt; exit ${PIPESTATUS[0]}
         shell: bash
       - if: always()
