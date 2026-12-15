@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T21:44+09:00",
+ "at": "2026-12-15T21:47+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -346,6 +346,10 @@
   ],
   [
    "news",
+   "micronstocksnewresiliencedefie"
+  ],
+  [
+   "news",
    "nvidiastockpricetargetcutto180"
   ],
   [
@@ -386,12 +390,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny - Northern Public Radio",
-   "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRXJSMDNNaGI0eUFYMDNMRkJHanE1Ul9Zam5UelFvSV9uU2hHdmxEZzlwYWJDc1lOUTZHLXdGZXlUY0NseTBoMkc1MUx2VlRKb3pGX1JYN3gtY3FSQkhtRFIyeDBIdVNkLUluLXV3ZHl2VjUtTDdaLWRaYnN4WEdndTdTVDV6cC1MalBGdUptTE5oVUdESFJTTnpwVF83LXZPUDhJU2FsckNkSEU4U1p0dVZfd1c4bWZscXFwVw?oc=5",
-   0,
-   "12/15 20:13"
-  ],
   [
    "Apple: Rented AI, Hidden Costs, And A Premium Valuation (Rating Downgrade) (NASDAQ:AAPL) - Seeking Alpha",
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTEF0TklnaWhyYjlSVUFMamMxXzN0RHo2V0NTOTVXRnRSM3ZOUUhFdFdWdXN6ZWZQR3hCYUNONzV2SGk2SzUtNWVTa0RzUE01b0plbVhoTmtFT3Y3WXVDdkRhUXdTeUNTTmhFTXFfWkJ6TlptOG53YURrRFJnR2JmSHJobHFCWG0yOHJ1UnFZNWh6TGxvRVNoZDNZcl81NEpyRlllZGRnUDc3UQ?oc=5",
@@ -505,6 +503,12 @@
    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTVKcVNGcHE0UDF5WFpNRzdGZFlpY0oyaXNfRzlWazdFQTVLR3V0TTB0SXJwVkZ1cUU1bFgzZTBlMktUc1B6X3FVS1NBRlBKX19tNkhUZFIxSzVLd1NZekJoRGcxa0JUcm5KUG5kWk1US01rVG4tc2c2ZG4xVkJTeEViaGMyeVgwckhYMjlJUTJ2T3pXcll1ek1hVEh1SkhWS2JEUQ?oc=5",
    9,
    "12/15 21:35"
+  ],
+  [
+   "Micron Stock’s New Resilience Defies Memory Warning - Barron's",
+   "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MMk1KcGpXZHRDYUlUUERtb3huRERvMy1wMk9xbkpwdnhYZDlDT2xNWFdaM2dDbzY3M0tEVUFxRHBWLS1mazJSODlUcTNHNGlyQXUtdEhUNmR6Mk9JQW4wLWs5Z2pPYWljS2d1M21nbjJOX213Sm1Qc2E4OXN2dw?oc=5",
+   2,
+   "12/15 21:47"
   ]
  ],
  "avg_fh": null,
