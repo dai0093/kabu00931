@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T20:51+09:00",
+ "at": "2026-12-15T20:54+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -306,6 +306,10 @@
   ],
   [
    "news",
+   "bipartisansenategroupdemandslu"
+  ],
+  [
+   "news",
    "nvidiastockpricetargetcutto180"
   ],
   [
@@ -346,12 +350,6 @@
   ]
  ],
  "night": [
-  [
-   "Chinese executive Shuwei Shao resigns after US accusations of chip smuggling - The Straits Times",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVktZR2dHOE9tUjdyYVhzc3MxQkx3RTlETGc4MlVCWUFZNjFnTlcyVXNUYzdpN3hXVEY5UGktdHNBcF9MQmdfZFVkYTBTM0VtcE9hSXZndWJ4dmR2WVgxNmtkbzVrLXpUWktkajlMeDNJbGVWeG1qWG5HOGRlSjBDTlFMOEJkQl85MGZjUEF0aG9OMDIwOGFHd3hpNmhGSmw3MURYZWwzOFdCY3J1M2xCbkU4VTk?oc=5",
-   21,
-   "12/15 19:32"
-  ],
   [
    "Nvidia Stock Hits 52-Week Low: Why Two Banks Cut Targets - FinanceFeeds",
    "https://news.google.com/rss/articles/CBMifEFVX3lxTE83dGFJSUZlNXdiR1JBVThjQjdvMk40TFpYd0doQ0hSckxpVGdnTVIyUFgxXzlaVHVTeVVwNXhyN0lzSTJ3d2FDNTdQOW4yZ0E1cTNibGRlZXpmZFI5T204RmhlWGZfV3Z2ZTAwSGl2ZFNVWFo4elpfMWkwUjc?oc=5",
@@ -465,6 +463,12 @@
    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTk4ydDVEdTVudlBVbjMyR2hfdkFoZFNvN2FreXozNDNOblBRM2xGai1wcGdoZ1NpRFJYLUJoSXpmcjMwMGJoaEJ1dE1FSUVpeEpjUTd1bnE2WDhCQk5RYWhjWmNfSlpjMVFhYzBRVm9BYnFqUEpYblFxSWQzZW5QU3JteWpqSXp5TEk4U082Uks2NTNwQl80Y3lsRDFnMy1XSUROQVlTSl9pNEItV1hTMFJITnNQbFpHVkRWOWFKdE03YnJfRHdqZw?oc=5",
    1,
    "12/15 20:51"
+  ],
+  [
+   "Bipartisan Senate Group Demands Lutnick Revoke Nvidia Licenses Amid Smuggling Probe - azat.tv",
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1pwQmwzT29HSHd0TXB5UEMtaUhCdEVGYnhuekpNNTNsY2dkRmM0bVhhYWR1ZF83V0lIZ0JaMHRyM1pGQmt3T3dGN1JEVjFORGh0N2RoWU90T0tQc1BpOFFvU1FmWUhOQ3ZubkxUV3BqUk8xX05EMGNYNWtJUXlFZm5OemtmSlRJT081N0tPOTBWenlycUJV?oc=5",
+   9,
+   "12/15 20:54"
   ]
  ],
  "avg_fh": null,
