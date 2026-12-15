@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T01:50+09:00",
+ "at": "2026-12-16T01:53+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -274,6 +274,10 @@
   ],
   [
    "news",
+   "aitrendsopenailaunchesskydivea"
+  ],
+  [
+   "news",
    "micronstockfacesafresh2028warn"
   ],
   [
@@ -507,12 +511,6 @@
  ],
  "night": [
   [
-   "Qualcomm Is Down 13% in 2026 as Its Phone Chips Slump. Time to Buy the “Non-Handset Revenue Inflection”? - TIKR.com",
-   "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMFkwd0k0UENTSG1xR29vMHRZNTVvdHltaURydERVZmE1c3ZWdkVIaG5fVVE5Yk8wcGY1YktBZjVYTENXRnRZSlBWVkR5Vkd3bk52dHFIb0Zxa1RsRjlzbmZRV1dBY1hCLTVLeHJJVXF4cjZLUm1yUkJDWUJDTGR1SWtrQlZmRl9teVkwMFVCMnZJODUtMEtYN3BXNld5Z0prbEoxU3V2N2o4VHk4UHl2QW5PNWpQaUhWbV84dmpFY3RpQ2JCakRuNlpZcnhOeTBlUDhNWWY5MWNpSkdVRTdSVXQ3RV9NUlh4RXU5SEVlODgxU3hsaHA1ZnB3?oc=5",
-   1,
-   "12/15 23:10"
-  ],
-  [
    "Margin Debt Plunged As Semiconductor Stocks Crashed Amid Forced Selling Due To Sky-High Leverage - Seeking Alpha",
    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYVg4S1NOeXNTV0FZenZJSVJmNFdPXzhvRUJNSVlOcGJlWmxLUm1wa2tUYzQ0Qm5hdlJJLW1jVTdjWG9qQWZFS1ZuS2lrWHJQMXY0TzlZbzdmdjZuZFZDSHFaTXQ4VHdkSkxCN19MbEJOTkZleGU1bkNheE44X3RlaFplODM1TTluTnVkZkJ1MWF0OTJQSkxBMWg0eVdESUZ3ekdTRi1ZdUMtLTJVelJ4ZXI1bnpNLUgySDRqY1NjTFA5UWtORnZhVzNIWFJxbG8?oc=5",
    8,
@@ -625,6 +623,12 @@
    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUDAtZTByeUxEVTBMcVVYZDhCNU5fYVFHQmhYNWVpQlZoMENBejBZcUd1M0p6NDdtTnh6UWswUUlNeUdkbjQwUHNFUjJ5UzJLQzJ2eEVBSU5KSmwwQzhqblRZcDgwdVBpdkUzN1hhZ01QZjBVYlFXandMVWRQRzNEdVUwTDJjX1NObktETQ?oc=5",
    1,
    "12/16 01:31"
+  ],
+  [
+   "AI TRENDS | OpenAI Launches Skydive as Logitech Shares Fall More Than 3% - Binance",
+   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RdUxEZ3oxeVc5b000R2FxczRaYzJEM05CS1RBcVNyMjM1Q3ZYcWEzWVlFWGlDazg1dFdYRVRiTXFmbmQ5N3BmSDZNNnYxaTV1ZlkyRW81d3JQeFd4Q2lrX2I3bzQ?oc=5",
+   8,
+   "12/16 01:53"
   ]
  ],
  "avg_fh": null,
