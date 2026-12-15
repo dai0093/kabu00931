@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T19:41+09:00",
+ "at": "2026-12-15T19:44+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -242,6 +242,10 @@
   ],
   [
    "news",
+   "alibabaexecutivesfirmwasaclien"
+  ],
+  [
+   "news",
    "anthropicsharesdeclineaheadofm"
   ],
   [
@@ -266,6 +270,10 @@
   ],
   [
    "news",
+   "slowingaiinvestmentandcapacity"
+  ],
+  [
+   "news",
    "nvidiacorpanalystseyeguidancec"
   ],
   [
@@ -274,18 +282,6 @@
   ]
  ],
  "night": [
-  [
-   "JPMorgan M&A chief says AI infrastructure spending could peak in 2027, then plateau - Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzSGItcFprQjBscGtMbncxOFBPc0lseUl2WENUZHU0dkdYeHp0SU85aDhsQUp4am5wR2hfZWo0dDRoN1VZMWpkTzZURHRiaERreWFVNEw5cGREMWtSZDBtMW1ESHVSZDN1NzVBNVcwTjNWZ1NFdlAwVWgwOE9nQQ?oc=5",
-   13,
-   "12/14 23:46"
-  ],
-  [
-   "Kioxia stock: JPMorgan cuts target to 21,000 yen - ad-hoc-news.de",
-   "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmdoTUFHWExYTFF2aFBMN2lRSmRvbGxwNjFabFhvZXVKeVI1LUs2WGM3MXZmSEF0TDczUEJiWmEtTFdqZTJXTWxtUkVZNUJwTmFzNGlMZ0llNzFIXzVPRXNleGtDdDRkVERobzhwU2hhRVdvQ0ZmNGZhNFJmazlGMjF3T05abExGUjJUVjVYOVl1cHlkY1BSOHpHYUJzX1ZLRnZZa0ZzSkRhQWtiM0VR?oc=5",
-   11,
-   "12/14 23:46"
-  ],
   [
    "Nvidia Price Target Cut Over Growing AI Financing Risks - GuruFocus",
    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPazFBcHhfQ0FqbVBFYWhjMVg0dUlIaFJrY1N5dzVnLThxTkV2bW8yWERCQWV1QnBudnVHVmhsaEJKNFRvaXRWOTdVRGlwSm1rUWlFbk94YVFuZFdOM0hFNjNmNG1UaGh3R1JiV0VXYWVFWDVFcF9SV2V2UVJNZ3lxb0dwTDZGVi1yenBqS3lFVUN0aTJscGJYcVNR?oc=5",
@@ -393,6 +389,18 @@
    "https://news.google.com/rss/articles/CBMifEFVX3lxTE83dGFJSUZlNXdiR1JBVThjQjdvMk40TFpYd0doQ0hSckxpVGdnTVIyUFgxXzlaVHVTeVVwNXhyN0lzSTJ3d2FDNTdQOW4yZ0E1cTNibGRlZXpmZFI5T204RmhlWGZfV3Z2ZTAwSGl2ZFNVWFo4elpfMWkwUjc?oc=5",
    5,
    "12/15 19:41"
+  ],
+  [
+   "Alibaba Executive's Firm Was a Client of Alleged Nvidia Smuggler - Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFhtblRscU54Y2VhcE1yZUpRUmUweV9RQ3ByZTRIV1hnQWhXdFQ2OEJmaVBQQ2ZNVzI2MEs0SVNIRFFKa2ZUZFFmVTBxbDhrbkZsb0s4NUJwU1ZJZUNGcFo2dVV6cUJSSGtrNGN6SEhwT3JXdXhQUjZIY1dLM2MzY3plaERuekM1LWNQQkVmb2tUTDJoa05KZV9vYzFzVEJhbEdN?oc=5",
+   9,
+   "12/15 19:44"
+  ],
+  [
+   "Slowing AI investment and capacity expansion create dual pressures! Omdia predicts that memory chip prices will begin to decline in 2028. - Moomoo",
+   "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWRuMnBZbGlKY3FJMDBWbmlFb2N0MVhiVFY3UVNvX19yZFloZG01QnJEaThLSU8wNUlqZFBVVHlzMnZrY3Znd1kycXNaS3NHaVU2eGZUeF9haXI3SHRLbGVVWkEyRzNlekhlVlUydHZDS3pZdk9JOWd6QUROcDJHZEd1VTJjdHl4Vl8xV0tMX2VIVmM4UlRIWVp3YTdhSG5PNmFZVF9Ba2gyY182WHNjOGtiOEdPUTg?oc=5",
+   20,
+   "12/15 19:44"
   ]
  ],
  "avg_fh": null,
