@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T20:09+09:00",
+ "at": "2026-12-15T20:13+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -83,6 +83,10 @@
   [
    "news",
    "uscongresspushesspeedoflightlo"
+  ],
+  [
+   "news",
+   "nvidiapartnersupermicrostepsup"
   ],
   [
    "news",
@@ -171,6 +175,10 @@
   [
    "news",
    "chineseexecutiveshuweishaoresi"
+  ],
+  [
+   "news",
+   "applerentedaihiddencostsandapr"
   ],
   [
    "news",
@@ -307,18 +315,6 @@
  ],
  "night": [
   [
-   "Sandisk Has Plunged 71% From Its Peak — Can $94B in Contracts Shield It From a Memory Price Crash? - Benzinga",
-   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMHJ5MVBxZ1Q3elBZZnU3Z19SWHF3YnFuaXd0YU85SDdMdm9JTG1hVDRMRGxCV19oa2ZiX25pYWFHbi1pQldvMVB2cjJXSGN6OEhtMVJaOU5qTW1DNjNsNlYxZFlnZzd3NWZLNkRoaHlsWU41dFhsSGgxeWMwaGlHb3ZzU083blRHd01BOVI1Y0c0SGlYcFd6OWRRc1RmcE9sWTlMSGJR?oc=5",
-   8,
-   "12/15 00:27"
-  ],
-  [
-   "Senators Target Nvidia’s China Licenses; Bets Fall to 17.5% - FourWeekMBA",
-   "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdVNhRmpHOGs4SnkzVUZHNkFxaWtUYjhRQUdrQUNpOV9oNXRXTmJmZjZweVFjcTItaTR3VmVTaEw2Y2pFVWpsQ2puRHZEVDkzaWN4Xzg1NDVnZWFsVHRKa0s0MXVnMEJpRDlyRUdFTzRTY0xuVW4wYllWc1BObkpZY2JfZy1hN18zYWhRMA?oc=5",
-   2,
-   "12/15 00:33"
-  ],
-  [
    "US Indicts Chinese Executive for Smuggling Nvidia AI Chips to China - Israel Defense",
    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MNU96c3BRTkVzWHR3c3hfa2pIVkJQQmVsb0ZFRlh2RmdzdU1qYXRiSkc5Ymt1N0hvRVF3dkswcGh3bkRXMzd3SHlETDhscHdweTZzQzNVUUw?oc=5",
    8,
@@ -425,6 +421,18 @@
    "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWF9tVTBDanphZmlIRVYzRVduQVpvNDFRZnM5SW1SakFnX2NXdV9KZGNDeTloUlJ5akdKRjI1emdkTXhlaDQ4Sl9uVlpBME1HVEtKU05kYVB5WHMyemlwcnVsUHJocUlrX05hNEc4ZWNGRF91MF83RkY0cWFjY0QwVjQxU0pCX3NfUGwzSXUxV0doTXE1ZVJ6UTFyOUl4VEU2LUhTWmpxdE9rY3VsWjUtWWZiRHB4WFd3Q3hGdGVHZVZFWjVlOVpad01qUFhHT2I4dmN6SXhFSTBlUUJBdFh2R1k5MjJFWUdvVWc0R2w5SWpVMWVGbWJoQTMybHMxY1FIaDZXdkw5Zw?oc=5",
    2,
    "12/15 20:09"
+  ],
+  [
+   "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny - Northern Public Radio",
+   "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRXJSMDNNaGI0eUFYMDNMRkJHanE1Ul9Zam5UelFvSV9uU2hHdmxEZzlwYWJDc1lOUTZHLXdGZXlUY0NseTBoMkc1MUx2VlRKb3pGX1JYN3gtY3FSQkhtRFIyeDBIdVNkLUluLXV3ZHl2VjUtTDdaLWRaYnN4WEdndTdTVDV6cC1MalBGdUptTE5oVUdESFJTTnpwVF83LXZPUDhJU2FsckNkSEU4U1p0dVZfd1c4bWZscXFwVw?oc=5",
+   0,
+   "12/15 20:13"
+  ],
+  [
+   "Apple: Rented AI, Hidden Costs, And A Premium Valuation (Rating Downgrade) (NASDAQ:AAPL) - Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTEF0TklnaWhyYjlSVUFMamMxXzN0RHo2V0NTOTVXRnRSM3ZOUUhFdFdWdXN6ZWZQR3hCYUNONzV2SGk2SzUtNWVTa0RzUE01b0plbVhoTmtFT3Y3WXVDdkRhUXdTeUNTTmhFTXFfWkJ6TlptOG53YURrRFJnR2JmSHJobHFCWG0yOHJ1UnFZNWh6TGxvRVNoZDNZcl81NEpyRlllZGRnUDc3UQ?oc=5",
+   2,
+   "12/15 20:13"
   ]
  ],
  "avg_fh": null,
