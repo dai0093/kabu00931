@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T06:23+09:00",
+ "at": "2026-12-16T06:26+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -83,6 +83,10 @@
   [
    "news",
    "nvdaalerthagensbermanupdatesnv"
+  ],
+  [
+   "news",
+   "nvidiahitsyearlylowasdowextend"
   ],
   [
    "news",
@@ -675,12 +679,6 @@
  ],
  "night": [
   [
-   "Wall Street falls as Nvidia, AI stocks lead market selloff - The Journal Record",
-   "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelRyV1JNYjAzeE9DWDU2eTRVdjUtY09nRnpELVpfZ0ZlYlB5Sk9DanRLeURGcTlEYjg1SmFhdm1MRUd6VEI1d1dyZjBNcnhkbEFFeHpjbmJtaEtFSnlVQmRUV2ZkOU9saVAxLUZUb1kzY20zd01pRWtobEVtTnJFR1JjQW1JUGFXV3JrMXJWZw?oc=5",
-   2,
-   "12/16 04:55"
-  ],
-  [
    "Twenty-three desks have now priced Anthropic, and the stock still sits below every target but one - Quantisnow",
    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ1dlUjJYRnNDS1hPY1V2enlTa1FxSkdfTU9yMy1iaE1QTS1Id2NJUzVuX0U0dEJ3T3ZySWV4VWZJZi05NDZ2MkVLSlJDWG1zZGxIeGJNcHRGSGhndndkTER2UklVNV9Hang2Z3YzS0lRenFldk42ak9IYThGVkVSMDJnMmRTZzJaSDk3SEh4VnFpMnNacldmZDVONHdDZ2dCdkdxZVhtdDEwWWp3b0I1a1BJWF9pWHFoQV9kWV9WWHBWTFRZTTltTmRLTUFQTzAzeWtF?oc=5",
    10,
@@ -793,6 +791,12 @@
    "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQd2hIRnJpcHpRbE4zSWhBZ21YZmVZcXlfWnkwQUZ1d3RPblU3V1NiVVpVcndDUWd6ZmxRU0VrT0Nfekt6NmFUU2pfeXdBbTg3NjU5X3p3ZUh4MnQ0MjVoZlEzYW02Y1llcDVZbFViWk5mUjJYOGx1clZoT3FFMHhYMTNHTXI4NUhUUTJYZWpuckN1eDc4bkVoS014THJnUVlmMmpkRWh5TElPTFM3bkloYmlLOHAzM2tiNlJtbWZoWHRVS1FycEVkTHM5cnQ0cGJiUDEyLUo2RHJHbzZLOUx3aTVlNWRBbXhKQTI5eGZTM3NIOVRUUEkxZDMwVWp2dTZ3Q3RZYkduSGXSAY4CQVVfeXFMTzV1OEZxTkN0akhOd3pTZm9KampXZmRMdFR2QmNxNzhVWDRGY2NNeXNYZk11UW5NY0lLVncyS3VXOHoySGRBU2xpSE9HY1BPR1NJeGxkc3FGOEVXUG9IZ2lkTTZzazJNLUhTQ0FjUE9wLWhNTWF2N2ZoVzR1dU5mVXUyOGtsTm5pbXpNeXRKdzZ4cHFoelVFam1KTW9yd0FmTkwycHY4TkJQQXdpaWFxUGs3S0tLYTFkcnVHRk5GbjdFS25NMXBqazEyZWR6Z3pmRkVnSjNqUXhsVlZ0eERLWWp0cEV3QVFBM1dPblROSGJPZTc4UFNoa3lSeXQ5RHBPSGdTZlhrbGtzakhUai13?oc=5",
    8,
    "12/16 06:23"
+  ],
+  [
+   "Nvidia Hits Yearly Low as Dow Extends Market Selloff - BeritaJejaring.co.id",
+   "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTYWd6SDJOZ0RWbU5Hclk1aXlpN3ZYZldaS1Z4N3E3MURNOWpsYm1acHV3ZDVlcmdlZ3V5RlMydG1McEhFUHBwZVowX2Fsa2UyekFkVVdVdkl0WGQ3UWtUZlczNGpNUDg3bEJ6ODEwOVFJRXNnTHhKU3FIYm9fOTQ?oc=5",
+   9,
+   "12/16 06:26"
   ]
  ],
  "avg_fh": null,
