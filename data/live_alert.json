@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T02:31+09:00",
+ "at": "2026-12-16T02:34+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -338,6 +338,10 @@
   ],
   [
    "news",
+   "smugglednvidiachipsareashrinki"
+  ],
+  [
+   "news",
    "whyistheusstockmarketrisingtod"
   ],
   [
@@ -535,12 +539,6 @@
  ],
  "night": [
   [
-   "Alibaba executive's firm linked to companies in Nvidia chip smuggling probe: Report - Anadolu Ajansı",
-   "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1pBbklBaWJ1VlZXMC1NQURxNjV3aGFRRk0yYkJPcFpVVktKR0NydWswbTMzZDQzOGlJdkdVMTVDUk9hcEY5cDRuLVQ2S1BGa0lNY0lNaXJoQ0hpamdjREN5NWIzbS1JNHAxUHF1a0JkU0FrWlJ5V1RYazhqU1psQ2RxMGhCV0pUQzVTYkpYSXVkbko1ZV9RTmFYd3ZtZ3pEVFdDNXRoeDVBU21BckpJZW5FWVdQdUZZdEFQOHdkWQ?oc=5",
-   4,
-   "12/15 23:26"
-  ],
-  [
    "Alibaba executive’s firm linked to alleged Nvidia chip smuggling case — Anadolu - UA.NEWS",
    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVzlJbmZXa2pXSXFsU3g3OVhxbXhUal9VNnNDeS13bFVDd1R1NXpwaWd6am5BZ2lRMW83d0hXN3dmNzVFZHNXc2kwSGVFd2d1VXdkRWo1OTdYWXN4VG5vM19OXzZ0ZDh0YkRVbHV0LVlVSDl3RUJlRHh3ME4weVRTeUI1M1h2TlVUaDNtSko1ZVZuaWNyeTZ4ZVBDU2pNenVZa3E1ZkNtSXAxdm11TUJ0VUZpdXZkOFNKWjBCdDhmQXQ1VzQ?oc=5",
    1,
@@ -653,6 +651,12 @@
    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNzNhM29wdWNObHhaYng0Z3lTUmRWZzFoQkM4cWtNY2wxNzZqOUFhQW5yVjBWaFYxSW5HdVBVX0V4YW93cXh5cVMtMlJmYXFvWmY0d2VBbUstOVp1TkM5MXhiSkhMbGtobU9lS0IwTEJRbDRKWDdxbDVjblRTRmlMZVVUb0ZQTERSWXRnaDd0aTRuMHlqa2RRZW9pQWtQTGJfQ053OGxlMFVjb2RzT1ZFbE1SbDM1X0NRUzhn?oc=5",
    2,
    "12/16 02:15"
+  ],
+  [
+   "Smuggled Nvidia chips are a shrinking share of global AI compute, Epoch AI says - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jcGlkekFmQ2E4ZnBSV01qRW5iSEdUNmROeFlCb2lxdDlVMFduU2x6T3JRX2Q5eHFaQndjMVpKOW0xb0xPbGw4MGprR0FuVHJpT0NfM1ZxNWh3NE8zdE1UT3piRzVTVGUwZV8zcXVHbW1QRHBwNUtHV1hFMnFzNUk?oc=5",
+   17,
+   "12/16 02:34"
   ]
  ],
  "avg_fh": null,
