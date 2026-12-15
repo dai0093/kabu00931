@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T20:38+09:00",
+ "at": "2026-12-15T20:41+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -274,6 +274,10 @@
   ],
   [
    "news",
+   "nvidiasharesfallasleadershipan"
+  ],
+  [
+   "news",
    "appleceojohnternuswarnsofunpre"
   ],
   [
@@ -334,12 +338,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia shares fell 3.1%, erasing gains since Je... - Pluang",
-   "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWExFc1dHd0JMczNsUHFOXzJnSnVsUnloUWRoRHI5YVV4TmYwZTJQMDVpLTBWLXZtT3A5MkxGTFJzY0M2dGFhVmVwbHN1UlI0MEZtYjdwUTMtb0M2QVBFNlozelJaaVRXVk1TS1hjRk9ZZHdVT1VVV0ZnNHNHYXA4NDFibW9XZ1p0S01Pd20wWFU4MEtKT2hpanFyb1o?oc=5",
-   26,
-   "12/15 19:32"
-  ],
   [
    "Funds Invest in Stocks but Fear an AI Bubble 🚩 BofA FMS - XTB.com",
    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZW5wX2VwQVZnY0E3aWZZcGlMaUdlZTZsdTNDOHdLQV9JWGZvZ3lhM0RWVlpDUjJLSnR3c3hTM2NVcktCa3NmSzV5ak1pSGxIUnJLX3Bjbzl4eElJY3NwNXU4RS11enhFWHlfeDkxOWlKWnBBbTRITzN2UFNTbDlJNnh2YWptZzVRYlNiWmpzQmo5MXBvV3FtTDVvZE5Ia0xpS2NKZkxvRXc0X2hITEJV?oc=5",
@@ -453,6 +451,12 @@
    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeEE4Y3BUVjUxdjkyRTgwbk9MZmZ1NTh3UmtpQ0RwSGhvWE5UNWdLVzJFWmZsUzVqN09PUFdMaml3VGhDVjc0ZXJ5RlowMFdBUEZYQnMyTkpFdGVaTDJ5aUVHU3hPS0RtRGpib3Aza09ieGJPX0VrUUhlc3ViMmN3RHBlUXBRWm5YUVZycll1OVdsQ0hPSVEtajZCWWdtbVRDbTJYUTd0OENZZnNPRENTMnJ2UmdGbk1QNjZoZncyTU5yNjA?oc=5",
    3,
    "12/15 20:38"
+  ],
+  [
+   "Nvidia Shares Fall as Leadership and Export Risks Mount - Limapagi",
+   "https://news.google.com/rss/articles/CBMickFVX3lxTE05YmM0RHpRN19NMVFsZklDYXh5VVRoREdkaFoxNnNXRVE2aEVnNy1Vdl9ZQm5ENGdOMldBUkVlQTRnZG04T2o4VnZCczJESjFLMXZVUnJxVkczc2h2b2ZFbEhsYktGRGhxYktCMEpLSGN4Zw?oc=5",
+   7,
+   "12/15 20:41"
   ]
  ],
  "avg_fh": null,
