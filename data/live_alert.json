@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T04:05+09:00",
+ "at": "2026-12-16T04:08+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -350,6 +350,10 @@
   ],
   [
    "news",
+   "tsmcstocksfall121asnvidiachina"
+  ],
+  [
+   "news",
    "bofasecuritiescutsnvidiapricet"
   ],
   [
@@ -510,6 +514,10 @@
   ],
   [
    "news",
+   "nvidiastocksfall269afterreuter"
+  ],
+  [
+   "news",
    "anthropicsharesfall4percentahe"
   ],
   [
@@ -578,18 +586,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia price prediction: Shay Boloor says NVDA needs to bounce; 50-month SMA held nearly every selloff since 2013 - Traders Union",
-   "https://news.google.com/rss/articles/CBMiigFBVV95cUxQczN2TE5FdW5FUnVyWW9TeHRPNlBCOGRpWEVZRFRIenhfdlZweHRTWG8yWEtsZnFkT1ZidVBHenpIaS1Fc1RrVDdKX2tJTlNXaVF0RERfTGRVT0NtYmhhMnFaSFd4OWpTbjBWY2c1dU54YWpuUDNyamY2cEdPN1Bqdks1NlBzTXdUYUE?oc=5",
-   24,
-   "12/16 01:10"
-  ],
-  [
-   "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100. - Barron's",
-   "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUDAtZTByeUxEVTBMcVVYZDhCNU5fYVFHQmhYNWVpQlZoMENBejBZcUd1M0p6NDdtTnh6UWswUUlNeUdkbjQwUHNFUjJ5UzJLQzJ2eEVBSU5KSmwwQzhqblRZcDgwdVBpdkUzN1hhZ01QZjBVYlFXandMVWRQRzNEdVUwTDJjX1NObktETQ?oc=5",
-   1,
-   "12/16 01:31"
-  ],
   [
    "AI TRENDS | OpenAI Launches Skydive as Logitech Shares Fall More Than 3% - Binance",
    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RdUxEZ3oxeVc5b000R2FxczRaYzJEM05CS1RBcVNyMjM1Q3ZYcWEzWVlFWGlDazg1dFdYRVRiTXFmbmQ5N3BmSDZNNnYxaTV1ZlkyRW81d3JQeFd4Q2lrX2I3bzQ?oc=5",
@@ -697,6 +693,18 @@
    "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSXE5NkFhcEpMSVhsbEFXX19WSVhWYTNyREdVZjNyUEpFM2JpMExlSU81MjJPemd4ZmwtREFEcWJSeEJod29uT200YVg5TlJ6ZXV3akstblQ4Mkw4dFBSVlB1LVgyQS1ZRUxsVGUtc3JuWTg3OVZiU1NrTEZQSGRyS0FBUHk1d1d5QlhtNGFQdUlvckFpaFdBV0ZwTEo4NEhtcDRXZ2pkdTQ1dVI5cUpSdDdNcW9ybnVNb0JWel9FQ2tVbEpYYUFueFBjRnhaYU1PbDdRR0MyWjB6S1RTdmE4T05MdVMzYk1tcGdMLXJCdk1hODJVZkFZ?oc=5",
    5,
    "12/16 03:59"
+  ],
+  [
+   "Nvidia Stocks Fall 2.69% After Reuters Reports Halt to China-Compliant AI Chip Shipments - GuruFocus",
+   "https://news.google.com/rss/articles/CBMizwJBVV95cUxObVVfQ0pfMzZJSVlKZFh2enNrd2I4MURnSDhzNHc2RXBFaDBXWDdoZW1DSXMtWDNBeUtkR21sRnJNY1Zoc21xRE83QUY1eGdwekJMZkFSQjJCY0FsQU5VX2h1Ri13dWVGYXBtMFRGTXdfbkJ5azJwZTZRMjEyZzZCOHZuRlM3dVQ4bUpFV3lTdmJBVG45UWJKWjRVOW9JYWxUS1NSazlkdVpQME12OThfcURBUU5mTjJJUVpWZ1N5VlpJaXZIek10c3FzcWFsNlo0bGl5THJzODdoSElBOWFNMldYRGNhM3N2dGo1cDdIN1ZiTmY1alV3cERHWXo2Z2NGN3J5Vjc1bFQ5M2F3ZVRCcl8yb3diWGZYaHMtNEw4aE5aOU9jRzUzQ3lSVXgyLXpGR2NsQ1pBUWxkVnk5VVQxblN6LVFoTXJIMmZ1dlBBTQ?oc=5",
+   2,
+   "12/16 04:08"
+  ],
+  [
+   "TSMC Stocks Fall 1.21% as Nvidia China Shipment Report Hits Taiwan Chip Shares - GuruFocus",
+   "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNdUY4V2xfV3ZZcUV2U2xZOTAyU2E5WWpZNFNWNWZlR01idXdFel9LQTZrVDk3ckkweTNaZWg3SXpramRRZTZOQzdBQ29JSFNSZ19lM0FOOWczZDRqTTVqaTZsTVI2cmFTS3REU3NoMjF6VFpjOWN1c2dndW9waWI5TUUyVG5fMjB3WW5lODBfazh0V281eERSbEV2dzdJSERsWlJCSW4wbnY5VVQ2NGczU2RBd2hhWkR2VnBHZUprYkRBaFAxSzJLTWZ5bnNqcy1iSXdnQ0FHUkg1YnpWeWZPaGhnQWRyNFVDdHlYNWluLXNnWjhMUk9iUndpYWxBNXBDRVlXanFSeVRkRldKR204bk0wbXlCU2lCbjdCX2I5TnlvM2xaekJHUEJvdmNyOUhUbXIteUZydDg3T2pqdVlhaDlXaw?oc=5",
+   2,
+   "12/16 04:08"
   ]
  ],
  "avg_fh": null,
