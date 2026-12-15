@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T22:03+09:00",
+ "at": "2026-12-15T22:06+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -67,6 +67,10 @@
   [
    "news",
    "senatorstargetnvidiaschinalice"
+  ],
+  [
+   "news",
+   "jimcramerestimatecutsarewhythe"
   ],
   [
    "news",
@@ -391,12 +395,6 @@
  ],
  "night": [
   [
-   "Apple: Rented AI, Hidden Costs, And A Premium Valuation (Rating Downgrade) (NASDAQ:AAPL) - Seeking Alpha",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTEF0TklnaWhyYjlSVUFMamMxXzN0RHo2V0NTOTVXRnRSM3ZOUUhFdFdWdXN6ZWZQR3hCYUNONzV2SGk2SzUtNWVTa0RzUE01b0plbVhoTmtFT3Y3WXVDdkRhUXdTeUNTTmhFTXFfWkJ6TlptOG53YURrRFJnR2JmSHJobHFCWG0yOHJ1UnFZNWh6TGxvRVNoZDNZcl81NEpyRlllZGRnUDc3UQ?oc=5",
-   2,
-   "12/15 20:13"
-  ],
-  [
    "Chinese Executive Involved In Nvidia Chips Smuggling Row Resigns - شبكة تواصل الإخبارية",
    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CVUdxYnc4NkszQ1lMQ2FtTUswa1QtNWl5SURta092RFAwMzFWQ083TTIxajlSTTh6SklaM21uUTE2c0o2UVkwNXlpZmNiTXprMUhv?oc=5",
    3,
@@ -509,6 +507,12 @@
    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MMk1KcGpXZHRDYUlUUERtb3huRERvMy1wMk9xbkpwdnhYZDlDT2xNWFdaM2dDbzY3M0tEVUFxRHBWLS1mazJSODlUcTNHNGlyQXUtdEhUNmR6Mk9JQW4wLWs5Z2pPYWljS2d1M21nbjJOX213Sm1Qc2E4OXN2dw?oc=5",
    2,
    "12/15 21:47"
+  ],
+  [
+   "Jim Cramer: “Estimate Cuts Are Why the Multiple Keeps Shrinking.” Nvidia’s Cheap Stock Just Got Less Cheap - TIKR.com",
+   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNGlKSkZfMF9fNFBGZ21ZbTdvR0tkWHlTWk1vb2ZrZlNGcFo5U1hSSW5QR3N5YTRNQkRrR0dYaEowU3VYVnN2MkwwWGtrUmZET2RSVXpOVy11RGtLclRPVzNQMFloMHduelE2NGhsOXlfTmFqdHRHRDJfbjY3LWI4cEViV2h4UWFpaUxaU3NTanNHZjBxYUdOTkhNWnVTSDZMREFzTmpTQXhoZy1IUVV4YlBJaW1sa2NWNUQ2UW9tZ2JOYWl1S2pnVlJZNnBYaUpvUUhuTEZVSEhvVzlKVi1pME05cFk5UWNWWXY3MmQ0T1Q3NUd4WVpTdDVuOFk?oc=5",
+   2,
+   "12/15 22:06"
   ]
  ],
  "avg_fh": null,
