@@ -1,3 +1,4 @@
+import pandas as pd
 # AI関連の分野ごとの波及（毎日）。分野の中央値で、高値からの下落・20日・5日・1日を出し、状態と向きを判定。履歴を残す。
 import yfinance as yf, pandas as pd, numpy as np, json, os
 from datetime import datetime, timezone, timedelta
@@ -42,6 +43,15 @@ try:
         x=(ser(a)/ser(b)).dropna();c[k]=round((x.iloc[-1]/x.iloc[-21]-1)*100,2)
     v=yf.download("^VIX",period="1mo",progress=False,auto_adjust=True)["Close"].squeeze().dropna();c["vix"]=round(float(v.iloc[-1]),1);c["vix_prev"]=round(float(v.iloc[-2]),1)
     k=ser("KRE");c["kre_dd"]=round((k.iloc[-1]/k[-250:].max()-1)*100,1);c["kre_1d"]=round((k.iloc[-1]/k.iloc[-2]-1)*100,2)
+    try:  # 検証114：背景（原油・米10年金利・地政学リスク指数）
+        o=yf.download("CL=F",period="6mo",progress=False,auto_adjust=True)["Close"].squeeze().dropna();c["oil60"]=round((o.iloc[-1]/o.iloc[-61]-1)*100,1)
+        y=yf.download("^TNX",period="3mo",progress=False,auto_adjust=True)["Close"].squeeze().dropna();y.index=pd.to_datetime(y.index).tz_localize(None)
+        c["tnx"]=round(float(y.iloc[-1]),2);c["tnx30"]=round(float(y.iloc[-1]-y.asof(y.index[-1]-pd.Timedelta(days=30))),2)
+    except Exception as e: print("背景失敗",e)
+    try:
+        x=pd.read_excel("https://www.matteoiacoviello.com/gpr_files/data_gpr_export.xls");x["month"]=pd.to_datetime(x["month"]);gp=x.set_index("month")["GPR"].dropna()
+        c["gpr"]=round(float(gp.iloc[-3:].max()/gp.iloc[-63:-3].median()),2);c["gpr_m"]=str(gp.index[-1].date())[:7]
+    except Exception as e: print("GPR失敗",e)
     out["credit"]=c
 except Exception as e: print("credit失敗",e)
 # 履歴

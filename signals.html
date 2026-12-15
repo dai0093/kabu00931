@@ -916,6 +916,9 @@ window.renderV2=()=>{
   <div class="ttl" style="margin-top:10px"><span class="nm">厳しめ判定（検証113・2つで警戒）</span><span class="tag" style="background:${nst>=2?'#ff5555':nst?'#e8b04b':'#3fb950'}">${nst>=2?'警戒点灯':'未点灯'} ${nst}/5</span></div>
   ${stc.map(([n,v,ok,fm])=>`<div class="row"><span>${n}</span><b style="color:${v!=null&&ok(v)?'#ff5555':'#3fb950'}">${v==null?'取得待ち':fm(v)}</b></div>`).join('')}
   <div class="note">上の5条件の閾値を下げた版。2007年以降の4つの危機（2008・2011・2020・2022）すべてで、通常判定より3日〜4週間早く点灯した。点灯29回のうち90日以内にS&P−15%以上へ進んだのは4回（14%）で、誤報が多い。点灯中は「買わない・手仕舞いを優先」の扱い。</div>
+  <div class="ttl" style="margin-top:10px"><span class="nm">背景（検証114・1990年〜の警戒点灯29回で比べた）</span></div>
+  ${[['原油 60日 ≥ +20%（紛争・供給ショック）',cr.oil60,v=>v>=20,v=>pc(v),'あり 2/4が危機・なし 2/25'],['米10年金利 30日 ≥ +0.15pt（タカ派・インフレ）',cr.tnx30,v=>v>=0.15,v=>(v>=0?'+':'')+(+v).toFixed(2)+'pt（今 '+cr.tnx+'%）','あり 2/3が危機・なし 2/26'],['地政学リスク指数 ≥ 5年中央の1.3倍',cr.gpr,v=>v>=1.3,v=>(+v).toFixed(2)+'倍（'+(cr.gpr_m||'')+'）','あり 2/9が危機・なし 2/20']].map(([n,v,ok,fm,st])=>`<div class="row"><span>${n}</span><b style="color:${v!=null&&ok(v)?'#ff5555':'#3fb950'}">${v==null?'取得待ち':fm(v)}</b></div><div class="note">${st}</div>`).join('')}
+  <div class="note">点灯中にこの3つのどれかが重なると、90日以内に深く下げた例が多かった。社会の過熱（直前の高値でS&P3年上昇≥+50%）は、90日以内の結果に差がなかった（あり2/11・なし2/18）。ただし2000年4月のように、90日後より先で崩れた例がある。例が少ないので参考表示で、持ち高は動かさない。</div>
   <div class="ttl" style="margin-top:10px"><span class="nm">セリングクライマックスの目印（そろった日が頂点の候補）</span></div>
   ${clm.map(([n,ok,now])=>`<div class="row"><span>${n}</span><b style="color:${ok?'#ff5555':'var(--sub)'}">${ok?'点灯':'未'}</b></div><div class="note">${now}</div>`).join('')}
   <div class="note">点灯 ${nclm}/3。2つ以上そろった日に「今が頂点の候補」と判断します。</div>
