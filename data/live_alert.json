@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T20:16+09:00",
+ "at": "2026-12-15T20:19+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -115,6 +115,10 @@
   [
    "news",
    "anthropicsharesfall4aheadofmaj"
+  ],
+  [
+   "news",
+   "chineseexecutiveinvolvedinnvid"
   ],
   [
    "news",
@@ -315,12 +319,6 @@
  ],
  "night": [
   [
-   "US Indicts Chinese Executive for Smuggling Nvidia AI Chips to China - Israel Defense",
-   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MNU96c3BRTkVzWHR3c3hfa2pIVkJQQmVsb0ZFRlh2RmdzdU1qYXRiSkc5Ymt1N0hvRVF3dkswcGh3bkRXMzd3SHlETDhscHdweTZzQzNVUUw?oc=5",
-   8,
-   "12/15 00:43"
-  ],
-  [
    "Nvidia revenue estimates cut as neocloud partners face financing woes: analyst - Crypto Briefing",
    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVUFUeXFIWDd4b25EYUJCMEFQdE5kWnNtN0sxZFNwQXU1TjdjNnpKZ0dlZVRBeUR2WHNLUGdzX0VqR3ZqdWNZQ1J4WnltcjExTTRJMGVhcnpiYlgwdjUxeWhYMnVOVElqd3JzWmhyRmo5TWpMYU5WYnBndlVtMEFiX21hVWtkQ0Y4NVBYTXNaQnhueUZZSUx5Y3dMNWpQSkkwaEhGWW9hSGg?oc=5",
    0,
@@ -433,6 +431,12 @@
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTEF0TklnaWhyYjlSVUFMamMxXzN0RHo2V0NTOTVXRnRSM3ZOUUhFdFdWdXN6ZWZQR3hCYUNONzV2SGk2SzUtNWVTa0RzUE01b0plbVhoTmtFT3Y3WXVDdkRhUXdTeUNTTmhFTXFfWkJ6TlptOG53YURrRFJnR2JmSHJobHFCWG0yOHJ1UnFZNWh6TGxvRVNoZDNZcl81NEpyRlllZGRnUDc3UQ?oc=5",
    2,
    "12/15 20:13"
+  ],
+  [
+   "Chinese Executive Involved In Nvidia Chips Smuggling Row Resigns - شبكة تواصل الإخبارية",
+   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CVUdxYnc4NkszQ1lMQ2FtTUswa1QtNWl5SURta092RFAwMzFWQ083TTIxajlSTTh6SklaM21uUTE2c0o2UVkwNXlpZmNiTXprMUhv?oc=5",
+   3,
+   "12/15 20:19"
   ]
  ],
  "avg_fh": null,
