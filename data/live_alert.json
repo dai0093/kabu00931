@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T03:09+09:00",
+ "at": "2026-12-16T03:12+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -219,6 +219,10 @@
   [
    "news",
    "usequityindexesfallasfinancial"
+  ],
+  [
+   "news",
+   "broadcomtradesbelow350asalexsi"
   ],
   [
    "news",
@@ -555,12 +559,6 @@
  ],
  "night": [
   [
-   "Why is the US stock market rising today? Dow Jones, S&P 500 and Nasdaq all in green as Oracle jumps 7% while Nvidia and Intel stocks fall after Monday's selloff - The Economic Times",
-   "https://news.google.com/rss/articles/CBMivwJBVV95cUxOTVZTY3g5bTBiR2dEQ2NfUkRwX2JER1VOeEt5R1Baa3FHOW5JYkxxaXJHdTl2bFJWSzZYM1FDSnJfdjFBcjhmdmVaMk9vLW5jU0VWS1V0RzU1X0N3UEw1VUdxb1FpRkltT3RGblV3Y18taUx3aDBKbVZ3bWtGcTN2ZjRudDg3ZVlsemt5RzRwdDBJX25VblFMU2N2NkJ0MVB3M3Bfa3RxTWhJaXhQc1p3VHFWdm0wVHJseVI3cWhzaEdrTWZQaUc4bEVEMXFqOVB1TjdxNUFDcVpETzNRWlVSRmMzWThmTFdOQnFVT2pyLTRkRzlaVnUwS1g0WjNpV0E1ekptelFoZmEya0xQM0tKenQ3c3M2R1pMSXNtWUstTmVuQ1VFY2JmR0dwQkRDdU1sSkllRklWVlgwNG5aQTdj?oc=5",
-   28,
-   "12/16 00:16"
-  ],
-  [
    "Nvidia Shares Fall 0.7%, Nearly 50% Below October Record Close - www.tokenpost.com",
    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45Y2RyYWk3Tlo3Y3prbHYxNGEwOVFkM3gtVWRZV0lnLXZ0QWdqWHlaRmxxYlMxTkFCUXpZazR1OUtOUGd0YjZ1bGROZ19oUUIwWVI2VlAzX0J0Zw?oc=5",
    7,
@@ -673,6 +671,12 @@
    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZEZsRGVuaXRkanBrZTVhNFhfRW9rRWVqS2s5ZUJOc2FCdkJBR29PUWVyUHpBRDcxd1JNVjB1R2xzMks2TmlEWjlKQVY2Y2NIeS0zSGZvaEVjUGZkNnN0SHY3OFE2Ui1YSjYtMVBUVVpvei00UjFUc3EycVhLRllVcFhfQW9kT0lob0RoajBjOFp1TlkzZ180ZEJURDRYdVdkdlRNX2xSWndEcTgyVzREY2k0RHgwdU4wXzItZXZlMjRFUzM1dWlEMFRGbFBTaWRnNFgyRFpaX1Y1V093SkFqX1RzTmFrTG8?oc=5",
    3,
    "12/16 03:02"
+  ],
+  [
+   "Broadcom trades below $350 as Alex Sirois cites AI growth guidance and financing risks in a case for a $410 target. - Pluang",
+   "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbU5jR0lJMEsxMHpqY29Ya2FITUpKTG05bzhicUpOMGxyT0R3eVozcFp0RWZEcFpMRXhvY1M5SW1HREdXV1g2N0thNnNKQ3Frem45Rm9qdlBmTGNhMkgxWWRFYktsYzVMVFB3Xy1yZDBPRUxOV0RacTd0YUduTTBSRmdqX2tLdTloV2VZRjZKZXN2bzd2?oc=5",
+   2,
+   "12/16 03:12"
   ]
  ],
  "avg_fh": null,
