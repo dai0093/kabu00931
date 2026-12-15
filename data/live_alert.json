@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T04:52+09:00",
+ "at": "2026-12-16T04:55+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -203,6 +203,10 @@
   [
    "news",
    "chineseexecutiveresignsafterus"
+  ],
+  [
+   "news",
+   "wallstreetfallsasnvidiaaistock"
   ],
   [
    "news",
@@ -570,6 +574,10 @@
   ],
   [
    "news",
+   "twentythreedeskshavenowpriceda"
+  ],
+  [
+   "news",
    "drampricescouldfallfrom2028omd"
   ],
   [
@@ -594,18 +602,6 @@
   ]
  ],
  "night": [
-  [
-   "Sumitomo Trust Ranks Nvidia 1st of 989 Stocks; AMD Cut 11% - FourWeekMBA",
-   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd2lzRXFSXzl6dHJPY0pkYmVDZ2JqbTZ1a1hqUE1wSFVZVXRpcEJQQ2JrUV9qMVVqTDVWamtBa2lVVXFqZVViNjVqTGdNaTVSZ1dZM25OTXpTbWRONU95X1o2Vkp0T0JMR3hydXhJa1FhanExMWpJLXNGdFNSb1ZiRlpuSlhTSlRpY2hOVw?oc=5",
-   2,
-   "12/16 02:06"
-  ],
-  [
-   "Anthropic's First Lockup Expiration Passes Without a Selloff as Shares Hit Record - finance.biggo.com",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE82U0pvdkg4MnNfQ2J0Z2IzMXJOZHd4V2dlZE9PVjUyaDc1aGdYcHN2TFRMT1E2bGFVekpoWUVPZkoxT1pOcHhqVmJhYndROWVQcUpFUzctOUFaOWpzdkNwVXlDaUU1WWp3TkZoRVdZa3NyaVpJUFE?oc=5",
-   4,
-   "12/16 02:09"
-  ],
   [
    "Microsoft (NASDAQ:MSFT) Slumps As Worries Grow Over Its Big OpenAI Revenue - Kalkine Media",
    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMVZYTFFEQTJ2UDNWX000azluTXdkRE5URDFteUZYNHRaUlJZLVV2WFBlaThYRHNVcWZTZi1iXzV2N3d1OWxndEY5SnJETFZ4VFRabURZWTdmM1gzTFBicENza0RNQXBUV1kxRU1WbTRFcV9SN0drZWstWGIxX20wcDJmV2xKNVFOZXpTdEpJaVNpY0dUT3M0TlBwam1nemZTUFJ5Y2szMWpsMVQ5T2I4Z1U2RzJ2QQ?oc=5",
@@ -713,6 +709,18 @@
    "https://news.google.com/rss/articles/CBMickFVX3lxTFBXLU1lLWdHRThnMl9wcml6YmtseEtDUjM3VjB4VDh5YjJ4VXlLcGJpM1A4LXBNNkNyUFdwdTRhS2Z3cU1HbHdEM3dqRG1fSlNGV3ptNzAxbWlKWlNFUWZMZFIxb19vbmlncVRPTTVyRktMUQ?oc=5",
    14,
    "12/16 04:34"
+  ],
+  [
+   "Wall Street falls as Nvidia, AI stocks lead market selloff - The Journal Record",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelRyV1JNYjAzeE9DWDU2eTRVdjUtY09nRnpELVpfZ0ZlYlB5Sk9DanRLeURGcTlEYjg1SmFhdm1MRUd6VEI1d1dyZjBNcnhkbEFFeHpjbmJtaEtFSnlVQmRUV2ZkOU9saVAxLUZUb1kzY20zd01pRWtobEVtTnJFR1JjQW1JUGFXV3JrMXJWZw?oc=5",
+   2,
+   "12/16 04:55"
+  ],
+  [
+   "Twenty-three desks have now priced Anthropic, and the stock still sits below every target but one - Quantisnow",
+   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ1dlUjJYRnNDS1hPY1V2enlTa1FxSkdfTU9yMy1iaE1QTS1Id2NJUzVuX0U0dEJ3T3ZySWV4VWZJZi05NDZ2MkVLSlJDWG1zZGxIeGJNcHRGSGhndndkTER2UklVNV9Hang2Z3YzS0lRenFldk42ak9IYThGVkVSMDJnMmRTZzJaSDk3SEh4VnFpMnNacldmZDVONHdDZ2dCdkdxZVhtdDEwWWp3b0I1a1BJWF9pWHFoQV9kWV9WWHBWTFRZTTltTmRLTUFQTzAzeWtF?oc=5",
+   10,
+   "12/16 04:55"
   ]
  ],
  "avg_fh": null,
