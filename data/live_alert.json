@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T06:20+09:00",
+ "at": "2026-12-16T06:23+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -163,6 +163,10 @@
   [
    "news",
    "samsungelectronicsstockkiwoomc"
+  ],
+  [
+   "news",
+   "dowfallsover700ptsasenergyshar"
   ],
   [
    "news",
@@ -562,6 +566,10 @@
   ],
   [
    "news",
+   "nyダウ786ドル安frb追加利上げ観測が重荷nvidia株"
+  ],
+  [
+   "news",
    "nvidiasharesfalltolowestcloses"
   ],
   [
@@ -666,18 +674,6 @@
   ]
  ],
  "night": [
-  [
-   "US Equity Indexes Drop as Financials Hit Bear Market Amid Hotter Core Producer Prices, Nvidia Weighs - marketscreener.com",
-   "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNU0FYZGljX0oydUFkS0t4NXBUTGVEWHVRZEl5OTl0aXNJMU5fcGNQQ2cwbkMxT1ZKcldRWnRpRHhlVW9MTGo4ZjF6cjEtUVYyOFQ3SS1nelpZZWpKd2t4NTAxaURHRk9mQ25fTG4yVmtjZEt0cmlkTDAtVHBWdXh0YUcyWi1FVktvN1o4NExmNnZDYmNLWkM0UGJNbXJ1TW02N0xlMHVSV19SVkNCTW5YYldValdQbW91QVltaFZOdWRVVnlrTzFIYnAtc3VNOG10ckFfaHZweEtWOXdRdThwZUZvclVXZEU?oc=5",
-   4,
-   "12/16 04:34"
-  ],
-  [
-   "Polymarket traders price 86% odds of AI bubble bursting by end of 2026 - Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMickFVX3lxTFBXLU1lLWdHRThnMl9wcml6YmtseEtDUjM3VjB4VDh5YjJ4VXlLcGJpM1A4LXBNNkNyUFdwdTRhS2Z3cU1HbHdEM3dqRG1fSlNGV3ptNzAxbWlKWlNFUWZMZFIxb19vbmlncVRPTTVyRktMUQ?oc=5",
-   14,
-   "12/16 04:34"
-  ],
   [
    "Wall Street falls as Nvidia, AI stocks lead market selloff - The Journal Record",
    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelRyV1JNYjAzeE9DWDU2eTRVdjUtY09nRnpELVpfZ0ZlYlB5Sk9DanRLeURGcTlEYjg1SmFhdm1MRUd6VEI1d1dyZjBNcnhkbEFFeHpjbmJtaEtFSnlVQmRUV2ZkOU9saVAxLUZUb1kzY20zd01pRWtobEVtTnJFR1JjQW1JUGFXV3JrMXJWZw?oc=5",
@@ -785,6 +781,18 @@
    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UbFFTckxaRk5PSjEyb1RBVVRXMlF0R3dqU1N0NFdCQ3BtQ1M2NWR6RVhBOVI1V3J2eXF6bU5ITDhNQlBkdGRBUHlpUVk2WGNzczlCeQ?oc=5",
    5,
    "12/16 06:20"
+  ],
+  [
+   "NYダウ786ドル安、FRB追加利上げ観測が重荷 NVIDIA株に売り - 日本経済新聞",
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PNmwyQnhNNFA1ZENKYUdtcWxESXVtNm9ybjhSV3dRUXZwUmRPYmRTbWRScTJPTm9BeG1TOXBkUWU3Sm1xY3pXUGc2M2tqU3dIcnRtNHIwSmlSZ1QxVEZ4RnRoTU55eE01MVFiUw?oc=5",
+   5,
+   "12/16 06:23"
+  ],
+  [
+   "Dow falls over 700 pts as energy shares slide, Oracle rally fails to lift tech sentiment - The Economic Times",
+   "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQd2hIRnJpcHpRbE4zSWhBZ21YZmVZcXlfWnkwQUZ1d3RPblU3V1NiVVpVcndDUWd6ZmxRU0VrT0Nfekt6NmFUU2pfeXdBbTg3NjU5X3p3ZUh4MnQ0MjVoZlEzYW02Y1llcDVZbFViWk5mUjJYOGx1clZoT3FFMHhYMTNHTXI4NUhUUTJYZWpuckN1eDc4bkVoS014THJnUVlmMmpkRWh5TElPTFM3bkloYmlLOHAzM2tiNlJtbWZoWHRVS1FycEVkTHM5cnQ0cGJiUDEyLUo2RHJHbzZLOUx3aTVlNWRBbXhKQTI5eGZTM3NIOVRUUEkxZDMwVWp2dTZ3Q3RZYkduSGXSAY4CQVVfeXFMTzV1OEZxTkN0akhOd3pTZm9KampXZmRMdFR2QmNxNzhVWDRGY2NNeXNYZk11UW5NY0lLVncyS3VXOHoySGRBU2xpSE9HY1BPR1NJeGxkc3FGOEVXUG9IZ2lkTTZzazJNLUhTQ0FjUE9wLWhNTWF2N2ZoVzR1dU5mVXUyOGtsTm5pbXpNeXRKdzZ4cHFoelVFam1KTW9yd0FmTkwycHY4TkJQQXdpaWFxUGs3S0tLYTFkcnVHRk5GbjdFS25NMXBqazEyZWR6Z3pmRkVnSjNqUXhsVlZ0eERLWWp0cEV3QVFBM1dPblROSGJPZTc4UFNoa3lSeXQ5RHBPSGdTZlhrbGtzakhUai13?oc=5",
+   8,
+   "12/16 06:23"
   ]
  ],
  "avg_fh": null,
