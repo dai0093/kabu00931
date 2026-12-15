@@ -41,7 +41,7 @@ try:
     for a,b,k in [("HYG","IEF","hy20"),("LQD","IEF","ig20")]:
         x=(ser(a)/ser(b)).dropna();c[k]=round((x.iloc[-1]/x.iloc[-21]-1)*100,2)
     v=yf.download("^VIX",period="1mo",progress=False,auto_adjust=True)["Close"].squeeze().dropna();c["vix"]=round(float(v.iloc[-1]),1);c["vix_prev"]=round(float(v.iloc[-2]),1)
-    k=ser("KRE");c["kre_dd"]=round((k.iloc[-1]/k[-250:].max()-1)*100,1)
+    k=ser("KRE");c["kre_dd"]=round((k.iloc[-1]/k[-250:].max()-1)*100,1);c["kre_1d"]=round((k.iloc[-1]/k.iloc[-2]-1)*100,2)
     out["credit"]=c
 except Exception as e: print("credit失敗",e)
 # 履歴

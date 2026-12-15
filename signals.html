@@ -846,9 +846,10 @@ window.renderV2=()=>{
  try{const k=document.getElementById('kpi');if(k){const DD=(DI&&DF&&DI.updatedAt>DF.updatedAt)?DI:(DF||DI),cr=(SEC&&SEC.credit)||{},fl=(DD&&DD.today&&DD.today.flags)||{};
   const nfl=Object.values(fl).filter(Boolean).length,tg=DF?Math.round(DF.target*100):null;
   const pre=[cr.hy20<=-2,cr.ig20<=-2,cr.kre_dd<=-25,!!fl['銀行群1日≤-4%'],cr.vix>=45].filter(Boolean).length;
+  const st=[cr.hy20<=-2,cr.ig20<=-1.5,cr.kre_dd<=-20,cr.kre_1d<=-3,cr.vix>=30].filter(Boolean).length;
   const bt=DF&&DF.bottom,mg=ARL&&ARL.margin;
   const T=(l,v,s,c)=>`<div class="k ${c}"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`;
-  k.innerHTML=[T('リーマン型',pre+'/5','2つで判断を変える',pre>=2?'r':pre==1?'y':'g'),
+  k.innerHTML=[T('リーマン型',pre+'/5',`厳しめ ${st}/5${st>=2?'：警戒点灯':''}`,pre>=2||st>=2?'r':pre==1||st==1?'y':'g'),
    T('社債 20日',cr.hy20!=null?cr.hy20.toFixed(2)+'%':'—','−2%で点灯',cr.hy20<=-2?'r':cr.hy20<=-1.5?'y':'g'),
    T('VIX',cr.vix!=null?cr.vix.toFixed(1):'—','45で点灯',cr.vix>=45?'r':cr.vix>=30?'y':'g'),
    T('日経 高値から',bt?bt.dd+'%':'—',bt?Math.round(bt.close).toLocaleString()+'円・場中の高値基準':'',bt&&bt.dd<=-20?'r':bt&&bt.dd<=-10?'y':'g'),
@@ -899,6 +900,8 @@ window.renderV2=()=>{
   const NM={nk2:'日経1日≤−2%',nk3:'日経1日≤−3%',nk5d:'日経5日≤−5%',sox:'SOX前夜≤−4%',bank:'銀行群1日≤−4%',fin:'金融機関基準'};
   const pre=[['社債（HYG÷IEF）20日 ≤ −2%',cr.hy20,v=>v<=-2,v=>pc(v,2)],['投資適格社債（LQD÷IEF）20日 ≤ −2%',cr.ig20,v=>v<=-2,v=>pc(v,2)],['米地銀KRE 高値から ≤ −25%',cr.kre_dd,v=>v<=-25,v=>pc(v)],['銀行群 1日 ≤ −4%',fl.bank?1:0,v=>v>0,v=>v?'点灯':'未点灯'],['VIX ≥ 45',cr.vix,v=>v>=45,v=>(+v).toFixed(1)]];
   const npre=pre.filter(x=>x[1]!=null&&x[2](x[1])).length;
+  const stc=[['社債20日 ≤ −2%',cr.hy20,v=>v<=-2,v=>pc(v,2)],['投資適格社債20日 ≤ −1.5%',cr.ig20,v=>v<=-1.5,v=>pc(v,2)],['米地銀KRE 高値から ≤ −20%',cr.kre_dd,v=>v<=-20,v=>pc(v)],['米地銀KRE 1日 ≤ −3%',cr.kre_1d,v=>v<=-3,v=>pc(v,2)],['VIX ≥ 30',cr.vix,v=>v>=30,v=>(+v).toFixed(1)]];
+  const nst=stc.filter(x=>x[1]!=null&&x[2](x[1])).length;
   const clm=[['VIX ≥ 45 で翌日から低下',cr.vix!=null&&cr.vix_prev!=null&&cr.vix_prev>=45&&cr.vix<cr.vix_prev,`今 ${cr.vix??'—'}（前日 ${cr.vix_prev??'—'}）`],['日経1日 ≤ −5%',DF&&DF.today&&DF.today.nk1!=null&&DF.today.nk1<=-5,`今日 ${DF&&DF.today&&DF.today.nk1!=null?pc(DF.today.nk1,2):'—'}`],['社債20日 ≤ −2%',cr.hy20!=null&&cr.hy20<=-2,`今 ${cr.hy20!=null?pc(cr.hy20,2):'—'}`]];
   const nclm=clm.filter(x=>x[1]).length;
   let dt='<div class="note"><b>底の日付と値の一点予測は出しません。</b>11月の予測（過去11局面をなぞる方法）は、日経・3銘柄とも上に外れました（検証109：例の8/11が1997〜2002年に偏っていた）。代わりに、今と同じ下げの深さ・同じ長期の流れの日を全部集めた『この先の幅』を出します（検証110）。向き（上か下か）は時代で逆になり、予測出来ません。</div>';
@@ -910,6 +913,9 @@ window.renderV2=()=>{
   <div class="note">直近20営業日の最大点灯数で持ち高を決めます（防御方針C）。判定日 ${DD?esc(DD.asOf):'—'}（今日 ${Object.values(fl).filter(Boolean).length}本点灯）</div>
   <div class="ttl" style="margin-top:10px"><span class="nm">リーマン型へ進んだ合図（事前登録 2026-11-21、2つで判断を変える）</span></div>
   ${pre.map(([n,v,ok,fm])=>`<div class="row"><span>${n}</span><b style="color:${v!=null&&ok(v)?'#ff5555':'#3fb950'}">${v==null?'取得待ち':fm(v)}</b></div>`).join('')}
+  <div class="ttl" style="margin-top:10px"><span class="nm">厳しめ判定（検証113・2つで警戒）</span><span class="tag" style="background:${nst>=2?'#ff5555':nst?'#e8b04b':'#3fb950'}">${nst>=2?'警戒点灯':'未点灯'} ${nst}/5</span></div>
+  ${stc.map(([n,v,ok,fm])=>`<div class="row"><span>${n}</span><b style="color:${v!=null&&ok(v)?'#ff5555':'#3fb950'}">${v==null?'取得待ち':fm(v)}</b></div>`).join('')}
+  <div class="note">上の5条件の閾値を下げた版。2007年以降の4つの危機（2008・2011・2020・2022）すべてで、通常判定より3日〜4週間早く点灯した。点灯29回のうち90日以内にS&P−15%以上へ進んだのは4回（14%）で、誤報が多い。点灯中は「買わない・手仕舞いを優先」の扱い。</div>
   <div class="ttl" style="margin-top:10px"><span class="nm">セリングクライマックスの目印（そろった日が頂点の候補）</span></div>
   ${clm.map(([n,ok,now])=>`<div class="row"><span>${n}</span><b style="color:${ok?'#ff5555':'var(--sub)'}">${ok?'点灯':'未'}</b></div><div class="note">${now}</div>`).join('')}
   <div class="note">点灯 ${nclm}/3。2つ以上そろった日に「今が頂点の候補」と判断します。</div>
