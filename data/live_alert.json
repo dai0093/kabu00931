@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T23:10+09:00",
+ "at": "2026-12-15T23:13+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -114,6 +114,10 @@
   ],
   [
    "news",
+   "oraclebeatsearningsestimatesbu"
+  ],
+  [
+   "news",
    "jpmorganseesmemorypricespeakin"
   ],
   [
@@ -171,6 +175,14 @@
   [
    "news",
    "nvidiastockforecast2027whydidb"
+  ],
+  [
+   "news",
+   "oraclestockpricetargetcutto160"
+  ],
+  [
+   "news",
+   "pullbackinaispendingcoulddragu"
   ],
   [
    "news",
@@ -322,6 +334,10 @@
   ],
   [
    "news",
+   "margindebtplungedassemiconduct"
+  ],
+  [
+   "news",
    "エバコアエヌビディア目標株価を151ドルに引き下げネオクラウ"
   ],
   [
@@ -431,30 +447,6 @@
  ],
  "night": [
   [
-   "Super Micro boosts lobbying spending amid chip smuggling investigation - NewsBytes",
-   "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa3B1VVhTOHNfZGZaLU5PbzN1UHgtVjVtRE1SUTBUYVpuaW5pbktBQ0RBeE8yamJodnF6UXVkbFZNX3JZTDRUMDNKcFJyM2EzSFFNcWVMeWtVNWRKUG9iN2xhSDFvOHBsUVVuMERvYTE3eklsM1Q0SEsyT3g1dHdWM21LcTRFUVVNcmREbkhyN0J5MUdxUlY2Sm1Vam5xeTNYMFRwNHpVUGJJa01YQnVQQzlrb21oZmVRUVE?oc=5",
-   27,
-   "12/15 21:00"
-  ],
-  [
-   "Memory chip prices set to fall in 2028 - Inshorts",
-   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHBNa2Z2azFDNkdWRTJZM0wzeC1YWXBCUnJoamNKdk5UTG05djBYMmNtVlJpVldaQ0FzSkdkSzZubTRRZ3BmSkp0aXpkQ0tuWDJxYUNSaWpaTHliYUliNEZieGxDVTV2VXFqX3BHbk96bkYyRnpQQ0dxa2JZUy15Ymo5YmFONUdn?oc=5",
-   4,
-   "12/15 21:03"
-  ],
-  [
-   "Asia Stocks Fell As Nvidia Paused Some AI Chip Shipments To China - Finimize",
-   "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOGV5ZWt3SXJJdU9wVU1PcjlKdkZMbU5weUxuNWEwaEZxQVl1bXN3LWh6eUw1YXJNOURUWVk2N05oLTVMaHo3WUgwVFJ1V2tNajhvaU9qbnJBQ09ReVVYMGpVSHNrX3lSaDFwcUlwendGX0Nfa2lKalRPM21uejY4OFBxNUpnSlhxdGlTRllCOEtiU3U5QVRFMU1n?oc=5",
-   14,
-   "12/15 21:09"
-  ],
-  [
-   "DAX Falls 0.66% at Midday as AI Concerns Weigh on Stocks - AD HOC NEWS",
-   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNVZfUmNsYVg2bnRRLVVVb04tNUhGbVBuNnRLOFMtU0VjQjlTN0pvZlNKS3Q3M0VaTEljdDZpS0xxY2E4Y3psLVd3Zk9ET3BnQ2NKdHcweEE3ZkNLdG9HSmdQbVZjbFIzZEhDSnJ4dnRIcXlaUmt6cDBJWjNFTUNVaHVTTU9JM1FoZUhYNGdmdG1kMWhqeHBkd3RxTmRVLURtMVN0NlU4cjdvZzNoc3ZHWG1ZaTlEM2xYLWV0b1FNUFdfZ1U?oc=5",
-   6,
-   "12/15 21:09"
-  ],
-  [
    "Copper Falls to One-Year Low as AI Spending Doubts and Fed Signals Weigh - Briefs Finance",
    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQejVtV2NnTk01TXJzcmZ0MVNkTGctTy1XbUVsZWZXNkg5SV83VVo3c2xGR0pYYXg5RzFjR0xxQmViR0tyZFVBVmZKQ0NMUVdhcWdhSGo1NjhQSFNwaE9uc3hYdzJ4aWU0dlFtdG14QjEyTjNuV3lMUlVfTHo2QV9VZWIyeW1MV0pTSWgxUmFrN24xdw?oc=5",
    13,
@@ -549,6 +541,30 @@
    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMFkwd0k0UENTSG1xR29vMHRZNTVvdHltaURydERVZmE1c3ZWdkVIaG5fVVE5Yk8wcGY1YktBZjVYTENXRnRZSlBWVkR5Vkd3bk52dHFIb0Zxa1RsRjlzbmZRV1dBY1hCLTVLeHJJVXF4cjZLUm1yUkJDWUJDTGR1SWtrQlZmRl9teVkwMFVCMnZJODUtMEtYN3BXNld5Z0prbEoxU3V2N2o4VHk4UHl2QW5PNWpQaUhWbV84dmpFY3RpQ2JCakRuNlpZcnhOeTBlUDhNWWY5MWNpSkdVRTdSVXQ3RV9NUlh4RXU5SEVlODgxU3hsaHA1ZnB3?oc=5",
    1,
    "12/15 23:10"
+  ],
+  [
+   "Margin Debt Plunged As Semiconductor Stocks Crashed Amid Forced Selling Due To Sky-High Leverage - Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYVg4S1NOeXNTV0FZenZJSVJmNFdPXzhvRUJNSVlOcGJlWmxLUm1wa2tUYzQ0Qm5hdlJJLW1jVTdjWG9qQWZFS1ZuS2lrWHJQMXY0TzlZbzdmdjZuZFZDSHFaTXQ4VHdkSkxCN19MbEJOTkZleGU1bkNheE44X3RlaFplODM1TTluTnVkZkJ1MWF0OTJQSkxBMWg0eVdESUZ3ekdTRi1ZdUMtLTJVelJ4ZXI1bnpNLUgySDRqY1NjTFA5UWtORnZhVzNIWFJxbG8?oc=5",
+   8,
+   "12/15 23:13"
+  ],
+  [
+   "Oracle beats earnings estimates, but warns of ‘bumps along the way’ - Semafor",
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYnRISTF4SW1xUmdtaVFqMXhrT3ZpeGZ1dVhSZU9yeV8xd21nWG81RkJXZzNlenQzdzNEUDNMRm1KcEVDVU5NVUg5MVdPamNTTEN6R25UYmZFeEtMNDh3OHVZNVE4SzN6WENKOVVrVTVVVGpCWXRWcDdHbU1kUlpka0Y2cHNJS2N6Tjc4VEV5QjlDNmdFczBKU2NNS2dmTVhOR0R6UkdiYUVNLWs?oc=5",
+   5,
+   "12/15 23:13"
+  ],
+  [
+   "Oracle stock price target cut to $160 by Stifel on conservative FY27 guide - Investing.com Canada",
+   "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeEVvdEVDTEVxTUxpdFBLV1JxQ0pGbURvTXk2ZGxoQUR6bUhFS2sxQ25KOGdmU2tEcnRpOFQxSTFId1ZsQUNOUnBnOWVGZG9US1lkX2c0UGVoOVhfZ3Y2ZWwtcjdrdGRmQjFuTzV0U1pva1F5WHFMVUhJdzRfLVlEajAxQ1NybFoxWEVIbkFkcmtmSTljbUxSU194RmJHSGx2TWJsYTdwSHRTRXZ5cTh1bl9sLWF6T1VBWGExdmRZeUNXbkpPVUZsV0dXa2VSQjg?oc=5",
+   1,
+   "12/15 23:13"
+  ],
+  [
+   "Pullback in AI spending could drag US growth below zero, economist warns - Fox Business",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94SmhOdkNfNlVzYXZnTm9xTEstNW1fYTVYb0tDMmY0WlM2ODQyclhvdFFyckJzNzNQbUZmNzQ4d2NRcXd5Smd4MElzdzBVWlU2cUdqeVE0S25BbjA?oc=5",
+   10,
+   "12/15 23:13"
   ]
  ],
  "avg_fh": null,
