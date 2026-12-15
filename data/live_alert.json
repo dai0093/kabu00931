@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T06:30+09:00",
+ "at": "2026-12-16T06:33+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -235,6 +235,10 @@
   [
    "news",
    "chineseexecutiveresignsafterus"
+  ],
+  [
+   "news",
+   "nvidiahaslost29trillioninmarke"
   ],
   [
    "news",
@@ -679,12 +683,6 @@
  ],
  "night": [
   [
-   "Twenty-three desks have now priced Anthropic, and the stock still sits below every target but one - Quantisnow",
-   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ1dlUjJYRnNDS1hPY1V2enlTa1FxSkdfTU9yMy1iaE1QTS1Id2NJUzVuX0U0dEJ3T3ZySWV4VWZJZi05NDZ2MkVLSlJDWG1zZGxIeGJNcHRGSGhndndkTER2UklVNV9Hang2Z3YzS0lRenFldk42ak9IYThGVkVSMDJnMmRTZzJaSDk3SEh4VnFpMnNacldmZDVONHdDZ2dCdkdxZVhtdDEwWWp3b0I1a1BJWF9pWHFoQV9kWV9WWHBWTFRZTTltTmRLTUFQTzAzeWtF?oc=5",
-   10,
-   "12/16 04:55"
-  ],
-  [
    "HSBC Ranks Nvidia 1st of 2,168 Stocks; Tesla Cut 20% - FourWeekMBA",
    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPODFDLTAxWjNHUm1lQXVqNUNKOWNDbm1KakpDX0pPdFU1dEFJM0JRNmtKSkFjMnhFaHctb2lIb1dKYXpSeHVYaTRNWkM0VFNuOVp1QXdCWTdtQU0yZm5ZUDgxelgxbGtzV2c3dXE3dmtha0JmNXNGem9xOThhRWU0MWxhYw?oc=5",
    3,
@@ -797,6 +795,12 @@
    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTYWd6SDJOZ0RWbU5Hclk1aXlpN3ZYZldaS1Z4N3E3MURNOWpsYm1acHV3ZDVlcmdlZ3V5RlMydG1McEhFUHBwZVowX2Fsa2UyekFkVVdVdkl0WGQ3UWtUZlczNGpNUDg3bEJ6ODEwOVFJRXNnTHhKU3FIYm9fOTQ?oc=5",
    9,
    "12/16 06:26"
+  ],
+  [
+   "Nvidia has lost $2.9 trillion in market value as shares fall 50% from record - Investing.com",
+   "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUWZzaTVKeXhBdWNaNmUyT0w0Z2RPSTkxNDB6N2hVbzZ2NlZ5Vkt0b1QzYUhId0xFTW5aeUs1LWo3SGI3ZHZ6WUNrM0lDTDg0bEtNeVl1RHhwbTV4aHczN0U4OURQVnBQY0Fjcy04TW95MnFmX24xQVNrUms2VzVVZjc0UGtBZlZLLVZ1YW82U0FWeWVkdS1USEJxTDNHTlRnYmwwRnZYZlZJSmJHQ2dEcTYxelE3a2pKT0xrenBnVUwyVVAxdy1lM0h3?oc=5",
+   2,
+   "12/16 06:33"
   ]
  ],
  "avg_fh": null,
