@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T21:19+09:00",
+ "at": "2026-12-15T21:22+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -314,6 +314,10 @@
   ],
   [
    "news",
+   "omdiaforecastsgeneralpurposedr"
+  ],
+  [
+   "news",
    "nvidiasharestrytosteadynear52w"
   ],
   [
@@ -370,12 +374,6 @@
   ]
  ],
  "night": [
-  [
-   "Memory chip prices may fall in 2028 as supply improves - NewsBytes",
-   "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNXQ4YVRKR0pBYXlRX3drNENMZ0lOVTR1SFFkUHhoMWE2TGR0TFNKemhYUUpmMHRicF9CdThITE5lU2lzbXktU1lfYmZHMFREVjloQ0NxLVJCcHcxcF96bEVvSnBFRjMwT09Db0VaLVYtSlJLZXFsb0J0ZVFIUHBqc2l4bUkweHZhdHc1UGE1aURmZ29ZNlhmOHhaRERWTFo2T1IxRQ?oc=5",
-   2,
-   "12/15 20:00"
-  ],
   [
    "DRAM Prices Could Fall From 2028, Omdia Forecasts — Samsung, SK Hynix See Longer Supply Tightness - Stocktwits",
    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbDM0NzY3eDFYMlhIeUN1WWZhQW13aklyam12UEV2em5VTXBKeS10ZkZlaVpqU1FDV1ZUbDh0Z1gtMWIwSEdhMHBvVllDYzlMeklpdlZJd3p6a0p6bzhCMkdyeTRVamhzTDd5eUtvRXpLS3ZSTldYS19aU3B1VXNEZUNoaHFncktPdm84NkJId1Uxall2aEVEX3pVR20xVkhCdDl1dDhzV3BUV0xydW9xdjhhZTNkQWpWd01mclRvaGlOQlpELXlHUWl2WDZIMU4zTU1obVhORnpWYUdFTmN2T1Qwci1rTnJHRF9TUzVR?oc=5",
@@ -489,6 +487,12 @@
    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQejVtV2NnTk01TXJzcmZ0MVNkTGctTy1XbUVsZWZXNkg5SV83VVo3c2xGR0pYYXg5RzFjR0xxQmViR0tyZFVBVmZKQ0NMUVdhcWdhSGo1NjhQSFNwaE9uc3hYdzJ4aWU0dlFtdG14QjEyTjNuV3lMUlVfTHo2QV9VZWIyeW1MV0pTSWgxUmFrN24xdw?oc=5",
    13,
    "12/15 21:13"
+  ],
+  [
+   "Omdia Forecasts General-Purpose DRAM Prices to Fall 12% in 2028 - www.tokenpost.com",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYkZEQUZiMnJJLUVickFzQnRIQXYzRGpmR2d0MnVrQTgyVGxQNUNMa2UzZWNEdGZNV2VCekRyOE9hc05wdUlYRU9PSUtQSjhhRGM4eG9QcDZtc2c?oc=5",
+   7,
+   "12/15 21:22"
   ]
  ],
  "avg_fh": null,
