@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T19:38+09:00",
+ "at": "2026-12-15T19:41+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -15,6 +15,10 @@
   [
    "news",
    "anthropicsharesfall4aheadofmaj"
+  ],
+  [
+   "news",
+   "nvidiastockhits52weeklowwhytwo"
   ],
   [
    "news",
@@ -271,12 +275,6 @@
  ],
  "night": [
   [
-   "NVIDIA Faces Calls to Cut 2027 Revenue Forecast as Chip Stocks Struggle - Analytics Insight",
-   "https://news.google.com/rss/articles/CBMirgFBVV95cUxORldwTGlTZHhCSlJXZEhJUE9hSl8ySmdwQkV4UW90WmY1V3N5Q0dXMkEycy12WWNNZHJEbkxDR0o5TExzczdGTnhDSWtXY0NBQXN6c2ZwYXBSVmhXWG0xeG1jZ3g3Ti1XTnBfZjZZUUc0dHR2WmZTcE94RllQcjZMcFFVTE85YVpXaEJNSjV0dkRJWm4wVWdzMUNYYlJfT3g4a1dtWGlPTWZ2SnJyNGfSAbsBQVVfeXFMT1RtUGNmZzZyQUF3UHI3LXF0ZHhmLWp5SFg2dmVaQVVnUXdOZXdQd3o4MkxTMDZwLWhPeXotTWdsVzlHdDVfVm9tcDh3U0FoNlI3a0kxVlVmLVktakFod0luYWJnOWZ1bFd0dmxqSy1ZZWVDNWhWSW81emsxdnFVNmhOMGVCU05tWWdHbERDYmNCVWFDRW51N0xqcTVQUzRyNEZuYmNqNHdPOVUtM2txVmN3RzdDdHFhd005UQ?oc=5",
-   28,
-   "12/14 23:43"
-  ],
-  [
    "JPMorgan M&A chief says AI infrastructure spending could peak in 2027, then plateau - Crypto Briefing",
    "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzSGItcFprQjBscGtMbncxOFBPc0lseUl2WENUZHU0dkdYeHp0SU85aDhsQUp4am5wR2hfZWo0dDRoN1VZMWpkTzZURHRiaERreWFVNEw5cGREMWtSZDBtMW1ESHVSZDN1NzVBNVcwTjNWZ1NFdlAwVWgwOE9nQQ?oc=5",
    13,
@@ -389,6 +387,12 @@
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVktZR2dHOE9tUjdyYVhzc3MxQkx3RTlETGc4MlVCWUFZNjFnTlcyVXNUYzdpN3hXVEY5UGktdHNBcF9MQmdfZFVkYTBTM0VtcE9hSXZndWJ4dmR2WVgxNmtkbzVrLXpUWktkajlMeDNJbGVWeG1qWG5HOGRlSjBDTlFMOEJkQl85MGZjUEF0aG9OMDIwOGFHd3hpNmhGSmw3MURYZWwzOFdCY3J1M2xCbkU4VTk?oc=5",
    21,
    "12/15 19:32"
+  ],
+  [
+   "Nvidia Stock Hits 52-Week Low: Why Two Banks Cut Targets - FinanceFeeds",
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTE83dGFJSUZlNXdiR1JBVThjQjdvMk40TFpYd0doQ0hSckxpVGdnTVIyUFgxXzlaVHVTeVVwNXhyN0lzSTJ3d2FDNTdQOW4yZ0E1cTNibGRlZXpmZFI5T204RmhlWGZfV3Z2ZTAwSGl2ZFNVWFo4elpfMWkwUjc?oc=5",
+   5,
+   "12/15 19:41"
   ]
  ],
  "avg_fh": null,
