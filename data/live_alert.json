@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T06:17+09:00",
+ "at": "2026-12-16T06:20+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -474,6 +474,10 @@
   ],
   [
    "news",
+   "usstockscloseloweronrateaiinve"
+  ],
+  [
+   "news",
    "epochaiestimatessmuggledaichip"
   ],
   [
@@ -663,12 +667,6 @@
  ],
  "night": [
   [
-   "TSMC Stocks Fall 1.21% as Nvidia China Shipment Report Hits Taiwan Chip Shares - GuruFocus",
-   "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNdUY4V2xfV3ZZcUV2U2xZOTAyU2E5WWpZNFNWNWZlR01idXdFel9LQTZrVDk3ckkweTNaZWg3SXpramRRZTZOQzdBQ29JSFNSZ19lM0FOOWczZDRqTTVqaTZsTVI2cmFTS3REU3NoMjF6VFpjOWN1c2dndW9waWI5TUUyVG5fMjB3WW5lODBfazh0V281eERSbEV2dzdJSERsWlJCSW4wbnY5VVQ2NGczU2RBd2hhWkR2VnBHZUprYkRBaFAxSzJLTWZ5bnNqcy1iSXdnQ0FHUkg1YnpWeWZPaGhnQWRyNFVDdHlYNWluLXNnWjhMUk9iUndpYWxBNXBDRVlXanFSeVRkRldKR204bk0wbXlCU2lCbjdCX2I5TnlvM2xaekJHUEJvdmNyOUhUbXIteUZydDg3T2pqdVlhaDlXaw?oc=5",
-   2,
-   "12/16 04:08"
-  ],
-  [
    "US Equity Indexes Drop as Financials Hit Bear Market Amid Hotter Core Producer Prices, Nvidia Weighs - marketscreener.com",
    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNU0FYZGljX0oydUFkS0t4NXBUTGVEWHVRZEl5OTl0aXNJMU5fcGNQQ2cwbkMxT1ZKcldRWnRpRHhlVW9MTGo4ZjF6cjEtUVYyOFQ3SS1nelpZZWpKd2t4NTAxaURHRk9mQ25fTG4yVmtjZEt0cmlkTDAtVHBWdXh0YUcyWi1FVktvN1o4NExmNnZDYmNLWkM0UGJNbXJ1TW02N0xlMHVSV19SVkNCTW5YYldValdQbW91QVltaFZOdWRVVnlrTzFIYnAtc3VNOG10ckFfaHZweEtWOXdRdThwZUZvclVXZEU?oc=5",
    4,
@@ -781,6 +779,12 @@
    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5",
    5,
    "12/16 06:17"
+  ],
+  [
+   "US Stocks Close Lower on Rate, AI Investment Worries; Nasdaq Falls 0.87% - bloomingbit",
+   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UbFFTckxaRk5PSjEyb1RBVVRXMlF0R3dqU1N0NFdCQ3BtQ1M2NWR6RVhBOVI1V3J2eXF6bU5ITDhNQlBkdGRBUHlpUVk2WGNzczlCeQ?oc=5",
+   5,
+   "12/16 06:20"
   ]
  ],
  "avg_fh": null,
