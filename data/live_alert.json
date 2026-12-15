@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T23:07+09:00",
+ "at": "2026-12-15T23:10+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -135,6 +135,10 @@
   [
    "news",
    "anthropicsharesfall4aheadofmaj"
+  ],
+  [
+   "news",
+   "cathiewoodmakesboldnvidiastock"
   ],
   [
    "news",
@@ -374,6 +378,10 @@
   ],
   [
    "news",
+   "qualcommisdown13in2026asitspho"
+  ],
+  [
+   "news",
    "micronstocksnewresiliencedefie"
   ],
   [
@@ -422,18 +430,6 @@
   ]
  ],
  "night": [
-  [
-   "Epoch AI Estimates Smuggled AI Chips to China Plunged From 8.83% of Global Supply in Q2 2025 to 0.79% in Q3 2026 - MLQ.ai",
-   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTk4ydDVEdTVudlBVbjMyR2hfdkFoZFNvN2FreXozNDNOblBRM2xGai1wcGdoZ1NpRFJYLUJoSXpmcjMwMGJoaEJ1dE1FSUVpeEpjUTd1bnE2WDhCQk5RYWhjWmNfSlpjMVFhYzBRVm9BYnFqUEpYblFxSWQzZW5QU3JteWpqSXp5TEk4U082Uks2NTNwQl80Y3lsRDFnMy1XSUROQVlTSl9pNEItV1hTMFJITnNQbFpHVkRWOWFKdE03YnJfRHdqZw?oc=5",
-   1,
-   "12/15 20:51"
-  ],
-  [
-   "Bipartisan Senate Group Demands Lutnick Revoke Nvidia Licenses Amid Smuggling Probe - azat.tv",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1pwQmwzT29HSHd0TXB5UEMtaUhCdEVGYnhuekpNNTNsY2dkRmM0bVhhYWR1ZF83V0lIZ0JaMHRyM1pGQmt3T3dGN1JEVjFORGh0N2RoWU90T0tQc1BpOFFvU1FmWUhOQ3ZubkxUV3BqUk8xX05EMGNYNWtJUXlFZm5OemtmSlRJT081N0tPOTBWenlycUJV?oc=5",
-   9,
-   "12/15 20:54"
-  ],
   [
    "Super Micro boosts lobbying spending amid chip smuggling investigation - NewsBytes",
    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa3B1VVhTOHNfZGZaLU5PbzN1UHgtVjVtRE1SUTBUYVpuaW5pbktBQ0RBeE8yamJodnF6UXVkbFZNX3JZTDRUMDNKcFJyM2EzSFFNcWVMeWtVNWRKUG9iN2xhSDFvOHBsUVVuMERvYTE3eklsM1Q0SEsyT3g1dHdWM21LcTRFUVVNcmREbkhyN0J5MUdxUlY2Sm1Vam5xeTNYMFRwNHpVUGJJa01YQnVQQzlrb21oZmVRUVE?oc=5",
@@ -541,6 +537,18 @@
    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQalNJWlRLQ25IYURsRXBweXNOUEFtTkFxZi1iV19YZkppSkpqbVluQkFReExjUWxld2c2aTN4NHl4d1JGUlE1M0ZibHE3bjBTOURNRGlQOFNEVmpSTFZsTVlZLXJ4eERBQlN6MGRSUzdFOTc1czI1eHdNOHROTGVmR3BPelRTZWxWYUlWckxwcmc?oc=5",
    14,
    "12/15 23:07"
+  ],
+  [
+   "Cathie Wood Makes Bold Nvidia Stock Move After 48% Plunge - GuruFocus",
+   "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNT09kMzBTRGo4WHdwQU92TXNoVHQzQkpPTHRodkpGN09EYV92ckM1N3RsajNpRW01Z3dYRHFicHA1QlBjQUM0cWJLd2tCUlV6V0FPMklkaEVPaGw0bm1zOUplSlktVnlrNVFyeUs4cURSNW1OWUxYcmI3M2RBY2RrOV9Ob0h2TFNUdHFsTFFlaTlQalVzVWhoQ0xHV2I2dkdwSzF2OHd6Nm5LSDFFVEpPcUwxaFByNjk4Y1FyOWNTbHIyMXh2cnBZeVR2UWtveUJSb1dLbDdpTDdWVlpvUnpQRjF0ajlGQlJCRGFWdVFyRGNEeDJad1RrT3NwVTNaSEtPcDhseUtJQV96NzBESVNPRWxhSzRKcXJvTnMyNXJfVmgtdDF3aWxyQQ?oc=5",
+   1,
+   "12/15 23:10"
+  ],
+  [
+   "Qualcomm Is Down 13% in 2026 as Its Phone Chips Slump. Time to Buy the “Non-Handset Revenue Inflection”? - TIKR.com",
+   "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMFkwd0k0UENTSG1xR29vMHRZNTVvdHltaURydERVZmE1c3ZWdkVIaG5fVVE5Yk8wcGY1YktBZjVYTENXRnRZSlBWVkR5Vkd3bk52dHFIb0Zxa1RsRjlzbmZRV1dBY1hCLTVLeHJJVXF4cjZLUm1yUkJDWUJDTGR1SWtrQlZmRl9teVkwMFVCMnZJODUtMEtYN3BXNld5Z0prbEoxU3V2N2o4VHk4UHl2QW5PNWpQaUhWbV84dmpFY3RpQ2JCakRuNlpZcnhOeTBlUDhNWWY5MWNpSkdVRTdSVXQ3RV9NUlh4RXU5SEVlODgxU3hsaHA1ZnB3?oc=5",
+   1,
+   "12/15 23:10"
   ]
  ],
  "avg_fh": null,
