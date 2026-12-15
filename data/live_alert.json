@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T19:57+09:00",
+ "at": "2026-12-15T20:00+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -51,6 +51,10 @@
   [
    "news",
    "senatorstargetnvidiaschinalice"
+  ],
+  [
+   "news",
+   "drampricescouldfallfrom2028omd"
   ],
   [
    "news",
@@ -262,6 +266,10 @@
   ],
   [
    "news",
+   "memorychippricesmayfallin2028a"
+  ],
+  [
+   "news",
    "nvidiastockpricetargetcutto180"
   ],
   [
@@ -290,18 +298,6 @@
   ]
  ],
  "night": [
-  [
-   "JPMorgan Sees AI Infrastructure Spending Peaking in 2027 - Limapagi",
-   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UbW84N3E0em9mZUxTMDgzaEV3cDNyU21wVVIzY1U2aFd5WVFZZEFIbEZfTGxVSUVwZ0tFTnN1b0Q3MnZBSERHc01GN2EzM1dBNF92MURIX1JZUXBsWUVOV1lB?oc=5",
-   6,
-   "12/15 00:15"
-  ],
-  [
-   "Evercore cuts its NVIDIA price target to $151. Here’s why - Blockspace Media",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE44cGZ1MFpRQUhlVDBNVGZRT1RJdXpyQlJVR291aldKR2pBSzFoQ0NqMXVSendWeVoyZlFQenhSenV1MXdSMDhQeXMzdmx2dGFLWVlZTGxCQ0FFMlRkaFB6SHpuUW9HX21HSHphZVBjRU1nZGY2?oc=5",
-   1,
-   "12/15 00:18"
-  ],
   [
    "Memory Stocks Extend Rally as JPMorgan Sees Earnings Resilience After Prices Peak - TradingKey",
    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMFdmRWJyOGxITXdaZWI0dFE0aFRLWnA4Rm9TNHdBUkRERlRTcndjQkVXamNNRjdRTjluMGRvVVFKbDVteWR6RXF2c3Y3TWM4VXNCWkRUV1RDTHlqeEI5Z0pnbk5POE51T2JQSDlzR2h0UGpBMk5idDJQMXluaTUxb1IxVzZCTmJfT3ZXeXIxRnYtWVJLVnV0ZlNNQnhidFdhLTlvV3BPVGs1dGxsaE55eTc0ZDZGRWpPYURuS0JRUzE0ZGlERjc3a0dpaw?oc=5",
@@ -409,6 +405,18 @@
    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYXJxcmNIa1pUNl9IZGNpMWlkTWwwY056ZjFib3hrZl9tc2g3TGp6LTAyUTliclY1U1ZQaVFBYUJjSUNMRk5xSjJxd2RzTXVGYWJ6QTh3SUZxamk2bW1mRFlpR2NrLVphUklFeG0wNEVFRjZQYlBBUzlKUWF3TU5aNG51RmlZVVpCb0hqU0dnN0RjZk5mRXFXLTRQZDJGcXlNSGc1THQ1cXNxSkc2LVgw?oc=5",
    3,
    "12/15 19:54"
+  ],
+  [
+   "Memory chip prices may fall in 2028 as supply improves - NewsBytes",
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNXQ4YVRKR0pBYXlRX3drNENMZ0lOVTR1SFFkUHhoMWE2TGR0TFNKemhYUUpmMHRicF9CdThITE5lU2lzbXktU1lfYmZHMFREVjloQ0NxLVJCcHcxcF96bEVvSnBFRjMwT09Db0VaLVYtSlJLZXFsb0J0ZVFIUHBqc2l4bUkweHZhdHc1UGE1aURmZ29ZNlhmOHhaRERWTFo2T1IxRQ?oc=5",
+   2,
+   "12/15 20:00"
+  ],
+  [
+   "DRAM Prices Could Fall From 2028, Omdia Forecasts — Samsung, SK Hynix See Longer Supply Tightness - Stocktwits",
+   "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbDM0NzY3eDFYMlhIeUN1WWZhQW13aklyam12UEV2em5VTXBKeS10ZkZlaVpqU1FDV1ZUbDh0Z1gtMWIwSEdhMHBvVllDYzlMeklpdlZJd3p6a0p6bzhCMkdyeTRVamhzTDd5eUtvRXpLS3ZSTldYS19aU3B1VXNEZUNoaHFncktPdm84NkJId1Uxall2aEVEX3pVR20xVkhCdDl1dDhzV3BUV0xydW9xdjhhZTNkQWpWd01mclRvaGlOQlpELXlHUWl2WDZIMU4zTU1obVhORnpWYUdFTmN2T1Qwci1rTnJHRF9TUzVR?oc=5",
+   6,
+   "12/15 20:00"
   ]
  ],
  "avg_fh": null,
