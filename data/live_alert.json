@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T06:08+09:00",
+ "at": "2026-12-16T06:11+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -182,6 +182,10 @@
   ],
   [
    "news",
+   "drammarketshowswarningsignsasm"
+  ],
+  [
+   "news",
    "cathiewoodmakesboldnvidiastock"
   ],
   [
@@ -235,6 +239,10 @@
   [
    "news",
    "anthropicsharesfall3aheadofdec"
+  ],
+  [
+   "news",
+   "nvidiastockfallsbelowhalfitsre"
   ],
   [
    "news",
@@ -651,18 +659,6 @@
  ],
  "night": [
   [
-   "AI Fear Peaks as CAPEX Continues to Surge - Zacks Investment Research",
-   "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSGMxdUJTRGxaZVR2NEtCY1NTcXNoazdjY0pKVGwtQ2oxZWk3blhBbUwxS19QalU0N1FTX1RUOF9DN3pwUE9UbWo4YjNwbjF1MGxudGRCaEdQdlNjYk9VTmN1bFJvdnlwYTJPbWw4Nm1QNEtKdXFoSGNnTExtOG52bzJfNWZ5c2xOdFE?oc=5",
-   3,
-   "12/16 03:40"
-  ],
-  [
-   "Oracle Jumps 11% as Cloud Infrastructure Revenue Surges 146%, Even as the Market Falls. The Stock Is Still Down 43% This Year - 24/7 Wall St.",
-   "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSXE5NkFhcEpMSVhsbEFXX19WSVhWYTNyREdVZjNyUEpFM2JpMExlSU81MjJPemd4ZmwtREFEcWJSeEJod29uT200YVg5TlJ6ZXV3akstblQ4Mkw4dFBSVlB1LVgyQS1ZRUxsVGUtc3JuWTg3OVZiU1NrTEZQSGRyS0FBUHk1d1d5QlhtNGFQdUlvckFpaFdBV0ZwTEo4NEhtcDRXZ2pkdTQ1dVI5cUpSdDdNcW9ybnVNb0JWel9FQ2tVbEpYYUFueFBjRnhaYU1PbDdRR0MyWjB6S1RTdmE4T05MdVMzYk1tcGdMLXJCdk1hODJVZkFZ?oc=5",
-   5,
-   "12/16 03:59"
-  ],
-  [
    "Nvidia Stocks Fall 2.69% After Reuters Reports Halt to China-Compliant AI Chip Shipments - GuruFocus",
    "https://news.google.com/rss/articles/CBMizwJBVV95cUxObVVfQ0pfMzZJSVlKZFh2enNrd2I4MURnSDhzNHc2RXBFaDBXWDdoZW1DSXMtWDNBeUtkR21sRnJNY1Zoc21xRE83QUY1eGdwekJMZkFSQjJCY0FsQU5VX2h1Ri13dWVGYXBtMFRGTXdfbkJ5azJwZTZRMjEyZzZCOHZuRlM3dVQ4bUpFV3lTdmJBVG45UWJKWjRVOW9JYWxUS1NSazlkdVpQME12OThfcURBUU5mTjJJUVpWZ1N5VlpJaXZIek10c3FzcWFsNlo0bGl5THJzODdoSElBOWFNMldYRGNhM3N2dGo1cDdIN1ZiTmY1alV3cERHWXo2Z2NGN3J5Vjc1bFQ5M2F3ZVRCcl8yb3diWGZYaHMtNEw4aE5aOU9jRzUzQ3lSVXgyLXpGR2NsQ1pBUWxkVnk5VVQxblN6LVFoTXJIMmZ1dlBBTQ?oc=5",
    2,
@@ -769,6 +765,18 @@
    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV2lPYWE4Y0d1RndCMFJkaG45TFg4UWJGQl9uWjB0ODZKZ1FGMDRaVnJIdFUzQmxXWW5CU3A4b05GeUpaR1pUOElrZU5jRFN2dHo5X3RDYmR1N1psM1RFX1BJYnNibncyVEthY2lnTTV0Z1VIVTJOOVhSN3lhWFVRbVJOZ2dJQXlrWjl0UW04ZXVvcDRkeGJjU1J4aXRkMDN5Qm4xazlYTGFYZjlnYTdXeA?oc=5",
    11,
    "12/16 06:08"
+  ],
+  [
+   "Nvidia stock falls below half its record at the fastest pace since 2000 - www.techi.com",
+   "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd2JnUHd3QTIxWGVnYzFKb2EwaHZNc1RDRE5DTnlDVVFfdUJSSTJJUnAtYkRTdHBiR2dSTXozZ2IzRTd1VXY3cVRqSDlkTmV3VV9MOUJ5VWwzelpFRnJMZHFwNnlVY3dZNFgxcldveW5EVVJSU251THc1dXV0RkJNQXkyMlc?oc=5",
+   4,
+   "12/16 06:11"
+  ],
+  [
+   "DRAM Market Shows Warning Signs as Memory Prices Crack - 조선일보",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWFh5UGdwTDBCaVk1SEx3cWJ6dnNNMV9ieXpqaVpjc09BRmYzcm52NVg4Sk45aEVzX2VGVzRZcDYxV3gtMGljVTE5VDVkbVNoOWtMemx6YWJUaWV3VTMzUjVSSVJpQVZBcDBmU1ZydmFBVDBNdy1aN2NITVRXUVp1ZE1XZHJGY1BJ?oc=5",
+   5,
+   "12/16 06:11"
   ]
  ],
  "avg_fh": null,
