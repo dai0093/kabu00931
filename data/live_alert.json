@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T03:37+09:00",
+ "at": "2026-12-16T03:40+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -19,6 +19,10 @@
   [
    "news",
    "nvidiashiftsoverseasgpustorent"
+  ],
+  [
+   "news",
+   "aifearpeaksascapexcontinuestos"
   ],
   [
    "news",
@@ -571,12 +575,6 @@
  ],
  "night": [
   [
-   "Nvidia stock forecast 2027: Wall Street cuts targets as NVDA hits new lows - Beinsure",
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWVhRlJ6VDMxbC1rbkZjYktpQzhlTURKUzRKV1VaYmFWUHJlRkJjTDdrek80UGEwanlfdWM0UVh1OXN0bWhCMThiNHYzVmpoWHR4cVV6dmNSRTdSQmZTTHhJd2dlQV93S2pYTVZaMzZTeXkydGctMWdGcHMxMUlMMmpfbi05cVlSbUNMMUdsVWE1MFlzSHlOanQ2TXc5Vml6Z1E?oc=5",
-   3,
-   "12/16 00:51"
-  ],
-  [
    "Jamie Dimon: JPMorgan Has “Walked Away From a Lot of Data Center Deals.” Its Bank-Stock Slump Looks Misplaced - TIKR.com",
    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcFRvN3BKV0ZBOEFleE12NlpSM1IwVGpkOU9FcWRIZkpVYVdscnE0cmd2ZndZdWIwYl9TODVhWXZvQWsyMjc3MmEzblVhQTB6ZVhsZFU1Zi1ES0g0Z09UV2tVSDNXcGFnallqaE12SGZuZXlmdHRzcnZrUE5BRlV3Mlo1WUl1RTF2TkRIYm02d3YwN1Z5YmN6S1N0WGJNNzVXX0hqekxfTzlPU3Viam1HdVJzVkowblhmZ0haeC1WdmlIM2NEOVREdVlRbw?oc=5",
    1,
@@ -689,6 +687,12 @@
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZVFScEU1ekxVQVd5OWR3dEhTUTdRekpGaHMwT0xaMFVDQU9VMl84aVdaOUhMYWhFWTF4dlRRYWxKdnlGQjVRcWNna094SUp3VU5feEIwaVNwRVpoZk4zTzFSTU1kR3Nab2RiX3FxVGZucy1XNHRwN0ZJY0g0NUg3aDBZOW9UdDFXT2hhZWVB?oc=5",
    2,
    "12/16 03:37"
+  ],
+  [
+   "AI Fear Peaks as CAPEX Continues to Surge - Zacks Investment Research",
+   "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSGMxdUJTRGxaZVR2NEtCY1NTcXNoazdjY0pKVGwtQ2oxZWk3blhBbUwxS19QalU0N1FTX1RUOF9DN3pwUE9UbWo4YjNwbjF1MGxudGRCaEdQdlNjYk9VTmN1bFJvdnlwYTJPbWw4Nm1QNEtKdXFoSGNnTExtOG52bzJfNWZ5c2xOdFE?oc=5",
+   3,
+   "12/16 03:40"
   ]
  ],
  "avg_fh": null,
