@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T00:13+09:00",
+ "at": "2026-12-16T00:16+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -23,6 +23,10 @@
   [
    "news",
    "wedbushcutsmicrontechnologypri"
+  ],
+  [
+   "news",
+   "hepullshis900000401koutofstock"
   ],
   [
    "news",
@@ -394,6 +398,10 @@
   ],
   [
    "news",
+   "nvidiasharesslip07sittingnearl"
+  ],
+  [
+   "news",
    "nvidiasharestrytosteadynear52w"
   ],
   [
@@ -423,6 +431,10 @@
   [
    "news",
    "asmlandlamresearchstockfallasc"
+  ],
+  [
+   "news",
+   "whyistheusstockmarketrisingtod"
   ],
   [
    "news",
@@ -466,24 +478,6 @@
   ]
  ],
  "night": [
-  [
-   "Micron Stock’s New Resilience Defies Memory Warning - Barron's",
-   "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MMk1KcGpXZHRDYUlUUERtb3huRERvMy1wMk9xbkpwdnhYZDlDT2xNWFdaM2dDbzY3M0tEVUFxRHBWLS1mazJSODlUcTNHNGlyQXUtdEhUNmR6Mk9JQW4wLWs5Z2pPYWljS2d1M21nbjJOX213Sm1Qc2E4OXN2dw?oc=5",
-   2,
-   "12/15 21:47"
-  ],
-  [
-   "Jim Cramer: “Estimate Cuts Are Why the Multiple Keeps Shrinking.” Nvidia’s Cheap Stock Just Got Less Cheap - TIKR.com",
-   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNGlKSkZfMF9fNFBGZ21ZbTdvR0tkWHlTWk1vb2ZrZlNGcFo5U1hSSW5QR3N5YTRNQkRrR0dYaEowU3VYVnN2MkwwWGtrUmZET2RSVXpOVy11RGtLclRPVzNQMFloMHduelE2NGhsOXlfTmFqdHRHRDJfbjY3LWI4cEViV2h4UWFpaUxaU3NTanNHZjBxYUdOTkhNWnVTSDZMREFzTmpTQXhoZy1IUVV4YlBJaW1sa2NWNUQ2UW9tZ2JOYWl1S2pnVlJZNnBYaUpvUUhuTEZVSEhvVzlKVi1pME05cFk5UWNWWXY3MmQ0T1Q3NUd4WVpTdDVuOFk?oc=5",
-   2,
-   "12/15 22:06"
-  ],
-  [
-   "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China - 24/7 Wall St.",
-   "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSFRNeDFrTG1NMnlDNWhUSnZEMWxPM2Q2Yy1RN1h3N3FOczZpT1IydDAzaVFSeS1hSVZyM1RiRWxaUjc4UjVyM0FjVVZuVkJ2OTRBZTI3bmhzczk2Q3NqTk1EajJKYWhFbzllWW1zNk1HbW5JNzgySVlUc3A2eTE4aVJCVnpwNkFXMkdNbF9hbzhvYV9oeEhQc2pDQVVmc3RqVGFGQ1VLZHpYalJpYTBCSkdLZTNScnFfUUdvNzJpQVZIdmF5cklXMXdBWHE?oc=5",
-   6,
-   "12/15 22:13"
-  ],
   [
    "Bank of America survey shows 56% of fund managers expect an AI capex cut - Crypto Briefing",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DdkNJMUJGQ203UTctdmFvNVBNVGE4eXFDaHhxby1yekRVNXdUZ090VENGOXlFdzBiLXhhaFV0bEZ4R2M4VjZ1MnpWa3VfOG1sNlhNbHFRYnJtaXczQllhajg1dDhoMmJzMnA4dFZxTy03ckxxMXc?oc=5",
@@ -585,6 +579,24 @@
    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTnVjR2dKQmprTDRFOG9qcHo4N19KblZyLU9Da3k4R1poWnRPNEY0NTBYMUxkSHZvYUlzb3FueVFWSTNiUXlzRWlCR2NMZlRXamxDUXgtUWtibXh2TXU0NEp4VjFfZWNoOVF1Rm5Ud0x1ME5CVFJnN3EzM3Nia1FXVHVhN0ZBaVZqWV9HMHdZakVTcTQtMEg4TFFpSjNzWGI0SER1cFlIV0tGbnBveFRuUUEyNmdjMHV3YlhMb2hucmQ4US1pNVl0OW9R0gHSAUFVX3lxTFBZOFZsY2M2dE9BeXZFSGxSOXV3T3VkLXdZWE1OdkpJd1VnODBPdjA5TWdxMkxMMmJXRVlfYjZKeENkaFdMZmRLVUFoNkc5LXVydEVfRWhkclRSck9mTi1mOEp4a0JRM05ySm0wS0ZSazlhY0dtVUg1Z0pwMTRQd3Y1M0RKUmxRZi1NN003M2lzR0hWaDhwbFBzdWlvTUhURENUU25sVjNVVlFBLV9UZDloM0tsUnhhby04RHdUdGNnUTc3U3lPZjdZSERuNzVkMGpHUQ?oc=5",
    15,
    "12/15 23:45"
+  ],
+  [
+   "Nvidia shares slip 0.7%, sitting nearly 50% below record close - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WNzhlMS0wUmVsTERSNWx3ckRsckhRQ25nTTA4Ym1WTXo0VERwTGtPQW5MaFFrVnlGVllwbzhFTDcxTGJ1YzRMUmowdnNxYlRCWWZUeWVlYzVDMVlLWlVKYmhKc21pV2NENDdKbkFRN0xzT0xGMWlHUA?oc=5",
+   9,
+   "12/16 00:16"
+  ],
+  [
+   "He Pulls His $900,000 401(k) Out of Stocks to Dodge the AI Bubble. Fund Managers Now Fear the Next Credit Crisis Starts in the AI Bonds His Safe Fund Owns - 24/7 Wall St.",
+   "https://news.google.com/rss/articles/CBMipwJBVV95cUxOVVBpTDNSQWRMVGQ1Qlc5TjhFdVVLV0VjUm9NUUJqWFVQUllNQVQ3c3UwWHF6T2tlNXVWS2stc0YwV0xQRFNhTld2cndPbFVNZzFvdGFXdWpiMS1SNTlxN1JOQWxNOE5xSUllcHRuMFlMVzdMRFNuUmxFVV9wbXhMZnI1RDFGck44dk0wVWlSZXo2RmpYeHNnOFVKYkl3djlneFlCYVhhemdkQXR1bHNDUDlpcU1TU2o3dnljVno0ZU5MMWUzOEx0Rm5tYzU3UHI4RW96eTh4RkM4SEprSUNaaWdHRFN4QzlJOUNYTlAxdGw0MG00VmhMS2duRFN1TE16X1pseVlFVGEwd0t3LTJkR01zSlAwTDJ1eEdJVHk1N21EZ3hpOHRZ?oc=5",
+   5,
+   "12/16 00:16"
+  ],
+  [
+   "Why is the US stock market rising today? Dow Jones, S&P 500 and Nasdaq all in green as Oracle jumps 7% while Nvidia and Intel stocks fall after Monday's selloff - The Economic Times",
+   "https://news.google.com/rss/articles/CBMivwJBVV95cUxOTVZTY3g5bTBiR2dEQ2NfUkRwX2JER1VOeEt5R1Baa3FHOW5JYkxxaXJHdTl2bFJWSzZYM1FDSnJfdjFBcjhmdmVaMk9vLW5jU0VWS1V0RzU1X0N3UEw1VUdxb1FpRkltT3RGblV3Y18taUx3aDBKbVZ3bWtGcTN2ZjRudDg3ZVlsemt5RzRwdDBJX25VblFMU2N2NkJ0MVB3M3Bfa3RxTWhJaXhQc1p3VHFWdm0wVHJseVI3cWhzaEdrTWZQaUc4bEVEMXFqOVB1TjdxNUFDcVpETzNRWlVSRmMzWThmTFdOQnFVT2pyLTRkRzlaVnUwS1g0WjNpV0E1ekptelFoZmEya0xQM0tKenQ3c3M2R1pMSXNtWUstTmVuQ1VFY2JmR0dwQkRDdU1sSkllRklWVlgwNG5aQTdj?oc=5",
+   28,
+   "12/16 00:16"
   ]
  ],
  "avg_fh": null,
