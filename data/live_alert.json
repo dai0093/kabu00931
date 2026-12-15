@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T06:01+09:00",
+ "at": "2026-12-16T06:04+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -75,6 +75,10 @@
   [
    "news",
    "nvidiarevenueestimatescutasneo"
+  ],
+  [
+   "news",
+   "thisholdingfeelsthepressurewit"
   ],
   [
    "news",
@@ -494,6 +498,10 @@
   ],
   [
    "news",
+   "usequityindexesdropamidsectorw"
+  ],
+  [
+   "news",
    "scotiabankranksnvidia1stof879s"
   ],
   [
@@ -527,6 +535,10 @@
   [
    "news",
    "asmls2028outlookdentedbymemory"
+  ],
+  [
+   "news",
+   "usbancorpranksapple1stof3250st"
   ],
   [
    "news",
@@ -635,24 +647,6 @@
  ],
  "night": [
   [
-   "Broadcom trades below $350 as Alex Sirois cites AI growth guidance and financing risks in a case for a $410 target. - Pluang",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbU5jR0lJMEsxMHpqY29Ya2FITUpKTG05bzhicUpOMGxyT0R3eVozcFp0RWZEcFpMRXhvY1M5SW1HREdXV1g2N0thNnNKQ3Frem45Rm9qdlBmTGNhMkgxWWRFYktsYzVMVFB3Xy1yZDBPRUxOV0RacTd0YUduTTBSRmdqX2tLdTloV2VZRjZKZXN2bzd2?oc=5",
-   2,
-   "12/16 03:12"
-  ],
-  [
-   "Dow falls 640 points as Nvidia stock hits a new low for the year - Quartz",
-   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QZEo3a2J1UWZKT0hvejBTaGhBbWoxZFV6dmZDTjA3eFI3b1ZIaDhkNzdMaDIxV0JFWXY4VGFmLS10VnBtbnVzWW9EdEFESkxRYkQ0cjZPQkhXeHVCcEc2TEljbV81Ukpw?oc=5",
-   2,
-   "12/16 03:21"
-  ],
-  [
-   "Susquehanna Cuts Micron Price Target to $1,750 Ahead of Thursday Earnings - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mbkVWdmJfRkZHRlBJR0s4Tlp2ZVlhNW9sZDVrVlo2NE5EWklqOVBaZncwaUp4bVNBemtaMVNXaU4tdmxIcndwTzNiVXhtQU9uYTJVX08teVI0ck0wLVVXM0pBd1NDa2ZRUURjY3FlX1pXUThjeEE?oc=5",
-   8,
-   "12/16 03:24"
-  ],
-  [
    "6 Banks Cut Oracle Targets After Earnings; Median Falls 26% - FourWeekMBA",
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZVFScEU1ekxVQVd5OWR3dEhTUTdRekpGaHMwT0xaMFVDQU9VMl84aVdaOUhMYWhFWTF4dlRRYWxKdnlGQjVRcWNna094SUp3VU5feEIwaVNwRVpoZk4zTzFSTU1kR3Nab2RiX3FxVGZucy1XNHRwN0ZJY0g0NUg3aDBZOW9UdDFXT2hhZWVB?oc=5",
    2,
@@ -753,6 +747,24 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJVExETHNJb0c5dFpLZ0FpNkU4SkJjcG4tbTI5OElxSWRidTZ4UzE2dkdRcXJaSmxQYjhsT0kwUFZfN2VxZnBqOEVSXzQwZzN4a3N4Yi15bmN4X0V3TFAtdlV6RDdVODlPSGhxcDM1alRzRlJKSGc?oc=5",
    7,
    "12/16 05:42"
+  ],
+  [
+   "US Equity Indexes Drop Amid Sector-Wide Declines as Core Producer Prices Turn Hot, Nvidia Dives - marketscreener.com",
+   "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVzdueW5WbWVDeXhxSzB4ZHpBNmN6X1VGT1Q3X1FFLXJuYUZxVVg4RVJuRG5qdFpaVHhieFlMYnh0cF8zSVpNRFExS01SZ3IzUmZheTdDUGVZd1lWenBPUWt3M0FUT1FYN196bzFJSmJVbEoxM3RLNWpfcW1DQlpSZVMwYWlXVmlFWk10VTZMNmhHeERnRmZaUExPcVdYNVc1LUpuRk5XNGRUbWs5alU0bEpHQnlldWpBa1lWZTRGOXItRVh4cmdqc3pWbVNQR3BiUEMyQS10M0hUWGNHNnFYZw?oc=5",
+   5,
+   "12/16 06:04"
+  ],
+  [
+   "U.S. Bancorp Ranks Apple 1st of 3,250 Stocks; Oracle Cut 7% - FourWeekMBA",
+   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMTg3OGEyYVRpMlVMd19aV1Z1V0FJNFR3SW5TY3k1UzdCYVJ1azFPcGM1NlNNcDV3dm40VEhzYURaNmJLSFc3a2lSUC1faG1za20wcXBXTjNKMFZwSXNXdzlQcUZ2MEZ5MmJkQ05fM1ZROUtxRkdIRmVBdUJYdnhvSWw3dEJabXM4Z3c?oc=5",
+   2,
+   "12/16 06:04"
+  ],
+  [
+   "This Holding Feels the Pressure With DRAM Prices Projected to Fall - RealMoney Pro",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTXFIbGtkdm5EVjB2aXRsLU40cHRXbXBoX29Qd215aC1sWGtYdGRqWVlSWFJ3M29sWmJrTGVpd3ZFMHktX2dDeFNoMlNPdm1laEg3Wlh1NC0yQ3NqaUFnSzBBSEtyUlhrZGJFVU9PMzJKbDJxWlE1bnFzd1J1MWFFQmN3R2JIbFJTZjdOcjl3VjZlcFB0RmhWengzVUdfTXluMExONHE1RndVNTk0?oc=5",
+   5,
+   "12/16 06:04"
   ]
  ],
  "avg_fh": null,
