@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T03:34+09:00",
+ "at": "2026-12-16T03:37+09:00",
  "date": "2026-12-16",
  "alerts": [],
  "stocks": [],
@@ -354,6 +354,10 @@
   ],
   [
    "news",
+   "6bankscutoracletargetsafterear"
+  ],
+  [
+   "news",
    "bipartisansenategroupdemandslu"
   ],
   [
@@ -567,12 +571,6 @@
  ],
  "night": [
   [
-   "Micron Technology stock: Susquehanna cuts target to USD 1,750 - AD HOC NEWS",
-   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZW1DTHZWZWF2MzVOU0Z1TkJ2NTltUXMzYzA2RThPczJYc09jTGZhcm9KeUo4TEdSclQ2R3RBRzBzR1hlbUZ0ZjBLSF9aMVJQSEtJZjNnOGZhOG9aT1FLSmc5d3dKdnpZTDdpUTYyNDZxZXlVck8xdzVmQmttemg4VFRWaFJ4Q19wYnF6YnVweHE1ejVZRGpaYUh6V0RoYlQ4bFBrRU4wNnBPdEtZZTFSNHhKMG5xTUpnczR3eFR5TXA?oc=5",
-   6,
-   "12/16 00:38"
-  ],
-  [
    "Nvidia stock forecast 2027: Wall Street cuts targets as NVDA hits new lows - Beinsure",
    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWVhRlJ6VDMxbC1rbkZjYktpQzhlTURKUzRKV1VaYmFWUHJlRkJjTDdrek80UGEwanlfdWM0UVh1OXN0bWhCMThiNHYzVmpoWHR4cVV6dmNSRTdSQmZTTHhJd2dlQV93S2pYTVZaMzZTeXkydGctMWdGcHMxMUlMMmpfbi05cVlSbUNMMUdsVWE1MFlzSHlOanQ2TXc5Vml6Z1E?oc=5",
    3,
@@ -685,6 +683,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mbkVWdmJfRkZHRlBJR0s4Tlp2ZVlhNW9sZDVrVlo2NE5EWklqOVBaZncwaUp4bVNBemtaMVNXaU4tdmxIcndwTzNiVXhtQU9uYTJVX08teVI0ck0wLVVXM0pBd1NDa2ZRUURjY3FlX1pXUThjeEE?oc=5",
    8,
    "12/16 03:24"
+  ],
+  [
+   "6 Banks Cut Oracle Targets After Earnings; Median Falls 26% - FourWeekMBA",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZVFScEU1ekxVQVd5OWR3dEhTUTdRekpGaHMwT0xaMFVDQU9VMl84aVdaOUhMYWhFWTF4dlRRYWxKdnlGQjVRcWNna094SUp3VU5feEIwaVNwRVpoZk4zTzFSTU1kR3Nab2RiX3FxVGZucy1XNHRwN0ZJY0g0NUg3aDBZOW9UdDFXT2hhZWVB?oc=5",
+   2,
+   "12/16 03:37"
   ]
  ],
  "avg_fh": null,
