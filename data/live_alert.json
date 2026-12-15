@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T23:19+09:00",
+ "at": "2026-12-15T23:22+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -99,6 +99,10 @@
   [
    "news",
    "uscongresspushesspeedoflightlo"
+  ],
+  [
+   "news",
+   "ithinkthisstockwouldsoarifjens"
   ],
   [
    "news",
@@ -451,12 +455,6 @@
  ],
  "night": [
   [
-   "Omdia Forecasts General-Purpose DRAM Prices to Fall 12% in 2028 - www.tokenpost.com",
-   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYkZEQUZiMnJJLUVickFzQnRIQXYzRGpmR2d0MnVrQTgyVGxQNUNMa2UzZWNEdGZNV2VCekRyOE9hc05wdUlYRU9PSUtQSjhhRGM4eG9QcDZtc2c?oc=5",
-   7,
-   "12/15 21:22"
-  ],
-  [
    "Chinese Executive Resigns After US Accusations of Chip Smuggling - Yahoo Finance",
    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOckNEaUdUbzFYejd4YUZCWWxoRkZXZERrMHVVTnBDTjVGZ240WEI0RmdxbjBXOEtYLTlmUTl4SWdGanBDeXVNMFJ5UnFRejlCQmRyWjNwTzRkQXVHTVJ5R1ZIRjZzZFFtcWd6QkRnT1JaQ2dOeDJLdkxNNDBjNXloX0Z3cFgtYmRLMjdhVmczWFMzeVZaNnlobTJmS1gzZnAzXzZj?oc=5",
    24,
@@ -569,6 +567,12 @@
    "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPeUI4U2VVbUR6LU45eWhMSENOVVRjamxidnJhX1ZWOV9PcnFjZ0x4aTV4dDlpRGgyTHZSZlI0NENGdmZpbW80bnEyemhuYnFIRFR6aFlKU1F0bkN4WWwzZ1pRX3FrSUtBdlJ4MG4xNWtLVmdZX2NhZWw0d2RjNC04R1FRR2t1bThvQ2ZCYUdONXFUNy13WWliTmNNcnlfWUZQVVNLZE43Vm9PWkZYcldFU2RDdVVLcG1vR3ZadTQzbGZxbWRjYzM5UFZvSExFSzdEMjVxU0tCV2RCaHl5N0wzMkZjY2VfWGJCckZWam10WE9abDFJNHZGNWNRejlNZ0cyX0YtM3hNRG8wMWxGXzVxNkdRY2dDcFdPdWxsblh4SXJ0bDgwNEJ4YmlEZkt5SXFLaUlzbzdxci03MmlhTUtvVjlKWTU1NEMzMlBLb2RsQXJQbmEzN25pMUNJZDVIMnhxSkQybmZSdUpjNWJteEJ1MlhRS2NUWkVVSlE?oc=5",
    16,
    "12/15 23:16"
+  ],
+  [
+   "'I Think This Stock Would Soar' if Jensen Huang Steps Aside as CEO, Says Jim Cramer. NVIDIA Has Tumbled 24% in a Month. Here's What It Means for a 65-Year-Old With $200,000 in NVIDIA - 24/7 Wall St.",
+   "https://news.google.com/rss/articles/CBMivgJBVV95cUxNWnNDdlA5M0xnTVJicUtPcXFmbXdZMDNkeTZNTmJEQkdCOGk4STF0VlNHemNoSVpSRWEzMy1VTld6UXh0X3FlUG84akIyZ21rQ0VGSUJKTUpSb2Rkbkl5RHN3alNDajRULVlfa3JPTUREd1FKTWQxSk9mc1F0dXhwU3NXd3RobzlmV2drX2NqZFVsd1hpTlJ5aWR0VERZU3VnSHYydHJCeG01N3VwWmdNbFFhVzliV2R3NEJ5SDVPUmw4TThFalFMZ2lNY3pfYW1ITUVTTGQzOFN5V0txWE5FVzVlaEVtZzkzRmJkQ1d1OTZuR0RjemdpbUpEYmVIY1Z1bGctYUlkOGhyZ2o2dlZ2M1VwR1FlODZtNTRWNXJ5T0h0LWEzbG5xMXBXVEVOT1J3ZmhELU9uZ2FlMnFZR1E?oc=5",
+   3,
+   "12/15 23:22"
   ]
  ],
  "avg_fh": null,
