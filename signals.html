@@ -914,7 +914,7 @@ window.renderV2=()=>{
   ${clm.map(([n,ok,now])=>`<div class="row"><span>${n}</span><b style="color:${ok?'#ff5555':'var(--sub)'}">${ok?'点灯':'未'}</b></div><div class="note">${now}</div>`).join('')}
   <div class="note">点灯 ${nclm}/3。2つ以上そろった日に「今が頂点の候補」と判断します。</div>
   <div class="ttl" style="margin-top:10px"><span class="nm">この先の幅（日付の一点予測はしない）</span></div>${dt}
-  <div class="note">今日と同じ形の過去11局面から出した予測（検証91・93）。日付と値段をピンポイントで当てることは予測出来なかった側です。私の見方は2027年1〜3月（巨大IT企業の来年の投資計画が出る時期）。</div>`}catch(e){console.log('sigdate',e)}
+  `}catch(e){console.log('sigdate',e)}
  /* ③ 過去ショック */
  try{document.getElementById('shock').innerHTML=`<div class="ttl"><span class="nm">③ 過去のショックとの連動</span></div><div class="note">下の2つのグラフで、今回の日経を過去の暴落に重ねています。「暴落の型との比較」は高値6/25から重ねた実際の推移（時間の伸び縮みも可）、「今後1年の予測の幅」は今日と同じ形の過去11局面から出した幅です。2つが食い違うのは例の選び方の違いで、どちらが正しいかは予測出来なかった側です。形が最も近いのはリーマン前（2007年）でした（検証67・80）。</div>`}catch(e){}
  /* ④ AI関連の波及 */
