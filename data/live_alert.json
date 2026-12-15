@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T22:10+09:00",
+ "at": "2026-12-15T22:13+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -358,6 +358,10 @@
   ],
   [
    "news",
+   "asmlandlamresearchstockfallasc"
+  ],
+  [
+   "news",
    "nvidiasharesfalltolowestcloses"
   ],
   [
@@ -394,12 +398,6 @@
   ]
  ],
  "night": [
-  [
-   "Chinese Executive Involved In Nvidia Chips Smuggling Row Resigns - شبكة تواصل الإخبارية",
-   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CVUdxYnc4NkszQ1lMQ2FtTUswa1QtNWl5SURta092RFAwMzFWQ083TTIxajlSTTh6SklaM21uUTE2c0o2UVkwNXlpZmNiTXprMUhv?oc=5",
-   3,
-   "12/15 20:19"
-  ],
   [
    "Susquehanna cuts Micron target to $1,750 from $2,000 and SanDisk to $275 from $340 on December 14, keeps Positive on both — AI Agent Update - Howl.Link",
    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5TU0p4SmhrbUhmTXRxT2dBYmE2VmstekY1THI0eTBoVkJMYVE3VUtneDc2OGxGdG9uOVFr?oc=5",
@@ -513,6 +511,12 @@
    "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNGlKSkZfMF9fNFBGZ21ZbTdvR0tkWHlTWk1vb2ZrZlNGcFo5U1hSSW5QR3N5YTRNQkRrR0dYaEowU3VYVnN2MkwwWGtrUmZET2RSVXpOVy11RGtLclRPVzNQMFloMHduelE2NGhsOXlfTmFqdHRHRDJfbjY3LWI4cEViV2h4UWFpaUxaU3NTanNHZjBxYUdOTkhNWnVTSDZMREFzTmpTQXhoZy1IUVV4YlBJaW1sa2NWNUQ2UW9tZ2JOYWl1S2pnVlJZNnBYaUpvUUhuTEZVSEhvVzlKVi1pME05cFk5UWNWWXY3MmQ0T1Q3NUd4WVpTdDVuOFk?oc=5",
    2,
    "12/15 22:06"
+  ],
+  [
+   "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China - 24/7 Wall St.",
+   "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSFRNeDFrTG1NMnlDNWhUSnZEMWxPM2Q2Yy1RN1h3N3FOczZpT1IydDAzaVFSeS1hSVZyM1RiRWxaUjc4UjVyM0FjVVZuVkJ2OTRBZTI3bmhzczk2Q3NqTk1EajJKYWhFbzllWW1zNk1HbW5JNzgySVlUc3A2eTE4aVJCVnpwNkFXMkdNbF9hbzhvYV9oeEhQc2pDQVVmc3RqVGFGQ1VLZHpYalJpYTBCSkdLZTNScnFfUUdvNzJpQVZIdmF5cklXMXdBWHE?oc=5",
+   6,
+   "12/15 22:13"
   ]
  ],
  "avg_fh": null,
