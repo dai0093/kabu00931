@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T22:48+09:00",
+ "at": "2026-12-15T22:51+09:00",
  "date": "2026-12-15",
  "alerts": [],
  "stocks": [],
@@ -163,6 +163,10 @@
   [
    "news",
    "kioxiastockjpmorgancutstargett"
+  ],
+  [
+   "news",
+   "nvidiastockforecast2027whydidb"
   ],
   [
    "news",
@@ -415,12 +419,6 @@
  ],
  "night": [
   [
-   "Nvidia Shares Fall as Leadership and Export Risks Mount - Limapagi",
-   "https://news.google.com/rss/articles/CBMickFVX3lxTE05YmM0RHpRN19NMVFsZklDYXh5VVRoREdkaFoxNnNXRVE2aEVnNy1Vdl9ZQm5ENGdOMldBUkVlQTRnZG04T2o4VnZCczJESjFLMXZVUnJxVkczc2h2b2ZFbEhsYktGRGhxYktCMEpLSGN4Zw?oc=5",
-   7,
-   "12/15 20:41"
-  ],
-  [
    "‘Datacenter Financing Is Gone’: Elon Musk Just Issued a Stark New Warning. What That Means for Anthropic Stock as Nscale Pauses West Virginia Plans. - Barchart.com",
    "https://news.google.com/rss/articles/CBMilgJBVV95cUxQSVZvQ3NfWmlpOVN5azJsRmg0RWdFMDY5cVFoc2hUZEdjY1FGemI4anZPVXV4TlNnR2dpUVNvV1dCbkZnTWpPc1FmcmpOS2NfNU5HQUhHdUNsa01hSHFNak02cWhnSmNkbVdBVmxOM0pEOUJPcGNnR2RhQkJVZTlQT0hybnAtay02Ti04YVhUaGlYTTRkYTR2Y2k0YUR1ODRxbWZzRkdmUTMtVlB0R0ZaOThPaGIxdUFpUFRZejFBTmJwWXlsUGEySDBNaV9BR29uSzlmaXBYRmNoWFJVbEZiaWE2bzUwZVpMb2V3d1o3cV9UanN0UGNROTQxZFBWOExWX3RVWW1JRm50cmY4TnN3ajRnSUZLdw?oc=5",
    12,
@@ -533,6 +531,12 @@
    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMFFoemJoemtwQVJVb3FHUmpnVXI2eWtHMzZKWjdLRDJ5MnBsMm5LdHFHdDJYakhuUTVzQ1VFbUlZUk13SUpKMHZPM3pRZ0tldVdFOHpnVW9LWWxIeDlSQVpzaDExbXUxYlNqOWtVbXRvY3FidGtyQ0JMMmVzRmhEVW9hV2ZIUmRGTlF4ZjNFejMxMWE0Z3BnUHN1dGpqM09IVnRNbUYtdmlNR2FncVVqdUlaN2c3LXMtX2FCUTVTU3kwMmM0cVF0dmczOHUtVHo1RTF6LUFZeE40bm8tdmdSWmdqZDYtY3ZTQXc?oc=5",
    8,
    "12/15 22:41"
+  ],
+  [
+   "Nvidia stock forecast 2027: Why did Bank of America cut its target 36% yet keep a buy rating? Guess how mu - The Economic Times",
+   "https://news.google.com/rss/articles/CBMioAJBVV95cUxQUnczanBjNG5kVU1GaFc3NHRCYldhZzZqR185TGNDZzk2ZzQxd3dPOUphNXFCMnFfbGFZYVFXbXZILUk0bGQ5aUkyYmpDOWttMlA5U1I0VThMb2hNTklXR2ZnR1FBWjVSRmk4RWFqTEFHWVhjWFk4dnR6NENiUFpTcmFUNHBmYmVEZ0k1Z3dPTVBLZzA3TGVleHVrSHNIYUxXeDI3Q053Y1V1NG9ydmFWdWs0T2lFaVp6RG00dDZnZV80WGZWdTd1bTZZeTJuZlNEaWc5a3VIQ2FPZVVxWVlydmlaUXFhQ1JUSS1Bb0FyUkZ2SW41TXhRaXowT1VvTUJ1N2FxREJPRkkxbllmMWY2alByOXM3ZTViUkdDbGpmWmLSAaYCQVVfeXFMT1Ftd09Oc29JLWFnX1B0azk2cDZUREtOVHFpaDBOTXhIbW5QbE15ZlVQRHJKQ3JneGJaLVpCdndEbUtjT0F2Nm1uS205RUE3cjVzYUdtYU1wU2VESkhQZXRBcWJSQ0ZQZmpUbFBQMDZNdDI4ZGY3QmdoQ1ZLcG9tcGMzQVNMNmVIQ0NNZFlOamY2UWNNZVlIRjJoT1AwNi1FOGRQT2tycmFERFpxaEZaNy1ESnYzRTdIRkVWdmdYOVF1b1ROb0VTeDY2UXU4dTN6QXEzS2ZDTFJVLUQzajEwYV9mUTAwTXJ6NkJta1M5WTFTOU4yOFE0WFBFVm5RWDRReElEYVVZVFRPUHo2SzA2QVU0ejJQb3hsUnktVjZqaERrd2pSQVR3?oc=5",
+   7,
+   "12/15 22:51"
   ]
  ],
  "avg_fh": null,
