@@ -1,4 +1,6 @@
-"""個別株の急落検知（取引時間中・引け後）：監視93銘柄で前日比 −7% 以下を検知し、ニュースの見出しを添えて通知。
+"""個別株の急落検知（取引時間中・引け後）：監視93銘柄で「日経で説明できない下げ」が自分のふだんの揺れの3倍以上（かつ前日比−3%以下）を検知し、ニュースの見出しを添えて通知。
+2026-12-16 検証123：一律の前日比−7%は、通知の66%が市場全体の下げの日で、値動きの大きいAI株ばかり鳴っていた。銘柄ごとのβ（日経に対する同じ日の連動、250日）と、残りの揺れの標準偏差で判定する。
+市場全体の急落は news_watch（一斉急落・1日の中の急落）が受け持つ。
 先物・指数では分からない個別の悪材料（接収・不祥事・業績急変など）を拾うため。data/jumps.json"""
 import json, os, sys, urllib.parse, urllib.request, re, html
 from datetime import datetime, timedelta, timezone
@@ -6,10 +8,32 @@ import pandas as pd, yfinance as yf
 sys.path.insert(0, os.path.dirname(__file__))
 from universe import STOCKS
 STOCKS = {**STOCKS, "285A": "キオクシア", "4062": "イビデン", "5803": "フジクラ", "5801": "古河電工", "6525": "KOKUSAI", "6976": "太陽誘電", "8473": "SBI"}
-JST = timezone(timedelta(hours=9)); TH = -7.0
-tk = [c + ".T" for c in STOCKS]
+JST = timezone(timedelta(hours=9)); TH = -3.0; ZTH = -3.0
+_SP = "data/jumps_stats.json"
+def _stats():
+    """銘柄ごとのβ（日経に対する同じ日の連動）と、日経で説明できない揺れの標準偏差（250日）。1日1回だけ計算"""
+    today = str(datetime.now(JST).date())
+    try:
+        S = json.load(open(_SP))
+        if S.get("date") == today: return S["s"]
+    except Exception: pass
+    x = yf.download([c + ".T" for c in STOCKS] + ["^N225"], period="2y", auto_adjust=True, progress=False)["Close"].pct_change() * 100
+    m = x["^N225"]; out = {}
+    for c in STOCKS:
+        try:
+            df = pd.concat([x[c + ".T"], m], axis=1).dropna().iloc[-250:]; df.columns = ["x", "m"]
+            b = float(df.x.cov(df.m) / df.m.var()); out[c] = [round(b, 3), round(float((df.x - b * df.m).std()), 3)]
+        except Exception: pass
+    json.dump({"date": today, "s": out}, open(_SP, "w")); return out
+ST = _stats()
+tk = [c + ".T" for c in STOCKS] + ["^N225"]
 d = yf.download(tk, period="5d", interval="1d", auto_adjust=False, progress=False)["Close"]
 m = yf.download(tk, period="1d", interval="5m", auto_adjust=False, progress=False)["Close"]
+try:
+    _n = d["^N225"].dropna(); _today = datetime.now(JST).date()
+    _nl = float(m["^N225"].dropna().iloc[-1]) if m["^N225"].notna().any() else float(_n.iloc[-1])
+    RNK = (_nl / float(_n[_n.index.date < _today].iloc[-1]) - 1) * 100
+except Exception: RNK = 0.0
 hits = []
 for c, nm in STOCKS.items():
     t = c + ".T"
@@ -18,7 +42,11 @@ for c, nm in STOCKS.items():
         today = datetime.now(JST).date()
         prev = float(s[s.index.date < today].iloc[-1]) if (s.index.date < today).any() else float(s.iloc[-2])
         r = (last / prev - 1) * 100
-        if r <= TH: hits.append({"code": c, "name": nm, "r": round(r, 1), "price": round(last), "prev": round(prev)})
+        b, sd = ST.get(c, [1.0, None])
+        if sd and r <= TH:
+            z = (r - b * RNK) / sd
+            if z <= ZTH: hits.append({"code": c, "name": nm, "r": round(r, 1), "price": round(last), "prev": round(prev), "z": round(z, 1),
+                                      "note": f"{r:+.1f}%（日経{RNK:+.1f}%×β{b:.2f}で説明できない分 {r - b * RNK:+.1f}%＝ふだんの揺れ{sd:.1f}%の{abs(z):.1f}倍）"})
     except Exception:
         pass
     # 今日、他の銘柄は売買があるのにこの銘柄だけ売買が成立していない＝ストップ高・安の気配や売買停止の可能性
@@ -73,7 +101,7 @@ new = [h for h in hits if h["code"] not in old]
 T = os.environ.get("NTFY_TOPIC")
 if T and new:
     body = "\n".join(f"{h['name']}({h['code']}) " + (h.get("note") or f"{h['r']}% {h['price']:,}円") + (f"\n  {h['news'][0]['title']}" if h["news"] else "") for h in new)
-    q = urllib.parse.urlencode({"title": "【個別株の急落】前日比−7%以下", "priority": "4", "click": "https://dai0093.github.io/kabu00931/signals.html"})
+    q = urllib.parse.urlencode({"title": "【個別株の急落】日経で説明できない下げ（ふだんの揺れの3倍以上）", "priority": "4", "click": "https://dai0093.github.io/kabu00931/signals.html"})
     urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{T}?{q}", data=body.encode("utf-8"), method="POST"), timeout=30)
 print(out["at"], [(h["name"], h["r"]) for h in hits])
 try:

@@ -21,4 +21,4 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       - run: |
           git config user.name "kabu-bot"; git config user.email "kabu-bot@users.noreply.github.com"
-          git add data/jumps.json && git commit -qm "jumps" && git pull -q --rebase -X theirs && git push -q || echo no change
+          git add data/jumps.json data/jumps_stats.json && git commit -qm "jumps" && git pull -q --rebase -X theirs && git push -q || echo no change

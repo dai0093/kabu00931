@@ -31,7 +31,7 @@ jobs:
       - run: python3 scanner/jumps.py || echo jumps失敗
       - run: python3 scanner/sectors.py || echo sectors失敗
       - run: python3 scanner/asset_rules.py || echo rules失敗
-      - run: python3 scanner/crash_sim.py || echo 類似失敗
+      # 類似性（crash_sim.py）は検証67・80で予測出来なかったため画面から削除済み。計算も停止（2026-12-16）
       # 個別株予測（stock_fan.py）は検証120で欠陥（βを前夜SOXで測り過小・個別の揺れを幅に入れていない）が判明したため停止。11/25の初回予測はstock_fan.jsonに残し答え合わせだけ続ける
       - run: python3 scanner/fan_daily.py || echo 指数予測失敗
       - run: python3 scanner/forecast_score.py || echo 予測成績失敗
@@ -46,7 +46,7 @@ jobs:
       - run: |
           git config user.name "kabu-bot"
           git config user.email "kabu-bot@users.noreply.github.com"
-          for f in data/finwatch.json data/finwatch_sent.json data/logic_tree.json data/node_hist.json data/series_live.json data/assets.json data/ah_sent.json data/defense.json data/defense_intraday.json data/defense_sent.json data/defense_err.txt data/health.json data/outlook.json data/outlook_log.json data/defense_track.json data/nk_daily.json data/idx_daily.json data/jumps.json data/sox40_sent.json data/sectors.json data/sectors_hist.json data/asset_rules.json data/crash_overlay.json data/crash_warp.json data/stock_fan.json data/forecast_fan.json data/forecast_score.json data/pred_judge.json data/pred_ledger.json data/catalysts.json; do [ -f $f ] && git add $f; done; git diff --cached --quiet && echo nochange ||  git commit -m "finwatch" && for _i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep $((RANDOM%10+5)); done || echo "no change"
+          for f in data/finwatch.json data/finwatch_sent.json data/logic_tree.json data/node_hist.json data/series_live.json data/assets.json data/ah_sent.json data/defense.json data/defense_intraday.json data/defense_sent.json data/defense_err.txt data/health.json data/outlook.json data/outlook_log.json data/defense_track.json data/nk_daily.json data/idx_daily.json data/jumps.json data/jumps_stats.json data/sox40_sent.json data/sectors.json data/sectors_hist.json data/asset_rules.json data/crash_overlay.json data/crash_warp.json data/stock_fan.json data/forecast_fan.json data/forecast_score.json data/pred_judge.json data/pred_ledger.json data/catalysts.json; do [ -f $f ] && git add $f; done; git diff --cached --quiet && echo nochange ||  git commit -m "finwatch" && for _i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep $((RANDOM%10+5)); done || echo "no change"
       - name: 途中判定ループが動いていなければ起動
         if: always()
         env:
