@@ -1,15 +1,7 @@
 {
- "at": "2026-12-16T23:57+09:00",
- "date": "2026-12-16",
- "alerts": [
-  {
-   "d": "2026-12-16",
-   "t": "15:22",
-   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
-   "body": "・12/16 05:42 Gold Could Rally 10%-20% if AI Stock Bubble Bursts in 2027, World Gold Council Says - BigGo Finance\n・12/16 06:04 US Equity Indexes Drop Amid Sector-Wide Declines as Core Producer Prices Turn Hot, Nvidia Dives - marketscreener.com\n・12/16 06:04 U.S. Bancorp Ranks Apple 1st of 3,250 Stocks",
-   "prio": "5"
-  }
- ],
+ "at": "2026-12-17T00:00+09:00",
+ "date": "2026-12-17",
+ "alerts": [],
  "stocks": [],
  "keys": [
   [
@@ -782,6 +774,10 @@
   ],
   [
    "news",
+   "cheapmicronstockat743afterpeak"
+  ],
+  [
+   "news",
    "nvidiapartnerh3cgrouptocutvend"
   ],
   [
@@ -834,12 +830,6 @@
   ]
  ],
  "night": [
-  [
-   "Why 1 Veteran Analyst Firm Cuts Micron Stock Price Target Ahead of Earnings - Barchart.com",
-   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT3hVbkdVTmxaR21lNi1QejFBMW9YempfX1NjVl9kalF6NDh3dGplMVFQTGduNHltMkNJendXbW9oME1UVkNIelQ1bGs1THRKT2x6Uk5SQkQ5WGF1dEtVMndnUHJSRTUydjVrenF4Z1I5Wkswc3NxV2QyMGZyYWdKZDhkRndHOXhDaXYzal85YmV3alY1anNtUHBNV0JRNnVUNzBjVnRNY1dILVZrVnhIVmNMMnk3bzBuVERr?oc=5",
-   4,
-   "12/16 21:35"
-  ],
   [
    "Bitcoin and Nvidia Drop 47% and 48% Respectively, Raising Market Concerns - KuCoin",
    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMXF2WG4yMVJXb2t5NlBNTFJXZl80NjZ1eEZMMkFJNmtpdmMwZEJUOXc2ZjVmZHZyWDBmQjBsOGRoZmRwZmNRdG5fWDBBTHRlaFdJckYzOFllMlFUWGY0N2VkTllOalFmVmp1TnJGcE5pWElOSF9zUnFDcDBQR0ExOUIwTDBzYU51MHhEYkhoU3B5enpfaFBLLXNOQlJGZHdMY3dDRFNEOA?oc=5",
@@ -953,6 +943,12 @@
    "https://news.google.com/rss/articles/CBMickFVX3lxTFBZZ2xRb3cySVowcVJvM01HY1AzN1cyazI2Y1hhMzZ2MC1vRWstSVEyYnc0Q0VtdU9RSEt1Nlo3Z1hiMEEtRjB1NGFMZVZBb0VDamJUVFdzeWViX3ZibllKd3ZiZG41ZDk3b185aFQ1SkJhQQ?oc=5",
    4,
    "12/16 23:44"
+  ],
+  [
+   "Cheap Micron Stock At $743? After Peaks, It Fell 57% - Trefis",
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWkhUcnN6SmdNLWVXRjVDTTZJdF84UnFMYWNRdjBscTJFeWNMeDFqNUk1b0cyZ2pqNVdLSzl0M1JENVJoTHpYWk1IN0pCRXhvS2xZTE8wRzZraDVtMFhFQ1U3UzRpUEpSZjdIaEpmamtxdTRNLUhwRUpJSFZGb2JnM2NnT0pwWm5aRFVfU0lsaElhQ0dzT3BoLS1adS0wX3dzRUJiQk5TS0ppM2s?oc=5",
+   24,
+   "12/17 00:00"
   ]
  ],
  "avg_fh": null,
