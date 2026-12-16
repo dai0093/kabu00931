@@ -15,7 +15,14 @@ jobs:
       - name: 今朝6:40に戻して12/16の予測を作る（12/16以降のデータは使わない）
         run: ND_NOW=2026-12-16T06:40 ND_PATH=/tmp/t.json python3 scanner/nextday.py 2>&1 | tee data/compare130_run.txt
       - name: 実績（12/16）で答え合わせ
-        run: ND_PATH=/tmp/t.json python3 scanner/nextday.py 2>&1 | tee -a data/compare130_run.txt; python3 -c "import json;[print(x['nm'],x['kind'],x['dir'],x['p'],'言い切り' if x['decl'] else '参考',x['feat'],x.get('act'),x.get('res')) for x in json.load(open('/tmp/t.json'))['items'] if x['d']=='2026-12-16']" | tee -a data/compare130_run.txt
+        run: ND_PATH=/tmp/t.json python3 scanner/nextday.py 2>&1 | tee -a data/compare130_run.txt; python3 -c "import json;[print(x['nm'],x['kind'],x['dir'],x['p'],'言い切り' if x['decl'] else '参考',x['feat'],x.get('feat_v'),x['thr'],x.get('act'),x.get('res')) for x in json.load(open('/tmp/t.json'))['items'] if x['d']=='2026-12-16']" | tee -a data/compare130_run.txt
+      - name: 中身の点検（日経・寄り：12/16の行の入力）
+        run: |
+          python3 - <<'PY' 2>&1 | tee -a data/compare130_run.txt
+          import yfinance as yf,pandas as pd
+          for t in ("^GSPC","^SOX","^NDX"):
+              d=yf.download(t,period="1mo",progress=False,auto_adjust=True)["Close"].squeeze();print(t,[(str(i.date()),round(v,1)) for i,v in d.tail(5).items()])
+          PY
       - run: |
           git config user.name "kabu-bot"
           git config user.email "kabu-bot@users.noreply.github.com"
