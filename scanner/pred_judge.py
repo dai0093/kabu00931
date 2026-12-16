@@ -93,6 +93,12 @@ for p in L.get("fixed",[]):  # 日付を決めた予測（検証119など）：�
     else:
         x=v[0][1];r={"res":"当たり" if p["lo"]<=x<=p["hi"] else "ハズレ","when":p["due"],"note":f"実績 {f(x)}（幅 {f(p['lo'])}〜{f(p['hi'])}、50%の幅{'に入った' if p['lo50']<=x<=p['hi50'] else 'の外'}）"}
     T.append({"d":p["d"],"claim":p["claim"],**r})
+for p in L.get("paths",[]):  # 1日ごとの幅（検証124）：期間の終わりに、幅に入った日数で判定
+    ss=dict(ser(p["ix"]));ks=sorted(p["days"]);got=[k for k in ks if k in ss];ins=sum(1 for k in got if p["days"][k][0]<=ss[k]<=p["days"][k][1])
+    need=len(ks)-2
+    if len(got)<len(ks): r={"res":"待ち","note":f"{len(got)}/{len(ks)}日経過・90%幅に入った日 {ins}"}
+    else: r={"res":"当たり" if ins>=need else "ハズレ","when":ks[-1],"note":f"90%幅に入った日 {ins}/{len(ks)}（{need}日以上で当たり）"}
+    T.append({"d":p["d"],"claim":p["claim"],**r})
 json.dump(L,open("data/pred_ledger.json","w"),ensure_ascii=False,indent=1)
 out["src"]["Tool"]={**state(T),"items":T}
 # 低になった時だけ通知
