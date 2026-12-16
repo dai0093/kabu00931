@@ -52,6 +52,21 @@ def next_bday(d):
     d=d+timedelta(days=1)
     while closed(d): d+=timedelta(days=1)
     return d
+def nk_official():
+    """日経の公式CSV（データ日付・終値・始値・高値・安値）。Yahooの日経は日が抜ける（12/15が無い）ため、こちらを優先"""
+    import urllib.request,io
+    try:
+        raw=urllib.request.urlopen(urllib.request.Request("https://indexes.nikkei.co.jp/nkave/historical/nikkei_stock_average_daily_jp.csv",headers={"User-Agent":"Mozilla/5.0"}),timeout=30).read()
+        t=raw.decode("shift_jis",errors="ignore");rows=[]
+        for ln in t.splitlines()[1:]:
+            c=[x.strip().strip('"') for x in ln.split(",")]
+            if len(c)<5 or "/" not in c[0]: continue
+            try: rows.append((pd.Timestamp(c[0].replace("/","-")),float(c[2]),float(c[1])))
+            except: pass
+        o=pd.DataFrame(rows,columns=["d","Open","Close"]).set_index("d").sort_index()
+        return o[o.index<CUT] if CUT is not None else o
+    except Exception as e:
+        print("日経の公式CSVが取れない",e);return pd.DataFrame()
 path=os.environ.get("ND_PATH","data/nextday.json")
 L=json.load(open(path)) if os.path.exists(path) else {"items":[]}
 D={t:dl(t) for t in set([v[0] for v in ADOPT.values()]+["^N225"]+PX+LV)}
@@ -60,6 +75,11 @@ for t in PX:
     if len(D[t]): EXT[t]=px_feats(D[t]["Close"],t.replace("^","").replace("=","").replace("-",""))
 for t in LV:
     if len(D[t]): EXT[t]=lv_feats(D[t]["Close"],t.replace("^",""))
+OF=nk_official()
+if len(OF):
+    y=D["^N225"][["Open","Close"]].copy();y=y[~y.index.isin(OF.index)];NKm=pd.concat([y,OF]).sort_index()
+    print("日経：公式CSV",len(OF),"日（",OF.index[0].date(),"〜",OF.index[-1].date(),"）でYahooを置き換え")
+    D["^N225"]=NKm
 NK=D["^N225"]
 us_last=D["^GSPC"].index[-1].date()
 # ── 答え合わせ（固定済みで結果が出ていないもの） ──
@@ -67,7 +87,7 @@ for it in L["items"]:
     if it.get("res"): continue
     d=D[ADOPT[it["nm"]][0]];day=pd.Timestamp(it["d"])
     if day not in d.index:
-        if day.date()<(NOW.date()-timedelta(days=3)) and d.index[-1]>day: it["res"]="休場";it["note"]="この日は取引なし"
+        if day.date()<(NOW.date()-timedelta(days=5)) and d.index[-1]>day: it["res"]="データなし";it["note"]="この日の値が取れない（数えない）"
         continue
     i=d.index.get_loc(day);pc=d["Close"].iloc[i-1]
     a=(d["Open"].iloc[i]/pc-1) if it["kind"]=="寄り" else (d["Close"].iloc[i]/pc-1)
@@ -75,14 +95,15 @@ for it in L["items"]:
     it["act"]=round(a*100,2)
     it["res"]="引き分け" if a==0 else ("当たり" if (a>0)==(it["dir"]=="上") else "ハズレ")
 # ── 予測（米国の引け後〜東京の寄り前だけ。固定済みなら書き換えない） ──
-tk_last=NK.index[-1].date();target=next_bday(tk_last)
+tk_last=NK.index[-1].date();target=next_bday(us_last)   # 米国の引け（東京の翌朝6時ごろ）→次の東京の営業日
 made=[]
 window=5<=NOW.hour<9   # 米国の引け（6時ごろ）の後〜東京の寄りの前だけ。米国の取引中は途中の値になるので作らない
-if window and target==NOW.date() and tk_last<=us_last<target:
+if window and target==NOW.date():
     # 米国の最新の引けが、東京の前営業日と同じ日以降（金曜の引け→月曜）。米国が休みでずれる日は作らない
     for nm,(tkr,kinds) in ADOPT.items():
-        d=D[tkr].copy();d=d[d["Close"]>0]
-        if d.index[-1].date()!=tk_last: print("東京の日付が揃わない",nm,d.index[-1].date());continue
+        d=D[tkr].copy();d=d[(d["Close"]>0)&(d.index<pd.Timestamp(target))]
+        prev=d.index[-1].date()
+        if (target-prev).days>5: print("東京のデータが古い",nm,prev);continue
         idx=d.index.append(pd.DatetimeIndex([pd.Timestamp(target)]))
         X=pd.concat([asof(EXT[t],idx) for t in EXT],axis=1)
         dd=d.reindex(idx);own=px_feats(dd["Close"],"own").shift(1)

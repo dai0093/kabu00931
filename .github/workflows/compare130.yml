@@ -15,7 +15,7 @@ jobs:
       - name: 今朝6:40に戻して12/16の予測を作る（12/16以降のデータは使わない）
         run: ND_NOW=2026-12-16T06:40 ND_PATH=/tmp/t.json python3 scanner/nextday.py 2>&1 | tee data/compare130_run.txt
       - name: 実績（12/16）で答え合わせ
-        run: ND_NOW=2026-12-17T06:40 ND_PATH=/tmp/t.json python3 scanner/nextday.py 2>&1 | tee -a data/compare130_run.txt; python3 -c "import json;[print(x['nm'],x['kind'],x['dir'],x['p'],'言い切り' if x['decl'] else '参考',x['feat'],x.get('act'),x.get('res')) for x in json.load(open('/tmp/t.json'))['items'] if x['d']=='2026-12-16']" | tee -a data/compare130_run.txt
+        run: ND_PATH=/tmp/t.json python3 scanner/nextday.py 2>&1 | tee -a data/compare130_run.txt; python3 -c "import json;[print(x['nm'],x['kind'],x['dir'],x['p'],'言い切り' if x['decl'] else '参考',x['feat'],x.get('act'),x.get('res')) for x in json.load(open('/tmp/t.json'))['items'] if x['d']=='2026-12-16']" | tee -a data/compare130_run.txt
       - run: |
           git config user.name "kabu-bot"
           git config user.email "kabu-bot@users.noreply.github.com"
