@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T22:16+09:00",
+ "at": "2026-12-16T22:19+09:00",
  "date": "2026-12-16",
  "alerts": [
   {
@@ -55,6 +55,10 @@
   [
    "news",
    "anthropicsharesdeclineaheadofm"
+  ],
+  [
+   "news",
+   "jensenhuangsalarycutto1nvidiaf"
   ],
   [
    "news",
@@ -867,6 +871,12 @@
    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNXy11eE11TGpJS0JtenFhQXlTLWIzNzZINklrWldiMW5KWEc4YW9QaDByYjlva0Ftd0k0dDBKU3ZQR3l0aUwzdDhrQ0pMY2N2YXd4d2g4SnVUclpDMk0wNi1jSjFiR19sQ3NJSkVfczlLaXJLM3ltZ0Z5SnY5eDk0VmJWamhLdlZlX0JBai1ObFVOaEphMk1OMVJ1Wlc5LXVzV29rdVg1Y1F0Nm5KU3Jzdkc3ZmFlYkJRNW1r?oc=5",
    1,
    "12/16 22:07"
+  ],
+  [
+   "Jensen Huang Salary Cut to $1: Nvidia Filing Details Megaspeed Probe, Export Control Risks and AI Financing Exposure - www.mltzm.com",
+   "https://news.google.com/rss/articles/CBMiREFVX3lxTFBsQXV3Q0RBWTdBSE9tVEFKdmpvTE1SekpOYWxybXMzMWVxZVNSWnNVV3psU2NsMkhveVlIYnhwMFc1OVRs?oc=5",
+   6,
+   "12/16 22:19"
   ]
  ],
  "avg_fh": null,
