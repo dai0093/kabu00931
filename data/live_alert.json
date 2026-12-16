@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T00:51+09:00",
+ "at": "2026-12-17T00:54+09:00",
  "date": "2026-12-17",
  "alerts": [],
  "stocks": [],
@@ -71,6 +71,10 @@
   [
    "news",
    "broadcomtradesbelow350asalexsi"
+  ],
+  [
+   "news",
+   "nvidiadropsbyhalfwillchipstock"
   ],
   [
    "news",
@@ -859,12 +863,6 @@
  ],
  "night": [
   [
-   "Oracle’s earnings challenge AI slowdown fears – Can the stock rebound? | FXStreet - شبكة تواصل الإخبارية",
-   "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIVWFyLUtNalNSelFYcmdmNXNpaVhwdnY3eVA2QUtsYm95blloTkJXY0VIbi1KWVNtODNsei1hdkJjYW1CM1FhdUFua0xrZXgwd0M4?oc=5",
-   14,
-   "12/16 22:22"
-  ],
-  [
    "Wall Street Breakfast Podcast: Nvidia Shares Fall 51% From Peak - Seeking Alpha",
    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUl9UcVlRZE1pRHl6cVB6U256bUhlYkttYWdjSVdxUkhiRXBqcEhRRTRTdGhiNGlRVnBUNjFtZ3ZIeHNPRkxVcDBFVUFVMEF4UkdtNGdSWlJSNlIyQ3Z5U0k1aHNzcmhzODBTUThieVpCVHJ0eVNXNjI4TGVEUkRNMjZlaW5SX0loS1FDaTBjc0FxNU93MUZhWHFYVGF6aFZ2eUpyajVySzBVODNiRDVN?oc=5",
    4,
@@ -977,6 +975,12 @@
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNODBnVXJ4eGlLUnNTUVk1X0JYbWlLQUUzVGJEZ3JrRkwyUVBGZnJYYmRxS2VfNHY4Q2dUTFRRa0Rqd25uVXRWT3BfSkdQa3FGRkVRV1R2RDIxZnFHN2F4dzNTamNKWW5QYk92QldSYVNiNmQ1RzNLOU1zZXZsMVBoMk1HWHNVZGpD?oc=5",
    2,
    "12/17 00:41"
+  ],
+  [
+   "NVIDIA Drops by Half: Will Chip Stocks Repeat the 2000 Dot-Com Bubble? - 深潮TechFlow",
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN0E5cDByRmtaRFZTZ1lXbUhBb1RfdEVkRThWbVdXVzgtek03Nzc4RXpZZTQ1R0xwZ0hfQ2hIVC1RMjhLQlY4aWRGTmtQWExheS1lb0JCMjNEal9jaFVRN0FFdDVlQk1aWkFJenU1cW9BQkdXSE95ZDNmbU5LYjZpbnRuUVVQVXF0b2kzd21DZEd6dw?oc=5",
+   2,
+   "12/17 00:54"
   ]
  ],
  "avg_fh": null,
