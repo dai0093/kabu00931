@@ -156,8 +156,13 @@ if window and target==NOW.date() and us_ok:
                 f,_=fit(s0)
                 for j in range(s0,min(s0+21,n-1)): hist.append(abs(f(X.iloc[j])))
             f,b=fit(n-1);p=f(X.iloc[n-1]);thr=float(np.quantile(hist[-250:],0.70))
+            # 使う指標の元データが最新の引けまで来ていない時は言い切らない（参考に落とす）
+            src=[t for t in US if b.startswith(t.replace("^","").replace("=","").replace("-","")+"_")]
+            if b.startswith("sox_spx"): src=["^SOX","^GSPC"]
+            if b.startswith("nvda_sox"): src=["NVDA","^SOX"]
+            stale=[t for t in src if D[t].index[-1].date()<ses]
             it={"d":str(target),"made":NOW.isoformat(timespec="minutes"),"nm":nm,"kind":kind,"dir":"上" if p>0 else "下",
-                "p":round(p*100,2),"thr":round(thr*100,2),"decl":bool(abs(p)>=thr),"feat":b,"feat_v":None if pd.isna(X.iloc[n-1][b]) else round(float(X.iloc[n-1][b]),4),
+                "p":round(p*100,2),"thr":round(thr*100,2),"decl":bool(abs(p)>=thr) and not stale,"stale":stale,"feat":b,"feat_v":None if pd.isna(X.iloc[n-1][b]) else round(float(X.iloc[n-1][b]),4),
                 "us":str(us_last)}
             L["items"].append(it);made.append(it)
 # ── 成績 ──
