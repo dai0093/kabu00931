@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T02:19+09:00",
+ "at": "2026-12-17T02:22+09:00",
  "date": "2026-12-17",
  "alerts": [],
  "stocks": [],
@@ -450,6 +450,10 @@
   ],
   [
    "news",
+   "decelerationnotdeclinebankofam"
+  ],
+  [
+   "news",
    "jamiedimonjpmorganhaswalkedawa"
   ],
   [
@@ -778,6 +782,10 @@
   ],
   [
    "news",
+   "nvidiastockhasbeencutinhalfwhy"
+  ],
+  [
+   "news",
    "anthropicsharesfall4aheadofmaj"
   ],
   [
@@ -919,18 +927,6 @@
  ],
  "night": [
   [
-   "AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027 - Morningstar",
-   "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVkhZOURIZUNUb1I0eHF5MHM0SDdNVW1UeVhJR240bTlObzYzWHZOLU9lclJISWoySWpKNGxDYVNZeGRuOGpadWdBTktDLVFRNU5EQ3pPU0RuTEFWcExDemZreXZSeDhCNjZqVkJUOHZGc2xQVmlXdlFHa0FjbUQwR1FVTVlLbzhXQlVvVUpFQWZ4dEp0X3JUcHV2bEpsbVlURExqRGlydTdNOHdIc0s4?oc=5",
-   12,
-   "12/17 00:32"
-  ],
-  [
-   "Nasdaq 100: Nvidia and Micron Lead Tech Stocks Higher After Sell-Off - FXEmpire",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjJrM0Fna1ZoWEdsZTNqRVUyNEp3MWtQUlJpQTR0QllHb2FFN1NpelM4Z0tqaDVXRDZyV1BsREJ5WllZS2wxd3hxN3VTQW9nU00xQkFsX3ZlcUkzTkVWWFpaT1pvMVBXUXhTbWRiSzAyV05weThlMEw4UmdQUGszWVM0NFhTdENxeHUzZUFaUFRCNU5IWTFJTTZ0ZzNJZEd1N2t5NmJ6WnVTNkZ0TnlUZU1wQQ?oc=5",
-   24,
-   "12/17 00:32"
-  ],
-  [
    "Economist's 2027 Outlook Flags AI Bubble, Debt Risks as Wildcards for Bitcoin - BigGo Finance",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6bGRjNkVPX1VnX3N1anBHNjNvSU1kaEx6SUl0Z00zLW1iZmtqRE5Nb0loenRvNmhCZGI0VEppcDlDX0owcDVESXVxUG1IRTdFVFdWY0IteG9Vc0dkMFNzSk1NTHNkMDc1TF9URm1xeUsyOWJ3Y1E?oc=5",
    7,
@@ -1037,6 +1033,18 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yZmtUd1RpYUh6MXN5N2oyUGZ3ZmQ5VjVlZno4dG1VQ2NNVXpXRDBSZGtuN0FrQW9Ldk8tMUZhMnREU2dUMG04d29DR183RVJWMjduZkgyY1ZMQ0ZzU3djS0w5aTlxR2NBRHVrSWJ1OW1BWFlnX0E?oc=5",
    24,
    "12/17 02:19"
+  ],
+  [
+   "Nvidia Stock Has Been Cut in Half: Why It’s Time to Load Up - Barchart.com",
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3hqbzMtc1A1U2NvVUhfUHBuNzZXa19Vb0twc28zRHR3S281blJhVlNOeFZ0NWZaZVoxY3B2SXVENUtXWHZES2lxMUFFa0NYVlgtM25ScWM4czZycmdlX0YtMFBGdjNXN0xrcDMyM0Y3cm5fN2E3R3R2RjhIUHMzZzQyQkYzTDJsOXdMUWZ6OGI4UzRxQ0huWUJNYkc5cV9obnNv?oc=5",
+   13,
+   "12/17 02:22"
+  ],
+  [
+   "'Deceleration not decline:’ Bank of America reveals its top chip-stock picks for 2027 - Business Insider",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFo0bDdSbGhxc0VhcS1EQzlJOGlGZjZVdXVzRkp4a1VMeTRvd21UMDhlTTk5M3p4aEVfOUxGVVlYMzd1ckx3TTlGSHRWNGlUQ19BVUlJTHE4STF5MEI0VHRCNVB2OGE2OHpYY2xwNlVNU212cGdMM0xyRFZRQjNVeElfMGhaNE9ScVl5THYtNA?oc=5",
+   4,
+   "12/17 02:22"
   ]
  ],
  "avg_fh": null,
