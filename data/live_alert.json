@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T22:19+09:00",
+ "at": "2026-12-16T22:22+09:00",
  "date": "2026-12-16",
  "alerts": [
   {
@@ -55,6 +55,10 @@
   [
    "news",
    "anthropicsharesdeclineaheadofm"
+  ],
+  [
+   "news",
+   "salesforcestockisdowngradedtos"
   ],
   [
    "news",
@@ -335,6 +339,10 @@
   [
    "news",
    "asmlandlamresearchstockfallasc"
+  ],
+  [
+   "news",
+   "oraclesearningschallengeaislow"
   ],
   [
    "news",
@@ -877,6 +885,18 @@
    "https://news.google.com/rss/articles/CBMiREFVX3lxTFBsQXV3Q0RBWTdBSE9tVEFKdmpvTE1SekpOYWxybXMzMWVxZVNSWnNVV3psU2NsMkhveVlIYnhwMFc1OVRs?oc=5",
    6,
    "12/16 22:19"
+  ],
+  [
+   "Salesforce Stock Is Downgraded to Sell as AI Push Threatens Core Software - Barron's",
+   "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVnlKdm5yRU15MmRva3dySTB6T1phX1ZIX1BRM2xTOEFyNGdBaTJUVGZfakx5Yy03d2JqMURqUlZhbjdMb3FaeGxqT0gwTHhfa24tZDlvSF9EWllCdlNtdUM0TmFXY1k4MS05Q3UtTWc5aHEzQzVVSDRzSmN2bVVEeg?oc=5",
+   11,
+   "12/16 22:22"
+  ],
+  [
+   "Oracle’s earnings challenge AI slowdown fears – Can the stock rebound? | FXStreet - شبكة تواصل الإخبارية",
+   "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIVWFyLUtNalNSelFYcmdmNXNpaVhwdnY3eVA2QUtsYm95blloTkJXY0VIbi1KWVNtODNsei1hdkJjYW1CM1FhdUFua0xrZXgwd0M4?oc=5",
+   14,
+   "12/16 22:22"
   ]
  ],
  "avg_fh": null,
