@@ -6,7 +6,10 @@ NKD=["12/16","12/17","12/18","12/21","12/22","12/23","12/24","12/25","12/28","12
 SPD=["12/16","12/17","12/18","12/21","12/22","12/23","12/24","12/28","12/29","12/30","12/31"]
 out={}
 for nm,t,days in (("日経平均","^N225",NKD),("S&P500","^GSPC",SPD)):
-    s=g(t);s=s[:"2026-12-15"];v=s.values;n=len(v)
+    s=g(t);T=json.load(open("data/nk_daily.json")) if nm=="日経平均" else json.load(open("data/idx_daily.json"))["S&P500"]
+    for d0,x in T.items(): s.loc[pd.Timestamp(d0)]=float(x)   # Yahooの日付抜けをToolの確定終値で補う
+    s=s.sort_index();s=s[~s.index.duplicated(keep="last")];s=s[:"2026-12-15"];v=s.values;n=len(v)
+    print(nm,"最後の5日",[(str(a.date()),round(b)) for a,b in s.iloc[-5:].items()])
     dd=((s/s.rolling(252).max()-1)*100).values;up=(s>s.rolling(750).mean()).values
     n0,u0=dd[-1],up[-1];idx=np.where((np.abs(dd-n0)<=6)&(up==u0))[0];H=len(days);idx=idx[idx+H<n]
     P=np.array([v[i+1:i+H+1]/v[i]-1 for i in idx])*100;q=np.percentile(P,[5,25,50,75,95],axis=0);base=v[-1]
