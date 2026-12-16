@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T00:38+09:00",
+ "at": "2026-12-17T00:41+09:00",
  "date": "2026-12-17",
  "alerts": [],
  "stocks": [],
@@ -31,6 +31,10 @@
   [
    "news",
    "nvdaalerthagensbermanupdatesnv"
+  ],
+  [
+   "news",
+   "nvidialeadswallstreethighereve"
   ],
   [
    "news",
@@ -227,6 +231,10 @@
   [
    "news",
    "nvidiafacescallstocut2027reven"
+  ],
+  [
+   "news",
+   "dramspotpricesfallasmemorysupe"
   ],
   [
    "news",
@@ -851,18 +859,6 @@
  ],
  "night": [
   [
-   "Jensen Huang Salary Cut to $1: Nvidia Filing Details Megaspeed Probe, Export Control Risks and AI Financing Exposure - www.mltzm.com",
-   "https://news.google.com/rss/articles/CBMiREFVX3lxTFBsQXV3Q0RBWTdBSE9tVEFKdmpvTE1SekpOYWxybXMzMWVxZVNSWnNVV3psU2NsMkhveVlIYnhwMFc1OVRs?oc=5",
-   6,
-   "12/16 22:19"
-  ],
-  [
-   "Salesforce Stock Is Downgraded to Sell as AI Push Threatens Core Software - Barron's",
-   "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVnlKdm5yRU15MmRva3dySTB6T1phX1ZIX1BRM2xTOEFyNGdBaTJUVGZfakx5Yy03d2JqMURqUlZhbjdMb3FaeGxqT0gwTHhfa24tZDlvSF9EWllCdlNtdUM0TmFXY1k4MS05Q3UtTWc5aHEzQzVVSDRzSmN2bVVEeg?oc=5",
-   11,
-   "12/16 22:22"
-  ],
-  [
    "Oracle’s earnings challenge AI slowdown fears – Can the stock rebound? | FXStreet - شبكة تواصل الإخبارية",
    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIVWFyLUtNalNSelFYcmdmNXNpaVhwdnY3eVA2QUtsYm95blloTkJXY0VIbi1KWVNtODNsei1hdkJjYW1CM1FhdUFua0xrZXgwd0M4?oc=5",
    14,
@@ -969,6 +965,18 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6bGRjNkVPX1VnX3N1anBHNjNvSU1kaEx6SUl0Z00zLW1iZmtqRE5Nb0loenRvNmhCZGI0VEppcDlDX0owcDVESXVxUG1IRTdFVFdWY0IteG9Vc0dkMFNzSk1NTHNkMDc1TF9URm1xeUsyOWJ3Y1E?oc=5",
    7,
    "12/17 00:32"
+  ],
+  [
+   "Nvidia leads Wall Street higher, even as most of the US stock market falls - couriernews.com",
+   "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNOGRvZnlsaVRUYlNDdGQ2XzJDN09fLWw2S3V3c2NnMXJVSWp1WWd2a2RFUl91bDNjbGhXMkpRcDZfaVI0a1d1ODU3NlIybWdTc0dRZnpCNUtQLXFxejZHcVoxUVhzTU03XzBYYXkyVlFRdkZxRVE4T3J0WURvUXliTFFWajdNeElMNkVCbzZPeG5KS1FZWTBkeFowVTc5bzJ3dkNtUTJrZHhodEZSd2JxVV9GMG9faGUtdGgyRUN2Rlhic2Q3ZFRVeG1RcEZBOG15eTZ2ZEVZNjMzZmdBWkpZR1RpaGFUOWVGeEhiY09oTlpOOGpKbElhZQ?oc=5",
+   6,
+   "12/17 00:41"
+  ],
+  [
+   "DRAM Spot Prices Fall as Memory Super Cycle May Peak - 조선일보",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNODBnVXJ4eGlLUnNTUVk1X0JYbWlLQUUzVGJEZ3JrRkwyUVBGZnJYYmRxS2VfNHY4Q2dUTFRRa0Rqd25uVXRWT3BfSkdQa3FGRkVRV1R2RDIxZnFHN2F4dzNTamNKWW5QYk92QldSYVNiNmQ1RzNLOU1zZXZsMVBoMk1HWHNVZGpD?oc=5",
+   2,
+   "12/17 00:41"
   ]
  ],
  "avg_fh": null,
