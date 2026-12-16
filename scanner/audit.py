@@ -76,8 +76,12 @@ for n,t in (("キオクシア","285A.T"),("イビデン","4062.T"),("アドバ�
         else:  # 2026-12-05修正：Yahooの日足が最新日を欠くことがある→5分足の最後の値（別の取得元）で照合
             try:
                 m=yf.download(t,period="5d",interval="5m",progress=False,auto_adjust=False)["Close"].squeeze().dropna()
-                m.index=m.index.tz_convert("Asia/Tokyo") if m.index.tzinfo else m.index
+                # 2026-12-16修正：米国の銘柄を日本時間で日付を切ると、寄り付き直後の値を終値と取り違えた（S&P 12/15：6986.56≠終値6893.46）。
+                # 取引所の時間（東京＝日本時間、それ以外＝ニューヨーク時間）で日付を切り、引けまでそろった日だけ照合する
+                _jp=t.endswith(".T") or t=="^N225";_tz="Asia/Tokyo" if _jp else "America/New_York"
+                m.index=m.index.tz_convert(_tz) if m.index.tzinfo else m.index.tz_localize(_tz)
                 mm=m[m.index.strftime("%Y-%m-%d")==k]
+                if len(mm) and mm.index[-1].strftime("%H:%M")<("15:20" if _jp else "15:50"): mm=mm.iloc[:0]  # 引けまでそろっていない
                 # 2026-12-12修正：東京は15:30の引けの板寄せで終値が決まり、5分足の最後の値と0.5%程度ずれることがある（12/11アドバンテスト 25500 vs 25615）。
                 # 1.5%以内は「参考の一致」とし、それを超えるずれだけを不一致にする（翌日、日足が揃えば通常の照合に戻る）
                 if len(mm):
