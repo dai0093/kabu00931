@@ -4,8 +4,8 @@ import os
 from collections import defaultdict
 import yfinance as yf
 from core import add_indicators, is_signal, plan, simulate, CAPITAL, MAX_POSITIONS
-from data import load
-from universe import STOCKS
+from data import load, universe
+STOCKS = universe()  # 東証の流動性のある銘柄一覧＋主要93銘柄（daily.py と同じ対象）
 
 os.makedirs("data", exist_ok=True)
 prices = load("5y")
@@ -24,7 +24,7 @@ for code, df in prices.items():
         if res["status"] != "closed":
             continue
         cands.append({"date": str(d.index[i].date()), "code": code,
-                      "name": STOCKS[code],
+                      "name": STOCKS.get(code, code),
                       "vol_ratio": float(d.Volume.iloc[i] / d.vol20.iloc[i]),
                       **p, **res})
 
