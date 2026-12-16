@@ -32,7 +32,7 @@ jobs:
       - run: python3 scanner/sectors.py || echo sectors失敗
       - run: python3 scanner/asset_rules.py || echo rules失敗
       - run: python3 scanner/crash_sim.py || echo 類似失敗
-      - run: python3 scanner/stock_fan.py || echo 個別予測失敗
+      # 個別株予測（stock_fan.py）は検証120で欠陥（βを前夜SOXで測り過小・個別の揺れを幅に入れていない）が判明したため停止。11/25の初回予測はstock_fan.jsonに残し答え合わせだけ続ける
       - run: python3 scanner/fan_daily.py || echo 指数予測失敗
       - run: python3 scanner/forecast_score.py || echo 予測成績失敗
         env:
