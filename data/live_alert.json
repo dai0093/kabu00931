@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T07:42+09:00",
+ "at": "2026-12-17T07:45+09:00",
  "date": "2026-12-17",
  "alerts": [],
  "stocks": [],
@@ -606,6 +606,10 @@
   ],
   [
    "news",
+   "polymarkettraderspricenvidiabe"
+  ],
+  [
+   "news",
    "susquehannacutsmicrontargetto1"
   ],
   [
@@ -983,12 +987,6 @@
  ],
  "night": [
   [
-   "Nvidia Shares Fall 33 Percent as Investor Concerns Grow - Demokratis.co.id",
-   "https://news.google.com/rss/articles/CBMickFVX3lxTFAwT0pjU1I4aWdNMG9XY05ic3phakdoUzFNaTU0N3JIXzdrNzB4LVJfZ2NnOHUwSFdzdXFrMTZST09PNEo0X0RVRXhLV3I5em9hVE5ZTmJQdDJOVFRBNGdaS3Y4Z25GR3BWeEdVejNPejJKUQ?oc=5",
-   22,
-   "12/17 02:00"
-  ],
-  [
    "Burry Drops Last Nvidia Puts, Buys Calls With Stock 50% Off - FourWeekMBA",
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXFvM0VxMGQwdzNQLTlhbE9iODRxY3lOcnJXbjV5Um5zUHNJTklNTWcyYWgyTjRETTh6Z2RYRjFHNmROTHdMcTJPM0JidG9YSmp4eVNTdWI3NGJibXBTVmxtVVBKLS0tNF95Y3F3Nl9rTTBGMnRXT3JDcGFJenhsQzZnM0lFUkhEWnRwZ0Vn?oc=5",
    3,
@@ -1101,6 +1099,12 @@
    "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWHFkYkZBM2Q5NnhBcDhJQjJkOHBkMGFWV2IyZXd6WG9Bc1dGd3l5Uk8xWTd4Q2kxNmFxS2ZXWHFoQTkwbW5yYVgzSC11ZXFPX1RuQ3dpLVFZUTlSTzR3ZDh5TUxMVTVBSEZpbEJIWlh3RmlybndqbGdhRFBhQk1PeHNpbWZYelhselVLQTZwci04Z1V4N3hVWFlZYXliM3ZvRXlkcEJrRi0yUVFEbG8zX0VienpjODBFUEcxeFRiTVV2aU9HYUlLcWJQeTc4anpsRFFfc3hnbHJ2a0hlejBWb2FxYTJldWVaRzUxZXg1ZEZ5WFFvWnYyUVBuOA?oc=5",
    0,
    "12/17 07:42"
+  ],
+  [
+   "Polymarket Traders Price Nvidia Below 1% to End 2026 as Top Company - www.tokenpost.com",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaSGRSYW95cXE3MXE2a005S1NtMTUwa05jc1EzaFdLUUpoMjFOLWpCT0ZKdzFPdWY1ZVQ2cEtFR0tWa2xaOWxsZW9PMjdJLVhoWXZleE9sUWtpZw?oc=5",
+   11,
+   "12/17 07:45"
   ]
  ],
  "avg_fh": null,
