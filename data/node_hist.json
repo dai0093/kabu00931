@@ -60,12 +60,6 @@
    "lit_since": null,
    "before_start": false,
    "st": "near"
-  },
-  "VIX": {
-   "since": "2026-12-16",
-   "lit_since": null,
-   "before_start": false,
-   "st": "near"
   }
  }
 }
