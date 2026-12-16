@@ -292,7 +292,8 @@
   "crash_out": false,
   "crash_why": "5日騰落 +4% / 値幅(ATR) 2.3% / 25日線乖離 +10%",
   "method": "高値更新",
-  "status": "open"
+  "status": "open",
+  "sell_signal": "終値が25日線を割った → 明日の寄りで売り"
  },
  {
   "date": "2026-11-05",
@@ -426,7 +427,8 @@
   "crash_out": false,
   "crash_why": "5日騰落 +6% / 値幅(ATR) 2.1% / 25日線乖離 +6%",
   "method": "高値更新",
-  "status": "open"
+  "status": "open",
+  "sell_signal": "終値が25日線を割った → 明日の寄りで売り"
  },
  {
   "date": "2026-11-12",
