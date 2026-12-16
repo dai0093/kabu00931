@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T22:44+09:00",
+ "at": "2026-12-16T22:48+09:00",
  "date": "2026-12-16",
  "alerts": [
   {
@@ -327,6 +327,10 @@
   [
    "news",
    "usequityindexesfallasfinancial"
+  ],
+  [
+   "news",
+   "nvidiastocknvdafallsmorethan50"
   ],
   [
    "news",
@@ -722,6 +726,10 @@
   ],
   [
    "news",
+   "nvidiasharesare51belowtheiroct"
+  ],
+  [
+   "news",
    "newyorkstocksfallasfedtighteni"
   ],
   [
@@ -798,18 +806,6 @@
   ]
  ],
  "night": [
-  [
-   "BofA Sees Another “10 to 15 Percent Decline” in Chip Stocks. Nvidia Dip Buyers Are Early - TIKR.com",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT2RybjZOTUNqN3B0OXFNWFh5cGZiTnRiaXBXSzd1UHllRUhFV21LRXpQcWMtM1o4ankwaWdoc2NGTWJXUEwtRTRTdjNLR0ZNZTdnQWRuOXc5WG9Ob0lyaEFaaEpjWVg1Tkk3cVp1MDBfN29xSVJtMll1OW10VUp3eklhZWgxNGFSc2ZhRDYweXQ5Y1haTFhRM3diMVNkaFRQY2stRWJxb1E0ZUE5SkdtbQ?oc=5",
-   21,
-   "12/16 21:10"
-  ],
-  [
-   "Jensen Huang admits more affairs as Nvidia shares slump to 19-month low - Tech Digest",
-   "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYmpwa3ZlWHVYZHlzX2xtY0ZKeUtjQnNPeVlvT3pVVUdWV2dNcnRYY0xXbkY3ckRhY1lpLTFMWUtXM1lWaVdNeDk2SDlLbFFTUGh2Yk9NaDFKNkJQRHMtLXAzZlBKLUZlQ183Q0k0NmZZd1J4cVZ4di1sRm50eElCajhacnlzUVNRTGFLV25vTGV2SE5PYmc2dDBmSGNUZ01XYk9qV2ZXY0hEaF9BXzVR?oc=5",
-   1,
-   "12/16 21:10"
-  ],
   [
    "Omdia Sees DRAM Prices to “Fall 12% in 2028.” Micron’s CEO Calls 2028 Tighter. Who’s Right? - TIKR.com",
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMjRCLXFLRVdIVnRBWEczeXZFNGc5TVV4b2MyMWhFRmxpUmxGTmFlZ0QzcTVOcEJhdDU2ZmxUNWd4dWY0MHo5UVBYenIzSU40ckFBVmNjQllKUDUzVkVmOVMxY2FveURmcmU0TWQxTjUtNEZxbnNselNJTExCVklObkVpckhqQUdSR0dOd3lfSzZkWkcwUHhIOURwQ0ZGc1ZidjZLT2F2UF9TSlNUdWc?oc=5",
@@ -917,6 +913,18 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmSFNEOG5YYXBRM2tYNWY1UU82eEtrbDdPR1JWdFB5QXcxaW9ibVRhWm9YeXFFa3RhYXA5T0NNTmRFcGJiZ1RhX0kzbDJqdldqblZiOXQta1Q0Wi1rR2RQQW1fRUl6QVNEbWdLNUhLQndRTnlK?oc=5",
    6,
    "12/16 22:41"
+  ],
+  [
+   "Nvidia shares are 51% below their October recor... - Pluang",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd2Jhc0NpcWVNcWlOblo1SGMzVll4S0Y5R2dtLWxMY3FIcU1VTkhvSkZQR2I3SEVLd0xBMHpYYVBQMlNER3ZiOGhmWTNWU0JLYm9mdkdBS2lTc3FrZXVJQjlLM3BCQXEtNjFuSEZuYUtBNjR3Q0t6LVZDZlZoR2lrWllZSV81blhad0lsUw?oc=5",
+   3,
+   "12/16 22:48"
+  ],
+  [
+   "Nvidia stock (NVDA) falls more than 50% from October peak, hits lowest close since May 2025. What to watch - The Economic Times",
+   "https://news.google.com/rss/articles/CBMisgJBVV95cUxQN3pXUEtMSjBYMFRWQ0tnY0ViN1dfekJfYk9mdnRWdUZPeGZ3Q2dNall2M0VnUW14YWlFUW5RbWhCZDJ6UTJ5a1YxNlhXa2xzLXRoMTE1dVBPX2M3RWViUXRUSmtGN1VvYnJxRzF3U0FCTHJBWUN1dTlWbkREV2ZtZ0lHR2o1dVJySnJ2dklpOVprRmFsemRGSEQyZDlRTzFySHg2N2Mxa2JQSkZ5QkRmN2Y3elZQR2dhUzVIWVREN0t6djRJei1yMnUyUWRReUVsZGloZkMwdVgzWHdOX0s3Z1pnc3UxeWs1cVk5cldKdjM1NGQwZGJRMkFrZGRadVZPTldNMjJtaUt5ZGk5ZlFGZWRJUlFCdUlSQVBFVzVFR0J1R3hYNWM4RXBDQWhqNjFhWmfSAbcCQVVfeXFMUDlaM0JiQnJqUlVxWXR5UnNJVVBrTGFQbl8wcGZKOFBRN0lJS1R6MDBlRFJXUjdiaGdoSGthMGpTLXRzblR3SVZONXpYd0NwNmJBUWlhTjJUZWpPS3JOU2tEU0NTZmdJWkEzUncwU052NXJ0aEZYV0xPQS1iQzVCTGFiWkhfZndZbDdaNldHSVlDYXhIMjZwdFdld2MxX1h4ODhnam81b09PUnU2ajFjNTNkSUE2aFJmNjAxMWpucFJHNVRadU1nbGNvOWtzcGF3S3hYYkNwOEJqckk4WXRBNlBNODVFcVVuRjA3aW5yWEdOalcyUkQ4c0R0OFlnOXlLTE4yRHZpd2F4bV9fSWpmZUEwanNNa2JOZFBCX3B5S0dzeElxc0NGbU1wdFYzVUZZYnJ5Sk5xNlU?oc=5",
+   19,
+   "12/16 22:48"
   ]
  ],
  "avg_fh": null,
