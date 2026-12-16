@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T07:32+09:00",
+ "at": "2026-12-17T07:36+09:00",
  "date": "2026-12-17",
  "alerts": [],
  "stocks": [],
@@ -427,6 +427,10 @@
   [
    "news",
    "tsmcstocksfall121asnvidiachina"
+  ],
+  [
+   "news",
+   "nvidiasharesslidehitseveryinde"
   ],
   [
    "news",
@@ -971,12 +975,6 @@
  ],
  "night": [
   [
-   "Nvidia shares fall 50% from peak as Jensen Huang admits more affairs - The Times",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTU5DZEt2eTl3cmpyWWRDZmNHRk9uc3lmeGdCSDRnVFZldlZMbW11TzNXdUE4LTdIdEFsR3Z0V2xGTDhMV0FoNVFZNEdJRmR2WDdiMElpYnlHZEY3akgwZXZ0aFZMcVlsUmxGUHNqY09FU0FFeXMwUjFaNTlnOXM2VkZPdGUzWElWWklhZThQYXE0U3lTc2R5cHF4b2JFcUduaDhkY0d2dWU5SjZKTGtDclBLOWI?oc=5",
-   4,
-   "12/17 01:47"
-  ],
-  [
    "台湾株、一時1000ポイント超の急落から反発―アナリスト周代運氏「半導体チェーンが主導、年越し回復相場のシグナル浮上」 - BigGo ファイナンス",
    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRUkFaeVBFTllDbjQ2Tk9iZDN1eVozWC1yMjI1UWN0alVId2VpMGQySzh0Y0FkaFVqZmF4Y3Byb3hlQjhyQS1wMjFGOW9FRTROLWxFSjRzdnVRTmxDOWttSEM1NDBGZUxET0RiRnBkbC11VzZI?oc=5",
    16,
@@ -1089,6 +1087,12 @@
    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSVdnWVlmdUt0OXFRbnVHTWxaLWpzWkdTZjBTNjhHczhEMzZkdmxVSXlXRG52SXdwSzRtczlCTDJid1RFYXNiczFfODJhbk9iWGNwUjZRR2lHTC1yUHVRSWFyN0dHVmhIdlFDbVc1MXdZSTBveG1sRlBBY0diWS1tekhVOTlVc1Z0YlJpbXUyV3htbVNnMlE?oc=5",
    3,
    "12/17 07:13"
+  ],
+  [
+   "Nvidia shares slide hits every index fund, deVere chief warns - NewsGhana",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZHpKNjVSaVk2ekhoYXVDMDdFZTZqb0JFbHllbVJRZmtlZFd5QkY4aS1GYUlpZWV5ekZHRXBwcjk4MEpSQzE2ODdXZnhDUzdOUW1YeGFMRTFWZ0RVRUxaakJibkhSX3pDelg1MFJzWllmZTQ4OUtqeC1QcG82clJVam8xLVhKWE1DbVZOWVR3cw?oc=5",
+   4,
+   "12/17 07:35"
   ]
  ],
  "avg_fh": null,
