@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-15",
- "updatedAt": "2026-12-16T10:34+09:00",
+ "updatedAt": "2026-12-16T10:37+09:00",
  "provisional": false,
  "policy": "C",
  "target": 0.0,
@@ -21,7 +21,7 @@
  },
  "bottom": {
   "peak": 72832.0,
-  "close": 57163.0,
+  "close": 57193.0,
   "dd": -21.5,
   "line10": 65549.0,
   "active": true,
@@ -30,7 +30,7 @@
   "valleyDate": "2026-11-20",
   "reb": 70799.0,
   "above": false,
-  "toReb": 23.9
+  "toReb": 23.8
  },
  "history": [
   {
