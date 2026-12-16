@@ -141,11 +141,6 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 </section>
 <section class="tab" id="tab-crash">
 <div class="panel" id="guard"></div>
-<div class="panel" id="shock"></div>
-<div class="panel" id="crashcmp"></div>
-<div class="panel alert" id="fscore"></div>
-<div id="fan" hidden></div>
-<div id="stkfan" hidden></div>
 <div class="panel" id="half" data-fold></div>
 <div class="panel" id="trk" data-fold></div>
 <div class="panel" id="rtop" data-fold></div>
@@ -158,11 +153,9 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 <div class="panel" id="aic"></div>
 <div class="panel alert" id="jmp" style="display:none"></div>
 <div class="panel" id="assets" data-fold></div>
-<div class="panel" id="finw" data-fold></div>
 
 </section>
 <section class="tab" id="tab-alloc">
-<div id="fcst" hidden></div>
 <div class="panel" id="risk" data-fold></div>
 
 </section>
@@ -476,10 +469,9 @@ function render(){
    e.innerHTML=`<div class="note">日経関連・半導体・銀行を、いま持ってよい割合</div><div class="big ${pc<100?'up':''}">${pc}%</div><div class="note">総額700万円なら上限 ${(700*pc/100).toLocaleString()}万円</div><div class="lead">${pc===100?'今まで通り持ってよい':pc===0?'全部売って現金にする状態':'持ち株を'+pc+'%まで減らす（'+(100-pc)+'%売る）'}</div>
    ${(()=>{const sx=Object.entries(D.dbg_sox||{});if(sx.length<2)return '';const [d1,v1]=sx[sx.length-1],[,v0]=sx[sx.length-2],r=(v1/v0-1)*100;if(d1<D.asOf||r>-4)return '';return `<div class="row"><span>次の東京の取引日に点灯見込み</span><b class="up">SOX前夜≤-4%（${d1} SOX ${r.toFixed(1)}%）</b></div><div class="note">東京の取引が始まると信号に加わります。日経がその日−2%以下なら2本で25%、−3%以下なら3本で0%です</div>`})()}
    ${(()=>{if(!OL||!OL.prob)return '';const P=OL.prob,B=OL.base,V=OL.valid||{},pc=x=>Math.round(x*100)+'%';const L=[['5d_-5','5営業日以内に −5%'],['20d_up','20営業日後に上がっている']];const R=[['20d_-10','20営業日以内に −10%'],['60d_-10','60営業日以内に −10%'],['60d_-20','60営業日以内に −20%（リーマン級）']];
-    return `<div class="ttl" style="margin-top:10px"><span class="nm">この先の確率（${esc(OL.for)}の取引に向けて）</span></div>`+L.map(([k,n])=>`<div class="row"><span>${n}</span><b class="${k.endsWith('up')?'':(P[k]>=2*B[k]?'up':'')}">${pc(P[k])}<span style="color:var(--sub);font-weight:400">（ふだん ${pc(B[k])}）</span></b></div>`).join('')+`<div class="note">この2つは、学習に使っていない新しい時期でも当たったもの（検証40：予測出来た）。日経${Math.round(OL.close).toLocaleString()}円からの値</div>`+R.map(([k,n])=>`<div class="row"><span style="color:var(--sub)">${n}</span><b style="color:var(--sub);font-weight:400">${pc(P[k])}（ふだん ${pc(B[k])}）</b></div>`).join('')+(OL.crowd&&OL.crowd.length?`<div class="ttl" style="margin-top:10px"><span class="nm">群集心理（検証41）</span></div>`+OL.crowd.map(c=>`<div class="row"><span>${esc(c.name)}</span><b class="${c.risk?'up':''}">${c.value}${esc(c.unit)}${c.risk?'　危険側':''}</b></div><div class="note">${esc(c.rule)}</div>`).join(''):'')+`<div class="note">灰色は参考値。後半の答え合わせで当たらなかった（予測出来なかった）ため、判定に使えません。数週間先とリーマン級の暴落は、今のデータでは確率を当てられていません。だから「崩れ始めたら即反応する」ルールで守ります</div>`})()}
+    return `<div class="ttl" style="margin-top:10px"><span class="nm">この先の確率（${esc(OL.for)}の取引に向けて）</span></div>`+L.map(([k,n])=>`<div class="row"><span>${n}</span><b class="${k.endsWith('up')?'':(P[k]>=2*B[k]?'up':'')}">${pc(P[k])}<span style="color:var(--sub);font-weight:400">（ふだん ${pc(B[k])}）</span></b></div>`).join('')+`<div class="note">この2つは、学習に使っていない新しい時期でも当たったもの（検証40：予測出来た）。日経${Math.round(OL.close).toLocaleString()}円からの値</div>`+(OL.crowd&&OL.crowd.length?`<div class="ttl" style="margin-top:10px"><span class="nm">群集心理（検証41）</span></div>`+OL.crowd.map(c=>`<div class="row"><span>${esc(c.name)}</span><b class="${c.risk?'up':''}">${c.value}${esc(c.unit)}${c.risk?'　危険側':''}</b></div><div class="note">${esc(c.rule)}</div>`).join(''):'')})()}
    ${D.credit_cap?`<div class="row"><span>社債（HYG÷米国債）20日 ${D.credit_d20}%</span><b class="up">−2%以下のため 0%</b></div><div class="note">検証44：信号の本数に関係なく、社債が売られている間は持たない（最大の下げ −25%→−17%の傾向）</div>`:''}
    ${(D.loosen_warn&&D.loosen_warn.length)?`<div class="row"><span class="up">戻す方向の変更ですが、下げの兆候あり</span></div><div class="note">${D.loosen_warn.map(esc).join('／')}</div>`:''}
-   ${(()=>{const C=FW&&FW.credit;if(!C||C.error)return '<div class="row"><span>信用（社債）</span><b>取得できず</b></div>';const f=x=>(x>0?'+':'')+x+'%';return `<div class="row"><span>信用：ハイイールド社債（HYG÷米国債）</span><b>5日 ${f(C.HYG.d5)}／20日 ${f(C.HYG.d20)}</b></div><div class="row"><span>信用：投資適格社債（LQD÷米国債）</span><b>5日 ${f(C.LQD.d5)}／20日 ${f(C.LQD.d20)}</b></div><div class="note">下がるほど社債が売られている（リーマン型の経路）。HY/IG OASが自動で取れないための代わり。${esc(C.date)}時点。閾値は未検証のため、目標%には入れていません</div>`})()}
    ${(()=>{const g=FW&&FW.groups&&FW.groups['日本その他'];return g?`<div class="row"><span>日本の銀行その他（SBI・地銀ETFなど${g.n}社）</span><b>前日 ${g.med_d1}%／5日 ${g.med_d5}%</b></div>`:''})()}
    ${D.bottom&&!D.bottom.error?(D.bottom.active?`<div class="row"><span>日経は取引時間中の高値${fmt(D.bottom.peak)}円から${D.bottom.dd}%（週足）</span><b>${D.bottom.above?'<span class="pill p-lit">戻り高値を上抜け</span>':'戻り高値 '+fmt(D.bottom.reb)+'円を未上抜け（あと+'+D.bottom.toReb+'%）'}</b></div><div class="note">谷 ${fmt(D.bottom.valley)}円（${esc(D.bottom.valleyDate)}週）。${D.bottom.above?'底打ちの確認として、戻してよい根拠が1つ増えました。':'上抜けるまでは、底打ちとは見なしません。'}${esc(D.bottom.rule)}</div>`:`<div class="row"><span>日経は高値から${D.bottom.dd}%（週足）</span><b>−10%（${fmt(D.bottom.line10)}円）には未到達</b></div>`):''}
    ${known&&tot?`<div class="row"><span>この3分野の保有</span><b>${yen(tot)}</b></div><div class="row"><span>売る目安の合計</span><b class="up">${yen(selltot)}</b></div>`:'<div class="note">保有を登録すると、売る金額が出ます</div>'}
@@ -505,56 +497,8 @@ function render(){
   <div class="row"><span>悪い時（下位5%）</span><b>−4.4%／−5.6%</b></div>
   <div class="row"><span>参考：持ち続けた場合</span><b>平均 +3.4%／+7.2%、悪い時 −23.8%／−10.0%</b></div>
   <div class="note">検証50：どの時期でも、半年の悪い時の損失が最も小さくなる傾向のルール（予測出来た）。代わりに平均の利益は持ち続けより小さい。今と同じく高値から−10%以下で始めた半年は、持ち続けの悪い時が −37.6%（古い時期）・−8.3%（新しい時期）</div>`}else e.style.display='none'}
- try{window.renderFan&&window.renderFan()}catch(_){}
  try{window.renderAIC&&window.renderAIC()}catch(_){}
- try{window.renderSFN&&window.renderSFN()}catch(_){}
  try{window.renderV2&&window.renderV2()}catch(_){}
- {const e=document.getElementById('crashcmp');if(NKD){const K=Object.keys(NKD).sort().filter(d=>d>='2026-05-01'),V=K.map(d=>NKD[d]),last=V[V.length-1];
-  const ma=n=>V.map((_,i)=>{const a=Object.keys(NKD).sort(),j=a.indexOf(K[i]);if(j<n-1)return null;let t=0;for(let q=j-n+1;q<=j;q++)t+=NKD[a[q]];return t/n});
-  const m25=ma(25),m75=ma(75),P0=K.indexOf('2026-06-25'),HI0=NKD['2026-06-25']||72366;
-  const CC={'リーマン2007':['#ff3366','2007年7月9日の高値から'],'ITバブル2000':['#ff9900','2000年4月12日の高値から'],'2024年8月':['#33ccff','2024年7月11日の高値から'],'1990バブル':['#c58af9','1989年12月29日の高値から'],'2018':['#9be9a8','2018年10月2日の高値から'],'2015チャイナ':['#e3b341','2015年6月24日の高値から'],'コロナ2020':['#8b949e','2020年1月17日の高値から']};
-  let WON=false;try{WON=localStorage.getItem('ccWarp')==='1'}catch(e){}
-  const SRC=(WON&&WRP)?Object.fromEntries(Object.entries(WRP).filter(([k,v])=>v&&v.curve).map(([k,v])=>[k,v.curve.slice(0,Math.max(0,K.length-K.indexOf('2026-06-25'))+60)])):OVL;
-  const SC=SRC?Object.keys(CC).filter(k=>Array.isArray(SRC[k])).map(k=>[k,k+(WON&&WRP&&WRP[k]?`（時間${WRP[k].k}倍）`:''),SRC[k].map(x=>HI0*(1+x/100)),CC[k][0],CC[k][1]]):[];
-  let on={};try{on=JSON.parse(localStorage.getItem('ccOn')||'{}')}catch(_){};SC.forEach(x=>{if(on[x[0]]===undefined)on[x[0]]=['リーマン2007','ITバブル2000','2024年8月'].includes(x[0])});
-  const draw=()=>{const W=360,H=250,L=44,R=8,T=10,B=24,N=K.length,TOT=Math.max(N,P0+(SC[0]?SC[0][2].length:0))+2,all=V.concat(...SC.filter(x=>on[x[0]]).map(x=>x[2]));
-   const lo=Math.floor(Math.min(...all,60520)/5000)*5000-2000,hi=Math.ceil(Math.max(...all)/5000)*5000,X=i=>L+(W-L-R)*i/TOT,Y=v=>T+(H-T-B)*(hi-v)/(hi-lo);
-   let g='';for(let v=Math.ceil(lo/5000)*5000;v<=hi;v+=5000)g+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#8883" stroke-width=".5"/><text x="${L-3}" y="${Y(v)+3}" font-size="8" text-anchor="end" fill="currentColor">${(v/1000).toFixed(0)}千</text>`;
-   [0,Math.floor(N/2),N-1].forEach(i=>g+=`<text x="${X(i)}" y="${H-8}" font-size="8" text-anchor="middle" fill="currentColor">${K[i].slice(5).replace('-','/')}</text>`);
-   g+=`<text x="${X(TOT-8)}" y="${H-8}" font-size="8" text-anchor="middle" fill="currentColor">+60日</text>`;
-   g+=`<rect x="${L}" y="${Y(62530)}" width="${W-L-R}" height="${Y(60520)-Y(62530)}" fill="#ff990022"/><text x="${L+4}" y="${Y(62530)-3}" font-size="8" fill="#e3b341">8月安値60,520〜9月安値62,530円の帯（戻り売りの壁）</text>`;
-   const pl=(a,c,w,d)=>{const pts=a.map((v,i)=>v==null?null:X(i)+','+Y(v)).filter(Boolean).join(' ');return pts?`<polyline points="${pts}" fill="none" stroke="${c}" stroke-width="${w}" ${d?'stroke-dasharray="5 3"':''}/>`:''};
-   let sv=pl(m25,'#d2a8ff',1)+pl(m75,'#58a6ff',1)+pl(V,'#00ff88',2.2);
-   SC.forEach(([id,nm,p,c])=>{if(!on[id]||P0<0)return;sv+=`<polyline points="${p.map((v,i)=>X(P0+i)+','+Y(v)).join(' ')}" fill="none" stroke="${c}" stroke-width="1.6" stroke-dasharray="5 3"/>`});
-   {const bd=d=>{const t=new Date(K[N-1]+'T00:00:00Z'),z=new Date(d+'T00:00:00Z');let c=0;while(t<z){t.setUTCDate(t.getUTCDate()+1);const w=t.getUTCDay(),md=(t.getUTCMonth()+1)*100+t.getUTCDate();if(w%6&&!(md>=101&&md<=103)&&md!==1231)c++}return c};
-    const fd=j=>{const t=new Date(K[N-1]+'T00:00:00Z');let c=0;while(c<j){t.setUTCDate(t.getUTCDate()+1);const w=t.getUTCDay(),md=(t.getUTCMonth()+1)*100+t.getUTCDate();if(w%6&&!(md>=101&&md<=103)&&md!==1231)c++}return t.toISOString().slice(0,10)};
-    const k0=N-1-P0,rmOf=p=>{let se=0;for(let i=0;i<=k0;i++){se+=(V[P0+i]/HI0-p[i]/HI0)**2}return Math.sqrt(se/(k0+1))*100},sel=SC.filter(x=>x[2].length>k0+5).map(x=>[...x,rmOf(x[2])]).sort((a,b)=>a[5]-b[5]).slice(0,3),med=[];
-    for(let j=1;j<=60;j++){const r=sel.map(x=>x[2][k0+j]!=null?x[2][k0+j]/x[2][k0]:null).filter(v=>v!=null).sort((a,b)=>a-b);if(r.length)med[j]=r[Math.floor(r.length/2)]}
-    let jb=null,jw=null;med.forEach((v,j)=>{if(v==null)return;if(jb==null||v>med[jb])jb=j;if(jw==null||v<med[jw])jw=j});
-    window.__ccEach=sel.map(x=>{const p=x[2],f=j=>p[k0+j]!=null?(p[k0+j]/p[k0]-1)*100:null,J=[...Array(60).keys()].map(i=>i+1).filter(j=>f(j)!=null);const mx=J.reduce((a,j)=>f(j)>f(a)?j:a,J[0]),mn=J.reduce((a,j)=>f(j)<f(a)?j:a,J[0]);return {nm:x[0],c:x[3],ye:f(bd('2026-12-30')),ny:f(bd('2027-01-04')),mx:fd(mx),mxr:f(mx),mn:fd(mn),mnr:f(mn)}});window.__ccOpt={best:jb?{d:fd(jb),r:(med[jb]-1)*100}:null,worst:jw&&med[jw]<1?{d:fd(jw),r:(med[jw]-1)*100}:null,n:sel.length,names:sel.map(x=>x[0]+'（ずれ'+x[5].toFixed(1)+'）').join('・')};
-    const vl=(j,c,t,y)=>{if(j==null||j<0)return;const x=X(N-1+j);sv+=`<line x1="${x}" x2="${x}" y1="${T}" y2="${H-B}" stroke="${c}" stroke-width="1.2" stroke-dasharray="2 2"/><text x="${x+2}" y="${T+8+y}" font-size="7.5" fill="${c}">${t}</text>`};
-    vl(bd('2026-12-30'),'#ffffff','年末12/30',0);vl(bd('2027-01-04'),'#ffd166','年始1/4',10);
-    if(jb)vl(jb,'#00e5ff','売りの最適 '+fd(jb).slice(5).replace('-','/'),20);if(jw&&med[jw]<1)vl(jw,'#ff6b6b','底 '+fd(jw).slice(5).replace('-','/'),30);}
-   sv+=`<circle cx="${X(P0)}" cy="${Y(HI0)}" r="3" fill="#ff5555"/><text x="${X(P0)+4}" y="${Y(HI0)-5}" font-size="8" fill="#ff7b72">起点：高値 6/25 ${Math.round(HI0).toLocaleString()}</text>`;
-   const hi0=Math.max(...V);
-   e.querySelector('#ccbody').innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:520px">${g}${sv}</svg>
-   <div class="row"><span>日経平均（実測、緑）</span><b>${Math.round(last).toLocaleString()}円（${K[N-1]}）・高値${Math.round(hi0).toLocaleString()}円から${((last/hi0-1)*100).toFixed(1)}%</b></div>
-   ${window.__ccOpt&&window.__ccOpt.best?`<div class="row"><span>縦線：今一番似ている3例（${esc(window.__ccOpt.names)}）の真ん中の道筋</span><b>売りの最適 ${window.__ccOpt.best.d}（今から${window.__ccOpt.best.r>=0?'+':''}${window.__ccOpt.best.r.toFixed(1)}%）${window.__ccOpt.worst?`／底 ${window.__ccOpt.worst.d}（${window.__ccOpt.worst.r.toFixed(1)}%）`:'／60日内に今より安い日なし'}</b></div>${(window.__ccEach||[]).map(e=>`<div class="note" style="color:${e.c}"><b>${esc(e.nm)}の道筋なら</b>：年末12/30 ${e.ye>=0?'+':''}${e.ye.toFixed(1)}%・年始1/4 ${e.ny>=0?'+':''}${e.ny.toFixed(1)}%・一番高い日 ${e.mx}（${e.mxr>=0?'+':''}${e.mxr.toFixed(1)}%）・一番安い日 ${e.mn}（${e.mnr.toFixed(1)}%）　※今日から見た変化</div>`).join('')}<div class="note">白＝年末の最終日12/30、黄＝年始1/4。水色＝60営業日以内で一番高い日、赤＝一番安い日。過去の例を今の位置に重ねて読んだだけで、検証67・80のとおり先の予測には使えない（例によって行き先が分かれた）参考線です。3例は毎日「ずれ」の小さい順に選び直します（チェックとは無関係）。</div>`:''}
-   <div class="row"><span>移動平均（紫25日／青75日）</span><b>${m25[N-1]?Math.round(m25[N-1]).toLocaleString():'—'}円／${m75[N-1]?Math.round(m75[N-1]).toLocaleString():'—'}円</b></div>
-   <div class="row"><span><label><input type="checkbox" id="ccWarp" ${WON?'checked':''}> 時間を伸び縮みして重ねる</label></span><b style="font-weight:400">${WON?'後から合わせた線':'そのまま'}</b></div>
-   <div class="note">${WON?'各例の時間の進み方を0.4〜2.5倍の中から、今回に一番合う倍率で伸び縮みした線です（検証80）。倍率は後から選んだもので、先の予測には使えません。2018・リーマン前・2024年8月は普通の期間60個のどれよりも近い形でしたが、その後60日は−1.9%／−14.0%／0%と分かれました。':'点線＝実際の過去の暴落の日経（それぞれの高値＝今回の高値6/25にそろえ、営業日数で重ねたもの）。予想の線ではありません（検証67）'}</div>
-   ${SC.map(([id,nm,p,c,d])=>{const k=N-1-P0;if(P0<0||k<1||k>=p.length)return '';let se=0;for(let i=0;i<=k;i++){const a=V[P0+i]/HI0-1,b=p[i]/HI0-1;se+=(a-b)**2}const rm=Math.sqrt(se/(k+1))*100,df=(last/p[k]-1)*100,fut=p.slice(k+1,k+61),mn=fut.length?(Math.min(...fut)/p[k]-1)*100:null;
-     return `<div class="row"><span><label><input type="checkbox" data-id="${id}" ${on[id]?'checked':''}> <span style="color:${c}">${esc(nm)}</span></label></span><b>ずれ ${rm.toFixed(1)}</b></div><div class="note" style="color:${c}">${esc(d)}・高値から${k}営業日目の位置 ${((p[k]/HI0-1)*100).toFixed(1)}%（今は${((last/HI0-1)*100).toFixed(1)}%）${mn!=null?`・その後60日の最安 ${mn.toFixed(1)}%`:''}</div>`}).join('')}
-   <div class="note">ずれ＝毎日の位置の差（%ポイント）の二乗平均の平方根。小さいほど形が近い。過去の例は「後から暴落と分かった例」だけなので、その後も下げた例が多いのは当然で、この比較だけで先は予測出来ません。別の見方（検証76：SOX5日−15%以下かつVIX30以上の11局面）では、日経が高値から−30%に達したのが10/11回で、深い下げの傾向がありました。</div>
-   ${(()=>{if(!IXD)return '<div class="note">NASDAQ・SOX・S&P500は次の自動更新で表示されます</div>';const S0={'日経平均':NKD,...IXD},COL={'日経平均':'#00ff88','NASDAQ':'#f2c14e','SOX':'#ff5577','S&P500':'#58a6ff'},st='2026-05-01';
-     const ser=Object.entries(S0).map(([n,o])=>{const k=Object.keys(o).sort().filter(d=>d>=st);const b=o[k[0]];return [n,k,k.map(d=>o[d]/b*100),Math.max(...k.map(d=>o[d]))]});
-     const all=ser.flatMap(x=>x[2]),lo=Math.floor(Math.min(...all)/10)*10,hi=Math.ceil(Math.max(...all)/10)*10,W=360,H=210,L=34,R=8,T=8,B=20,t0=new Date(st).getTime(),t1=Date.now(),X=d=>L+(W-L-R)*(new Date(d).getTime()-t0)/(t1-t0),Y=v=>T+(H-T-B)*(hi-v)/(hi-lo);
-     let g='';for(let v=lo;v<=hi;v+=10)g+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#8883" stroke-width="${v===100?1:.5}"/><text x="${L-3}" y="${Y(v)+3}" font-size="8" text-anchor="end" fill="currentColor">${v}</text>`;
-     const ln=ser.map(([n,k,v])=>`<polyline points="${k.map((d,i)=>X(d)+','+Y(v[i])).join(' ')}" fill="none" stroke="${COL[n]}" stroke-width="${n==='日経平均'?2.2:1.5}"/>`).join('');
-     return `<div class="ttl" style="margin-top:12px"><span class="nm">日経・NASDAQ・SOX・S&P500の連動（5/1＝100）</span></div><svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:520px">${g}${ln}</svg>`+ser.map(([n,k,v,mx])=>{const o=S0[n],c=o[k[k.length-1]],p=o[k[k.length-2]];return `<div class="row"><span style="color:${COL[n]}">${n}</span><b>${k[k.length-1].slice(5)} ${c.toLocaleString(undefined,{maximumFractionDigits:0})}（前日${((c/p-1)*100).toFixed(1)}%・高値から${((c/mx-1)*100).toFixed(1)}%）</b></div>`}).join('')})()}
-   <div class="note">3つの線は取り込んだ資料の想定（11/6の日経先物57,400円を起点、資料の値のまま）。確率は検証48：今と同じ形（高値から−14〜−18%・25日線の下・20日マイナス）の後、過去に実際にどうなったか（62回）。時期によって向きが逆になり、傾向が一定しないため、どれになるかは予測出来なかった。実測は日経平均の終値で、先物ではありません</div>`;
-   e.querySelectorAll('#ccbody input[type=checkbox]').forEach(c=>{c.addEventListener('click',ev=>ev.stopPropagation());c.addEventListener('change',()=>{if(c.id==='ccWarp'){try{localStorage.setItem('ccWarp',c.checked?'1':'0')}catch(_){}location.reload();return}on[c.dataset.id]=c.checked;try{localStorage.setItem('ccOn',JSON.stringify(on))}catch(_){}draw()})})};
-  e.innerHTML=`<div class="ttl"><span class="nm">暴落の型との比較（ITバブル・リーマン・2024年8月）</span><span class="badge b-sell">参考</span></div><div id="ccbody"></div>`;draw()}else e.style.display='none'}
  {const e=document.getElementById('jmp');if(JMP&&JMP.hits&&JMP.hits.length){e.style.display='';e.innerHTML=`<div class="ttl"><span class="nm">個別株の急落（前日比${JMP.th}%以下）</span></div>`+JMP.hits.map(h=>`<div class="row"><span>${esc(h.name)}（${esc(h.code)}）</span><b class="up">${h.price==null?esc(h.note||'売買不成立'):h.r+'%　'+h.price.toLocaleString()+'円'}</b></div>${(h.news||[]).slice(0,2).map(n=>`<div class="note">・<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a></div>`).join('')}`).join('')+`<div class="note">確認 ${esc(JMP.at.replace('T',' '))}。見出しは自動収集で、内容は未確認です</div>`}}
  {const e=document.getElementById('sig3'),D=(DI&&DF&&DI.updatedAt>DF.updatedAt)?DI:(DF||DI);if(D){
  const tg=Math.round(D.target*100),A={};((AS&&AS.items)||[]).forEach(a=>A[a.name]=a.ma200);
@@ -612,51 +556,6 @@ function render(){
   <div class="row"><span>日ごとの点灯数</span><b>${(D.history||[]).slice(-10).map(h=>h.date.slice(5)+' '+h.score+'本').join('<br>')}</b></div>
   ${D.note?`<div class="row"><span>注意</span><b>${esc(D.note)}</b></div>`:''}
   <div class="note">1本以上→50%、2本以上→25%、3本以上→0%（最後に鳴ってから20営業日は維持）。バックテスト（1997年〜）：急落40件の最悪損失 −44%→−8%、平均 −12.9%→−3.7%。<b>代償：後半（2012〜）の上昇は約8割逃す</b>（累積+219%→+47%）。予測ではなく「鳴ってから反応」する方針で、鳴る前の急落は防げません。売買は富士さんが判断（自動売買なし）。更新 ${esc(D.updatedAt)}</div>`}else e.style.display='none'}
- // 金融機関の株価監視（私募信用運用会社・G-SIB・BDC）
- {const e=document.getElementById('finw');if(FW&&FW.rows){const fl=FW.rows.filter(x=>x.flag.length).sort((a,b)=>a.dd-b.dd);
-  e.className='panel'+(fl.length>=3?' alert':'');
-  e.innerHTML=`<div class="ttl"><span class="nm">金融機関の株価</span><span class="badge ${fl.length?'b-buy':'b-sell'}">警戒${fl.length}／${FW.rows.length}</span></div>
-  ${Object.entries(FW.groups).map(([g,v])=>`<div class="row"><span>${esc(g)}（${v.n}社）</span><b>前日 ${v.med_d1}% ／ 5日 ${v.med_d5}%${v.n_flag?` <span class="pill p-lit">警戒${v.n_flag}</span>`:''}</b></div>`).join('')}
-  ${(()=>{const D=(FI&&FI.updatedAt>FW.updatedAt)?FI:FW,g=D.groups||{},jp=g['日本']||{},eu=g['欧州銀']||{},us=g['米銀']||{},sx=D.tree&&D.tree.sox5,hit=[],ok=[];
-   const T=(c,a,b)=>(c?hit:ok).push(a+(c?'':'（'+b+'）'));
-   T(jp.med_d1<=-4,'銀行群 1日≤−4%（過去の後半で約29%・平常の約4.7倍）：現在'+jp.med_d1+'%','現在'+jp.med_d1+'%');
-   T(jp.med_d1<=-5,'邦銀 1日≤−5%（強警戒の条件）：現在'+jp.med_d1+'%','現在'+jp.med_d1+'%');
-   T(jp.med_d5<=-6,'邦銀 5日≤−6%（接近）：現在'+jp.med_d5+'%','現在'+jp.med_d5+'%');
-   T(eu.med_d1<=-3,'欧州銀 1日≤−3%（接近）：現在'+eu.med_d1+'%','現在'+eu.med_d1+'%');
-   T(us.med_d1<=-5,'米銀 1日≤−5%（点灯）：現在'+us.med_d1+'%','現在'+us.med_d1+'%');
-   T(sx!=null&&sx<=-4.35,'SOX 5日≤−4.35%：現在'+sx+'%','現在'+sx+'%');
-   return `<div class="row"><span><b>検知済み</b>${D===FI?'（途中値・未確定）':''}</span><b>${hit.length?hit.map(esc).join('<br>'):'なし'}</b></div><div class="row"><span><b>未検知</b></span><b>${ok.length?ok.map(esc).join('<br>'):'なし'}</b></div><div class="row"><span><b>監視外</b></span><b>原油先物・為替・暗号資産・非上場の運用会社（報道のみ）・個別の強制清算。「未検知」は「安全」の意味ではありません</b></div>`})()}
-  ${fl.slice(0,8).map(x=>`<div class="row"><span>${esc(x.name)}</span><b>${x.d1}% ／ ${x.d5}% ／ 高値比${x.dd}%</b></div>`).join('')}
-  <div class="note">中央値。警戒＝前日≤${FW.th.d1}% か 5日≤${FW.th.d5}% か 60日高値比≤${FW.th.dd}%（暫定値）。更新 ${esc(FW.updatedAt)}。非上場の運用会社は報道監視</div>`}else e.style.display='none'}
- // 日経の持ち続けた場合の分布予測（検証24）
- {const e=document.getElementById('fcst');if(FC&&FC.uncond){
-  const DK=NKD?Object.keys(NKD).sort():[],UH=Object.keys(FC.uncond).map(Number).sort((a,b)=>a-b);
-  let base=null;try{base=localStorage.getItem('fcBase')}catch(_){}
-  if(!base||!NKD||!NKD[base])base=DK.length?DK[Math.max(0,DK.length-61)]:FC.asOf;
-  const draw=b=>{const W=330,Ht=220,L=38,R=8,T=10,B=22,i0=DK.indexOf(b),c0=NKD&&NKD[b];
-   const act=i0>=0?DK.slice(i0).map((d,k)=>[k,(NKD[d]/c0-1)*100]).filter(([k])=>k<=120):[];
-   const all=[];UH.forEach(h=>['0.05','0.95'].forEach(q=>all.push(FC.uncond[h][q])));act.forEach(a=>all.push(a[1]));
-   const lo=Math.min(-20,Math.floor(Math.min(...all)/10)*10),hi=Math.max(20,Math.ceil(Math.max(...all)/10)*10),X=h=>L+(W-L-R)*h/120,Y=v=>T+(Ht-T-B)*(hi-v)/(hi-lo);
-   const HH=[0,...UH],q=(h,k)=>h===0?0:FC.uncond[h][k];
-   const poly=(a,c)=>HH.map(h=>X(h)+','+Y(q(h,a))).join(' ')+' '+HH.slice().reverse().map(h=>X(h)+','+Y(q(h,c))).join(' ');
-   const line=k=>HH.map(h=>X(h)+','+Y(q(h,k))).join(' ');
-   let g='';for(let v=lo;v<=hi;v+=10)g+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#8884" stroke-width="${v===0?1.2:.5}"/><text x="${L-4}" y="${Y(v)+3}" font-size="9" text-anchor="end" fill="currentColor">${v}%</text>`;
-   [0,20,60,120].forEach(h=>g+=`<text x="${X(h)}" y="${Ht-6}" font-size="9" text-anchor="middle" fill="currentColor">${h?h+'日':'基準日'}</text>`);
-   const last=act.length?act[act.length-1]:null;let pos='';
-   if(last&&last[0]>0){const h=UH.find(x=>x>=last[0])||120,lw=UH.filter(x=>x<=last[0]).pop()||UH[0],it=(k)=>{const a=lw===h?0:(last[0]-lw)/(h-lw);return q(lw,k)+(q(h,k)-q(lw,k))*a};
-    const r=last[1];pos=r<it('0.05')?'5%点より下（過去の95%より悪い）':r<it('0.25')?'5〜25%点（下位）':r<it('0.75')?'25〜75%点（ふつう）':r<it('0.95')?'75〜95%点（上位）':'95%点より上'}
-   const cl=c0||FC.close,lv=r=>Math.round(cl*(1+r/100)).toLocaleString(),u=FC.uncond['60'],u1=FC.uncond['120'];
-   e.querySelector('#fcbody').innerHTML=`<svg viewBox="0 0 ${W} ${Ht}" width="100%" style="max-width:420px"><polygon points="${poly('0.05','0.95')}" fill="#4a90d933"/><polygon points="${poly('0.25','0.75')}" fill="#4a90d955"/><polyline points="${line('0.5')}" fill="none" stroke="#4a90d9" stroke-width="2"/>${act.length>1?`<polyline points="${act.map(([k,v])=>X(k)+','+Y(v)).join(' ')}" fill="none" stroke="#f2c14e" stroke-width="2.2"/><circle cx="${X(last[0])}" cy="${Y(last[1])}" r="3.5" fill="#f2c14e"/>`:''}${g}</svg>
-    <div class="row"><span>黄（実測）</span><b>${last?`${DK[i0+last[0]]}　${last[0]}営業日で ${last[1]>0?'+':''}${last[1].toFixed(1)}%（${Math.round(NKD[DK[i0+last[0]]]).toLocaleString()}円）`:'—'}</b></div>
-    ${pos?`<div class="row"><span>過去の分布の中の位置</span><b class="${pos.startsWith('5%点より下')||pos.startsWith('5〜25')?'up':''}">${pos}</b></div>`:''}
-    <div class="row"><span>青（過去全体の分布）</span><b>中央値と、25〜75%・5〜95%の範囲</b></div>
-    <div class="row"><span>60日後（約3か月）</span><b>5%点 ${u['0.05']}%（約${lv(u['0.05'])}円）／中央値 ${u['0.5']}%／95%点 ${u['0.95']}%</b></div>
-    <div class="row"><span>120日後（約6か月）</span><b>5%点 ${u1['0.05']}%（約${lv(u1['0.05'])}円）／中央値 ${u1['0.5']}%</b></div>
-    <div class="note">基準日 ${esc(b)} 終値 ${Math.round(cl).toLocaleString()}円から。青は「その日から持ち続けた場合に、過去の日経が実際にとった騰落」の範囲。機械学習の線は検証で予測出来なかったため外しました。</div>`};
-  e.innerHTML=`<div class="ttl"><span class="nm">日経平均を持ち続けた場合（分布と実測）</span><span class="badge b-sell">参考</span></div><div class="row"><span>基準日</span><b><input type="date" id="fcdate" value="${esc(base)}" min="${esc(DK[0]||'')}" max="${esc(DK[DK.length-1]||'')}" style="font-size:15px;padding:4px"></b></div><div id="fcbody"></div>`;
-  const inp=e.querySelector('#fcdate');inp.addEventListener('change',()=>{let d=inp.value;if(!NKD[d]){const k=DK.find(x=>x>=d);if(!k)return;d=k;inp.value=d}try{localStorage.setItem('fcBase',d)}catch(_){}draw(d)});
-  inp.addEventListener('click',ev=>ev.stopPropagation());draw(base)}else e.style.display='none'}
-
  // 暴落よけ（検証8・10・11・12）
  {const G=S&&S.etf_stop,M=MG||{},td=new Date(Date.now()+9*36e5).toISOString().slice(0,10),mt=M.date===td;
   const warn=mt&&(M.sox_alert||M.term_alert);
@@ -676,12 +575,8 @@ function render(){
  const rk=(lab,val,stt,form)=>`<div class="row"><span>${lab}</span><b>${val==null?'—':form(val)}<span class="pill p-${stt||'ok'}">${RL[stt]||'—'}</span></b></div>`;
  document.getElementById('risk').innerHTML=!R||!R.values?'<div class="empty">市場リスクのデータなし</div>':`
   <div class="ttl"><span class="nm">市場リスク</span><span class="badge ${R.off?'b-buy':'b-sell'}">${R.off?'リスクオフ：新規の買いを停止':(DF&&DF.target===0)?'防御0%：新規の買いなし':(DF&&DF.target<1)?'防御中：買いは控えめに':'平常：買い候補を出します'}</span></div>
-  <div class="note">${R.date} 米国終値時点${R.refreshed?"（"+R.refreshed+" 更新）":""}。リスクオフ＝VIX25超が3日連続（過去5年の検証で採用した条件）。下の他の指標は参考表示</div>
+  <div class="note">${R.date} 米国終値時点${R.refreshed?"（"+R.refreshed+" 更新）":""}。リスクオフ＝VIX25超が3日連続（過去5年の検証で採用した条件）。</div>
   ${rk('VIX',R.values.vix,R.state.vix,x=>x.toFixed(1))}
-  ${rk('信用（HYG÷IEF 20日変化・参考）',R.values.credit_20,R.state.credit,x=>(x>0?'+':'')+(x*100).toFixed(1)+'%')}
-  ${rk('米10年金利',R.values.us10,R.state.us10,x=>x.toFixed(2)+'%')}
-  ${rk('Brent原油（20日変化）',R.values.brent_20,R.state.oil_jump,x=>(x>0?'+':'')+(x*100).toFixed(1)+'%')}
-  ${rk('ドル円（20日変化）',R.values.yen_20,R.state.yen_jump,x=>(x>0?'+':'')+(x*100).toFixed(1)+'%')}
   ${(S.blocked||[]).length?`<div class="note">リスクオフで見送った候補：${S.blocked.map(t=>esc(t.name)).join('、')}</div>`:''}`;
  // 買い候補（直近5営業日。未記録・未見送りのものに購入入力欄を表示）
  REC=(S&&(S.recent||S.signals))||[];
@@ -767,6 +662,7 @@ function render(){
   const bar=(x)=>{const w=Math.min(100,Math.abs(x)/60*100);return `<div style="position:relative;height:10px;background:#1a2236;border-radius:5px;margin:4px 0 2px"><div style="position:absolute;left:0;top:0;bottom:0;width:${w}%;background:${lvl(x)[1]};border-radius:5px"></div>${[10,20,35,61].map(t=>`<div style="position:absolute;left:${t/60*100>100?99:t/60*100}%;top:-2px;bottom:-2px;width:1px;background:#8889"></div>`).join('')}</div>`};
   const lv=nk0?lvl(nk0.dd):['—','#888'];
   const dots=P=>P.st.map((st,q)=>`<span title="${esc(P.n[q])}" style="display:inline-block;width:14px;height:14px;border-radius:7px;margin-right:3px;vertical-align:middle;background:${st==='lit'?'#e5534b':st==='near'?'#e8b04b':'#2a3550'}"></span>`).join('');
+  let ST08=[];const P08=new Set(((PATHS.find(P=>/2008/.test(P.nm))||{}).n)||[]);
   lt.innerHTML=`<div class="ttl"><span class="nm">今の位置：<span style="color:${lv[1]}">${nk0?lv[0]:'—'}</span></span></div>
    ${DL.map(x=>`<div style="margin:8px 0"><div class="row" style="border:0;padding:0"><span>${esc(x.lab)}</span><b style="color:${lvl(x.dd)[1]}">高値から${x.dd.toFixed(1)}%</b></div>${bar(x.dd)}<div class="note">${Math.round(x.c).toLocaleString()}（${esc(x.d.slice(5))}）／1年の高値 ${Math.round(x.hi).toLocaleString()}</div></div>`).join('')}
    <div class="note">目盛り：−10%＝調整の線、−20%＝弱気相場の線、−35%、−61%＝リーマンショック時の日経（高値から安値）。下落はすでに起きている事実で、予測ではありません。</div>
@@ -775,23 +671,13 @@ function render(){
    ${JE.map(x=>`<div style="margin:8px 0"><div class="row" style="border:0;padding:0"><span>${esc(x.lab)}</span><b style="color:${lvl(x.dd)[1]}">高値から${x.dd.toFixed(1)}%</b></div>${bar(x.dd)}<div class="note">${Math.round(x.c).toLocaleString()}円（${esc(x.d.slice(5))}）・前日比${x.d1==null?'—':(x.d1>=0?'+':'')+x.d1.toFixed(1)+'%'}・5日${x.d5==null?'—':(x.d5>=0?'+':'')+x.d5.toFixed(1)+'%'}</div></div>`).join('')}
    <div class="note">波及の目安：高値から−10%を超えた業種が「巻き込まれた」側。半導体→電機→金融→物流・REIT→医薬品・食品（守りの業種）の順に広がるほど、市場全体の売りに近づきます（並び順は今日の実測、広がり方の順序は検証していません）。</div>`:''}
    <div class="ttl" style="margin-top:14px"><span class="nm">どの経路で進んでいるか</span></div>
-   ${PATHS.slice().sort((a,b)=>b.score-a.score).map(P=>`<div style="margin:10px 0;padding:8px;border-radius:8px;background:${P===top?'#3a1d24':'transparent'};border:1px solid ${P===top?'#e5534b':'#2a3550'}"><div style="font-weight:700">${esc(P.nm.replace(/（.*$/,''))}　<span style="color:${P.v>=1?'#ff5555':P.v>=0.5?'#e8b04b':'var(--sub)'}">${P.stage}/${P.n.length}段</span></div><div style="margin:4px 0">${dots(P)}</div><div class="note">${P.n.map((n,q)=>`<span style="color:${P.st[q]==='lit'?'#ff7b72':P.st[q]==='near'?'#e8b04b':'var(--sub)'}">${esc(n)}</span>`).join(' → ')}</div>${P.tr||P.eta?`<div class="note" style="color:#ffd27a">${P.nextIdx!=null&&P.n[P.nextIdx]?'次：'+esc(P.n[P.nextIdx])+'　':''}${P.tr?`60日内に進む確率${P.tr.p60}%`:''}${P.eta?`・${esc(P.eta)}`:''}</div>`:''}</div>`).join('')}
-   <div class="note">赤＝点灯、黄＝接近、灰＝未点灯。確率は検証49（2008年以降の段の移り方）。経路の分岐図は過去の検証で「予測出来た」のは2008型だけ（検証47）。</div>
-   <details style="margin-top:8px"><summary>詳しい分岐図（横スクロール）</summary>
-   <div style="overflow-x:auto;margin:8px -4px"><svg width="${SW}" height="${SH}" style="font-family:inherit"><defs><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#7d8aa8"/></marker></defs>${svg}</svg></div>
-   <div class="note">横にスクロールできます。赤＝点灯、黄＝接近。点線＝別の経路と共通の項目（そこで経路が合流・乗り換え）。「○日目」は点灯・接近してからの日数（記録開始${esc((NH&&NH.start)||'')}より前からの場合は「以上」）。確率・日数・予定は2008年以降の代替データでの段の移り方（検証49）。更新 ${esc((LT.builtAt||LT.updatedAt).replace('T',' ').slice(0,16))}</div>
-   </details>
-   ${CAT&&CAT.dates?(()=>{const td=new Date().toISOString().slice(0,10),up=CAT.dates.filter(x=>x.d>=td),nx=up[0];return `<div class="ttl" style="margin-top:12px"><span class="nm">これからの日程（次：${nx?esc(nx.d.slice(5).replace('-','/'))+' '+esc(nx.e):'—'}）</span></div><div class="note">ステージ：①11/6〜13 追証の強制決済とCPI → ②11/17〜 エヌビディア決算・OPEC → ③12/8〜18 FOMC・SQ・日銀 → ④2027年1月 新議会（今：${td<'2026-11-14'?'①':td<'2026-12-08'?'②':td<'2027-01-01'?'③':'④'}）</div>`+(window.PJ&&PJ.src&&PJ.src['資料']?(()=>{const R=PJ.src['資料'];return `<div class="note" style="color:${R.state==='低'?'#ff5555':R.state==='高'?'#3fb950':'#e8b04b'}"><b>この資料の信頼性：${R.state}</b>（当たり ${R.hits}/${R.n}・古い順 ${R.seq||'—'}）。${esc(PJ.rule)}。${esc(CAT.judge_rule||'')}</div>`})():'')+CAT.dates.map(x=>{const J=window.PJ&&PJ.src&&PJ.src['資料'].events[x.d],c={'当たり':'#3fb950','ハズレ':'#ff5555','待ち':'#e8b04b','結果':'var(--sub)'};return `<div class="row"><span${x===nx?' class="up"':''} style="${x.d<td?'color:var(--sub)':''}">${esc(x.d.slice(5).replace('-','/'))}　${esc(x.e)}</span><b style="font-weight:400">${esc(x.w)}</b></div>`+(J?`<div class="note"><b style="color:${c[J.res]}">${J.res==='結果'?'結果':J.res==='待ち'?'判定待ち':J.res}</b>　${J.claim&&J.res!=='結果'?esc(J.claim)+'→':''}${J.fact?esc(J.fact)+'。':''}${esc(J.note||'')}</div>`:(x.d<td?`<div class="note">予測ではなく注目点のため判定なし</div>`:''))}).join('')+`<div class="ttl" style="margin-top:10px"><span class="nm">資料のシナリオと答え合わせ（確率は資料の想定）</span></div>`+CAT.scen.map((x,k)=>`<div class="row"><span>${esc(x.nm)}</span><b>${x.p}%</b></div>`+((window.PJ&&PJ.src&&PJ.src['資料'].scen[k])||[]).map(r=>`<div class="note">${esc(r.nm)} ${r.lo.toLocaleString()}〜${r.hi.toLocaleString()}円：<b style="color:${{'当たり':'#3fb950','ハズレ':'#ff5555','待ち':'#e8b04b'}[r.res]}">${r.res==='待ち'?'判定待ち':r.res}</b>　${esc(r.note)}</div>`).join('')).join('')+(CAT.verify?`<div class="ttl" style="margin-top:10px"><span class="nm">資料の主張の検証（検証53・54）</span></div>`+CAT.verify.map(v=>`<div class="note">・${esc(v)}</div>`).join(''):'')+`<div class="note">資料の「株安の4大原因」は上の経路と対応：①イラン戦争・利上げ＝地政学・1987型／②中間選挙・DC規制＝AI規制型／③AI過剰投資＝鉄道型／④信用残高・追証＝デレバレッジ型。${esc(CAT.source)}　<a href="scenario.html" target="_blank">資料の元の図（確率シミュレーター）を開く</a></div>`})():''}
-   <div class="note" style="margin-top:10px">検証47：2008型だけが、どの時期でもリーマン級（60日−20%）の確率を上げる傾向があった。鉄道型・1987型・地政学は、進行度が高くても暴落の確率は上がらなかった（予測出来なかった）。地政学・AI債務・AI→銀行は履歴がなく検証から除外。検証済みの判定は最上部の「持ってよい割合」です</div>
-   <details style="margin-top:8px"><summary class="note">項目ごとの状態と根拠</summary>
-   ${Object.values(LT.layers).flat().map(([n,st,why])=>`<div class="row"><span>${esc(n)}${why?`<br><span class="note">${esc(why)}</span>`:''}</span><b><span class="pill p-${st==='na'||st==='stale'?'ok':esc(st)}">${LB[st]}</span></b></div>`).join('')}</details>
-   <div class="note" style="margin-top:10px"><b>4資産への経路</b></div>
-   ${LT.assets.map(x=>`<div class="row"><span><b>${esc(x.name)}</b><br><span class="note">${esc(x.text)}</span></span><b style="white-space:nowrap">${esc(x.dir)}</b></div>`).join('')}
-   <div class="note" style="margin-top:10px"><b>直近の事象</b></div>
-   ${LT.events.slice(0,3).map(e=>`<div class="row"><span><span class="pill p-${e.state==='実行済み'?'lit':e.state==='接近'?'near':'ok'}" style="margin:0 6px 0 0">${esc(e.state)}</span>${esc(e.date)}<br>${esc(e.title)}<br><span class="note">${esc(e.impact)}</span></span></div>`).join('')}
-   ${LT.byAsset?`<div class="note" style="margin-top:8px"><b>資産ごとの段階（暫定）</b></div>${Object.entries(LT.byAsset).map(([n,v])=>`<div class="row"><span>${esc(n)}</span><b>段階${v.phase}　<span class="note">起点${v.lit['起点']}・信用${v.lit['信用']}・資金${v.lit['資金']}・市場${v.lit['市場']}</span></b></div>`).join('')}<div class="note">${esc(LT.byAssetNote||'')}</div>`:''}
-   ${LT.stale.length?`<div class="note">期限切れ ${LT.stale.length}系列：${LT.stale.map(x=>esc(x.name)).join('、')}（未点灯の項目は「期限切れ」と表示し、安全とは扱いません）</div>`:''}
-   <div class="note"><a href="${safeUrl(LT.source)}" rel="noopener noreferrer" style="color:var(--dn)">市場リスクダッシュボードで詳細を見る</a></div>`}
+   ${PATHS.filter(P=>/2008/.test(P.nm)).map(P=>`<div style="margin:10px 0;padding:8px;border-radius:8px;background:${P===top?'#3a1d24':'transparent'};border:1px solid ${P===top?'#e5534b':'#2a3550'}"><div style="font-weight:700">${esc(P.nm.replace(/（.*$/,''))}　<span style="color:${P.v>=1?'#ff5555':P.v>=0.5?'#e8b04b':'var(--sub)'}">${P.stage}/${P.n.length}段</span></div><div style="margin:4px 0">${dots(P)}</div><div class="note">${P.n.map((n,q)=>`<span style="color:${P.st[q]==='lit'?'#ff7b72':P.st[q]==='near'?'#e8b04b':'var(--sub)'}">${esc(n)}</span>`).join(' → ')}</div>${P.tr?`<div class="note" style="color:#ffd27a">${P.nextIdx!=null&&P.n[P.nextIdx]?'次：'+esc(P.n[P.nextIdx])+'　':''}${P.tr?`60日内に進む確率${P.tr.p60}%`:''}</div>`:''}</div>`).join('')}
+   <div class="note">赤＝点灯、黄＝接近、灰＝未点灯。確率は検証49（2008年以降の段の移り方）。表示は2008型だけ：検証47で、どの時期でもリーマン級（60日−20%）の確率を上げる傾向があったのは2008型だけ。鉄道型・1987型・地政学などは予測出来なかったため削除しました。</div>
+   ${CAT&&CAT.dates?(()=>{const td=new Date().toISOString().slice(0,10),up=CAT.dates.filter(x=>x.d>=td);return up.length?`<div class="ttl" style="margin-top:12px"><span class="nm">これからの日程（事実のみ）</span></div>`+up.map(x=>`<div class="row"><span>${esc(x.d.slice(5).replace('-','/'))}　${esc(x.e)}</span></div>`).join(''):''})():''}
+   <details style="margin-top:8px"><summary class="note">2008型の項目ごとの状態と根拠</summary>
+   ${Object.values(LT.layers).flat().filter(([n])=>P08.has(n)).map(([n,st,why])=>`<div class="row"><span>${esc(n)}${why?`<br><span class="note">${esc(why)}</span>`:''}</span><b><span class="pill p-${st==='na'||st==='stale'?'ok':esc(st)}">${LB[st]}</span></b></div>`).join('')}</details>
+   ${(ST08=LT.stale.filter(x=>[...P08].some(n=>x.name.includes(n)||n.includes(x.name)))).length?`<div class="note">期限切れ ${ST08.length}系列：${ST08.map(x=>esc(x.name)).join('、')}（未点灯の項目は「期限切れ」と表示し、安全とは扱いません）</div>`:''}
+   `}
  // 試運転
  const P=PP,pe=document.getElementById('paper');
  if(!P||!P.trades||!P.trades.length){pe.innerHTML=`<div class="empty">${P&&P.start?P.start+' から1からやり直し中。まだ取引はありません':'試運転のデータはまだありません'}</div>`}else{
@@ -857,16 +743,6 @@ window.renderV2=()=>{
    T('防御の信号',nfl+'本','今日の点灯',nfl>=2?'r':nfl==1?'y':'g'),
    T('信用評価損益率',mg?mg.er.toFixed(1)+'%':'—',mg?mg.date.slice(5)+'時点':'',mg&&mg.er<=-20?'r':mg&&mg.er<=-15?'y':'g')].join('')}}catch(_){}
  try{window.foldLayout&&window.foldLayout()}catch(_){}
- /* 検証97 住宅・不動産（参考） */
- try{const H=ARL&&ARL.housing,el=document.getElementById('sigdate');if(H&&el){const c=(v,t)=>v<=t?'#ff5555':'var(--fg)';
-  const d=document.createElement('div');d.className='card';d.innerHTML=`<div class="ttl"><span class="nm">住宅・不動産（参考・判定に使わない）</span><span class="tag" style="background:#666">予測出来なかった</span></div>
-  <div class="note">検証97（1995〜）：下の合図のどれも、その後の株価指数−20%（120日・250日以内）を、5年ごとの区間で一貫して予測出来なかった。社債より先に出ることはあるが（中央値4〜8か月前）、空振りが多い。</div>
-  <div class="row"><span>米 住宅建設株ITB 高値から</span><b style="color:${c(H.itb_dd,-25)}">${H.itb_dd}%</b></div>
-  <div class="row"><span>米 住宅建設株XHB 高値から</span><b style="color:${c(H.xhb_dd,-25)}">${H.xhb_dd}%</b></div>
-  ${H.dq!=null?`<div class="row"><span>米 住宅ローン延滞率（${H.dq_date}）</span><b style="color:${H.dq_yoy>=0.5?'#ff5555':'var(--fg)'}">${H.dq}%（1年で${H.dq_yoy>=0?'+':''}${H.dq_yoy}pt）</b></div><div class="note">1年で+0.5pt以上は1991年以降で2007年4月の1回だけ（件数が足りず検証不能）</div>`:''}
-  <div class="row"><span>日 不動産株3社（三井・三菱地所・住友）高値から</span><b style="color:${c(H.jp3_dd,-25)}">${H.jp3_dd}%</b></div>
-  <div class="row"><span>日 不動産株3社 日経との差 60日</span><b>${H.jp3_rel60>0?'+':''}${H.jp3_rel60}%</b></div>
-  <div class="row"><span>日 J-REIT 高値から</span><b style="color:${c(H.jreit_dd,-20)}">${H.jreit_dd}%</b></div>`;el.after(d)}}catch(_){}
  /* 検証95 信用評価損益率 */
  try{const mg=ARL&&ARL.margin,el=document.getElementById('sigdate');if(mg&&el){const e=mg.er,c=e<=-25?'#ff5555':e<=-20?'#ff5555':e<=-15?'#e8b04b':'#3fb950';
   const d=document.createElement('div');d.className='card';d.innerHTML=`<div class="ttl"><span class="nm">個人の信用取引（追証の温度計）</span><span class="tag" style="background:${c}">${e.toFixed(1)}%</span></div>
@@ -905,10 +781,7 @@ window.renderV2=()=>{
   const nst=stc.filter(x=>x[1]!=null&&x[2](x[1])).length;
   const clm=[['VIX ≥ 45 で翌日から低下',cr.vix!=null&&cr.vix_prev!=null&&cr.vix_prev>=45&&cr.vix<cr.vix_prev,`今 ${cr.vix??'—'}（前日 ${cr.vix_prev??'—'}）`],['日経1日 ≤ −5%',DF&&DF.today&&DF.today.nk1!=null&&DF.today.nk1<=-5,`今日 ${DF&&DF.today&&DF.today.nk1!=null?pc(DF.today.nk1,2):'—'}`],['社債20日 ≤ −2%',cr.hy20!=null&&cr.hy20<=-2,`今 ${cr.hy20!=null?pc(cr.hy20,2):'—'}`]];
   const nclm=clm.filter(x=>x[1]).length;
-  let dt='<div class="note"><b>底の日付と値の一点予測は出しません。</b>11月の予測（過去11局面をなぞる方法）は、日経・3銘柄とも上に外れました（検証109：例の8/11が1997〜2002年に偏っていた）。代わりに、今と同じ下げの深さ・同じ長期の流れの日を全部集めた『この先の幅』を出します（検証110）。向き（上か下か）は時代で逆になり、予測出来ません。</div>';
-  if(FAN&&FAN.idx){Object.entries(FAN.idx).forEach(([nm,d])=>{const L=nm==='日経平均'?NKD:IXD&&IXD[nm];if(!L)return;const hk=Object.keys(L).sort(),ld=hk[hk.length-1],c=L[ld],sc=c/d.last,a=k=>d.q.p10[k]*sc,b=k=>d.q.p90[k]*sc;
-   dt+=`<div class="row"><span>${nm}（今 ${f(c)}）</span><b>60日後 ${f(a(60))}〜${f(b(60))}</b></div><div class="note">90%の例が入る幅。20日後 ${f(a(20))}〜${f(b(20))}・120日後 ${f(a(120))}〜${f(b(120))}（${d.n}例）</div>`})}
-  el.innerHTML=`<div class="ttl"><span class="nm">② 暴落の合図とこの先の幅</span><span class="tag" style="background:${npre>=2?'#ff5555':npre?'#e8b04b':'#3fb950'}">リーマン型 ${npre}/5</span></div>
+  el.innerHTML=`<div class="ttl"><span class="nm">② 暴落の合図</span><span class="tag" style="background:${npre>=2?'#ff5555':npre?'#e8b04b':'#3fb950'}">リーマン型 ${npre}/5</span></div>
   <div class="ttl" style="margin-top:6px"><span class="nm">防御の信号（今日）</span></div>
   ${Object.entries(fl).map(([n,v])=>`<div class="row"><span>${esc(n)}</span><b style="color:${v?'#ff5555':'#3fb950'}">${v?'点灯':'未点灯'}</b></div>`).join('')||'<div class="note">取得待ち</div>'}
   <div class="note">直近20営業日の最大点灯数で持ち高を決めます（防御方針C）。判定日 ${DD?esc(DD.asOf):'—'}（今日 ${Object.values(fl).filter(Boolean).length}本点灯）</div>
@@ -918,18 +791,12 @@ window.renderV2=()=>{
   ${stc.map(([n,v,ok,fm])=>`<div class="row"><span>${n}</span><b style="color:${v!=null&&ok(v)?'#ff5555':'#3fb950'}">${v==null?'取得待ち':fm(v)}</b></div>`).join('')}
   <div class="note">上の5条件の閾値を下げた版。2007年以降の4つの危機（2008・2011・2020・2022）すべてで、通常判定より3日〜4週間早く点灯した。点灯29回のうち90日以内にS&P−15%以上へ進んだのは4回（14%）で、誤報が多い。点灯中は「買わない・手仕舞いを優先」の扱い。</div>
   <div class="ttl" style="margin-top:10px"><span class="nm">プライベートクレジット（上場物で測る・検証115/116）</span></div>
-  ${[['運用会社株（BX・KKR・APO平均）1年高値から ≤ −30%',cr.pc_mgr_dd,v=>v<=-30,v=>pc(v),'2011年以降8回。その後1年のS&P最安は中央値 約−8%、−15%以上は0回。2026/10/14の点灯時、S&Pはまだ−1.3%で、その後−11.8%まで下げた'],['BDC÷ハイイールド債 20日 ≤ −5.8%（過去の下位5%）',cr.bdc_hy20,v=>v<=-5.8,v=>pc(v,2),'19回のうち13回は社債がすでに悪化していた。先に動いたのは4回だけで、先行指標としては弱い'],['CoreWeave 1年高値から',cr.crwv_dd,v=>v<=-50,v=>pc(v),'AIのデータセンターを借金で作る会社の代表。履歴が短く検証できない']].map(([n,v,ok,fm,st])=>`<div class="row"><span>${n}</span><b style="color:${v!=null&&ok(v)?'#ff5555':'#3fb950'}">${v==null?'取得待ち':fm(v)}</b></div><div class="note">${st}</div>`).join('')}
-  <div class="note">公開市場のハイイールド債（HYG）より先に、運用会社の株が傷みやすい。参考表示で、持ち高は動かさない。</div>
-  <div class="ttl" style="margin-top:10px"><span class="nm">背景（検証114・1990年〜の警戒点灯29回で比べた）</span></div>
-  ${[['原油 60日 ≥ +20%（紛争・供給ショック）',cr.oil60,v=>v>=20,v=>pc(v),'あり 2/4が危機・なし 2/25'],['米10年金利 30日 ≥ +0.15pt（タカ派・インフレ）',cr.tnx30,v=>v>=0.15,v=>(v>=0?'+':'')+(+v).toFixed(2)+'pt（今 '+cr.tnx+'%）','あり 2/3が危機・なし 2/26'],['地政学リスク指数 ≥ 5年中央の1.3倍',cr.gpr,v=>v>=1.3,v=>(+v).toFixed(2)+'倍（'+(cr.gpr_m||'')+'）','あり 2/9が危機・なし 2/20']].map(([n,v,ok,fm,st])=>`<div class="row"><span>${n}</span><b style="color:${v!=null&&ok(v)?'#ff5555':'#3fb950'}">${v==null?'取得待ち':fm(v)}</b></div><div class="note">${st}</div>`).join('')}
-  <div class="note">点灯中にこの3つのどれかが重なると、90日以内に深く下げた例が多かった。社会の過熱（直前の高値でS&P3年上昇≥+50%）は、90日以内の結果に差がなかった（あり2/11・なし2/18）。ただし2000年4月のように、90日後より先で崩れた例がある。例が少ないので参考表示で、持ち高は動かさない。</div>
+  ${[['運用会社株（BX・KKR・APO平均）1年高値から ≤ −30%',cr.pc_mgr_dd,v=>v<=-30,v=>pc(v),'2011年以降8回。その後1年のS&P最安は中央値 約−8%、−15%以上は0回。2026/10/14の点灯時、S&Pはまだ−1.3%で、その後−11.8%まで下げた']].map(([n,v,ok,fm,st])=>`<div class="row"><span>${n}</span><b style="color:${v!=null&&ok(v)?'#ff5555':'#3fb950'}">${v==null?'取得待ち':fm(v)}</b></div><div class="note">${st}</div>`).join('')}
+  <div class="note">運用会社の株は公開市場のハイイールド債（HYG）より先に傷みやすいが、単独で危機につながった例はない。持ち高は動かさない。</div>
   <div class="ttl" style="margin-top:10px"><span class="nm">セリングクライマックスの目印（そろった日が頂点の候補）</span></div>
   ${clm.map(([n,ok,now])=>`<div class="row"><span>${n}</span><b style="color:${ok?'#ff5555':'var(--sub)'}">${ok?'点灯':'未'}</b></div><div class="note">${now}</div>`).join('')}
   <div class="note">点灯 ${nclm}/3。2つ以上そろった日に「今が頂点の候補」と判断します。</div>
-  <div class="ttl" style="margin-top:10px"><span class="nm">この先の幅（日付の一点予測はしない）</span></div>${dt}
   `}catch(e){console.log('sigdate',e)}
- /* ③ 過去ショック */
- try{document.getElementById('shock').innerHTML=`<div class="ttl"><span class="nm">③ 過去のショックとの連動</span></div><div class="note">下の2つのグラフで、今回の日経を過去の暴落に重ねています。「暴落の型との比較」は高値6/25から重ねた実際の推移（時間の伸び縮みも可）、「今後1年の予測の幅」は今日と同じ形の過去11局面から出した幅です。2つが食い違うのは例の選び方の違いで、どちらが正しいかは予測出来なかった側です。形が最も近いのはリーマン前（2007年）でした（検証67・80）。</div>`}catch(e){}
  /* ④ AI関連の波及 */
  try{const el=document.getElementById('spill');if(!SEC||!SEC.sectors){el.innerHTML='<div class="ttl"><span class="nm">④ AI関連の分野ごとの波及</span></div><div class="note">データの初回作成中です（次の判定の更新で表示）。</div>';}else{
   const S=SEC.sectors,W=340,cw=104,ch=62,gx=8,gy=26,ox=6,oy=8;let g='';
@@ -954,34 +821,6 @@ window.renderV2=()=>{
   ${S.map((s,i)=>`<details id="sec${i}" style="margin-top:6px"><summary><b style="color:${C[s.state]}">${esc(s.name)}</b>　${LB[s.state]}・${s.trend}</summary>${s.items.map(it=>`<div class="row"><span>${esc(it.n)}</span><b style="color:${it.dd<=-25?'#ff5555':it.dd<=-12?'#e8b04b':'#3fb950'}">高値${pc(it.dd)}</b></div><div class="note">1日${pc(it.d1)}・5日${pc(it.d5)}・20日${pc(it.d20)}・${it.date}</div>`).join('')}</details>`).join('')}`}}catch(e){console.log('spill',e)}
 };
 
-window.renderSFN=()=>{try{const el=document.getElementById('stkfan');if(!el||!SFN||!IXD){if(el)el.style.display='none';return}
- const f=n=>Math.round(n).toLocaleString(),pc=x=>(x>=0?'+':'')+x.toFixed(0)+'%',ANC=SFN.anchor;
- const bd=(d0,n)=>{const x=new Date(d0);let k=0;while(k<n){x.setDate(x.getDate()+1);if(x.getDay()%6)k++}return x},md=x=>`${x.getFullYear()%100}/${x.getMonth()+1}/${x.getDate()}`;
- let h=`<div class="ttl"><span class="nm">個別株の予測と実績（キオクシア・イビデン・アドバンテスト）</span><span class="tag" style="background:#58a6ff">参考</span></div>
- <div class="note">起点＝最新の終値（${ANC}、毎日更新）。11/25の合図から今日までと同じ日数がたった時点から先の、SOXが同じ形だった過去${SFN.episodes.length}局面のその後1年 × 各銘柄のSOXへの揺れ（β）。黄＝予測の中央値、帯＝半分／8割の例の幅、緑＝実績、橙＝セリングクライマックス（最安）の日と値。値段をピンポイントで当てることは予測出来なかった側です。</div>`;
- Object.entries(SFN.stocks).forEach(([nm,d])=>{const L=IXD[nm];if(!L)return;const hk=Object.keys(L).sort(),ai0=hk.findIndex(k=>k>=ANC),ai=ai0<0?hk.length-1:ai0;
-  const pre=hk.slice(Math.max(0,ai-120),ai+1),post=hk.slice(ai+1),NH=pre.length,NF=d.q.p50.length,TOT=NH+NF-1;
-  const H0=pre.map(k=>L[k]),A1=[L[hk[ai]]].concat(post.map(k=>L[k]));
-  const W=340,Hh=200,pl=44,pr=6,pt=10,pb=26,all=H0.concat(A1,d.q.p10,d.q.p90);const mn=Math.min(...all)*0.95,mx=Math.max(...all)*1.03;
-  const X=i=>pl+(W-pl-pr)*i/(TOT-1),Y=v=>pt+(Hh-pt-pb)*(1-(v-mn)/(mx-mn));
-  const band=(a,b,c,o)=>`<path d="M${a.map((v,i)=>X(NH-1+i)+','+Y(v)).join('L')}L${b.map((v,i)=>X(NH-1+i)+','+Y(v)).reverse().join('L')}Z" fill="${c}" opacity="${o}"/>`;
-  const line=(a,off,c,w,da)=>`<polyline points="${a.map((v,i)=>X(off+i)+','+Y(v)).join(' ')}" fill="none" stroke="${c}" stroke-width="${w}" ${da?`stroke-dasharray="${da}"`:''}/>`;
-  let g='';for(let k=0;k<=4;k++){const v=mn+(mx-mn)*k/4;g+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="#ffffff14"/><text x="${pl-3}" y="${Y(v)+3}" font-size="8" text-anchor="end" fill="currentColor">${f(v)}</text>`}
-  const ALLD=pre.map(k=>new Date(k)).concat(Array.from({length:NF-1},(_,i)=>bd(ANC,i+1)));let pm=-1;ALLD.forEach((dd,i)=>{const m=dd.getMonth();if(i>0&&m!==pm&&m%2===0)g+=`<line x1="${X(i)}" x2="${X(i)}" y1="${pt}" y2="${Hh-pb}" stroke="#ffffff22"/><text x="${X(i)}" y="${Hh-11}" font-size="7.5" text-anchor="middle" fill="currentColor">${m===0?(dd.getFullYear()%100)+'/1':(m+1)+'月'}</text>`;pm=m});
-  const td=d.trough_day[1],tp=d.trough_px[1];
-  g+=`<rect x="${X(NH-1+d.trough_day[0])}" y="${pt}" width="${X(NH-1+Math.min(NF-1,d.trough_day[2]))-X(NH-1+d.trough_day[0])}" height="${Hh-pt-pb}" fill="#ff9900" opacity=".08"/>`;
-  g+=band(d.q.p10,d.q.p90,'#4a6fa5',.25)+band(d.q.p25,d.q.p75,'#4a6fa5',.5)+line(H0,0,'#2ee59d',1.6)+line(d.q.p50,NH-1,'#ffd27a',1.5)+line(A1,NH-1,'#2ee59d',2.2);
-  g+=`<line x1="${X(NH-1)}" x2="${X(NH-1)}" y1="${pt}" y2="${Hh-pb}" stroke="#2ee59d" stroke-dasharray="2 2"/><text x="${X(NH-1)}" y="${Hh-2}" font-size="7.5" text-anchor="middle" fill="#2ee59d">起点 ${ANC.slice(5).replace('-','/')}</text>`;
-  g+=`<circle cx="${X(NH-1+td)}" cy="${Y(tp)}" r="3.5" fill="#ff9900"/><text x="${X(NH-1+td)+5}" y="${Y(tp)+12}" font-size="8" fill="#ffb84d">底 ${md(bd(ANC,td))} ${f(tp)}円</text>`;
-  const last=A1[A1.length-1],k=A1.length-1,pf=d.q.p50[Math.min(k,NF-1)],lo=d.q.p25[Math.min(k,NF-1)],hi=d.q.p75[Math.min(k,NF-1)];
-  const where=last<lo?'予測より下（厳しい側）':last>hi?'予測より上（軽い側）':'予測の範囲内';
-  const pend=ai0<0;h+=`<div class="ttl" style="margin-top:14px"><span class="nm">${nm}　${pend?`起点 ${f(d.p0)}円（${ANC.slice(5)}途中値）`:`今 ${f(last)}円（${hk[hk.length-1].slice(5)}）`}</span></div><svg viewBox="0 0 ${W} ${Hh}" width="100%" style="color:var(--sub)">${g}</svg>
-   <div class="row"><span>セリングクライマックス（最安）</span><b style="color:#ffb84d">${md(bd(ANC,td))}ごろ ${f(tp)}円（${pc((tp/d.p0-1)*100)}）</b></div>
-   <div class="note">厳しめ ${f(d.trough_px[0])}円（${pc((d.trough_px[0]/d.p0-1)*100)}）／軽め ${f(d.trough_px[2])}円（${pc((d.trough_px[2]/d.p0-1)*100)}）。時期の幅 ${md(bd(ANC,d.trough_day[0]))}〜${md(bd(ANC,Math.min(NF-1,d.trough_day[2])))}。1年高値 ${f(d.hi)}円・β ${d.beta}</div>
-   ${(()=>{const F=d.first;if(!F||!F.p50)return '';const kk=d.k||0,P5=F.p50[Math.min(kk,F.p50.length-1)],L5=F.p25[Math.min(kk,F.p25.length-1)],H5=F.p75[Math.min(kk,F.p75.length-1)],w=last<L5?'初回予測より下（予測出来なかった）':last>H5?'初回予測より上（予測出来なかった）':'初回予測の範囲内（予測出来た）';return `<div class="row"><span>答え合わせ：${F.anchor}の初回予測（${kk}営業日目）</span><b>実績 ${f(last)}円／予測 ${f(P5)}円</b></div><div class="note">半分の例の幅 ${f(L5)}〜${f(H5)}円 → <b>${w}</b>。初回の底の予測は ${f(F.trough_px[1])}円でした。</div>`})()}
-   <div class="note" style="color:var(--fg)">アドバイス：今は買わない。持っていればToolの判定（持ち高0%）どおり売る。買い戻しは、底の時期を過ぎ、底打ちの条件（SOX5日+5%・週足の戻り高値の上抜け）がそろってから。</div>`});
- el.innerHTML=h}catch(e){console.log('sfn',e)}};
-
 window.renderAIC=()=>{try{const el=document.getElementById('aic');if(!el||!AIC){if(el)el.style.display='none';return}
  const col={ok:'#3fb950',near:'#e8b04b',lit:'#ff5555'},lab={ok:'平常',near:'注意',lit:'悪化'};
  const nTurn=AIC.turn.filter(t=>t.state==='lit').length,nNear=AIC.turn.filter(t=>t.state==='near').length;
@@ -991,40 +830,6 @@ window.renderAIC=()=>{try{const el=document.getElementById('aic');if(!el||!AIC){
  AIC.turn.map(t=>`<div class="row"><span>${esc(t.k)}</span><b style="color:${col[t.state]}">${lab[t.state]}</b></div><div class="note">今：${esc(t.now)}</div>`).join('');
  AIC.groups.forEach(g=>{h+=`<div class="ttl" style="margin-top:12px"><span class="nm">${esc(g.name)}</span></div>`+g.items.map(i=>`<div class="row"><span>${esc(i.k)}</span><b style="color:${col[i.state]};font-weight:600">${lab[i.state]}</b></div><div class="note">${esc(i.v)}${i.prev?`（前回：${esc(i.prev)}）`:''}・${esc(i.date)}・<a href="${esc(i.src)}" target="_blank" rel="noopener">出典</a></div>`).join('')});
  el.innerHTML=h}catch(e){console.log('aic',e)}};
-
-window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||!FAN||!FAN.idx){if(el)el.style.display='none';return}
- const LIVE={'日経平均':NKD,'S&P500':IXD&&IXD['S&P500'],'NASDAQ':IXD&&IXD['NASDAQ']};
- const f=n=>Math.round(n).toLocaleString(),pc=x=>(x>=0?'+':'')+x.toFixed(0)+'%';
- let h=`<div class="ttl"><span class="nm">今後1年の予測の幅（日経・S&P500・NASDAQ）</span><span class="tag" style="background:#58a6ff">参考</span></div>
- <div class="note">今日と同じ形（SOX5日≤−15%・VIX≥30）だった過去${FAN.episodes.length}局面で、最初の予測（11/20）から今日までと同じ日数がたった時点から先の1年を、今日の値に当てはめたもの（検証91、毎日更新）。黄＝中央値、濃い帯＝半分の例が入った幅、薄い帯＝8割が入った幅、赤の破線＝2008年10月7日（SOX急落の日）から同じ動きをした場合、橙＝底の時期。日にちと値段をピンポイントで当てることは予測出来なかった側です。</div>`;
- Object.entries(FAN.idx).forEach(([nm,d])=>{const L=LIVE[nm];if(!L)return;const hk=Object.keys(L).sort(),ld=hk[hk.length-1],lv=L[ld],sc=lv/d.last;
-  const q={};for(const k in d.q)q[k]=d.q[k].map(v=>v*sc);const leh=d.lehman?d.lehman.map(v=>v*sc):null;
-  const H0=hk.slice(-120).map(k=>L[k]),NH=H0.length,NF=q.p50.length,TOT=NH+NF;
-  const W=340,Hh=200,pl=44,pr=6,pt=10,pb=26;const all=H0.concat(q.p10,q.p90,leh||[]);const mn=Math.min(...all)*0.98,mx=Math.max(...all)*1.02;
-  const X=i=>pl+(W-pl-pr)*i/(TOT-1),Y=v=>pt+(Hh-pt-pb)*(1-(v-mn)/(mx-mn));
-  const band=(a,b,c,o)=>`<path d="M${a.map((v,i)=>X(NH-1+i)+','+Y(v)).join('L')}L${b.map((v,i)=>X(NH-1+i)+','+Y(v)).reverse().join('L')}Z" fill="${c}" opacity="${o}"/>`;
-  const line=(a,off,c,w,da)=>`<polyline points="${a.map((v,i)=>X(off+i)+','+Y(v)).join(' ')}" fill="none" stroke="${c}" stroke-width="${w}" ${da?`stroke-dasharray="${da}"`:''}/>`;
-  const T=[...d.trough_days].sort((a,b)=>a-b),pq=p=>T[Math.min(T.length-1,Math.floor(p*(T.length-1)))],t25=Math.max(1,pq(.25)),t50=Math.max(1,pq(.5)),t75=Math.max(1,pq(.75));
-  const dt=i=>{const x=new Date(ld);let n=0;while(n<i){x.setDate(x.getDate()+1);if(x.getDay()%6)n++}return x};const md=x=>`${x.getFullYear()%100}/${x.getMonth()+1}/${x.getDate()}`;
-  let g='';for(let k=0;k<=4;k++){const v=mn+(mx-mn)*k/4;g+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="#ffffff14"/><text x="${pl-3}" y="${Y(v)+3}" font-size="8" text-anchor="end" fill="currentColor">${f(v/1000)}千</text>`}
-  const lline=nm==='日経平均'?d.hi*0.5:d.hi*0.6;if(lline>mn&&lline<mx)g+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(lline)}" y2="${Y(lline)}" stroke="#ff4d6d" stroke-dasharray="2 3"/><text x="${pl+3}" y="${Y(lline)-2}" font-size="8" fill="#ff8fa3">リーマン級の線 ${f(lline)}</text>`;
-  g+=`<rect x="${X(NH-1+t25)}" y="${pt}" width="${X(NH-1+t75)-X(NH-1+t25)}" height="${Hh-pt-pb}" fill="#ff9900" opacity=".10"/><line x1="${X(NH-1+t50)}" x2="${X(NH-1+t50)}" y1="${pt}" y2="${Hh-pb}" stroke="#ff9900"/>`;
-  g+=band(q.p10,q.p90,'#4a6fa5',.25)+band(q.p25,q.p75,'#4a6fa5',.5);
-  let ovl='';if(nm==='日経平均'&&OVL){const pk=hk.indexOf('2026-06-25'),HI0=L['2026-06-25']||72366,off=pk-(hk.length-NH);
-   [['リーマン2007','#ff3366'],['ITバブル2000','#ff9900']].forEach(([k,c])=>{const a=OVL[k];if(!a||pk<0)return;const st=Math.max(0,-off),pts=[];for(let i=st;i<a.length&&off+i<TOT;i++)pts.push(X(off+i)+','+Y(HI0*(1+a[i]/100)));g+=`<polyline points="${pts.join(' ')}" fill="none" stroke="${c}" stroke-width="1" opacity=".9" stroke-dasharray="1 2"/>`;ovl+=`<span style="color:${c}">┅ ${k}（高値6/25にそろえた実際の推移）</span>　`})}
-  if(d.first){const F=d.first,w=lv<F.p25?'初回予測より下（予測出来なかった）':lv>F.p75?'初回予測より上（予測出来なかった）':'初回予測の範囲内（予測出来た）';window.__fanChk=(window.__fanChk||{});window.__fanChk[nm]=`<div class="row"><span>答え合わせ：${F.date}の初回予測（${d.k}営業日目）</span><b>実績 ${f(lv)}／予測 ${f(F.p50)}</b></div><div class="note">半分の例の幅 ${f(F.p25)}〜${f(F.p75)} → <b>${w}</b></div>`}
-  g+=line(H0,0,'#2ee59d',1.6)+line(q.p50,NH-1,'#ffd27a',1.6)+(leh?line(leh,NH-1,'#ff4d6d',1.1,'4 3'):'');
-  {const DS=hk.slice(-NH).map(k=>new Date(k));const FD=[];{const x=new Date(ld);let n=0;FD.push(new Date(x));while(FD.length<NF){x.setDate(x.getDate()+1);if(x.getDay()%6)FD.push(new Date(x))}}
-   const ALL=DS.concat(FD.slice(1));let pm=-1;ALL.forEach((d,i)=>{const m=d.getMonth();if(m!==pm&&i>0){pm=m;if(m%2===0){g+=`<line x1="${X(i)}" x2="${X(i)}" y1="${pt}" y2="${Hh-pb}" stroke="#ffffff22"/><text x="${X(i)}" y="${Hh-11}" font-size="7.5" text-anchor="middle" fill="currentColor">${m===0?(d.getFullYear()%100)+'/1':(m+1)+'月'}</text>`}}else if(i===0)pm=m});
-   g+=`<line x1="${X(NH-1)}" x2="${X(NH-1)}" y1="${pt}" y2="${Hh-pb}" stroke="#2ee59d" stroke-dasharray="2 2"/><text x="${X(NH-1)}" y="${Hh-2}" font-size="7.5" text-anchor="middle" fill="#2ee59d">今 ${ld.slice(5).replace('-','/')}</text>`;
-   [20,60,120,249].forEach(k=>{g+=`<circle cx="${X(NH-1+k)}" cy="${Y(q.p50[k])}" r="2.5" fill="#ffd27a"/><text x="${X(NH-1+k)}" y="${Y(q.p50[k])-5}" font-size="7" text-anchor="middle" fill="#ffd27a">${md(dt(k)).slice(3)}</text>`});
-   g+=`<text x="${X(NH-1+t50)+2}" y="${pt+8}" font-size="7.5" fill="#ffb84d">底 ${md(dt(t50))}</text>`}
-  const rows=[20,60,120,249].map(k=>`<div class="row"><span>${md(dt(k))}ごろ</span><b>${f(q.p50[k])}（${pc((q.p50[k]/lv-1)*100)}）</b></div><div class="note">半分の例：${f(q.p25[k])}〜${f(q.p75[k])}</div>`).join('');
-  const mins=d.q.p50?null:null;
-  h+=`<div class="ttl" style="margin-top:14px"><span class="nm">${nm}　今 ${f(lv)}（${ld.slice(5)}）</span></div><svg viewBox="0 0 ${W} ${Hh}" width="100%" style="color:var(--sub)">${g}</svg>${(window.__fanChk&&window.__fanChk[nm])||''}${ovl?`<div class="note">${ovl}</div><div class="note">点線2本（高値から重ねた暴落）が帯より下にあるのは、選び方の違いです。帯は「SOXが急落した日」を起点にした11局面すべて（その後戻った例も含む）、点線は「後から暴落と分かった例」だけです。どちらが正しいかは、予測出来なかった側です。</div>`:''}
-   <div class="row"><span>底（セリングクライマックス）の時期</span><b style="color:#ffb84d">${md(dt(t50))}ごろ</b></div><div class="note">半分の例：${md(dt(t25))}〜${md(dt(t75))}</div>${rows}
-   ${leh?`<div class="note" style="color:#ff8fa3">2008年10月と同じ動きなら：最安 ${f(Math.min(...leh))}（今から${pc((Math.min(...leh)/lv-1)*100)}）・${md(dt(leh.indexOf(Math.min(...leh))))}ごろ。過去${FAN.episodes.length}局面中1回。</div>`:''}`});
- el.innerHTML=h})()}catch(e){console.log('fan',e)}};
 
 </script>
 <script>Promise.all([fetch('data/uicheck.json?'+Date.now()).then(r=>r.json()).catch(()=>null),fetch('data/audit.json?'+Date.now()).then(r=>r.json()).catch(()=>null)]).then(([x,y])=>({ok:(!x||x.ok)&&(!y||y.ok),at:((y&&y.at)||(x&&x.at)||''),problems:[...((x&&x.problems)||[]),...((y&&y.problems)||[])]})).then(u=>{if(!u||u.ok)return;const d=document.createElement('div');d.id='chkwarn';d.style.cssText='background:#ff5555;color:#fff;padding:10px;margin:6px;border-radius:8px;font-size:14px';d.innerHTML='<b>⚠ 自動点検で表示とデータの食い違いを検知（'+u.at.slice(5,16).replace('T',' ')+'）</b><br>'+u.problems.map(x=>'・'+x.replace(/</g,'&lt;')).join('<br>')+'<br>この欄の値は信用せず、修正を待ってください';document.body.prepend(d)}).catch(()=>{})</script>
@@ -1215,17 +1020,6 @@ window.renderFan=()=>{try{(()=>{const el=document.getElementById('fan');if(!el||
    <div class="note">更新 ${J.updatedAt.slice(5,16).replace('T',' ')}（引け後に採点）</div>`;
   el.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{open[d.dataset.c]=d.open}))}
  upd();setInterval(upd,300000)})();
-</script>
-<script>
-/* 予測の成績（data/forecast_score.json） */
-Promise.all([fetch('data/forecast_score.json?'+Date.now()).then(r=>r.json()),fetch('data/pred_judge.json?'+Date.now()).then(r=>r.json()).catch(()=>null)]).then(([S,pj])=>{if(pj)window.PJ=pj;const e=document.getElementById('fscore');if(!e||!S.items)return;
- const m=S.items.filter(x=>x.miss).length;e.className='panel'+(m?' alert':'');
- const R=window.PJ&&PJ.src&&PJ.src.Tool;
- e.innerHTML=`<div class="ttl"><span class="nm">予測の成績：${m?`${m}/${S.items.length} 外れ`:'範囲内'}</span>${R?`<span class="tag" style="background:${R.state==='低'?'#ff5555':R.state==='高'?'#3fb950':'#e8b04b'}">信頼性 ${R.state}</span>`:''}</div>
- ${R?`<div class="note"><b>Toolの株価予測の信頼性：${R.state}</b>（当たり ${R.hits}/${R.n}・古い順 ${R.seq||'—'}・続けてハズレ ${R.miss_run}回）。${esc(PJ.rule)}。${R.state==='低'?'この予測は売買の判断に使いません。':''}</div>`+R.items.filter(x=>x.res==='待ち').map(x=>`<div class="row"><span>${esc(x.claim)}（${x.d.slice(5).replace('-','/')}）</span><b style="color:#e8b04b">判定待ち</b></div><div class="note">${esc(x.note)}</div>`).join(''):''}
- <div class="note">11月に出した予測の幅に、実績が何日入ったか（毎日更新）。幅の外が続く予測は「外れ」とし、売買の判断には使いません。</div>
- ${S.items.map(x=>`<div class="row"><span>${x.name}（${x.start.slice(5).replace('-','/')}起点・${x.n}日）</span><b class="${x.miss?'up':''}">${x.miss?'予測出来なかった':'予測出来た'}</b></div>
- <div class="note">${x.band}の幅に入った日 ${x.inside}/${x.n}・上に外れ ${x.above}・下に外れ ${x.below}。最新 ${x.last[1].toLocaleString()}（予測の真ん中 ${x.last[2].toLocaleString()}、${((x.last[1]/x.last[2]-1)*100).toFixed(1)}%）</div>`).join('')}`;}).catch(()=>{});
 </script>
 </body>
 </html>

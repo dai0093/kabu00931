@@ -21,26 +21,26 @@ except Exception:
     prev = {}
 
 lines = []
-if prev.get("phase") != cur.get("phase"):
-    lines.append(f"フェーズ {prev.get('phase', '—')} → {cur['phase']}：{cur.get('phaseName', '')}")
+# 2026-12-16：検証47で予測出来たのは2008型だけ。フェーズ・他の経路・事象の通知はやめ、2008型の項目の変化だけ送る
+P08 = {'私募信用', 'HY OAS', '金融機関株価', '生保', 'NFCI', 'VIX'}
 
 def states(d):
     return {f"{ly}:{it[0]}": it[1] for ly, items in (d.get("layers") or {}).items() for it in items}  # 2026-11-07：3要素（注記付き）にも対応
 p, c = states(prev), states(cur)
 for k, s in c.items():
-    if p.get(k) != s and s != "na":
+    if k.split(':')[1] in P08 and p.get(k) != s and s != "na":
         lines.append(f"{k.split(':')[1]}：{LAB.get(p.get(k), '—')} → {LAB.get(s, s)}")
 
 key = lambda e: f"{e.get('date')}|{e.get('title')}|{e.get('state')}"
 seen = {key(e) for e in prev.get("events", [])}
 new_ev = [e for e in cur.get("events", []) if key(e) not in seen
           and e.get("state") in ("実行済み", "接近", "緩和", "訂正")]
-for e in new_ev[:4]:
+for e in []:  # 事象の通知は廃止（未検証）
     lines.append(f"【{e['state']}】{e['date']} {e['title']}\n影響：{e.get('impact', '')[:80]}\n出典：{e.get('source', '')}")
 
 log = {"checked": cur.get("updatedAt"), "sent": False, "items": len(lines)}
 if lines and TOPIC:
-    title = f"ロジックツリー：段階{cur['phase']} {cur.get('phaseName', '')}"
+    title = "2008型（信用の伝播）の項目が変化"
     body = "\n\n".join(lines[:8])
     q = urllib.parse.urlencode({"title": title, "click": LINK})
     for k in range(3):

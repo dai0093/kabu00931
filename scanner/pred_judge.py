@@ -93,7 +93,7 @@ out["src"]["Tool"]={**state(T),"items":T}
 prev=json.load(open("data/pred_judge.json"))["src"] if os.path.exists("data/pred_judge.json") else {}
 TOP=os.environ.get("NTFY_TOPIC")
 for k,v in out["src"].items():
-    if v["state"]=="低" and (prev.get(k) or {}).get("state")!="低" and TOP:
+    if k=="Tool" and v["state"]=="低" and (prev.get(k) or {}).get("state")!="低" and TOP:
         nm={"資料":"取り込み資料のシナリオ・日程","Tool":"Toolの株価予測"}[k]
         q=urllib.parse.urlencode({"title":f"【信頼性 低】{nm}が3回続けてハズレ","priority":"3","click":"https://dai0093.github.io/kabu00931/signals.html"})
         try: urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{TOP}?{q}",data=f"判定の並び（古い順）：{v['seq']}\nこの予測は参考にしないでください。判定は画面の各項目に表示しています。".encode(),method="POST"),timeout=30)
