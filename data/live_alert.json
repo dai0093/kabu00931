@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T22:03+09:00",
+ "at": "2026-12-16T22:07+09:00",
  "date": "2026-12-16",
  "alerts": [
   {
@@ -758,6 +758,10 @@
   ],
   [
    "news",
+   "nvidiastockfalls51frompeakasch"
+  ],
+  [
+   "news",
    "nvidiarevenueforecast2027guida"
   ],
   [
@@ -857,6 +861,12 @@
    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lNG55bXRGNm5YOXFIUzY3U0xtTXExdUo2R2trTFdEWmZCRjRwcWRTOTBPTEpRTVNkWTl1T3dXbGVoVXpDUlZKQU54RmpfZHBMdlppcmNNdnFBUlRicGwwdWVsVFltQ2Vxa2VsMDliNTIzSE0tZ3dz?oc=5",
    4,
    "12/16 22:03"
+  ],
+  [
+   "Nvidia Stock Falls 51% From Peak as China Chip Scrutiny Deepens - The Market Periodical",
+   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNXy11eE11TGpJS0JtenFhQXlTLWIzNzZINklrWldiMW5KWEc4YW9QaDByYjlva0Ftd0k0dDBKU3ZQR3l0aUwzdDhrQ0pMY2N2YXd4d2g4SnVUclpDMk0wNi1jSjFiR19sQ3NJSkVfczlLaXJLM3ltZ0Z5SnY5eDk0VmJWamhLdlZlX0JBai1ObFVOaEphMk1OMVJ1Wlc5LXVzV29rdVg1Y1F0Nm5KU3Jzdkc3ZmFlYkJRNW1r?oc=5",
+   1,
+   "12/16 22:07"
   ]
  ],
  "avg_fh": null,
