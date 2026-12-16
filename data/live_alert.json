@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T22:00+09:00",
+ "at": "2026-12-16T22:03+09:00",
  "date": "2026-12-16",
  "alerts": [
   {
@@ -135,6 +135,10 @@
   [
    "news",
    "aiinfrastructurebuildoutmights"
+  ],
+  [
+   "news",
+   "drampricesseenpeakingin2027ami"
   ],
   [
    "news",
@@ -847,6 +851,12 @@
    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMGVVM09JTGFlVUhKcmxHa1ZfRkgxbUd3SFA1dHd0bFFOU0ktWk1QcE9SQ0JmYl9zTlgxdWZ4MmtDTi1oWEViLWtSQ2MzV3NFaG0yUnpwV1lEanliOEtiOXF6ZnZUUEY0TGFqZVRrenhQOTl4VFlJLXBIal9HLUo1akhQUDkxWmhLMGxnMDdHZklxYk1YZTdHRGFMc08xOWtYbGV6SUNlSUVRRXMzY2lRdEQ3OGRjZlNGdzczUC1JRkwyemoxM2hDSnZHWjRXWXBLREhHZlpERUFyREdr0gHiAUFVX3lxTE40NS10M2VIUEVEZ1lUeTFsQmxqZmxNeHpWUzJvWjdGbmtyckd1VFJTQVpqMmRjZW00ZjRYdFZGRFdmQVNyNnpEbVZ5NDUtUk9yLTRsZ1dLekhrc1RHc0lndmp6ZE0zX3AxbGEzY01uQ0dseTZoQ1ZhaTJTTE1wWktOSVdiWjh0cVRiNUNhZFhHanhhdkl4UUM0UHdDOHlnSFlpSkNNVjNQWFo2OXlaYUZQYW56bWF5OV83SmxfYlBFM1dmZ29saUtwWWhfOGtXdXkwVkkteWVrRGE5ZFpBWXluZXc?oc=5",
    12,
    "12/16 21:45"
+  ],
+  [
+   "DRAM prices seen peaking in 2027 amid high interest rates, surging output - KED Global",
+   "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lNG55bXRGNm5YOXFIUzY3U0xtTXExdUo2R2trTFdEWmZCRjRwcWRTOTBPTEpRTVNkWTl1T3dXbGVoVXpDUlZKQU54RmpfZHBMdlppcmNNdnFBUlRicGwwdWVsVFltQ2Vxa2VsMDliNTIzSE0tZ3dz?oc=5",
+   4,
+   "12/16 22:03"
   ]
  ],
  "avg_fh": null,
