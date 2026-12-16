@@ -9,6 +9,7 @@ MAX_POSITIONS = 5          # 同時保有の上限
 MAX_PER_POSITION = CAPITAL / MAX_POSITIONS  # 1銘柄あたりの投入上限 = 140万円
 LOT = 100                  # 100株単位
 STOP_ATR = 2.0             # 損切り = 買値 − 2×ATR
+MAX_STOP = 0.08            # 損切りの最大幅（出口エンジン exits.py と同じ）
 TARGET_ATR = 3.0           # 利確 = 買値 + 3×ATR
 MAX_HOLD = 20              # 最長保有（営業日）。超えたら終値で手仕舞い
 MIN_TURNOVER = 1e9         # 20日平均売買代金 10億円以上（流動性フィルタ）
@@ -47,7 +48,8 @@ def is_signal(d: pd.DataFrame, i: int) -> bool:
 def plan(close: float, atr: float, target_atr: float = TARGET_ATR):
     """指値・損切り・利確・株数を計算する。株数0なら見送り。"""
     entry = round(close)
-    stop = round(close - STOP_ATR * atr)
+    # 損切り＝買値−2ATR、ただし最大−8%（出口エンジンと同じ1つの規則。検証122：最悪5%が−10.6%→−8.3%、平均は−0.26pt）
+    stop = round(max(close - STOP_ATR * atr, close * (1 - MAX_STOP)))
     target = round(close + target_atr * atr)
     risk_per_share = entry - stop
     if risk_per_share <= 0:

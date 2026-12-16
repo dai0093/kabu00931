@@ -989,14 +989,14 @@ window.renderAIC=()=>{try{const el=document.getElementById('aic');if(!el||!AIC){
  const y=v=>Math.round(v).toLocaleString('ja-JP')+'円',md=d=>(+d.slice(5,7))+'/'+(+d.slice(8,10)),pc=v=>(v*100).toFixed(0)+'%';
  const nm={T1:'定理1',T2:'定理2',T3a:'定理3a',T3b:'定理3b',T4:'定理4'};
  async function upd(){let J;try{const r=await fetch('data/swings.json?'+Date.now());if(!r.ok)throw 0;J=await r.json()}catch(e){if(!el.innerHTML)el.innerHTML='<div class="ttl"><span class="nm">振幅の定理</span></div><div class="note">データ取得待ち</div>';return}
-  const C=J.claims||{},cf=k=>C[k]?C[k].all.conf:.5;
+  const C=J.claims||{},cf=k=>C[k]?C[k].all.conf:.5,OK=k=>cf(k)>=0.6;/* 信頼度6割未満の定理は表示しない（2026-12-16：信頼性の低いロジックは削除） */
   const conf=k=>{const c=C[k];if(!c)return'';const a=c.all;return `<div style="border-top:1px solid var(--line);padding:10px 0">
     <div class="row" style="border:0"><span style="font-weight:700">${c.name}</span><b style="font-size:20px">${pc(a.conf)}</b></div>
     <div class="note">的中 ${a.s}/${a.n}件 → (${a.s}＋1)÷(${a.n}＋2)＝${pc(a.conf)}</div>
     <div class="note">うち定理を作るとき見ていない銘柄：${c.other.s}/${c.other.n}件　本番（${md(J.start)}〜）：${c.live.s}/${c.live.n}件</div></div>`};
   const card=s=>{const g=s.leg||{};let body='';
    if(g.why){body=`<div class="note">山 ${y(g.from)}（${md(g.fromd)}）からの下げ。終値 ${y(s.close)}、前の谷 ${y(g.low)}（割ると新安値）。${g.why}</div>`}
-   else if(g.lv){const lv=g.lv,kc=g.k_close,col=kc>0.65?'#ff6b6b':kc>=0.49?'#f0c060':'var(--good)';
+   else if(g.lv&&(OK('T3a')||OK('T3b'))){const lv=g.lv,kc=g.k_close,col=kc>0.65?'#ff6b6b':kc>=0.49?'#f0c060':'var(--good)';
     body=`<div class="note">戻りの山 ${y(g.from)}（${md(g.fromd)}）からの押し</div>
      <div class="row" style="border:0"><span>押し0.49</span><b>${y(lv['0.49'])}</b></div>
      <div class="row" style="border:0"><span>押し0.57（下げ止まりの候補）</span><b style="font-size:18px">${y(lv['0.57'])}</b></div>
@@ -1004,17 +1004,18 @@ window.renderAIC=()=>{try{const el=document.getElementById('aic');if(!el||!AIC){
      <div class="row" style="border:0"><span>前の谷（割ると新安値）</span><b>${y(lv['1.0'])}</b></div>
      <div style="color:${col};font-size:14px;font-weight:700">終値 ${y(s.close)}　押し k＝${kc.toFixed(2)}</div>
      <details data-c="${s.code}" ${open[s.code]?'open':''}><summary class="note" style="cursor:pointer">計算を見る</summary><div class="note">戻り幅 U＝ln(${y(g.from)}÷${y(g.low)})＝${g.U.toFixed(4)}<br>押し0.57の線＝${y(g.from)}×e^(−0.57×${g.U.toFixed(4)})＝${y(lv['0.57'])}<br>押し0.65の線＝${y(g.from)}×e^(−0.65×${g.U.toFixed(4)})＝${y(lv['0.65'])}<br>今の k＝ln(${y(g.from)}÷${y(s.close)})÷${g.U.toFixed(4)}＝${kc.toFixed(3)}</div></details>`}
-   else if(g.D!=null){body=`<div class="note">谷 ${y(g.from)}（${md(g.fromd)}）からの戻り。下げ幅 D＝ln(${y(g.high)}÷${y(g.from)})＝${g.D.toFixed(4)}、今の戻り率 ${g.rho_now.toFixed(2)}</div>`}
-   const pend=(s.pending||[]).map(p=>`<div class="row" style="border:0"><span>${nm[p.k]}（${md(p.fix)}に固定）</span><b>信頼度 ${pc(cf(p.k))}</b></div><div class="note">${p.k==='T3b'?'押しの底が '+p.note+' に収まる':p.k==='T3a'?y(p.lvl)+' を割らずに止まる':p.k==='T1'||p.k==='T4'?y(p.lvl)+' を超えない':y(p.lvl)+' を超えない（戻りの上限）'}</div>`).join('');
-   const done=(s.done||[]).map(p=>`<div class="row" style="border:0"><span>${nm[p.k]}（この局面）</span><b style="color:${p.res==='hit'?'var(--good)':'#ff6b6b'}">${md(p.rd)} ${p.res==='hit'?'的中':'外れ'}</b></div>`).join('');
+   else if(g.D!=null&&OK('T2')){body=`<div class="note">谷 ${y(g.from)}（${md(g.fromd)}）からの戻り。下げ幅 D＝ln(${y(g.high)}÷${y(g.from)})＝${g.D.toFixed(4)}、今の戻り率 ${g.rho_now.toFixed(2)}</div>`}
+   const pend=(s.pending||[]).filter(p=>OK(p.k)).map(p=>`<div class="row" style="border:0"><span>${nm[p.k]}（${md(p.fix)}に固定）</span><b>信頼度 ${pc(cf(p.k))}</b></div><div class="note">${p.k==='T3b'?'押しの底が '+p.note+' に収まる':p.k==='T3a'?y(p.lvl)+' を割らずに止まる':p.k==='T1'||p.k==='T4'?y(p.lvl)+' を超えない':y(p.lvl)+' を超えない（戻りの上限）'}</div>`).join('');
+   const done=(s.done||[]).filter(p=>OK(p.k)).map(p=>`<div class="row" style="border:0"><span>${nm[p.k]}（この局面）</span><b style="color:${p.res==='hit'?'var(--good)':'#ff6b6b'}">${md(p.rd)} ${p.res==='hit'?'的中':'外れ'}</b></div>`).join('');
    return `<div style="border-top:1px solid var(--line);padding:12px 0"><div style="font-size:17px;font-weight:700">${s.name}<span class="note">　${s.phase||''}</span></div>${body}
     ${pend?`<div style="margin-top:6px;font-weight:700;font-size:14px">判定待ちの予測</div>${pend}`:'<div class="note">いま判定待ちの予測はありません</div>'}${done}</div>`};
-  const L=(J.live||[]).filter(x=>x.res).slice(-6).reverse();
+  const L=(J.live||[]).filter(x=>x.res&&OK(x.k)).slice(-6).reverse();
   el.innerHTML=`<div class="ttl"><span class="nm">振幅の定理（${md(J.stocks&&J.stocks[0]?J.stocks[0].date:J.updatedAt)}）</span></div>
    <div class="note">見立てはバブル崩壊のままです。線は「下げが一旦止まりやすい所」と「戻りの上限」の目安で、買いの合図ではありません。山・谷はその日の値から機械的に決めています（${(J.th*100).toFixed(0)}%逆に動いたら確定）。</div>
    ${(J.stocks||[]).map(card).join('')}
    <div style="border-top:1px solid var(--line);padding-top:12px;font-weight:700">定理ごとの信頼度</div>
-   ${Object.keys(C).map(conf).join('')}
+   ${Object.keys(C).filter(OK).map(conf).join('')}
+   ${Object.keys(C).filter(k=>!OK(k)).length?`<div class="note">信頼度6割未満のため表示しない定理：${Object.keys(C).filter(k=>!OK(k)).map(k=>nm[k]+' '+pc(cf(k))).join('、')}</div>`:''}
    <details data-c="log" ${open.log?'open':''}><summary style="cursor:pointer;padding:10px 0;font-weight:700">本番の採点記録</summary>${L.length?L.map(x=>`<div class="row" style="border:0"><span>${md(x.rd)} ${x.c} ${nm[x.k]}</span><b style="color:${x.res==='hit'?'var(--good)':'#ff6b6b'}">${x.res==='hit'?'的中':'外れ'}</b></div>`).join(''):'<div class="note">本番の採点はこれからです</div>'}</details>
    ${(J.errors||[]).map(e=>`<div class="note" style="color:#ffb84d">・${e}</div>`).join('')}
    <div class="note">更新 ${J.updatedAt.slice(5,16).replace('T',' ')}（引け後に採点）</div>`;

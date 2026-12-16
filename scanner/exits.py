@@ -26,11 +26,12 @@ JST = timezone(timedelta(hours=9))
 ENC = "data/exits.enc"
 TRAIL = 0.04          # 高値からの下落幅
 LIMIT_K = 0.995       # 目標の0.5%下に指値
-ATR_STOP = 2.0
+ATR_STOP = _SA
 ATR_TGT = 3.0
 MAX_RESEND = 4
 FAIL_K = 0.98         # ブレイク失敗＝指値の2%下を割る（同じ足のヒゲだけで売らない。検証11/11で6,609円売り→高値6,985円を逃したため）
-STOP_CAP = 0.92      # 損切りは最大−8%（ATR×2だとイビデンで−29%になったため）
+from core import MAX_STOP, STOP_ATR as _SA
+STOP_CAP = 1 - MAX_STOP  # 損切りは最大−8%（買いの通知 core.plan と同じ1つの規則）
 CLICK = "https://dai0093.github.io/kabu00931/signals.html#exits"
 
 
