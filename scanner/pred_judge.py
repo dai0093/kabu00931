@@ -48,7 +48,8 @@ def judge_ck(c):
     if m>c["hi"]: return {"res":"待ち","note":f"今のところ最安 {f(m)}（幅より上＝このままならハズレ）"}
     return {"res":"待ち","note":f"今のところ最安 {f(m)}（幅の中）"}
 def state(items):
-    j=[x for x in items if x["res"] in("当たり","ハズレ")];j.sort(key=lambda x:x["when"])
+    # 検証125：幅（ヒストグラム・σ）は向きを当てる予測ではない。90%幅は90%入るのが当然なので、信頼性の判定に数えない
+    j=[x for x in items if x["res"] in("当たり","ハズレ") and not x.get("band")];j.sort(key=lambda x:x["when"])
     seq="".join("○" if x["res"]=="当たり" else "×" for x in j)
     run=0
     for x in reversed(j):
@@ -86,19 +87,19 @@ for p in L["tool"]:
     if len(fut)<20: r={"res":"待ち","note":f"{len(fut)}/20営業日（幅 {f(p['lo'])}〜{f(p['hi'])}）"}
     else:
         v=fut[-1][1];r={"res":"当たり" if p["lo"]<=v<=p["hi"] else "ハズレ","when":fut[-1][0],"note":f"20営業日後 {f(v)}（幅 {f(p['lo'])}〜{f(p['hi'])}）"}
-    T.append({"d":p["d"],"claim":"日経 20営業日後が5〜95%の幅（新方式）",**r})
+    T.append({"d":p["d"],"claim":"日経 20営業日後が5〜95%の幅（新方式）","band":True,**r})
 for p in L.get("fixed",[]):  # 日付を決めた予測（検証119など）：期日の終値が幅に入ったか
     ss=ser(p["ix"]);v=[x for x in ss if x[0]==p["due"]]
     if not v: r={"res":"待ち","note":f"期日 {p['due'][5:].replace('-','/')}（幅 {f(p['lo'])}〜{f(p['hi'])}、中央 {f(p['mid'])}）"}
     else:
         x=v[0][1];r={"res":"当たり" if p["lo"]<=x<=p["hi"] else "ハズレ","when":p["due"],"note":f"実績 {f(x)}（幅 {f(p['lo'])}〜{f(p['hi'])}、50%の幅{'に入った' if p['lo50']<=x<=p['hi50'] else 'の外'}）"}
-    T.append({"d":p["d"],"claim":p["claim"],**r})
+    T.append({"d":p["d"],"claim":p["claim"],"band":True,**r})
 for p in L.get("paths",[]):  # 1日ごとの幅（検証124）：期間の終わりに、幅に入った日数で判定
     ss=dict(ser(p["ix"]));ks=sorted(p["days"]);got=[k for k in ks if k in ss];ins=sum(1 for k in got if p["days"][k][0]<=ss[k]<=p["days"][k][1])
     need=len(ks)-2
     if len(got)<len(ks): r={"res":"待ち","note":f"{len(got)}/{len(ks)}日経過・90%幅に入った日 {ins}"}
     else: r={"res":"当たり" if ins>=need else "ハズレ","when":ks[-1],"note":f"90%幅に入った日 {ins}/{len(ks)}（{need}日以上で当たり）"}
-    T.append({"d":p["d"],"claim":p["claim"],**r})
+    T.append({"d":p["d"],"claim":p["claim"],"band":True,**r})
 json.dump(L,open("data/pred_ledger.json","w"),ensure_ascii=False,indent=1)
 out["src"]["Tool"]={**state(T),"items":T}
 # 低になった時だけ通知
