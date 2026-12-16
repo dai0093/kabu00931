@@ -174,6 +174,9 @@ def perf(xs):
         else: break
     return {"n":len(j),"hit":sum(x["res"]=="当たり" for x in j),"miss_run":run,"seq":"".join("○" if x["res"]=="当たり" else "×" for x in j[-20:])}
 dec=[x for x in L["items"] if x.get("decl")];L["perf"]={"言い切り":perf(dec),"参考も含む全部":perf(L["items"])}
+# 予測ごと（銘柄×寄り／終値）の並び。3回続けてハズレはこの単位で数える（検証129と同じ）
+L["perf_by"]={f"{nm}・{k}":perf([x for x in dec if x["nm"]==nm and x["kind"]==k]) for nm,(t,ks) in ADOPT.items() for k in ks}
+L["perf"]["言い切り"]["miss_run"]=max([v["miss_run"] for v in L["perf_by"].values()] or [0])
 L["updatedAt"]=NOW.isoformat(timespec="minutes");L["us_last"]=str(us_last);L["next"]=str(target)
 L["rule"]="前夜の米国の終値から、東京の寄り（前日終値→始値）と終値（前日終値→終値）の向きを毎朝固定。言い切り＝予測の強さが直近250日の上位30%。場中の向きは予測出来ない（検証129）ので出さない"
 json.dump(L,open(path,"w"),ensure_ascii=False,indent=1)

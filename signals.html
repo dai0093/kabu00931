@@ -1033,7 +1033,8 @@ fetch('data/nextday.json?'+Date.now()).then(r=>r.json()).then(N=>{const e=docume
  e.innerHTML=`<div class="ttl"><span class="nm">${md(last)}の向き（${cur[0]?cur[0].made.slice(11,16):''}に固定）</span></div>
  <div class="note">前夜の米国の終値から出した予測です。「言い切り」だけを答え合わせに数えます。場中（寄り→引け）の向きは予測出来ないので出しません（検証129）。</div>
  ${cur.map(x=>`<div class="row"><span>${x.nm}・${x.kind}<br><span class="note">${x.decl?'言い切り':'参考（弱い）'}・指標 ${x.feat}</span></span><b class="${x.dir==='上'?'up':'dn'}">${x.dir}${x.res?`<br><span class="note">${x.res==='当たり'?'予測出来た':x.res==='ハズレ'?'予測出来なかった':x.res}（実績 ${x.act>0?'+':''}${x.act}%）</span>`:''}</b></div>`).join('')}
- <div class="note" style="margin-top:8px">言い切りの成績：${P.hit}/${P.n} 当たり・続けてハズレ ${P.miss_run}回${P.miss_run>=2?'（あと1回で信頼性「低」）':''}<br>並び（古い順）：${P.seq||'まだなし'}</div>
+ <div class="note" style="margin-top:8px">言い切りの成績：${P.hit}/${P.n} 当たり。続けてハズレは予測ごと（銘柄×寄り／終値）に数え、最も多いもので ${P.miss_run}回${P.miss_run>=2?'（あと1回で信頼性「低」）':''}</div>
+ ${Object.entries(N.perf_by||{}).filter(([k,v])=>v.n).map(([k,v])=>`<div class="row"><span class="note">${k}</span><b class="note${v.miss_run>=2?' dn':''}">${v.seq}</b></div>`).join('')}
  ${old.map(x=>`<div class="row"><span class="note">${md(x.d)} ${x.nm}・${x.kind} ${x.dir}</span><b class="note">${x.res==='当たり'?'予測出来た':'予測出来なかった'}（${x.act>0?'+':''}${x.act}%）</b></div>`).join('')}`;}).catch(()=>{});
 </script>
 </body>

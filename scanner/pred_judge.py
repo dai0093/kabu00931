@@ -108,8 +108,12 @@ if os.path.exists("data/nextday.json"):
     for x in N.get("items",[]):
         if not x.get("decl"): continue
         r={"res":x["res"],"when":x["d"],"note":f"予測 {x['dir']}（{x['p']:+.2f}%）／実績 {x['act']:+.2f}%"} if x.get("res") in("当たり","ハズレ") else {"res":"待ち","note":f"予測 {x['dir']}（{x['p']:+.2f}%）"}
-        NI.append({"d":x["d"],"claim":f"{x['nm']} {x['kind']}の向き（{x['d'][5:].replace('-','/')}）",**r})
-    out["src"]["翌日の向き"]={**state(NI),"items":NI}
+        NI.append({"d":x["d"],"g":f"{x['nm']}・{x['kind']}","claim":f"{x['nm']} {x['kind']}の向き（{x['d'][5:].replace('-','/')}）",**r})
+    # 検証129と同じく、予測ごと（銘柄×寄り／終値）に並べて数える。同じ日の別銘柄は同じ米国の動きで一緒に外れるので、混ぜて数えない
+    G={};[G.setdefault(x["g"],[]).append(x) for x in NI]
+    GS={k:state(v) for k,v in G.items()};worst=max(GS.values(),key=lambda v:v["miss_run"]) if GS else state([])
+    allst=state(NI);allst.update(state="低" if any(v["state"]=="低" for v in GS.values()) else allst["state"],miss_run=worst["miss_run"],seq=worst["seq"])
+    out["src"]["翌日の向き"]={**allst,"items":NI,"groups":GS}
 # 低になった時だけ通知
 prev=json.load(open("data/pred_judge.json"))["src"] if os.path.exists("data/pred_judge.json") else {}
 TOP=os.environ.get("NTFY_TOPIC")
