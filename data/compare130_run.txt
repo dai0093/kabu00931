@@ -1,39 +1,74 @@
-/home/runner/work/kabu00931/kabu00931/scanner/nextday.py:116: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
-  X["dow"]=idx.dayofweek;X["dec"]=(idx.month==12).astype(float)
-/home/runner/work/kabu00931/kabu00931/scanner/nextday.py:116: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
-  X["dow"]=idx.dayofweek;X["dec"]=(idx.month==12).astype(float)
-/home/runner/work/kabu00931/kabu00931/scanner/nextday.py:116: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
-  X["dow"]=idx.dayofweek;X["dec"]=(idx.month==12).astype(float)
-/home/runner/work/kabu00931/kabu00931/scanner/nextday.py:116: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
-  X["dow"]=idx.dayofweek;X["dec"]=(idx.month==12).astype(float)
-/home/runner/work/kabu00931/kabu00931/scanner/nextday.py:116: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
-  X["dow"]=idx.dayofweek;X["dec"]=(idx.month==12).astype(float)
-/home/runner/work/kabu00931/kabu00931/scanner/nextday.py:116: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
-  X["dow"]=idx.dayofweek;X["dec"]=(idx.month==12).astype(float)
+30分足で補った ^GSPC 2026-12-15 6893.76
+30分足で補った ^NDX 2026-12-15 25728.21
+30分足で補った ^DJI 2026-12-15 47718.89
+30分足で補った ^SOX 2026-12-15 8839.58
+30分足で補った ^RUT 2026-12-15 2585.08
+30分足で補った SMH 2026-12-15 409.45
+30分足で補った NVDA 2026-12-15 119.13
+30分足で補った AVGO 2026-12-15 349.88
+30分足で補った ORCL 2026-12-15 108.36
+30分足で補った MU 2026-12-15 743.75
+30分足で補った AMD 2026-12-15 415.59
+30分足で補った TSM 2026-12-15 317.38
+30分足で補った ASML 2026-12-15 1271.9
+30分足で補った MSFT 2026-12-15 422.31
+30分足で補った META 2026-12-15 657.82
+30分足で補った AMZN 2026-12-15 250.86
+30分足で補った GOOGL 2026-12-15 262.4
+30分足で補った HYG 2026-12-15 76.07
+30分足で補った LQD 2026-12-15 104.05
+30分足で補った KRE 2026-12-15 60.24
+30分足で補った XLF 2026-12-15 52.83
+30分足で補った TLT 2026-12-15 82.33
+30分足で補った DX-Y.NYB 2026-12-15 105.74
 日経：公式CSV 965 日（ 2023-01-04 〜 2026-12-15 ）でYahooを置き換え
 米国の最新の引け 2026-12-15 ／東京の最新 2026-12-15 ／予測する日 2026-12-16 ／今 12-16 06:40
-予測 2026-12-16 日経平均 寄り 上 +0.05% 参考 GSPC_z1
-予測 2026-12-16 日経平均 終値 上 +0.06% 参考 GSPC_z1
-予測 2026-12-16 イビデン 寄り 下 -1.84% 言い切り SOX_r1
-予測 2026-12-16 アドバンテスト 寄り 上 +0.13% 参考 SMH_r1
-予測 2026-12-16 東エレク 寄り 上 +0.12% 参考 SMH_r1
-予測 2026-12-16 東エレク 終値 上 +0.15% 参考 sox_spx1
-予測 2026-12-16 SBG 寄り 下 -1.68% 言い切り SOX_r1
-予測 2026-12-16 SBG 終値 下 -1.53% 参考 SOX_r1
-予測 2026-12-16 フジクラ 寄り 下 -1.52% 言い切り SOX_r1
+予測 2026-12-16 日経平均 寄り 下 -0.43% 参考 GSPC_z1
+予測 2026-12-16 日経平均 終値 下 -0.56% 言い切り GSPC_z1
+予測 2026-12-16 イビデン 寄り 下 -0.27% 参考 SOX_r1
+予測 2026-12-16 アドバンテスト 寄り 下 -0.91% 参考 SMH_r1
+予測 2026-12-16 東エレク 寄り 下 -0.84% 参考 SMH_r1
+予測 2026-12-16 東エレク 終値 上 +0.72% 参考 sox_spx1
+予測 2026-12-16 SBG 寄り 下 -0.28% 参考 SOX_r1
+予測 2026-12-16 SBG 終値 下 -0.22% 参考 SOX_r1
+予測 2026-12-16 フジクラ 寄り 下 -0.20% 参考 SOX_r1
 成績 {'言い切り': {'n': 0, 'hit': 0, 'miss_run': 0, 'seq': ''}, '参考も含む全部': {'n': 0, 'hit': 0, 'miss_run': 0, 'seq': ''}}
+30分足で補った ^GSPC 2026-12-15 6893.76
+30分足で補った ^NDX 2026-12-15 25728.21
+30分足で補った ^DJI 2026-12-15 47718.89
+30分足で補った ^SOX 2026-12-15 8839.58
+30分足で補った ^RUT 2026-12-15 2585.08
+30分足で補った SMH 2026-12-15 409.45
+30分足で補った NVDA 2026-12-15 119.13
+30分足で補った AVGO 2026-12-15 349.88
+30分足で補った ORCL 2026-12-15 108.36
+30分足で補った MU 2026-12-15 743.75
+30分足で補った AMD 2026-12-15 415.59
+30分足で補った TSM 2026-12-15 317.38
+30分足で補った ASML 2026-12-15 1271.9
+30分足で補った MSFT 2026-12-15 422.31
+30分足で補った META 2026-12-15 657.82
+30分足で補った AMZN 2026-12-15 250.86
+30分足で補った GOOGL 2026-12-15 262.4
+30分足で補った HYG 2026-12-15 76.07
+30分足で補った LQD 2026-12-15 104.05
+30分足で補った KRE 2026-12-15 60.24
+30分足で補った XLF 2026-12-15 52.83
+30分足で補った TLT 2026-12-15 82.33
+30分足で補った ^VIX 2026-12-15 25.4
+米国の最新の引けが無い： ['^TNX', '^FVX', '^IRX']
 日経：公式CSV 965 日（ 2023-01-04 〜 2026-12-15 ）でYahooを置き換え
-米国の最新の引け 2026-12-15 ／東京の最新 2026-12-16 ／予測する日 2026-12-16 ／今 12-16 14:58
-成績 {'言い切り': {'n': 3, 'hit': 2, 'miss_run': 0, 'seq': '○×○'}, '参考も含む全部': {'n': 6, 'hit': 2, 'miss_run': 0, 'seq': '×○×××○'}}
-日経平均 寄り 上 0.05 参考 GSPC_z1 None 0.44 -1.22 ハズレ
-日経平均 終値 上 0.06 参考 GSPC_z1 None 0.54 None None
-イビデン 寄り 下 -1.84 言い切り SOX_r1 -0.0307 1.8 -2.59 当たり
-アドバンテスト 寄り 上 0.13 参考 SMH_r1 None 1.99 -4.02 ハズレ
-東エレク 寄り 上 0.12 参考 SMH_r1 None 1.85 -0.82 ハズレ
-東エレク 終値 上 0.15 参考 sox_spx1 None 1.9 None None
-SBG 寄り 下 -1.68 言い切り SOX_r1 -0.0307 1.43 0.8 ハズレ
-SBG 終値 下 -1.53 参考 SOX_r1 -0.0307 1.55 None None
-フジクラ 寄り 下 -1.52 言い切り SOX_r1 -0.0307 1.22 -1.98 当たり
+米国の最新の引け 2026-12-15 ／東京の最新 2026-12-16 ／予測する日 2026-12-16 ／今 12-16 15:00
+成績 {'言い切り': {'n': 0, 'hit': 0, 'miss_run': 0, 'seq': ''}, '参考も含む全部': {'n': 6, 'hit': 5, 'miss_run': 0, 'seq': '○○○○×○'}}
+日経平均 寄り 下 -0.43 参考 GSPC_z1 -0.9794 0.44 -1.22 当たり
+日経平均 終値 下 -0.56 言い切り GSPC_z1 -0.9794 0.54 None None
+イビデン 寄り 下 -0.27 参考 SOX_r1 -0.0052 1.8 -2.59 当たり
+アドバンテスト 寄り 下 -0.91 参考 SMH_r1 -0.0131 1.99 -4.02 当たり
+東エレク 寄り 下 -0.84 参考 SMH_r1 -0.0131 1.85 -0.82 当たり
+東エレク 終値 上 0.72 参考 sox_spx1 0.0078 1.9 None None
+SBG 寄り 下 -0.28 参考 SOX_r1 -0.0052 1.43 0.8 ハズレ
+SBG 終値 下 -0.22 参考 SOX_r1 -0.0052 1.55 None None
+フジクラ 寄り 下 -0.2 参考 SOX_r1 -0.0052 1.22 -1.98 当たり
 ^GSPC [('2026-12-09', 7258.1), ('2026-12-10', 7046.6), ('2026-12-11', 7066.2), ('2026-12-14', 6984.6), ('2026-12-15', nan)]
 ^SOX [('2026-12-08', 8933.8), ('2026-12-09', 9228.1), ('2026-12-10', 8795.0), ('2026-12-11', 9167.8), ('2026-12-14', 8886.1)]
 ^NDX [('2026-12-09', 26852.4), ('2026-12-10', 25980.1), ('2026-12-11', 26312.8), ('2026-12-14', 25951.6), ('2026-12-15', nan)]
