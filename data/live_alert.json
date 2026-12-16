@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T00:29+09:00",
+ "at": "2026-12-17T00:32+09:00",
  "date": "2026-12-17",
  "alerts": [],
  "stocks": [],
@@ -103,6 +103,10 @@
   [
    "news",
    "daxfalls066atmiddayasaiconcern"
+  ],
+  [
+   "news",
+   "economists2027outlookflagsaibu"
   ],
   [
    "news",
@@ -379,6 +383,10 @@
   [
    "news",
    "nvidiastockfallsbelowhalfitsre"
+  ],
+  [
+   "news",
+   "aiinvestmentnearlydoubledthisy"
   ],
   [
    "news",
@@ -830,6 +838,10 @@
   ],
   [
    "news",
+   "nasdaq100nvidiaandmicronleadte"
+  ],
+  [
+   "news",
    "xiaomisratingoutlookcuttostabl"
   ],
   [
@@ -838,24 +850,6 @@
   ]
  ],
  "night": [
-  [
-   "Server DDR5 Memory Spot Prices Have Plummeted By Nearly 40% From Their Peak, But PC Gamers Are Still Waiting For Cheaper RAM - Wccftech",
-   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMGVVM09JTGFlVUhKcmxHa1ZfRkgxbUd3SFA1dHd0bFFOU0ktWk1QcE9SQ0JmYl9zTlgxdWZ4MmtDTi1oWEViLWtSQ2MzV3NFaG0yUnpwV1lEanliOEtiOXF6ZnZUUEY0TGFqZVRrenhQOTl4VFlJLXBIal9HLUo1akhQUDkxWmhLMGxnMDdHZklxYk1YZTdHRGFMc08xOWtYbGV6SUNlSUVRRXMzY2lRdEQ3OGRjZlNGdzczUC1JRkwyemoxM2hDSnZHWjRXWXBLREhHZlpERUFyREdr0gHiAUFVX3lxTE40NS10M2VIUEVEZ1lUeTFsQmxqZmxNeHpWUzJvWjdGbmtyckd1VFJTQVpqMmRjZW00ZjRYdFZGRFdmQVNyNnpEbVZ5NDUtUk9yLTRsZ1dLekhrc1RHc0lndmp6ZE0zX3AxbGEzY01uQ0dseTZoQ1ZhaTJTTE1wWktOSVdiWjh0cVRiNUNhZFhHanhhdkl4UUM0UHdDOHlnSFlpSkNNVjNQWFo2OXlaYUZQYW56bWF5OV83SmxfYlBFM1dmZ29saUtwWWhfOGtXdXkwVkkteWVrRGE5ZFpBWXluZXc?oc=5",
-   12,
-   "12/16 21:45"
-  ],
-  [
-   "DRAM prices seen peaking in 2027 amid high interest rates, surging output - KED Global",
-   "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lNG55bXRGNm5YOXFIUzY3U0xtTXExdUo2R2trTFdEWmZCRjRwcWRTOTBPTEpRTVNkWTl1T3dXbGVoVXpDUlZKQU54RmpfZHBMdlppcmNNdnFBUlRicGwwdWVsVFltQ2Vxa2VsMDliNTIzSE0tZ3dz?oc=5",
-   4,
-   "12/16 22:03"
-  ],
-  [
-   "Nvidia Stock Falls 51% From Peak as China Chip Scrutiny Deepens - The Market Periodical",
-   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNXy11eE11TGpJS0JtenFhQXlTLWIzNzZINklrWldiMW5KWEc4YW9QaDByYjlva0Ftd0k0dDBKU3ZQR3l0aUwzdDhrQ0pMY2N2YXd4d2g4SnVUclpDMk0wNi1jSjFiR19sQ3NJSkVfczlLaXJLM3ltZ0Z5SnY5eDk0VmJWamhLdlZlX0JBai1ObFVOaEphMk1OMVJ1Wlc5LXVzV29rdVg1Y1F0Nm5KU3Jzdkc3ZmFlYkJRNW1r?oc=5",
-   1,
-   "12/16 22:07"
-  ],
   [
    "Jensen Huang Salary Cut to $1: Nvidia Filing Details Megaspeed Probe, Export Control Risks and AI Financing Exposure - www.mltzm.com",
    "https://news.google.com/rss/articles/CBMiREFVX3lxTFBsQXV3Q0RBWTdBSE9tVEFKdmpvTE1SekpOYWxybXMzMWVxZVNSWnNVV3psU2NsMkhveVlIYnhwMFc1OVRs?oc=5",
@@ -957,6 +951,24 @@
    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aLWhTaHY1ZXV2eFpkQ1NjQzlMcWdJNEJ0WWZDa0tuT21RSHViOWxqMDJUa3NfWkI5eFh1QWpFUWNLTndBWnlHbEluWXpFUEp2dmRIVjA5R09IRFJSNFJKZXZwUlFYbUZs?oc=5",
    2,
    "12/17 00:22"
+  ],
+  [
+   "AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027 - Morningstar",
+   "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVkhZOURIZUNUb1I0eHF5MHM0SDdNVW1UeVhJR240bTlObzYzWHZOLU9lclJISWoySWpKNGxDYVNZeGRuOGpadWdBTktDLVFRNU5EQ3pPU0RuTEFWcExDemZreXZSeDhCNjZqVkJUOHZGc2xQVmlXdlFHa0FjbUQwR1FVTVlLbzhXQlVvVUpFQWZ4dEp0X3JUcHV2bEpsbVlURExqRGlydTdNOHdIc0s4?oc=5",
+   12,
+   "12/17 00:32"
+  ],
+  [
+   "Nasdaq 100: Nvidia and Micron Lead Tech Stocks Higher After Sell-Off - FXEmpire",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjJrM0Fna1ZoWEdsZTNqRVUyNEp3MWtQUlJpQTR0QllHb2FFN1NpelM4Z0tqaDVXRDZyV1BsREJ5WllZS2wxd3hxN3VTQW9nU00xQkFsX3ZlcUkzTkVWWFpaT1pvMVBXUXhTbWRiSzAyV05weThlMEw4UmdQUGszWVM0NFhTdENxeHUzZUFaUFRCNU5IWTFJTTZ0ZzNJZEd1N2t5NmJ6WnVTNkZ0TnlUZU1wQQ?oc=5",
+   24,
+   "12/17 00:32"
+  ],
+  [
+   "Economist's 2027 Outlook Flags AI Bubble, Debt Risks as Wildcards for Bitcoin - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6bGRjNkVPX1VnX3N1anBHNjNvSU1kaEx6SUl0Z00zLW1iZmtqRE5Nb0loenRvNmhCZGI0VEppcDlDX0owcDVESXVxUG1IRTdFVFdWY0IteG9Vc0dkMFNzSk1NTHNkMDc1TF9URm1xeUsyOWJ3Y1E?oc=5",
+   7,
+   "12/17 00:32"
   ]
  ],
  "avg_fh": null,
