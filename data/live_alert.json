@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T06:39+09:00",
+ "at": "2026-12-17T06:42+09:00",
  "date": "2026-12-17",
  "alerts": [],
  "stocks": [],
@@ -63,6 +63,10 @@
   [
    "news",
    "anthropicsfirstlockupexpiratio"
+  ],
+  [
+   "news",
+   "whydannilesjustissuedastarkwar"
   ],
   [
    "news",
@@ -898,6 +902,10 @@
   ],
   [
    "news",
+   "michaelburryswappedhislastnvid"
+  ],
+  [
+   "news",
    "nvidiasharesfall50frompeakasje"
   ],
   [
@@ -946,18 +954,6 @@
   ]
  ],
  "night": [
-  [
-   "David Kelly warns AI capital spending boom could trigger a recession - Fox Business",
-   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xbzA1MWwzNE1VaG9lMzhGRndoTGp0aEtqNXdsT3o4d3g2MUEtdkVLY3lYOGJJSXhmLTZENnc0NVR4N0JPckx4U1E5WGplTXFOYkNwRm5vTE9IQjg?oc=5",
-   10,
-   "12/17 01:06"
-  ],
-  [
-   "Apple Stock Falls Despite Micron Memory Deal - Benzinga",
-   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTlFldUp3MTl3OU1UVTktTG9yUTZMMm5iZWJCWWYycEg3RUw1UHphdEhHMGc3MTg0TldoeWJGeU5rSWFLQXRhUlV5eXkzaDcyb3JIOThGaEYzMFVUMUZ1dWpWN1h4RDgyNGNDTzdwWjdSTFpCZE5OeFhqb3phRGh5bFowYVZSY3ZIai1hUDcwd3VzY3NvalVlUFlnYUN4R2ZzNTBKNUN1VGo?oc=5",
-   18,
-   "12/17 01:06"
-  ],
   [
    "Slowing AI revenue growth and rising losses raise data center funding concerns - www.tokenpost.com",
    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJVWZmcGpoY3NNd0xBLU9ucGd4N2c5ZFBzOENvazUxS2thMWpJWkFvbW9IVjN3am5GYk0xSTF4c1NhRHNSNGRCei1MeThIb2xL?oc=5",
@@ -1065,6 +1061,18 @@
    "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaVJIbnh1WEhGcE0yZGhZcld0dmh5M1BjVFhJX1BTT3pHeU0zeU05T29yS2NTRGlIZDlzaWdvYk43aXVBaXFQbnJ3UXNKSU8yLVRreHZOSUNPS1ZEVjkyNUpjM1ZpMTZhQ3VPSUtfSmp2WGhVc2ZualpSQnkyaWt4UzZNcDlpNTdHOGdDd211d0Rmc0Z5T05wU2hxZ3RlYmdCcm9UM3V2ZU1DZUwtNXJJYUNSWUx6RmRpOUZUMFNMX2E5b19yNXpnNGlkcXhMVmd3ME1BeVFyejZzNzdSM1U1SVc5WXZIX0RmUEpMVVdCSFRvdnp1c3huRmRYSlgtNEFh?oc=5",
    28,
    "12/17 06:33"
+  ],
+  [
+   "Why Dan Niles Just Issued a Stark Warning on Nvidia Stock and a Potential AI Collapse - Barchart.com",
+   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeHhRSFh4bXlmYWh4Zm1zUk9GTHB0aFBSTDUwb1BjVjJLWWdGVFRLRk5YQ0RXMUhUWEZUUG5ONGlGSzV2aldBZHdHZnc0TzhOLVdzNFplZmloUklGemxiVEZJR2tvWkU4RExHUlB3SVhJUFFoMWpoZ0MxYWFpMzExbG96czVmeks3aXJrSS0yeDFwVXhyMVFxenY4c1F4VkxMSFZkT1VNUjZyd1lDMkJjSTl1OGVUZEl1R1Qxb1pIVDUwaGx1VzQ3Yw?oc=5",
+   11,
+   "12/17 06:42"
+  ],
+  [
+   "Michael Burry Swapped His Last NVIDIA Puts for Long-Dated Calls. Today NVDA Stock Is Up 4%, Even as Burry Warns of an ‘Extended Bear Market’ - The Globe and Mail",
+   "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQS2RJRFY5dTRkUkYwNlI5STI2a181ZV9sbE9zSmtaMDJ4RXY5M1RGUU56OXlTcy04NDlhcHplNklyTDJGSnhxbnpTUWRFMTg0TFRmajhkbVRjQ0I3ZTd5NHpjZ3BwelZDeE5IaUNLTC1HeGNKeGkxYU5lQUpLalFFNEd3RnRicThNVmcxcG51T1R6RWttU3gtYk9nR2czUEZ4QThOejVfZlZ6eF95dzQ3OXVJSUQwSDZzQXFUaWdLR2ZKMzdLVDZqUWhYU1Q1RzRDTHpxdVRNQnoxRFRLS3dDRU9JU29XdU9NVUM1UFU2WTJfNHRHQW5aSGtqb1ZQQl9iWEhuSGJIRTJjdUYyVS0ydmZRanVRc3pMMjN0RmcyQVA5aDNGMjEtbkNXS0NyRUpaMkgtTHZha2lSbERiY0ZaNHRB?oc=5",
+   25,
+   "12/17 06:42"
   ]
  ],
  "avg_fh": null,
