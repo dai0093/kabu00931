@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T23:00+09:00",
+ "at": "2026-12-16T23:03+09:00",
  "date": "2026-12-16",
  "alerts": [
   {
@@ -246,6 +246,10 @@
   ],
   [
    "news",
+   "nvidiaceojensenhuangadmitstomo"
+  ],
+  [
+   "news",
    "nvidiasharesslumpto2026lowas28"
   ],
   [
@@ -307,6 +311,10 @@
   [
    "news",
    "anthropicstockfallsaheadoflock"
+  ],
+  [
+   "news",
+   "nvidianasdaqnvdawarnssmallerai"
   ],
   [
    "news",
@@ -811,18 +819,6 @@
  ],
  "night": [
   [
-   "Watch Fresh Jensen Huang Revelations Deepen Nvidia Scrutiny As Stock Plunges 50% from High - Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa21WSXNpMUFjXzkxcEEyQjlfc181cG9YYXQ2c0h2OW9GbHktUVJtSWotak1UcENyTTVEam84TEliS2c3Y3prREhKTVdZSlBRQ0Nzc1R1TXVGUmN0elVSZTdKQjR3T1RkYi0xMUtwVTljSDJPbUQ1NnA5TTZnWGZVRFU3YzNEOUZMbWMwSGhPNnNpQ29yYlU4eEVNY0U?oc=5",
-   2,
-   "12/16 21:13"
-  ],
-  [
-   "Compliance Won’t Stop Chip Smugglers. America’s Arms and Illicit-Finance Tools Will. - RealClearDefense",
-   "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZlVubGlmcG1EaTRSSzA5MkxrSHlIR2lLLWtzVjNtTV9qbzh4UFJvUEJmakdha0ZQOEd4V1BiRXNYRTVRQlNoRkFGVy1uTTJCWXZWWENJOUJrTDk1dFRFa2E3U1JZbWFpU1g1N0I5M3NDVUZRSVRpZmstRDluVjdZV3NvekxNN2gxRjdnYlVSRG1RSEtOZVNwb2NWMWdyelctR2kxZW5iZlMycFktUzlyVUItNlpsTVFmaDZfd0hpRHZDVU1WVDNtc1h0RVN6a1I2TlpaX2NocmdmZmtiVUE4?oc=5",
-   6,
-   "12/16 21:13"
-  ],
-  [
    "“They Still Like It”: Morgan Stanley Cuts Micron’s Target to $1,080 From $1,200. Wall Street Is Converging on One Number - TIKR.com",
    "https://news.google.com/rss/articles/CBMiigJBVV95cUxQczBleGpFZlZ2czFjeGhKMmhxVXA0bHhka1E0bk1lWW1Tbkl4OEVWRjdyWVNiXzBtY3R5UmZZYTFiSUhSdEp4aTRlTHBvRmRmV18wTEJUWkRBTXo4WFJCTTlZNzVWZVZEMEpwRVQzYzdhYWlld1EtUjcxRjlrVURWRDdLNHJZUVh4a0p2cDNvdHM2UnRVNmJ2TThEblEzNnhCbnBUdk5QN0VnakNXT1gza0lOLU0zWlQ3UTB5WFVEQ2x3ak15T0VuZnptTk9LWE03VEtFUS1MbGs5Q1BhaU9ZUUh6bTJMTFdyZXdnUEwxNGtrVXhKbmlOQWxDMHBoUFBHUEhDNXZJNy1rUQ?oc=5",
    28,
@@ -929,6 +925,18 @@
    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTmxXMVAwT1NBcGh2ZElqdm1IcFRxbFNCN2V2emhMTjkwOEFXcktySWQ5UXA4c05sWXJlcVJSMjhRTTJMSlhjNHFYbjdIWW8tT3F6VVN2Zmx0Q2RHNjN4YlhVaHhsaUtXbDJkN2dsNUxPaE5tYzJHR2FrcXZOaEx4eEozdDFJb25ZNEtXWDlCVTVsa2dlUjc1Mg?oc=5",
    5,
    "12/16 22:57"
+  ],
+  [
+   "Nvidia CEO Jensen Huang admits to more affairs as stock value plunges further - PC Guide",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU3FQZ0k4VllrcUdqdjRKWUdnbXhINkdzdUd1ZElQRm1qalpicG4xaWw3c3JJQ3M3M0FJUWpwZnVGeVl5eGhtQ1FWTDlKbE9veXc5dWdVc2I1VnZLUDdsLUhFaUIxVjRPV0FmVjhwMzJrSVFaS1dxcDBrODljdkxjZUlHazBsVnhaaEdNYkR3OEl2MEl3c2xMVW5pd2NxS21UcWlFeDZ0OWZ4bS0yN0pxVjdoVG9uUQ?oc=5",
+   5,
+   "12/16 23:03"
+  ],
+  [
+   "Nvidia (NASDAQ: NVDA) Warns Smaller AI Customers Face Balance Sheet Strain Even As They Outpace Cloud Giants In Chip Spending - www.foreignpolicyjournal.com",
+   "https://news.google.com/rss/articles/CBMigAJBVV95cUxNc2tpRmhxaF9nMUhuc1F0UTlMYmxPYlJQQWN4Tm5kcDl6dDl4bmpkY3JrbVVVQ01pTkl3TnE1MzBsT2NHdFZ6Vk9ZMXR5V0h4SjVEX0ZKc2lGNW42RzdyMDRqMUU3MWJubHBSZUc2ZjI5eFd6ZFhxMXgyaWhQbkZ5eDlsakV0WVdMN1J4MnN6d1BnU2JtV2xTYm00MU9Jam96cy1wRFpIVTd4OERqV01sR2tXdmR4WFFQWF9mV01HYVhHRkRJZ2Z6THpFb3psSFBiNHZpTjB4TzQ5MFItMVNtTWhLZlpGbUhHRjhBajVqOV9VLUJPVlZWT21DLTRFNWhD?oc=5",
+   10,
+   "12/16 23:03"
   ]
  ],
  "avg_fh": null,
