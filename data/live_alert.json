@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T01:25+09:00",
+ "at": "2026-12-17T01:29+09:00",
  "date": "2026-12-17",
  "alerts": [],
  "stocks": [],
@@ -403,6 +403,10 @@
   [
    "news",
    "aiinvestmentnearlydoubledthisy"
+  ],
+  [
+   "news",
+   "salesforcestockfallsaskeybancd"
   ],
   [
    "news",
@@ -879,12 +883,6 @@
  ],
  "night": [
   [
-   "BofA Says Chip Stocks Could Fall Another 10% to 15% - 24/7 Wall St.",
-   "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTmxXMVAwT1NBcGh2ZElqdm1IcFRxbFNCN2V2emhMTjkwOEFXcktySWQ5UXA4c05sWXJlcVJSMjhRTTJMSlhjNHFYbjdIWW8tT3F6VVN2Zmx0Q2RHNjN4YlhVaHhsaUtXbDJkN2dsNUxPaE5tYzJHR2FrcXZOaEx4eEozdDFJb25ZNEtXWDlCVTVsa2dlUjc1Mg?oc=5",
-   5,
-   "12/16 22:57"
-  ],
-  [
    "Nvidia CEO Jensen Huang admits to more affairs as stock value plunges further - PC Guide",
    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU3FQZ0k4VllrcUdqdjRKWUdnbXhINkdzdUd1ZElQRm1qalpicG4xaWw3c3JJQ3M3M0FJUWpwZnVGeVl5eGhtQ1FWTDlKbE9veXc5dWdVc2I1VnZLUDdsLUhFaUIxVjRPV0FmVjhwMzJrSVFaS1dxcDBrODljdkxjZUlHazBsVnhaaEdNYkR3OEl2MEl3c2xMVW5pd2NxS21UcWlFeDZ0OWZ4bS0yN0pxVjdoVG9uUQ?oc=5",
    5,
@@ -997,6 +995,12 @@
    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJVWZmcGpoY3NNd0xBLU9ucGd4N2c5ZFBzOENvazUxS2thMWpJWkFvbW9IVjN3am5GYk0xSTF4c1NhRHNSNGRCei1MeThIb2xL?oc=5",
    29,
    "12/17 01:10"
+  ],
+  [
+   "Salesforce stock falls as KeyBanc downgrade highlights AI spending risks - Invezz",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVkJxQjdjZ1ZKQ3NoUm9mak5sVUVPaWlmZXE2cVR3TU1qOXQzRU5tMEdNQWJjeS1sNG9BaXpIT0QwM281LVJvMEpmTTJ0eWd3MExLeXExR1c0TWNoYXN6Qi10ZTdqanF4bFpwdGJOWDZLMWswMWV3bFlJTEptam5GbEdiWkVtQ0VJdlBDTjVETW1QNFNtbXFmZ2JfR2pQcGNobFZ5Smt0MU5hYUha?oc=5",
+   1,
+   "12/17 01:29"
   ]
  ],
  "avg_fh": null,
