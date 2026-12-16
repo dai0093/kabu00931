@@ -1,7 +1,15 @@
 {
- "at": "2026-12-17T07:57+09:00",
+ "at": "2026-12-17T08:01+09:00",
  "date": "2026-12-17",
- "alerts": [],
+ "alerts": [
+  {
+   "d": "2026-12-17",
+   "t": "08:01",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/17 00:41 DRAM Spot Prices Fall as Memory Super Cycle May Peak - 조선일보\n・12/17 00:54 NVIDIA Drops by Half: Will Chip Stocks Repeat the 2000 Dot-Com Bubble? - 深潮TechFlow\n・12/17 01:00 Berkshire Hathaway Stock Hit Record Highs During the AI Sell-Off. Is It a Buy for 2027? - The Globe and Mail\n・12/17 0",
+   "prio": "5"
+  }
+ ],
  "stocks": [],
  "keys": [
   [
@@ -989,128 +997,7 @@
    "jamiedimonjpmorganhaswalkedawa"
   ]
  ],
- "night": [
-  [
-   "ASML Shares Gain as BofA Calls Memory Slump a Buying Opportunity Despite Price Target Cut - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GVjB6eFpsTDNmQWlyYjk5Z2ptbHIyWlBIdndyZ3lrMnQ3SUFjZktqbUMxVTItamlsWFFramo5d0dWdGVPWWJITEdEcFV1ZmZ4M3NXajluajE4TkNkeUpxanpXQmtCeUx4dktoUENtS05CNHZTSVE?oc=5",
-   8,
-   "12/17 02:13"
-  ],
-  [
-   "Nvidia's Market Value Drops $2.9 Trillion in 50 Days as Nasdaq-100 Wipes Out Year-to-Date Gains - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yZmtUd1RpYUh6MXN5N2oyUGZ3ZmQ5VjVlZno4dG1VQ2NNVXpXRDBSZGtuN0FrQW9Ldk8tMUZhMnREU2dUMG04d29DR183RVJWMjduZkgyY1ZMQ0ZzU3djS0w5aTlxR2NBRHVrSWJ1OW1BWFlnX0E?oc=5",
-   24,
-   "12/17 02:19"
-  ],
-  [
-   "Nvidia Stock Has Been Cut in Half: Why It’s Time to Load Up - Barchart.com",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3hqbzMtc1A1U2NvVUhfUHBuNzZXa19Vb0twc28zRHR3S281blJhVlNOeFZ0NWZaZVoxY3B2SXVENUtXWHZES2lxMUFFa0NYVlgtM25ScWM4czZycmdlX0YtMFBGdjNXN0xrcDMyM0Y3cm5fN2E3R3R2RjhIUHMzZzQyQkYzTDJsOXdMUWZ6OGI4UzRxQ0huWUJNYkc5cV9obnNv?oc=5",
-   13,
-   "12/17 02:22"
-  ],
-  [
-   "'Deceleration not decline:’ Bank of America reveals its top chip-stock picks for 2027 - Business Insider",
-   "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFo0bDdSbGhxc0VhcS1EQzlJOGlGZjZVdXVzRkp4a1VMeTRvd21UMDhlTTk5M3p4aEVfOUxGVVlYMzd1ckx3TTlGSHRWNGlUQ19BVUlJTHE4STF5MEI0VHRCNVB2OGE2OHpYY2xwNlVNU212cGdMM0xyRFZRQjNVeElfMGhaNE9ScVl5THYtNA?oc=5",
-   4,
-   "12/17 02:22"
-  ],
-  [
-   "IREN Slides 2% as $515 Billion AI Spending Cut Deepens Data Center Financing Fears - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWZGxybGlDZndDTG1COWZYME9WYV9TeWNGVVhTQ3hONS0zRjJhMWxUM2NJQ0NMb1NWQnBtaGVqcXV6dHVtamhJVW9uRU1JV1F3MEtVUXVxUzhTSGRhRjM3S3B2S0I3Tlhoc0dqeF9ZTm1kWk5NMHc?oc=5",
-   7,
-   "12/17 02:32"
-  ],
-  [
-   "Daiwa Ranks Nvidia 1st of 1,023 Stocks; Microsoft Cut 34% - FourWeekMBA",
-   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbkI1X0NXZ3Q2YjgxVDZteElySEJjVXJBenJVbnotY2JvSmJEaml6NXBiOUt5Q3h6aHFxWnpsMHpzVDhLYTE5NS1MTXptM2xIU1ZpVjFpdXRvM2NsNTJqR0R4dDJuRHZ0dTVQcTdsUHFzY0FWd2NrNVJmd1dfSWlsV1JmU1lpMFd1d1E?oc=5",
-   8,
-   "12/17 02:35"
-  ],
-  [
-   "Warner to probe Megaspeed parent Century over Nvidia chip smuggling - Quartz",
-   "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4aGZvSjlfNXZxaWlxcWhzb1A2NjdUR0hSNXdxMnRHOEZrLVFSRjN2bVhEeE8yY1NRVUFQNVROQTZ3anB6R1p6bnBITW91eFpxd1JWVmI4X1VKcVFpajB3VjUxV2dqdU94dVpXTjJ6akhsX3hZWUFUYjdhV2pOT2M?oc=5",
-   16,
-   "12/17 06:30"
-  ],
-  [
-   "Lutnick Faces Resignation Pressure Over Lax Nvidia Smuggling Response… Including Alleged Demand for 15% Samsung Stake - finance.biggo.com",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTFByRkNhUllUcnF3MWZKSEJkNXA5YnFCSnVJdkw2b3l1M1l2em91aUtWZHRwR204Q0QyOF9zREZmUEFzbU9LaDZISy1oNVR0aXB4U3hrMm51MUFuZWEzR1gxektVT1d4SGFwMjgzMUlNUV9pVjFqWGc?oc=5",
-   8,
-   "12/17 06:33"
-  ],
-  [
-   "Apple Commits $8.5 Billion to Micron Memory Running Past 2030. The Bear Case Needed Prices to Fall in 2028 - TIKR.com",
-   "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaVJIbnh1WEhGcE0yZGhZcld0dmh5M1BjVFhJX1BTT3pHeU0zeU05T29yS2NTRGlIZDlzaWdvYk43aXVBaXFQbnJ3UXNKSU8yLVRreHZOSUNPS1ZEVjkyNUpjM1ZpMTZhQ3VPSUtfSmp2WGhVc2ZualpSQnkyaWt4UzZNcDlpNTdHOGdDd211d0Rmc0Z5T05wU2hxZ3RlYmdCcm9UM3V2ZU1DZUwtNXJJYUNSWUx6RmRpOUZUMFNMX2E5b19yNXpnNGlkcXhMVmd3ME1BeVFyejZzNzdSM1U1SVc5WXZIX0RmUEpMVVdCSFRvdnp1c3huRmRYSlgtNEFh?oc=5",
-   28,
-   "12/17 06:33"
-  ],
-  [
-   "Why Dan Niles Just Issued a Stark Warning on Nvidia Stock and a Potential AI Collapse - Barchart.com",
-   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeHhRSFh4bXlmYWh4Zm1zUk9GTHB0aFBSTDUwb1BjVjJLWWdGVFRLRk5YQ0RXMUhUWEZUUG5ONGlGSzV2aldBZHdHZnc0TzhOLVdzNFplZmloUklGemxiVEZJR2tvWkU4RExHUlB3SVhJUFFoMWpoZ0MxYWFpMzExbG96czVmeks3aXJrSS0yeDFwVXhyMVFxenY4c1F4VkxMSFZkT1VNUjZyd1lDMkJjSTl1OGVUZEl1R1Qxb1pIVDUwaGx1VzQ3Yw?oc=5",
-   11,
-   "12/17 06:42"
-  ],
-  [
-   "Michael Burry Swapped His Last NVIDIA Puts for Long-Dated Calls. Today NVDA Stock Is Up 4%, Even as Burry Warns of an ‘Extended Bear Market’ - The Globe and Mail",
-   "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQS2RJRFY5dTRkUkYwNlI5STI2a181ZV9sbE9zSmtaMDJ4RXY5M1RGUU56OXlTcy04NDlhcHplNklyTDJGSnhxbnpTUWRFMTg0TFRmajhkbVRjQ0I3ZTd5NHpjZ3BwelZDeE5IaUNLTC1HeGNKeGkxYU5lQUpLalFFNEd3RnRicThNVmcxcG51T1R6RWttU3gtYk9nR2czUEZ4QThOejVfZlZ6eF95dzQ3OXVJSUQwSDZzQXFUaWdLR2ZKMzdLVDZqUWhYU1Q1RzRDTHpxdVRNQnoxRFRLS3dDRU9JU29XdU9NVUM1UFU2WTJfNHRHQW5aSGtqb1ZQQl9iWEhuSGJIRTJjdUYyVS0ydmZRanVRc3pMMjN0RmcyQVA5aDNGMjEtbkNXS0NyRUpaMkgtTHZha2lSbERiY0ZaNHRB?oc=5",
-   25,
-   "12/17 06:42"
-  ],
-  [
-   "GE Vernova shares jump 8.4% as Jabil’s AI-driven results ease slowdown fears - Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LZVRoRVgtMExHVzVXZUI5NXNzUHpOaHVHU3B0cU9ndk1vU3Fva3RMdi1NckVCRDJNRkN0ZkZ0VHl2R3JYUzBtVk1RcmdxVkJFSG5HdEJfcW4zT1pYaVFnMnhFelZuQ2RvSnk5SEVNcDhNWl9YRFE?oc=5",
-   15,
-   "12/17 06:58"
-  ],
-  [
-   "【アドバンテスト／注目銘柄「買いか、売りか」フィスコのズバリ判定】半導体の高性能化・複雑化がテスター需要の拡大に 来期のAI投資「3つのシナリオ」で将来株価を試算 - マネーポストWEB",
-   "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8tcnZwOEphamdvWjd6RGhGN1JzLUh5Z01Gd3QtMDJscjRRUGxIZWxDcnRnLXFzemhvVElZN2IwUGpVbEVya0Jr?oc=5",
-   5,
-   "12/17 07:07"
-  ],
-  [
-   "Acer's Jason Chen: PC End Demand Sees Rare Double-Digit Decline; Memory Price Hikes Push Up System Prices That \"Won't Go Back\" - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE03VHF5bEllcEJMaTROazdaT20tR1NPbllzdjJzSEdDUkwwZUZSZTZKTFhadTZCY0VkU3JwMnNrYUVaTUl5OE8zUjN4S1dTTVRHRW12N2lNUUlZZ3IwTThTbFhpZlFwYnQ3enc0REJkU1hFcWVybHc?oc=5",
-   15,
-   "12/17 07:10"
-  ],
-  [
-   "Nvidia, Chip Smuggling, and Conflicts: Lawmakers Want Answers From Lutnick - Barron's",
-   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSVdnWVlmdUt0OXFRbnVHTWxaLWpzWkdTZjBTNjhHczhEMzZkdmxVSXlXRG52SXdwSzRtczlCTDJid1RFYXNiczFfODJhbk9iWGNwUjZRR2lHTC1yUHVRSWFyN0dHVmhIdlFDbVc1MXdZSTBveG1sRlBBY0diWS1tekhVOTlVc1Z0YlJpbXUyV3htbVNnMlE?oc=5",
-   3,
-   "12/17 07:13"
-  ],
-  [
-   "Nvidia shares slide hits every index fund, deVere chief warns - NewsGhana",
-   "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZHpKNjVSaVk2ekhoYXVDMDdFZTZqb0JFbHllbVJRZmtlZFd5QkY4aS1GYUlpZWV5ekZHRXBwcjk4MEpSQzE2ODdXZnhDUzdOUW1YeGFMRTFWZ0RVRUxaakJibkhSX3pDelg1MFJzWllmZTQ4OUtqeC1QcG82clJVam8xLVhKWE1DbVZOWVR3cw?oc=5",
-   4,
-   "12/17 07:35"
-  ],
-  [
-   "State Dept cable reportedly flagged $1.2B in chip smuggling via Taiwan - MLQ.ai",
-   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMnVSaEJzWndsN2d6VWY5bnViNDAyWExMSURFdm1abk1WcC1XNUJTZ2tzUUJTWjV1VUZZbVpMTzJRV09keFVTaGtVUkJwUzFyLVBIbmFERi01NTRzTDhfazRfLWVNamlOVWpPanNhS2JlOFVMQW45bFV0bzRrb2RkaWxBVThuY1Q0R3B6RmloeVd0S3c?oc=5",
-   3,
-   "12/17 07:42"
-  ],
-  [
-   "Micron Soars 8% in Chip Rebound Before Earnings: Strategist Says “Nobody Thinks Micron Is Going to Miss” - TIKR.com",
-   "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWHFkYkZBM2Q5NnhBcDhJQjJkOHBkMGFWV2IyZXd6WG9Bc1dGd3l5Uk8xWTd4Q2kxNmFxS2ZXWHFoQTkwbW5yYVgzSC11ZXFPX1RuQ3dpLVFZUTlSTzR3ZDh5TUxMVTVBSEZpbEJIWlh3RmlybndqbGdhRFBhQk1PeHNpbWZYelhselVLQTZwci04Z1V4N3hVWFlZYXliM3ZvRXlkcEJrRi0yUVFEbG8zX0VienpjODBFUEcxeFRiTVV2aU9HYUlLcWJQeTc4anpsRFFfc3hnbHJ2a0hlejBWb2FxYTJldWVaRzUxZXg1ZEZ5WFFvWnYyUVBuOA?oc=5",
-   0,
-   "12/17 07:42"
-  ],
-  [
-   "Polymarket Traders Price Nvidia Below 1% to End 2026 as Top Company - www.tokenpost.com",
-   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaSGRSYW95cXE3MXE2a005S1NtMTUwa05jc1EzaFdLUUpoMjFOLWpCT0ZKdzFPdWY1ZVQ2cEtFR0tWa2xaOWxsZW9PMjdJLVhoWXZleE9sUWtpZw?oc=5",
-   11,
-   "12/17 07:45"
-  ],
-  [
-   "State Department cable says at least $1.2 billion in Nvidia chips were smuggled into China - Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YWnlna1RKQUhGU3hLRHpydGJ4N2EtUlV4NEhhX1ZLbTF5R2hTYUpHSVY4TUxMSXp4WnpZdVRfaHJ6anpldmVnaEtmcnk2SUYtS2dMVWJmNk5BTjJoRERrS3daRU1zQjJzN2ZIR0I0c3NzVE96TnRZcDZ3Uk8?oc=5",
-   11,
-   "12/17 07:51"
-  ]
- ],
+ "night": [],
  "avg_fh": null,
  "avg_fp": null
 }
