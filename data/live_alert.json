@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T07:39+09:00",
+ "at": "2026-12-17T07:42+09:00",
  "date": "2026-12-17",
  "alerts": [],
  "stocks": [],
@@ -147,6 +147,10 @@
   [
    "news",
    "chineseexecutiveresignsafterus"
+  ],
+  [
+   "news",
+   "micronsoars8inchipreboundbefor"
   ],
   [
    "news",
@@ -670,6 +674,10 @@
   ],
   [
    "news",
+   "statedeptcablereportedlyflagge"
+  ],
+  [
+   "news",
    "asmls2028outlookdentedbymemory"
   ],
   [
@@ -975,18 +983,6 @@
  ],
  "night": [
   [
-   "台湾株、一時1000ポイント超の急落から反発―アナリスト周代運氏「半導体チェーンが主導、年越し回復相場のシグナル浮上」 - BigGo ファイナンス",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRUkFaeVBFTllDbjQ2Tk9iZDN1eVozWC1yMjI1UWN0alVId2VpMGQySzh0Y0FkaFVqZmF4Y3Byb3hlQjhyQS1wMjFGOW9FRTROLWxFSjRzdnVRTmxDOWttSEM1NDBGZUxET0RiRnBkbC11VzZI?oc=5",
-   16,
-   "12/17 01:51"
-  ],
-  [
-   "Citizens JMP’s $180 Target Says CoreWeave’s 70% Selloff Went Too Far - TIKR.com",
-   "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWXc0ZHNmMWl4T2JDZk1IR1h1ODU3UXpEVU5KbGZ3NFA3Z0dNc2dKYUhSbkVEeUtMeFB0YzhKc05ldmpRTlZfQmtHcFdYMUlnMmlDVGxYaUVqUkxQZzBsNGg5dTNsZHRDOUZjaGNaVFQ0NFlRc0IyRWJJNjFYNkZud0pqTmFYck91UWJGMENzczF4eGFydGdYT2dUUk1RNGNZYjhvc2FWTnRBZi1zOXZRXzhkaXkyTDU3a2g4dTlGVQ?oc=5",
-   1,
-   "12/17 01:54"
-  ],
-  [
    "Nvidia Shares Fall 33 Percent as Investor Concerns Grow - Demokratis.co.id",
    "https://news.google.com/rss/articles/CBMickFVX3lxTFAwT0pjU1I4aWdNMG9XY05ic3phakdoUzFNaTU0N3JIXzdrNzB4LVJfZ2NnOHUwSFdzdXFrMTZST09PNEo0X0RVRXhLV3I5em9hVE5ZTmJQdDJOVFRBNGdaS3Y4Z25GR3BWeEdVejNPejJKUQ?oc=5",
    22,
@@ -1093,6 +1089,18 @@
    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZHpKNjVSaVk2ekhoYXVDMDdFZTZqb0JFbHllbVJRZmtlZFd5QkY4aS1GYUlpZWV5ekZHRXBwcjk4MEpSQzE2ODdXZnhDUzdOUW1YeGFMRTFWZ0RVRUxaakJibkhSX3pDelg1MFJzWllmZTQ4OUtqeC1QcG82clJVam8xLVhKWE1DbVZOWVR3cw?oc=5",
    4,
    "12/17 07:35"
+  ],
+  [
+   "State Dept cable reportedly flagged $1.2B in chip smuggling via Taiwan - MLQ.ai",
+   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMnVSaEJzWndsN2d6VWY5bnViNDAyWExMSURFdm1abk1WcC1XNUJTZ2tzUUJTWjV1VUZZbVpMTzJRV09keFVTaGtVUkJwUzFyLVBIbmFERi01NTRzTDhfazRfLWVNamlOVWpPanNhS2JlOFVMQW45bFV0bzRrb2RkaWxBVThuY1Q0R3B6RmloeVd0S3c?oc=5",
+   3,
+   "12/17 07:42"
+  ],
+  [
+   "Micron Soars 8% in Chip Rebound Before Earnings: Strategist Says “Nobody Thinks Micron Is Going to Miss” - TIKR.com",
+   "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWHFkYkZBM2Q5NnhBcDhJQjJkOHBkMGFWV2IyZXd6WG9Bc1dGd3l5Uk8xWTd4Q2kxNmFxS2ZXWHFoQTkwbW5yYVgzSC11ZXFPX1RuQ3dpLVFZUTlSTzR3ZDh5TUxMVTVBSEZpbEJIWlh3RmlybndqbGdhRFBhQk1PeHNpbWZYelhselVLQTZwci04Z1V4N3hVWFlZYXliM3ZvRXlkcEJrRi0yUVFEbG8zX0VienpjODBFUEcxeFRiTVV2aU9HYUlLcWJQeTc4anpsRFFfc3hnbHJ2a0hlejBWb2FxYTJldWVaRzUxZXg1ZEZ5WFFvWnYyUVBuOA?oc=5",
+   0,
+   "12/17 07:42"
   ]
  ],
  "avg_fh": null,
