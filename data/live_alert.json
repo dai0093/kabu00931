@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T02:10+09:00",
+ "at": "2026-12-17T02:13+09:00",
  "date": "2026-12-17",
  "alerts": [],
  "stocks": [],
@@ -446,6 +446,10 @@
   ],
   [
    "news",
+   "burrydropslastnvidiaputsbuysca"
+  ],
+  [
+   "news",
    "jamiedimonjpmorganhaswalkedawa"
   ],
   [
@@ -543,6 +547,10 @@
   [
    "news",
    "shuweisamshaochineseexecutiver"
+  ],
+  [
+   "news",
+   "asmlsharesgainasbofacallsmemor"
   ],
   [
    "news",
@@ -907,18 +915,6 @@
  ],
  "night": [
   [
-   "Cheap Micron Stock At $743? After Peaks, It Fell 57% - Trefis",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWkhUcnN6SmdNLWVXRjVDTTZJdF84UnFMYWNRdjBscTJFeWNMeDFqNUk1b0cyZ2pqNVdLSzl0M1JENVJoTHpYWk1IN0pCRXhvS2xZTE8wRzZraDVtMFhFQ1U3UzRpUEpSZjdIaEpmamtxdTRNLUhwRUpJSFZGb2JnM2NnT0pwWm5aRFVfU0lsaElhQ0dzT3BoLS1adS0wX3dzRUJiQk5TS0ppM2s?oc=5",
-   24,
-   "12/17 00:00"
-  ],
-  [
-   "Micron's $8.5 Billion Apple Supply Pact Meets a Wall of Target Cuts Ahead of December 17 - AD HOC NEWS",
-   "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVGV2NlNYS1k4a3FWNlEzT0UtcmNtSzR1Y3BOeEZmYXgyenRtRGpxSlFONExTN3ZjcVNXZmx2b1VJd3NHWWxHdmxmdWlaSWlhVTBCZVl4QlVmTzEzaHFZRHczNUFMdF9Ba2lzV19wZGNOVkNjcGJsOHhhd2JraFBfdHBKeXllZWZpbjRGZ2tzVTJpRHBXR3FqTFYtdU9GRXItcVc4YUFLYl9lWFllNE8xZUxGRDNwVUhhdFZzYTVZTDVMWkhUOUYxc3hJUkxDdjlaVDU2SmtiRFZCSHVqSERvVng1bFJlcWhXdjJRcGRiY1Y?oc=5",
-   6,
-   "12/17 00:19"
-  ],
-  [
    "BofA sees 10% to 15% more downside for chip stocks as AI capex growth slows - Blockspace Media",
    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aLWhTaHY1ZXV2eFpkQ1NjQzlMcWdJNEJ0WWZDa0tuT21RSHViOWxqMDJUa3NfWkI5eFh1QWpFUWNLTndBWnlHbEluWXpFUEp2dmRIVjA5R09IRFJSNFJKZXZwUlFYbUZs?oc=5",
    2,
@@ -1025,6 +1021,18 @@
    "https://news.google.com/rss/articles/CBMickFVX3lxTFAwT0pjU1I4aWdNMG9XY05ic3phakdoUzFNaTU0N3JIXzdrNzB4LVJfZ2NnOHUwSFdzdXFrMTZST09PNEo0X0RVRXhLV3I5em9hVE5ZTmJQdDJOVFRBNGdaS3Y4Z25GR3BWeEdVejNPejJKUQ?oc=5",
    22,
    "12/17 02:00"
+  ],
+  [
+   "Burry Drops Last Nvidia Puts, Buys Calls With Stock 50% Off - FourWeekMBA",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXFvM0VxMGQwdzNQLTlhbE9iODRxY3lOcnJXbjV5Um5zUHNJTklNTWcyYWgyTjRETTh6Z2RYRjFHNmROTHdMcTJPM0JidG9YSmp4eVNTdWI3NGJibXBTVmxtVVBKLS0tNF95Y3F3Nl9rTTBGMnRXT3JDcGFJenhsQzZnM0lFUkhEWnRwZ0Vn?oc=5",
+   3,
+   "12/17 02:13"
+  ],
+  [
+   "ASML Shares Gain as BofA Calls Memory Slump a Buying Opportunity Despite Price Target Cut - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GVjB6eFpsTDNmQWlyYjk5Z2ptbHIyWlBIdndyZ3lrMnQ3SUFjZktqbUMxVTItamlsWFFramo5d0dWdGVPWWJITEdEcFV1ZmZ4M3NXajluajE4TkNkeUpxanpXQmtCeUx4dktoUENtS05CNHZTSVE?oc=5",
+   8,
+   "12/17 02:13"
   ]
  ],
  "avg_fh": null,
