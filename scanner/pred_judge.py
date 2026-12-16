@@ -102,12 +102,20 @@ for p in L.get("paths",[]):  # 1日ごとの幅（検証124）：期間の終わ
     T.append({"d":p["d"],"claim":p["claim"],"band":True,**r})
 json.dump(L,open("data/pred_ledger.json","w"),ensure_ascii=False,indent=1)
 out["src"]["Tool"]={**state(T),"items":T}
+# 翌日の向き（nextday.py・検証129）：言い切った予測だけを数える。参考の日は数えない
+if os.path.exists("data/nextday.json"):
+    N=json.load(open("data/nextday.json"));NI=[]
+    for x in N.get("items",[]):
+        if not x.get("decl"): continue
+        r={"res":x["res"],"when":x["d"],"note":f"予測 {x['dir']}（{x['p']:+.2f}%）／実績 {x['act']:+.2f}%"} if x.get("res") in("当たり","ハズレ") else {"res":"待ち","note":f"予測 {x['dir']}（{x['p']:+.2f}%）"}
+        NI.append({"d":x["d"],"claim":f"{x['nm']} {x['kind']}の向き（{x['d'][5:].replace('-','/')}）",**r})
+    out["src"]["翌日の向き"]={**state(NI),"items":NI}
 # 低になった時だけ通知
 prev=json.load(open("data/pred_judge.json"))["src"] if os.path.exists("data/pred_judge.json") else {}
 TOP=os.environ.get("NTFY_TOPIC")
 for k,v in out["src"].items():
-    if k=="Tool" and v["state"]=="低" and (prev.get(k) or {}).get("state")!="低" and TOP:
-        nm={"資料":"取り込み資料のシナリオ・日程","Tool":"Toolの株価予測"}[k]
+    if k in("Tool","翌日の向き") and v["state"]=="低" and (prev.get(k) or {}).get("state")!="低" and TOP:
+        nm={"資料":"取り込み資料のシナリオ・日程","Tool":"Toolの株価予測","翌日の向き":"翌日の向きの予測（毎朝7時）"}[k]
         q=urllib.parse.urlencode({"title":f"【信頼性 低】{nm}が3回続けてハズレ","priority":"3","click":"https://dai0093.github.io/kabu00931/signals.html"})
         try: urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{TOP}?{q}",data=f"判定の並び（古い順）：{v['seq']}\nこの予測は参考にしないでください。判定は画面の各項目に表示しています。".encode(),method="POST"),timeout=30)
         except Exception as e: print("通知失敗",e)

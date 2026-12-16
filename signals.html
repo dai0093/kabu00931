@@ -127,6 +127,7 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 <div style="font-size:11px;color:#8b98ad;text-align:right;margin:2px 4px">画面の版 12-11（振幅の定理）</div>
 <nav id="tabs"><button data-t="judge">判定</button><button data-t="crash">暴落</button><button data-t="ai">AI波及</button><button data-t="alloc">配分</button><button data-t="sect">業種</button><button data-t="logic">ロジック</button><button data-t="hold">保有</button></nav>
 <section class="tab" id="tab-judge">
+<div class="panel" id="nxd"></div>
 <div id="crashbar"></div>
 <div class="panel" id="view"></div>
 <div id="kpi"></div>
@@ -1021,6 +1022,19 @@ window.renderAIC=()=>{try{const el=document.getElementById('aic');if(!el||!AIC){
    <div class="note">更新 ${J.updatedAt.slice(5,16).replace('T',' ')}（引け後に採点）</div>`;
   el.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{open[d.dataset.c]=d.open}))}
  upd();setInterval(upd,300000)})();
+</script>
+<script>
+/* 翌日の向き（nextday.py・検証129）：朝、米国の引け後に固定した予測と答え合わせ */
+fetch('data/nextday.json?'+Date.now()).then(r=>r.json()).then(N=>{const e=document.getElementById('nxd');if(!e||!N.items)return;
+ const ds=[...new Set(N.items.map(x=>x.d))].sort(),last=ds[ds.length-1],cur=N.items.filter(x=>x.d===last),P=N.perf&&N.perf['言い切り']||{n:0,hit:0,miss_run:0,seq:''};
+ const old=N.items.filter(x=>x.decl&&(x.res==='当たり'||x.res==='ハズレ')).slice(-6).reverse();
+ const md=d=>d.slice(5).replace('-','/');
+ e.className='panel'+(P.miss_run>=2?' alert':'');
+ e.innerHTML=`<div class="ttl"><span class="nm">${md(last)}の向き（${cur[0]?cur[0].made.slice(11,16):''}に固定）</span></div>
+ <div class="note">前夜の米国の終値から出した予測です。「言い切り」だけを答え合わせに数えます。場中（寄り→引け）の向きは予測出来ないので出しません（検証129）。</div>
+ ${cur.map(x=>`<div class="row"><span>${x.nm}・${x.kind}<br><span class="note">${x.decl?'言い切り':'参考（弱い）'}・指標 ${x.feat}</span></span><b class="${x.dir==='上'?'up':'dn'}">${x.dir}${x.res?`<br><span class="note">${x.res==='当たり'?'予測出来た':x.res==='ハズレ'?'予測出来なかった':x.res}（実績 ${x.act>0?'+':''}${x.act}%）</span>`:''}</b></div>`).join('')}
+ <div class="note" style="margin-top:8px">言い切りの成績：${P.hit}/${P.n} 当たり・続けてハズレ ${P.miss_run}回${P.miss_run>=2?'（あと1回で信頼性「低」）':''}<br>並び（古い順）：${P.seq||'まだなし'}</div>
+ ${old.map(x=>`<div class="row"><span class="note">${md(x.d)} ${x.nm}・${x.kind} ${x.dir}</span><b class="note">${x.res==='当たり'?'予測出来た':'予測出来なかった'}（${x.act>0?'+':''}${x.act}%）</b></div>`).join('')}`;}).catch(()=>{});
 </script>
 </body>
 </html>
