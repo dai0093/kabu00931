@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-15T12:20:00+09:00",
- "builtAt": "2026-12-16T12:16+09:00",
+ "updatedAt": "2026-12-16T12:14:00+09:00",
+ "builtAt": "2026-12-16T15:48+09:00",
  "phase": 4,
  "phaseName": "資金調達ストレス",
  "phaseDesc": "強制売却の一段前。　※期限切れで判定不能：原油（未点灯と扱わない）　※期限切れのまま点灯・接近を保持：私募信用、HY OAS",
@@ -65,7 +65,7 @@
    [
     "金融機関株価",
     "near",
-    "未更新の群あり（米銀、欧州銀：前日までの値で判定） 代替で補った27銘柄（最新値・ADR）"
+    "未更新の群あり（米銀、欧州銀：前日までの値で判定） 代替で補った25銘柄（最新値・ADR）"
    ]
   ],
   "fund": [
@@ -82,7 +82,7 @@
   "market": [
    [
     "VIX",
-    "near"
+    "ok"
    ],
    [
     "日経先物",
@@ -125,17 +125,17 @@
  ],
  "values": {
   "vix": {
-   "value": 25.4,
+   "value": 24.61,
    "unit": "",
-   "observedAt": "2026-12-15",
-   "change": "前日比 +0.79（Yahoo確定終値）",
+   "observedAt": "2026-12-14",
+   "change": "前日比 +1.36（Yahoo確定終値）",
    "source": "https://finance.yahoo.com/quote/%5EVIX/"
   },
   "us10": {
-   "value": 4.839,
+   "value": 4.859,
    "unit": "%",
-   "observedAt": "2026-12-15",
-   "change": "前日比 -0.020（Yahoo確定終値）",
+   "observedAt": "2026-12-14",
+   "change": "前日比 -0.024（Yahoo確定終値）",
    "source": "https://finance.yahoo.com/quote/%5ETNX/"
   },
   "jgb10": {

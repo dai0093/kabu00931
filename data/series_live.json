@@ -1,20 +1,20 @@
 {
  "vix": {
-  "value": 25.4,
-  "observedAt": "2026-12-15",
-  "change": "前日比 +0.79（Yahoo確定終値）",
+  "value": 24.61,
+  "observedAt": "2026-12-14",
+  "change": "前日比 +1.36（Yahoo確定終値）",
   "source": "https://finance.yahoo.com/quote/%5EVIX/"
  },
  "vixd": {
-  "value": 1,
-  "observedAt": "2026-12-15",
+  "value": 0,
+  "observedAt": "2026-12-14",
   "change": "VIX25以上の連続日数（確定終値から計算）",
   "source": "https://finance.yahoo.com/quote/%5EVIX/"
  },
  "us10": {
-  "value": 4.839,
-  "observedAt": "2026-12-15",
-  "change": "前日比 -0.020（Yahoo確定終値）",
+  "value": 4.859,
+  "observedAt": "2026-12-14",
+  "change": "前日比 -0.024（Yahoo確定終値）",
   "source": "https://finance.yahoo.com/quote/%5ETNX/"
  },
  "t10y2y": {
@@ -24,24 +24,24 @@
   "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
  },
  "soxdd": {
-  "value": -39.6,
-  "observedAt": "2026-12-15",
+  "value": -39.3,
+  "observedAt": "2026-12-14",
   "change": "250日高値比（Yahoo）",
   "source": "https://finance.yahoo.com/quote/%5ESOX/"
  },
  "sox40": {
-  "value": -39.6,
+  "value": -39.3,
   "on": false,
-  "observedAt": "2026-12-15"
+  "observedAt": "2026-12-14"
  },
  "sox": {
-  "value": 8840.19,
-  "observedAt": "2026-12-15",
+  "value": 8886.08,
+  "observedAt": "2026-12-14",
   "change": "",
   "source": "https://finance.yahoo.com/quote/%5ESOX/"
  },
  "nkf": {
-  "value": -0.03,
+  "value": -0.9,
   "observedAt": "2026-12-15",
   "change": "CME日経先物 前日比%（Yahoo）",
   "source": "https://finance.yahoo.com/quote/NKD%3DF/"
@@ -70,5 +70,5 @@
   "change": "仏−独10年 月次平均（ECB）",
   "source": "https://data.ecb.europa.eu/"
  },
- "_at": "2026-12-16T12:16+09:00"
+ "_at": "2026-12-16T15:48+09:00"
 }
