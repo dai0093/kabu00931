@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T08:01+09:00",
+ "at": "2026-12-17T08:04+09:00",
  "date": "2026-12-17",
  "alerts": [
   {
@@ -7,6 +7,13 @@
    "t": "08:01",
    "title": "【夜間のAIニュース】寝ている間の悪い見出し",
    "body": "・12/17 00:41 DRAM Spot Prices Fall as Memory Super Cycle May Peak - 조선일보\n・12/17 00:54 NVIDIA Drops by Half: Will Chip Stocks Repeat the 2000 Dot-Com Bubble? - 深潮TechFlow\n・12/17 01:00 Berkshire Hathaway Stock Hit Record Highs During the AI Sell-Off. Is It a Buy for 2027? - The Globe and Mail\n・12/17 0",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "08:04",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Susan Makes Sense: Nvidia stock selloff and what it means for your 401(k) - NBC4 Washington（26分前）\n・Nvidia Shares Fall 46 Percent as Earnings Continue to Grow - Limapagi（9分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
@@ -319,6 +326,10 @@
   [
    "news",
    "nvidiapricetargetcutovergrowin"
+  ],
+  [
+   "news",
+   "nvidiasharesfall46percentasear"
   ],
   [
    "news",
@@ -914,6 +925,10 @@
   ],
   [
    "news",
+   "susanmakessensenvidiastocksell"
+  ],
+  [
+   "news",
    "goldcouldrally1020ifaistockbub"
   ],
   [
@@ -935,6 +950,11 @@
   [
    "news",
    "アドバンテスト注目銘柄買いか売りかフィスコのズバリ判定半導体"
+  ],
+  [
+   "newspush",
+   "2026-12-17",
+   1797462251.0878956
   ],
   [
    "news",
