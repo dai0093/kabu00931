@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T07:04+09:00",
+ "at": "2026-12-17T07:07+09:00",
  "date": "2026-12-17",
  "alerts": [],
  "stocks": [],
@@ -898,6 +898,10 @@
   ],
   [
    "news",
+   "アドバンテスト注目銘柄買いか売りかフィスコのズバリ判定半導体"
+  ],
+  [
+   "news",
    "fiveresilientdowjonesstocksfla"
   ],
   [
@@ -958,12 +962,6 @@
   ]
  ],
  "night": [
-  [
-   "Salesforce stock falls as KeyBanc downgrade highlights AI spending risks - Invezz",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVkJxQjdjZ1ZKQ3NoUm9mak5sVUVPaWlmZXE2cVR3TU1qOXQzRU5tMEdNQWJjeS1sNG9BaXpIT0QwM281LVJvMEpmTTJ0eWd3MExLeXExR1c0TWNoYXN6Qi10ZTdqanF4bFpwdGJOWDZLMWswMWV3bFlJTEptam5GbEdiWkVtQ0VJdlBDTjVETW1QNFNtbXFmZ2JfR2pQcGNobFZ5Smt0MU5hYUha?oc=5",
-   1,
-   "12/17 01:29"
-  ],
   [
    "Anthropic stock falls as states sue to halt advanced AI development - Yahoo Finance",
    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbVZvQ21pX1dNYzIycWVwVWNLX2MzeHU5Y0tqWUxhMHN6bjB2S01ENjdLWUpYZ0lOLUM3b0t2ODRXUUs5UGFUZUxIV1NvS205cU5yVDRSbmZLMjRjNXg2eG5zSGhOMm9rMnpxUzVOTDZxVFpnTDdKM2Vlb09qSkgxbFJzNlUzTW4yY0k4TzRybGN1Y1hTSXRlMVpNTEkxczNrLXJQOEpuaVM1N0pMOXFQZWdCcEFkZDJoSnhQZUZxaDlzWlFiMEE?oc=5",
@@ -1077,6 +1075,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LZVRoRVgtMExHVzVXZUI5NXNzUHpOaHVHU3B0cU9ndk1vU3Fva3RMdi1NckVCRDJNRkN0ZkZ0VHl2R3JYUzBtVk1RcmdxVkJFSG5HdEJfcW4zT1pYaVFnMnhFelZuQ2RvSnk5SEVNcDhNWl9YRFE?oc=5",
    15,
    "12/17 06:58"
+  ],
+  [
+   "【アドバンテスト／注目銘柄「買いか、売りか」フィスコのズバリ判定】半導体の高性能化・複雑化がテスター需要の拡大に 来期のAI投資「3つのシナリオ」で将来株価を試算 - マネーポストWEB",
+   "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8tcnZwOEphamdvWjd6RGhGN1JzLUh5Z01Gd3QtMDJscjRRUGxIZWxDcnRnLXFzemhvVElZN2IwUGpVbEVya0Jr?oc=5",
+   5,
+   "12/17 07:07"
   ]
  ],
  "avg_fh": null,
