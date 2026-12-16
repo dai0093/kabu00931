@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T06:55+09:00",
+ "at": "2026-12-17T06:58+09:00",
  "date": "2026-12-17",
  "alerts": [],
  "stocks": [],
@@ -894,6 +894,10 @@
   ],
   [
    "news",
+   "gevernovasharesjump84asjabilsa"
+  ],
+  [
+   "news",
    "fiveresilientdowjonesstocksfla"
   ],
   [
@@ -954,12 +958,6 @@
   ]
  ],
  "night": [
-  [
-   "Slowing AI revenue growth and rising losses raise data center funding concerns - www.tokenpost.com",
-   "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJVWZmcGpoY3NNd0xBLU9ucGd4N2c5ZFBzOENvazUxS2thMWpJWkFvbW9IVjN3am5GYk0xSTF4c1NhRHNSNGRCei1MeThIb2xL?oc=5",
-   29,
-   "12/17 01:10"
-  ],
   [
    "Salesforce stock falls as KeyBanc downgrade highlights AI spending risks - Invezz",
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVkJxQjdjZ1ZKQ3NoUm9mak5sVUVPaWlmZXE2cVR3TU1qOXQzRU5tMEdNQWJjeS1sNG9BaXpIT0QwM281LVJvMEpmTTJ0eWd3MExLeXExR1c0TWNoYXN6Qi10ZTdqanF4bFpwdGJOWDZLMWswMWV3bFlJTEptam5GbEdiWkVtQ0VJdlBDTjVETW1QNFNtbXFmZ2JfR2pQcGNobFZ5Smt0MU5hYUha?oc=5",
@@ -1073,6 +1071,12 @@
    "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQS2RJRFY5dTRkUkYwNlI5STI2a181ZV9sbE9zSmtaMDJ4RXY5M1RGUU56OXlTcy04NDlhcHplNklyTDJGSnhxbnpTUWRFMTg0TFRmajhkbVRjQ0I3ZTd5NHpjZ3BwelZDeE5IaUNLTC1HeGNKeGkxYU5lQUpLalFFNEd3RnRicThNVmcxcG51T1R6RWttU3gtYk9nR2czUEZ4QThOejVfZlZ6eF95dzQ3OXVJSUQwSDZzQXFUaWdLR2ZKMzdLVDZqUWhYU1Q1RzRDTHpxdVRNQnoxRFRLS3dDRU9JU29XdU9NVUM1UFU2WTJfNHRHQW5aSGtqb1ZQQl9iWEhuSGJIRTJjdUYyVS0ydmZRanVRc3pMMjN0RmcyQVA5aDNGMjEtbkNXS0NyRUpaMkgtTHZha2lSbERiY0ZaNHRB?oc=5",
    25,
    "12/17 06:42"
+  ],
+  [
+   "GE Vernova shares jump 8.4% as Jabil’s AI-driven results ease slowdown fears - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LZVRoRVgtMExHVzVXZUI5NXNzUHpOaHVHU3B0cU9ndk1vU3Fva3RMdi1NckVCRDJNRkN0ZkZ0VHl2R3JYUzBtVk1RcmdxVkJFSG5HdEJfcW4zT1pYaVFnMnhFelZuQ2RvSnk5SEVNcDhNWl9YRFE?oc=5",
+   15,
+   "12/17 06:58"
   ]
  ],
  "avg_fh": null,
