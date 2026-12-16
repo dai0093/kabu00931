@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T02:32+09:00",
+ "at": "2026-12-17T02:35+09:00",
  "date": "2026-12-17",
  "alerts": [],
  "stocks": [],
@@ -55,6 +55,10 @@
   [
    "news",
    "samsungphonescoulddropsnapdrag"
+  ],
+  [
+   "news",
+   "daiwaranksnvidia1stof1023stock"
   ],
   [
    "news",
@@ -931,12 +935,6 @@
  ],
  "night": [
   [
-   "Nvidia leads Wall Street higher, even as most of the US stock market falls - couriernews.com",
-   "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNOGRvZnlsaVRUYlNDdGQ2XzJDN09fLWw2S3V3c2NnMXJVSWp1WWd2a2RFUl91bDNjbGhXMkpRcDZfaVI0a1d1ODU3NlIybWdTc0dRZnpCNUtQLXFxejZHcVoxUVhzTU03XzBYYXkyVlFRdkZxRVE4T3J0WURvUXliTFFWajdNeElMNkVCbzZPeG5KS1FZWTBkeFowVTc5bzJ3dkNtUTJrZHhodEZSd2JxVV9GMG9faGUtdGgyRUN2Rlhic2Q3ZFRVeG1RcEZBOG15eTZ2ZEVZNjMzZmdBWkpZR1RpaGFUOWVGeEhiY09oTlpOOGpKbElhZQ?oc=5",
-   6,
-   "12/17 00:41"
-  ],
-  [
    "DRAM Spot Prices Fall as Memory Super Cycle May Peak - 조선일보",
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNODBnVXJ4eGlLUnNTUVk1X0JYbWlLQUUzVGJEZ3JrRkwyUVBGZnJYYmRxS2VfNHY4Q2dUTFRRa0Rqd25uVXRWT3BfSkdQa3FGRkVRV1R2RDIxZnFHN2F4dzNTamNKWW5QYk92QldSYVNiNmQ1RzNLOU1zZXZsMVBoMk1HWHNVZGpD?oc=5",
    2,
@@ -1049,6 +1047,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWZGxybGlDZndDTG1COWZYME9WYV9TeWNGVVhTQ3hONS0zRjJhMWxUM2NJQ0NMb1NWQnBtaGVqcXV6dHVtamhJVW9uRU1JV1F3MEtVUXVxUzhTSGRhRjM3S3B2S0I3Tlhoc0dqeF9ZTm1kWk5NMHc?oc=5",
    7,
    "12/17 02:32"
+  ],
+  [
+   "Daiwa Ranks Nvidia 1st of 1,023 Stocks; Microsoft Cut 34% - FourWeekMBA",
+   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbkI1X0NXZ3Q2YjgxVDZteElySEJjVXJBenJVbnotY2JvSmJEaml6NXBiOUt5Q3h6aHFxWnpsMHpzVDhLYTE5NS1MTXptM2xIU1ZpVjFpdXRvM2NsNTJqR0R4dDJuRHZ0dTVQcTdsUHFzY0FWd2NrNVJmd1dfSWlsV1JmU1lpMFd1d1E?oc=5",
+   8,
+   "12/17 02:35"
   ]
  ],
  "avg_fh": null,
