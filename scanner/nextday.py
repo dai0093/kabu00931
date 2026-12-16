@@ -22,6 +22,7 @@ def dl(t):
             d=yf.download(t,period="12y",progress=False,auto_adjust=True)
             if len(d):
                 d.columns=[c[0] if isinstance(c,tuple) else c for c in d.columns];d.index=pd.to_datetime(d.index).tz_localize(None)
+                d=d.dropna(subset=["Close"])   # Yahooは最新の行の終値が空欄（NaN）のことがある（12/15のS&P500）
                 return d[d.index<CUT] if CUT is not None else d
         except Exception as e: print("dl err",t,e)
     return pd.DataFrame()
@@ -70,6 +71,27 @@ def nk_official():
 path=os.environ.get("ND_PATH","data/nextday.json")
 L=json.load(open(path)) if os.path.exists(path) else {"items":[]}
 D={t:dl(t) for t in set([v[0] for v in ADOPT.values()]+["^N225"]+PX+LV)}
+# 米国の最新の引けの日（ニューヨーク時間16:15を過ぎていればその日、前なら前の平日）
+from zoneinfo import ZoneInfo
+ny=NOW.astimezone(ZoneInfo("America/New_York"));ses=ny.date() if (ny.hour,ny.minute)>=(16,15) else ny.date()-timedelta(days=1)
+while ses.weekday()>=5: ses-=timedelta(days=1)
+US=[t for t in PX+LV if t not in("^KS11","^HSI","^TWII","JPY=X")]
+def fill_last(t):
+    """日足にses（米国の最新の引け）の行が無い時は、30分足のその日の最後の値で補う"""
+    d=D[t]
+    if len(d)==0 or d.index[-1].date()>=ses: return True
+    try:
+        h=yf.download(t,period="5d",interval="30m",progress=False,auto_adjust=True)
+        h.columns=[c[0] if isinstance(c,tuple) else c for c in h.columns];h=h.dropna(subset=["Close"])
+        h.index=h.index.tz_convert("America/New_York")
+        w=h[(h.index.date==ses)&((h.index.hour<16)|((h.index.hour==16)&(h.index.minute==0)))]
+        if len(w) and w.index[-1].hour>=15:
+            row=pd.DataFrame({"Open":[w["Open"].iloc[0]],"Close":[w["Close"].iloc[-1]]},index=[pd.Timestamp(ses)])
+            D[t]=pd.concat([d,row]).sort_index();print("30分足で補った",t,ses,round(float(w["Close"].iloc[-1]),2));return True
+    except Exception as e: print("30分足も取れない",t,e)
+    return False
+miss=[t for t in US if not fill_last(t)]
+if miss: print("米国の最新の引けが無い：",miss)
 EXT={}
 for t in PX:
     if len(D[t]): EXT[t]=px_feats(D[t]["Close"],t.replace("^","").replace("=","").replace("-",""))
@@ -82,6 +104,8 @@ if len(OF):
     D["^N225"]=NKm
 NK=D["^N225"]
 us_last=D["^GSPC"].index[-1].date()
+KEY=["^GSPC","^NDX","^DJI","^SOX","^RUT","SMH"]
+us_ok=all(len(D[t]) and D[t].index[-1].date()>=ses for t in KEY)
 # ── 答え合わせ（固定済みで結果が出ていないもの） ──
 for it in L["items"]:
     if it.get("res"): continue
@@ -98,7 +122,9 @@ for it in L["items"]:
 tk_last=NK.index[-1].date();target=next_bday(us_last)   # 米国の引け（東京の翌朝6時ごろ）→次の東京の営業日
 made=[]
 window=5<=NOW.hour<9   # 米国の引け（6時ごろ）の後〜東京の寄りの前だけ。米国の取引中は途中の値になるので作らない
-if window and target==NOW.date():
+if window and target==NOW.date() and not us_ok:
+    print("主要な米国指数の最新の引けがそろわないので、今回は予測を作らない（次の実行でやり直す）",[(t,str(D[t].index[-1].date())) for t in KEY])
+if window and target==NOW.date() and us_ok:
     # 米国の最新の引けが、東京の前営業日と同じ日以降（金曜の引け→月曜）。米国が休みでずれる日は作らない
     for nm,(tkr,kinds) in ADOPT.items():
         d=D[tkr].copy();d=d[(d["Close"]>0)&(d.index<pd.Timestamp(target))]
@@ -113,7 +139,7 @@ if window and target==NOW.date():
         for a,b,n in (("SOX_r1","GSPC_r1","sox_spx1"),("SOX_r5","GSPC_r5","sox_spx5"),("NVDA_r1","SOX_r1","nvda_sox1"),("HYG_r5","LQD_r5","credit5"),
                       ("HYG_r20","LQD_r20","credit20"),("KRE_r20","GSPC_r20","kre_spx20"),("ORCL_r1","NVDA_r1","orcl_nvda1")):
             if a in X and b in X: X[n]=X[a]-X[b]
-        X["dow"]=idx.dayofweek;X["dec"]=(idx.month==12).astype(float)
+        X["dow"]=idx.day_of_week;X["dec"]=(idx.month==12).astype(float)
         Y={"寄り":dd["Open"]/dd["Close"].shift(1)-1,"終値":dd["Close"].pct_change()}
         for kind in kinds:
             if any(x["d"]==str(target) and x["nm"]==nm and x["kind"]==kind for x in L["items"]): continue
