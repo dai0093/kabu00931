@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T23:41+09:00",
+ "at": "2026-12-16T23:44+09:00",
  "date": "2026-12-16",
  "alerts": [
   {
@@ -450,6 +450,10 @@
   ],
   [
    "news",
+   "analystscutmicronpricetargetsa"
+  ],
+  [
+   "news",
    "jpmorganexecutivewarnsslowinga"
   ],
   [
@@ -831,12 +835,6 @@
  ],
  "night": [
   [
-   "Micron Technology stock: Morgan Stanley cuts target to USD 1,080 - AD HOC NEWS",
-   "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSk9Eb0xCWXdkd2pzTFVMUHdVcElIck9kMVlfSkNIVjBUVUd0UWJGMmVkOXJOMmh0c1dSU0JPQ25sODlVSzRnZEVIbDRpU1lMcXRCaHdFUGFhakgySk5jb2hienZYQzU1di1QRDd5U1hkY3ZXZl9EcDk4V2g3ZjlZYnlkeHF2YnVYLW9MZTFFVVd2VzZBWFl2NnJTX3FYZC1KZUh6NlFtb3JDM093VnQ4UkpVVldSREVwRWs1ZTNTcmpfbDJn?oc=5",
-   7,
-   "12/16 21:35"
-  ],
-  [
    "Why 1 Veteran Analyst Firm Cuts Micron Stock Price Target Ahead of Earnings - Barchart.com",
    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT3hVbkdVTmxaR21lNi1QejFBMW9YempfX1NjVl9kalF6NDh3dGplMVFQTGduNHltMkNJendXbW9oME1UVkNIelQ1bGs1THRKT2x6Uk5SQkQ5WGF1dEtVMndnUHJSRTUydjVrenF4Z1I5Wkswc3NxV2QyMGZyYWdKZDhkRndHOXhDaXYzal85YmV3alY1anNtUHBNV0JRNnVUNzBjVnRNY1dILVZrVnhIVmNMMnk3bzBuVERr?oc=5",
    4,
@@ -949,6 +947,12 @@
    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPV1VSdDlGOEhwWklIMEJiNjRUaWJwSVNPMHVxNzFPdmNCdGdJckVZTFQ3Z1JvQ3VMODRRZUFJVlRBZTFLSGVWOTV6WXhCcUxVVDE0ZDFVOE5fTXRVSVg1Y0M1bmxqRUNEOXIwVEhOY0c3SE9rbVpYUHhoakR0NnRqR3c5bFdENmFVaUl4WENoTy1GbGpJWFFwOU5JSUhaTGt1bHg4QmVBeFhhZ0VLcElMZVZVMmlnTFJ1M29PQUFGTFFiZS1ldDE3Vk9ZN3dqbmVob1lkUTl1TlM4NDU2R293?oc=5",
    19,
    "12/16 23:41"
+  ],
+  [
+   "Analysts Cut Micron Price Targets Ahead of Earnings Report - BeritaJejaring.co.id",
+   "https://news.google.com/rss/articles/CBMickFVX3lxTFBZZ2xRb3cySVowcVJvM01HY1AzN1cyazI2Y1hhMzZ2MC1vRWstSVEyYnc0Q0VtdU9RSEt1Nlo3Z1hiMEEtRjB1NGFMZVZBb0VDamJUVFdzeWViX3ZibllKd3ZiZG41ZDk3b185aFQ1SkJhQQ?oc=5",
+   4,
+   "12/16 23:44"
   ]
  ],
  "avg_fh": null,
