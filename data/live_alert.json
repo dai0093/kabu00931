@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T07:48+09:00",
+ "at": "2026-12-17T07:51+09:00",
  "date": "2026-12-17",
  "alerts": [],
  "stocks": [],
@@ -610,6 +610,10 @@
   ],
   [
    "news",
+   "statedepartmentcablesaysatleas"
+  ],
+  [
+   "news",
    "susquehannacutsmicrontargetto1"
   ],
   [
@@ -987,12 +991,6 @@
  ],
  "night": [
   [
-   "Burry Drops Last Nvidia Puts, Buys Calls With Stock 50% Off - FourWeekMBA",
-   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXFvM0VxMGQwdzNQLTlhbE9iODRxY3lOcnJXbjV5Um5zUHNJTklNTWcyYWgyTjRETTh6Z2RYRjFHNmROTHdMcTJPM0JidG9YSmp4eVNTdWI3NGJibXBTVmxtVVBKLS0tNF95Y3F3Nl9rTTBGMnRXT3JDcGFJenhsQzZnM0lFUkhEWnRwZ0Vn?oc=5",
-   3,
-   "12/17 02:13"
-  ],
-  [
    "ASML Shares Gain as BofA Calls Memory Slump a Buying Opportunity Despite Price Target Cut - BigGo Finance",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GVjB6eFpsTDNmQWlyYjk5Z2ptbHIyWlBIdndyZ3lrMnQ3SUFjZktqbUMxVTItamlsWFFramo5d0dWdGVPWWJITEdEcFV1ZmZ4M3NXajluajE4TkNkeUpxanpXQmtCeUx4dktoUENtS05CNHZTSVE?oc=5",
    8,
@@ -1105,6 +1103,12 @@
    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaSGRSYW95cXE3MXE2a005S1NtMTUwa05jc1EzaFdLUUpoMjFOLWpCT0ZKdzFPdWY1ZVQ2cEtFR0tWa2xaOWxsZW9PMjdJLVhoWXZleE9sUWtpZw?oc=5",
    11,
    "12/17 07:45"
+  ],
+  [
+   "State Department cable says at least $1.2 billion in Nvidia chips were smuggled into China - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YWnlna1RKQUhGU3hLRHpydGJ4N2EtUlV4NEhhX1ZLbTF5R2hTYUpHSVY4TUxMSXp4WnpZdVRfaHJ6anpldmVnaEtmcnk2SUYtS2dMVWJmNk5BTjJoRERrS3daRU1zQjJzN2ZIR0I0c3NzVE96TnRZcDZ3Uk8?oc=5",
+   11,
+   "12/17 07:51"
   ]
  ],
  "avg_fh": null,
