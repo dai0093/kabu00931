@@ -8,6 +8,9 @@
 import yfinance as yf,pandas as pd,numpy as np,json,os,sys
 from datetime import datetime,timezone,timedelta
 JST=timezone(timedelta(hours=9));NOW=datetime.now(JST)
+CUT=None
+if os.environ.get("ND_NOW"):   # 試験用：その時刻に戻して実行（その日以降のデータは使わない）
+    NOW=datetime.fromisoformat(os.environ["ND_NOW"]).replace(tzinfo=JST);CUT=pd.Timestamp(NOW.date())
 ADOPT={"日経平均":("^N225",["寄り","終値"]),"イビデン":("4062.T",["寄り"]),"アドバンテスト":("6857.T",["寄り"]),
        "東エレク":("8035.T",["寄り","終値"]),"SBG":("9984.T",["寄り","終値"]),"フジクラ":("5803.T",["寄り"])}
 PX=["^GSPC","^NDX","^DJI","^SOX","^RUT","SMH","NVDA","AVGO","ORCL","MU","AMD","TSM","ASML","MSFT","META","AMZN","GOOGL",
@@ -17,7 +20,9 @@ def dl(t):
     for _ in range(3):
         try:
             d=yf.download(t,period="12y",progress=False,auto_adjust=True)
-            if len(d): d.columns=[c[0] if isinstance(c,tuple) else c for c in d.columns];d.index=pd.to_datetime(d.index).tz_localize(None);return d
+            if len(d):
+                d.columns=[c[0] if isinstance(c,tuple) else c for c in d.columns];d.index=pd.to_datetime(d.index).tz_localize(None)
+                return d[d.index<CUT] if CUT is not None else d
         except Exception as e: print("dl err",t,e)
     return pd.DataFrame()
 def rsi(c,n):
@@ -47,7 +52,7 @@ def next_bday(d):
     d=d+timedelta(days=1)
     while closed(d): d+=timedelta(days=1)
     return d
-path="data/nextday.json"
+path=os.environ.get("ND_PATH","data/nextday.json")
 L=json.load(open(path)) if os.path.exists(path) else {"items":[]}
 D={t:dl(t) for t in set([v[0] for v in ADOPT.values()]+["^N225"]+PX+LV)}
 EXT={}
