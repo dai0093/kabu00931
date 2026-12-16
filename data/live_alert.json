@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T02:28+09:00",
+ "at": "2026-12-17T02:32+09:00",
  "date": "2026-12-17",
  "alerts": [],
  "stocks": [],
@@ -530,6 +530,10 @@
   ],
   [
    "news",
+   "irenslides2as515billionaispend"
+  ],
+  [
+   "news",
    "anthropicsharesfall4percentahe"
   ],
   [
@@ -927,12 +931,6 @@
  ],
  "night": [
   [
-   "Economist's 2027 Outlook Flags AI Bubble, Debt Risks as Wildcards for Bitcoin - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6bGRjNkVPX1VnX3N1anBHNjNvSU1kaEx6SUl0Z00zLW1iZmtqRE5Nb0loenRvNmhCZGI0VEppcDlDX0owcDVESXVxUG1IRTdFVFdWY0IteG9Vc0dkMFNzSk1NTHNkMDc1TF9URm1xeUsyOWJ3Y1E?oc=5",
-   7,
-   "12/17 00:32"
-  ],
-  [
    "Nvidia leads Wall Street higher, even as most of the US stock market falls - couriernews.com",
    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNOGRvZnlsaVRUYlNDdGQ2XzJDN09fLWw2S3V3c2NnMXJVSWp1WWd2a2RFUl91bDNjbGhXMkpRcDZfaVI0a1d1ODU3NlIybWdTc0dRZnpCNUtQLXFxejZHcVoxUVhzTU03XzBYYXkyVlFRdkZxRVE4T3J0WURvUXliTFFWajdNeElMNkVCbzZPeG5KS1FZWTBkeFowVTc5bzJ3dkNtUTJrZHhodEZSd2JxVV9GMG9faGUtdGgyRUN2Rlhic2Q3ZFRVeG1RcEZBOG15eTZ2ZEVZNjMzZmdBWkpZR1RpaGFUOWVGeEhiY09oTlpOOGpKbElhZQ?oc=5",
    6,
@@ -1045,6 +1043,12 @@
    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFo0bDdSbGhxc0VhcS1EQzlJOGlGZjZVdXVzRkp4a1VMeTRvd21UMDhlTTk5M3p4aEVfOUxGVVlYMzd1ckx3TTlGSHRWNGlUQ19BVUlJTHE4STF5MEI0VHRCNVB2OGE2OHpYY2xwNlVNU212cGdMM0xyRFZRQjNVeElfMGhaNE9ScVl5THYtNA?oc=5",
    4,
    "12/17 02:22"
+  ],
+  [
+   "IREN Slides 2% as $515 Billion AI Spending Cut Deepens Data Center Financing Fears - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWZGxybGlDZndDTG1COWZYME9WYV9TeWNGVVhTQ3hONS0zRjJhMWxUM2NJQ0NMb1NWQnBtaGVqcXV6dHVtamhJVW9uRU1JV1F3MEtVUXVxUzhTSGRhRjM3S3B2S0I3Tlhoc0dqeF9ZTm1kWk5NMHc?oc=5",
+   7,
+   "12/17 02:32"
   ]
  ],
  "avg_fh": null,
