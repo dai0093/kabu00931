@@ -1,4 +1,36 @@
-米国の最新の引け 2026-12-15 ／東京の最新 2026-12-14 ／予測する日 2026-12-15 ／今 12-16 06:40
+/home/runner/work/kabu00931/kabu00931/scanner/nextday.py:116: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  X["dow"]=idx.dayofweek;X["dec"]=(idx.month==12).astype(float)
+/home/runner/work/kabu00931/kabu00931/scanner/nextday.py:116: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  X["dow"]=idx.dayofweek;X["dec"]=(idx.month==12).astype(float)
+/home/runner/work/kabu00931/kabu00931/scanner/nextday.py:116: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  X["dow"]=idx.dayofweek;X["dec"]=(idx.month==12).astype(float)
+/home/runner/work/kabu00931/kabu00931/scanner/nextday.py:116: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  X["dow"]=idx.dayofweek;X["dec"]=(idx.month==12).astype(float)
+/home/runner/work/kabu00931/kabu00931/scanner/nextday.py:116: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  X["dow"]=idx.dayofweek;X["dec"]=(idx.month==12).astype(float)
+/home/runner/work/kabu00931/kabu00931/scanner/nextday.py:116: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  X["dow"]=idx.dayofweek;X["dec"]=(idx.month==12).astype(float)
+日経：公式CSV 965 日（ 2023-01-04 〜 2026-12-15 ）でYahooを置き換え
+米国の最新の引け 2026-12-15 ／東京の最新 2026-12-15 ／予測する日 2026-12-16 ／今 12-16 06:40
+予測 2026-12-16 日経平均 寄り 上 +0.05% 参考 GSPC_z1
+予測 2026-12-16 日経平均 終値 上 +0.06% 参考 GSPC_z1
+予測 2026-12-16 イビデン 寄り 下 -1.84% 言い切り SOX_r1
+予測 2026-12-16 アドバンテスト 寄り 上 +0.13% 参考 SMH_r1
+予測 2026-12-16 東エレク 寄り 上 +0.12% 参考 SMH_r1
+予測 2026-12-16 東エレク 終値 上 +0.15% 参考 sox_spx1
+予測 2026-12-16 SBG 寄り 下 -1.68% 言い切り SOX_r1
+予測 2026-12-16 SBG 終値 下 -1.53% 参考 SOX_r1
+予測 2026-12-16 フジクラ 寄り 下 -1.52% 言い切り SOX_r1
 成績 {'言い切り': {'n': 0, 'hit': 0, 'miss_run': 0, 'seq': ''}, '参考も含む全部': {'n': 0, 'hit': 0, 'miss_run': 0, 'seq': ''}}
-米国の最新の引け 2026-12-15 ／東京の最新 2026-12-16 ／予測する日 2026-12-17 ／今 12-17 06:40
-成績 {'言い切り': {'n': 0, 'hit': 0, 'miss_run': 0, 'seq': ''}, '参考も含む全部': {'n': 0, 'hit': 0, 'miss_run': 0, 'seq': ''}}
+日経：公式CSV 965 日（ 2023-01-04 〜 2026-12-15 ）でYahooを置き換え
+米国の最新の引け 2026-12-15 ／東京の最新 2026-12-16 ／予測する日 2026-12-16 ／今 12-16 14:56
+成績 {'言い切り': {'n': 3, 'hit': 2, 'miss_run': 0, 'seq': '○×○'}, '参考も含む全部': {'n': 6, 'hit': 2, 'miss_run': 0, 'seq': '×○×××○'}}
+日経平均 寄り 上 0.05 参考 GSPC_z1 -1.22 ハズレ
+日経平均 終値 上 0.06 参考 GSPC_z1 None None
+イビデン 寄り 下 -1.84 言い切り SOX_r1 -2.59 当たり
+アドバンテスト 寄り 上 0.13 参考 SMH_r1 -4.02 ハズレ
+東エレク 寄り 上 0.12 参考 SMH_r1 -0.82 ハズレ
+東エレク 終値 上 0.15 参考 sox_spx1 None None
+SBG 寄り 下 -1.68 言い切り SOX_r1 0.8 ハズレ
+SBG 終値 下 -1.53 参考 SOX_r1 None None
+フジクラ 寄り 下 -1.52 言い切り SOX_r1 -1.98 当たり
