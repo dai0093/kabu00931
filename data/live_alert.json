@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T01:29+09:00",
+ "at": "2026-12-17T01:32+09:00",
  "date": "2026-12-17",
  "alerts": [],
  "stocks": [],
@@ -419,6 +419,10 @@
   [
    "news",
    "theystilllikeitmorganstanleycu"
+  ],
+  [
+   "news",
+   "anthropicstockfallsasstatessue"
   ],
   [
    "news",
@@ -883,12 +887,6 @@
  ],
  "night": [
   [
-   "Nvidia CEO Jensen Huang admits to more affairs as stock value plunges further - PC Guide",
-   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU3FQZ0k4VllrcUdqdjRKWUdnbXhINkdzdUd1ZElQRm1qalpicG4xaWw3c3JJQ3M3M0FJUWpwZnVGeVl5eGhtQ1FWTDlKbE9veXc5dWdVc2I1VnZLUDdsLUhFaUIxVjRPV0FmVjhwMzJrSVFaS1dxcDBrODljdkxjZUlHazBsVnhaaEdNYkR3OEl2MEl3c2xMVW5pd2NxS21UcWlFeDZ0OWZ4bS0yN0pxVjdoVG9uUQ?oc=5",
-   5,
-   "12/16 23:03"
-  ],
-  [
    "Nvidia (NASDAQ: NVDA) Warns Smaller AI Customers Face Balance Sheet Strain Even As They Outpace Cloud Giants In Chip Spending - www.foreignpolicyjournal.com",
    "https://news.google.com/rss/articles/CBMigAJBVV95cUxNc2tpRmhxaF9nMUhuc1F0UTlMYmxPYlJQQWN4Tm5kcDl6dDl4bmpkY3JrbVVVQ01pTkl3TnE1MzBsT2NHdFZ6Vk9ZMXR5V0h4SjVEX0ZKc2lGNW42RzdyMDRqMUU3MWJubHBSZUc2ZjI5eFd6ZFhxMXgyaWhQbkZ5eDlsakV0WVdMN1J4MnN6d1BnU2JtV2xTYm00MU9Jam96cy1wRFpIVTd4OERqV01sR2tXdmR4WFFQWF9mV01HYVhHRkRJZ2Z6THpFb3psSFBiNHZpTjB4TzQ5MFItMVNtTWhLZlpGbUhHRjhBajVqOV9VLUJPVlZWT21DLTRFNWhD?oc=5",
    10,
@@ -1001,6 +999,12 @@
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVkJxQjdjZ1ZKQ3NoUm9mak5sVUVPaWlmZXE2cVR3TU1qOXQzRU5tMEdNQWJjeS1sNG9BaXpIT0QwM281LVJvMEpmTTJ0eWd3MExLeXExR1c0TWNoYXN6Qi10ZTdqanF4bFpwdGJOWDZLMWswMWV3bFlJTEptam5GbEdiWkVtQ0VJdlBDTjVETW1QNFNtbXFmZ2JfR2pQcGNobFZ5Smt0MU5hYUha?oc=5",
    1,
    "12/17 01:29"
+  ],
+  [
+   "Anthropic stock falls as states sue to halt advanced AI development - Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbVZvQ21pX1dNYzIycWVwVWNLX2MzeHU5Y0tqWUxhMHN6bjB2S01ENjdLWUpYZ0lOLUM3b0t2ODRXUUs5UGFUZUxIV1NvS205cU5yVDRSbmZLMjRjNXg2eG5zSGhOMm9rMnpxUzVOTDZxVFpnTDdKM2Vlb09qSkgxbFJzNlUzTW4yY0k4TzRybGN1Y1hTSXRlMVpNTEkxczNrLXJQOEpuaVM1N0pMOXFQZWdCcEFkZDJoSnhQZUZxaDlzWlFiMEE?oc=5",
+   6,
+   "12/17 01:32"
   ]
  ],
  "avg_fh": null,
