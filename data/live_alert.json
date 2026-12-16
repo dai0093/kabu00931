@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T01:47+09:00",
+ "at": "2026-12-17T01:51+09:00",
  "date": "2026-12-17",
  "alerts": [],
  "stocks": [],
@@ -874,6 +874,10 @@
   ],
   [
    "news",
+   "台湾株一時1000ポイント超の急落から反発アナリスト周代運氏"
+  ],
+  [
+   "news",
    "nvidiarevenueforecast2027guida"
   ],
   [
@@ -894,12 +898,6 @@
   ]
  ],
  "night": [
-  [
-   "Server DDR5 spot prices fall nearly 40% from peak as buyers cut stock - MLQ.ai",
-   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekJWc0FKMG4wMEtRdldqMHYzMkZpaTJjRWowMG1RYzZEZS0yaFJuRE9rcWpVcHl3OVgxY3NqTTNtLVR0Q190YlBleTlSVk1EWUhacjJrZlp4bjFJbXlLTHRMZ2wwbmtlV1BrYWM4QV9sQTNKamZvMkVVV1RVOHgwMmdhLU1Nb1pUelhHc0F6MXZIOUU?oc=5",
-   2,
-   "12/16 23:32"
-  ],
   [
    "Samsung phones could drop Snapdragon silicon as memory prices pinch deeper - Digital Trends",
    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPV1VSdDlGOEhwWklIMEJiNjRUaWJwSVNPMHVxNzFPdmNCdGdJckVZTFQ3Z1JvQ3VMODRRZUFJVlRBZTFLSGVWOTV6WXhCcUxVVDE0ZDFVOE5fTXRVSVg1Y0M1bmxqRUNEOXIwVEhOY0c3SE9rbVpYUHhoakR0NnRqR3c5bFdENmFVaUl4WENoTy1GbGpJWFFwOU5JSUhaTGt1bHg4QmVBeFhhZ0VLcElMZVZVMmlnTFJ1M29PQUFGTFFiZS1ldDE3Vk9ZN3dqbmVob1lkUTl1TlM4NDU2R293?oc=5",
@@ -1013,6 +1011,12 @@
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTU5DZEt2eTl3cmpyWWRDZmNHRk9uc3lmeGdCSDRnVFZldlZMbW11TzNXdUE4LTdIdEFsR3Z0V2xGTDhMV0FoNVFZNEdJRmR2WDdiMElpYnlHZEY3akgwZXZ0aFZMcVlsUmxGUHNqY09FU0FFeXMwUjFaNTlnOXM2VkZPdGUzWElWWklhZThQYXE0U3lTc2R5cHF4b2JFcUduaDhkY0d2dWU5SjZKTGtDclBLOWI?oc=5",
    4,
    "12/17 01:47"
+  ],
+  [
+   "台湾株、一時1000ポイント超の急落から反発―アナリスト周代運氏「半導体チェーンが主導、年越し回復相場のシグナル浮上」 - BigGo ファイナンス",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRUkFaeVBFTllDbjQ2Tk9iZDN1eVozWC1yMjI1UWN0alVId2VpMGQySzh0Y0FkaFVqZmF4Y3Byb3hlQjhyQS1wMjFGOW9FRTROLWxFSjRzdnVRTmxDOWttSEM1NDBGZUxET0RiRnBkbC11VzZI?oc=5",
+   16,
+   "12/17 01:51"
   ]
  ],
  "avg_fh": null,
