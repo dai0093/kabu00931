@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T07:07+09:00",
+ "at": "2026-12-17T07:10+09:00",
  "date": "2026-12-17",
  "alerts": [],
  "stocks": [],
@@ -139,6 +139,10 @@
   [
    "news",
    "aitrendsopenailaunchesskydivea"
+  ],
+  [
+   "news",
+   "acersjasonchenpcenddemandseesr"
   ],
   [
    "news",
@@ -963,12 +967,6 @@
  ],
  "night": [
   [
-   "Anthropic stock falls as states sue to halt advanced AI development - Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbVZvQ21pX1dNYzIycWVwVWNLX2MzeHU5Y0tqWUxhMHN6bjB2S01ENjdLWUpYZ0lOLUM3b0t2ODRXUUs5UGFUZUxIV1NvS205cU5yVDRSbmZLMjRjNXg2eG5zSGhOMm9rMnpxUzVOTDZxVFpnTDdKM2Vlb09qSkgxbFJzNlUzTW4yY0k4TzRybGN1Y1hTSXRlMVpNTEkxczNrLXJQOEpuaVM1N0pMOXFQZWdCcEFkZDJoSnhQZUZxaDlzWlFiMEE?oc=5",
-   6,
-   "12/17 01:32"
-  ],
-  [
    "‘Never Seen A Threat Environment Like This Before’: Palo Alto CEO Warns As Cybersecurity Stocks Rally On Rising Attacks, AI Fears - Stocktwits",
    "https://news.google.com/rss/articles/CBMimAJBVV95cUxPbFhDQUloSV8taXdNbmZUQjAyVHN4Q050RjVPbDIzREl5VlBMR2pabFpMOHBlb1g4bkRaZnhDM1hGVllSdVJoV2ZtbUhhN3J3cVE4N1p0UnhsalNoZUppaDRCNjZubDBvaUVHU2ZWZUFFTkVUMUtlNFJUbG5wZUU3Q3lBaWdxZm00QXpLMTRHbUJSWEM3aWFZS3BhQjRpQWdSZlNidDE0aC0yUHhZVWZ1amNEZTM3cHhmTXBLeDhaNHA4eTFWZDNmODBuY1gwUzBPeDluNW9ZRDdpY0F6RlViSnVrQnd4N00wTFZuc3dBc01FdGlyazA1azRXb01ZVnZUNHVaQ0MzTTcySEJPaUNnMG5ZdGVXX3Ez?oc=5",
    11,
@@ -1081,6 +1079,12 @@
    "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8tcnZwOEphamdvWjd6RGhGN1JzLUh5Z01Gd3QtMDJscjRRUGxIZWxDcnRnLXFzemhvVElZN2IwUGpVbEVya0Jr?oc=5",
    5,
    "12/17 07:07"
+  ],
+  [
+   "Acer's Jason Chen: PC End Demand Sees Rare Double-Digit Decline; Memory Price Hikes Push Up System Prices That \"Won't Go Back\" - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE03VHF5bEllcEJMaTROazdaT20tR1NPbllzdjJzSEdDUkwwZUZSZTZKTFhadTZCY0VkU3JwMnNrYUVaTUl5OE8zUjN4S1dTTVRHRW12N2lNUUlZZ3IwTThTbFhpZlFwYnQ3enc0REJkU1hFcWVybHc?oc=5",
+   15,
+   "12/17 07:10"
   ]
  ],
  "avg_fh": null,
