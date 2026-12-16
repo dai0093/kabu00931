@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T07:10+09:00",
+ "at": "2026-12-17T07:13+09:00",
  "date": "2026-12-17",
  "alerts": [],
  "stocks": [],
@@ -522,6 +522,10 @@
   ],
   [
    "news",
+   "nvidiachipsmugglingandconflict"
+  ],
+  [
+   "news",
    "wallstreetfallsasnvidiaaistock"
   ],
   [
@@ -967,12 +971,6 @@
  ],
  "night": [
   [
-   "‘Never Seen A Threat Environment Like This Before’: Palo Alto CEO Warns As Cybersecurity Stocks Rally On Rising Attacks, AI Fears - Stocktwits",
-   "https://news.google.com/rss/articles/CBMimAJBVV95cUxPbFhDQUloSV8taXdNbmZUQjAyVHN4Q050RjVPbDIzREl5VlBMR2pabFpMOHBlb1g4bkRaZnhDM1hGVllSdVJoV2ZtbUhhN3J3cVE4N1p0UnhsalNoZUppaDRCNjZubDBvaUVHU2ZWZUFFTkVUMUtlNFJUbG5wZUU3Q3lBaWdxZm00QXpLMTRHbUJSWEM3aWFZS3BhQjRpQWdSZlNidDE0aC0yUHhZVWZ1amNEZTM3cHhmTXBLeDhaNHA4eTFWZDNmODBuY1gwUzBPeDluNW9ZRDdpY0F6RlViSnVrQnd4N00wTFZuc3dBc01FdGlyazA1azRXb01ZVnZUNHVaQ0MzTTcySEJPaUNnMG5ZdGVXX3Ez?oc=5",
-   11,
-   "12/17 01:35"
-  ],
-  [
    "Nvidia shares fall 50% from peak as Jensen Huang admits more affairs - The Times",
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTU5DZEt2eTl3cmpyWWRDZmNHRk9uc3lmeGdCSDRnVFZldlZMbW11TzNXdUE4LTdIdEFsR3Z0V2xGTDhMV0FoNVFZNEdJRmR2WDdiMElpYnlHZEY3akgwZXZ0aFZMcVlsUmxGUHNqY09FU0FFeXMwUjFaNTlnOXM2VkZPdGUzWElWWklhZThQYXE0U3lTc2R5cHF4b2JFcUduaDhkY0d2dWU5SjZKTGtDclBLOWI?oc=5",
    4,
@@ -1085,6 +1083,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE03VHF5bEllcEJMaTROazdaT20tR1NPbllzdjJzSEdDUkwwZUZSZTZKTFhadTZCY0VkU3JwMnNrYUVaTUl5OE8zUjN4S1dTTVRHRW12N2lNUUlZZ3IwTThTbFhpZlFwYnQ3enc0REJkU1hFcWVybHc?oc=5",
    15,
    "12/17 07:10"
+  ],
+  [
+   "Nvidia, Chip Smuggling, and Conflicts: Lawmakers Want Answers From Lutnick - Barron's",
+   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSVdnWVlmdUt0OXFRbnVHTWxaLWpzWkdTZjBTNjhHczhEMzZkdmxVSXlXRG52SXdwSzRtczlCTDJid1RFYXNiczFfODJhbk9iWGNwUjZRR2lHTC1yUHVRSWFyN0dHVmhIdlFDbVc1MXdZSTBveG1sRlBBY0diWS1tekhVOTlVc1Z0YlJpbXUyV3htbVNnMlE?oc=5",
+   3,
+   "12/17 07:13"
   ]
  ],
  "avg_fh": null,
