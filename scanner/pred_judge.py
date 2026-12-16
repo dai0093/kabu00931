@@ -87,6 +87,12 @@ for p in L["tool"]:
     else:
         v=fut[-1][1];r={"res":"当たり" if p["lo"]<=v<=p["hi"] else "ハズレ","when":fut[-1][0],"note":f"20営業日後 {f(v)}（幅 {f(p['lo'])}〜{f(p['hi'])}）"}
     T.append({"d":p["d"],"claim":"日経 20営業日後が5〜95%の幅（新方式）",**r})
+for p in L.get("fixed",[]):  # 日付を決めた予測（検証119など）：期日の終値が幅に入ったか
+    ss=ser(p["ix"]);v=[x for x in ss if x[0]==p["due"]]
+    if not v: r={"res":"待ち","note":f"期日 {p['due'][5:].replace('-','/')}（幅 {f(p['lo'])}〜{f(p['hi'])}、中央 {f(p['mid'])}）"}
+    else:
+        x=v[0][1];r={"res":"当たり" if p["lo"]<=x<=p["hi"] else "ハズレ","when":p["due"],"note":f"実績 {f(x)}（幅 {f(p['lo'])}〜{f(p['hi'])}、50%の幅{'に入った' if p['lo50']<=x<=p['hi50'] else 'の外'}）"}
+    T.append({"d":p["d"],"claim":p["claim"],**r})
 json.dump(L,open("data/pred_ledger.json","w"),ensure_ascii=False,indent=1)
 out["src"]["Tool"]={**state(T),"items":T}
 # 低になった時だけ通知
