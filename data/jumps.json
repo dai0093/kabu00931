@@ -1,5 +1,978 @@
 {
- "at": "2026-12-17T09:02+09:00",
+ "at": "2026-12-17T09:24+09:00",
  "th": -3.0,
- "hits": []
+ "hits": [
+  {
+   "code": "7203",
+   "name": "トヨタ",
+   "r": -99.0,
+   "price": null,
+   "prev": 3319,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "【アナリスト評価】トヨタ紡織、レーティング弱気を継続、目標株価1,800円に引下げ（米系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcEVjblQxNjhLWlZTX3YtQ0RDbDVteFNyVDhrUlRhMU1fblViQTdlbmF6SjJBU0xSU2lXVHJGUnBqcXk1Q0QzeGY4cXF4OXQ3bG5LRTdHRE1CLVdFZ0NKd2FwZnBpOG1aOGtGNDQwRFhfT0JKUTFraGc0Vnd6M3g4ajRsVVBOaXM?oc=5",
+     "date": "Wed, 16 Dec 2026 05:05:16 GMT"
+    }
+   ]
+  },
+  {
+   "code": "6758",
+   "name": "ソニーG",
+   "r": -99.0,
+   "price": null,
+   "prev": 4020,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "9984",
+   "name": "ソフトバンクG",
+   "r": -99.0,
+   "price": null,
+   "prev": 3766,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "東京市場サマリー：日経平均は続落 ソフトバンクGが後場に上げ幅拡大、アンソロピック効果とOpenAIの早期上場観測が追い風 東京エレクトロンが大幅続伸、米中首脳の半導体協力報道で関連株に買い - Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYUkzV0xSczFPSFBFSDlzVXIzMkhIT0c2c2xRRk45T2thbUdqeDRqVkxaTVlQVU5hYVJxdUctQmE2RS03VnU2aVU3Ykc5X2huMXBuMDN6eWJwUHowN1k0czZoN2RLdDFVZEZPYldqMHNXb3pDOG91aGxKRHc3aHltdjFBVFJzZk9lVmpvTUV1ZTBYME5HNUZJbUZfb2R1Y19mZS1qWk5ObXdOMnZmeDhYdGRtYk44bE5YWC1nMS02aGk1dw?oc=5",
+     "date": "Wed, 16 Dec 2026 06:55:04 GMT"
+    }
+   ]
+  },
+  {
+   "code": "8306",
+   "name": "三菱UFJ",
+   "r": -99.0,
+   "price": null,
+   "prev": 2920,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "日経平均終値485円安 銀行株が弱気相場入り、三菱UFJが7カ月ぶり安値 - 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CS1h6QktSc0k3Uk1OMFR2TWx4OFhWX0dZcXFNZmI4TldrNE8tY1FPNDl3SzRkb1BDUU0xSXBYd0RvSHRmMl9TXzZUUy1WVF9qUXFMdTZEaDNBZXJteUM3Yy0xUGFuRnNydkFOYg?oc=5",
+     "date": "Tue, 15 Dec 2026 02:45:31 GMT"
+    },
+    {
+     "title": "東証続落 終値は165円安 値ごろ感のある銘柄買い戻しも 金利低下で三菱UFJは下落 - 産経ニュース",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpVjhURW9lU1R5UHh2Q3BEVmNzTHE1QlA4MXd4WkFmMXBQcVM4RjBPODZ4WjlhU0tNSWJnR19Ec3Ffc2lYZXlSRTlaaVZXY29kSDI0cUR3VVd6dGx0b1FTUUtDUkU4djk4aDJ5Q3ltT3ZTN3lhV2c?oc=5",
+     "date": "Wed, 16 Dec 2026 07:24:28 GMT"
+    }
+   ]
+  },
+  {
+   "code": "8316",
+   "name": "三井住友FG",
+   "r": -99.0,
+   "price": null,
+   "prev": 2828,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "8411",
+   "name": "みずほFG",
+   "r": -99.0,
+   "price": null,
+   "prev": 6957,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "銀行株「利上げでも下げ止まらず」、金利天井感が重荷【今日の市場はどう動いた？】 - Yahoo!ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wOU8wS0MxUmI3bFQzT3FWYllfdlFVOTFsSDdFaFVhcDA1TkZCMTl6SGx6MmM4RW1fc0E4cXRNa3I4UFNTUGJQeGNOdHNGSkZUVFZkcG1GT0JfaExMUDNJaXJpVkc?oc=5",
+     "date": "Wed, 16 Dec 2026 02:55:44 GMT"
+    }
+   ]
+  },
+  {
+   "code": "6861",
+   "name": "キーエンス",
+   "r": -99.0,
+   "price": null,
+   "prev": 14485,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "9432",
+   "name": "NTT",
+   "r": -99.0,
+   "price": null,
+   "prev": 173,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "9433",
+   "name": "KDDI",
+   "r": -99.0,
+   "price": null,
+   "prev": 2812,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "9434",
+   "name": "ソフトバンク",
+   "r": -99.0,
+   "price": null,
+   "prev": 241,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "6501",
+   "name": "日立",
+   "r": -99.0,
+   "price": null,
+   "prev": 5394,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "6503",
+   "name": "三菱電機",
+   "r": -99.0,
+   "price": null,
+   "prev": 4853,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "【アナリスト評価】三菱電機、レーティング中立を据置き、目標株価5,000円に引下げ（日系中堅証券）(アイフィス株予報) - Yahoo!ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOendHTTg2UlY2MHFUYUt3MkJQang0NURaaF9qc280cEhqX1A2WVlNLVZZajNodkVsY1Rsd2RCWERTOXN3OGJ5RFZoUURTZFRhM0ZCWkFIQXp0NFlvTXBnX2xnRVhlbGFPMmE5NG1adW5QWVAxQVNqSHRrZ0phQVVLVzQ4bjZieEE?oc=5",
+     "date": "Tue, 15 Dec 2026 09:33:21 GMT"
+    }
+   ]
+  },
+  {
+   "code": "6902",
+   "name": "デンソー",
+   "r": -99.0,
+   "price": null,
+   "prev": 1952,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "7267",
+   "name": "ホンダ",
+   "r": -99.0,
+   "price": null,
+   "prev": 1803,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "7201",
+   "name": "日産",
+   "r": -99.0,
+   "price": null,
+   "prev": 237,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "7974",
+   "name": "任天堂",
+   "r": -99.0,
+   "price": null,
+   "prev": 8328,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "6098",
+   "name": "リクルート",
+   "r": -99.0,
+   "price": null,
+   "prev": 16800,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "4063",
+   "name": "信越化学",
+   "r": -99.0,
+   "price": null,
+   "prev": 5354,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "8035",
+   "name": "東京エレクトロン",
+   "r": -99.0,
+   "price": null,
+   "prev": 8116,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "東京エレクトロン－東海東京が目標株価引き下げ 27年AI投資がCF水準で成長継続へ〔DZH 個別株情報〕(時事通信) - Yahoo!ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUGJvRGNDX0N3VU93NTRUUjZseWJueVFvZWMwb3NieEpKcGE3Q3U4Nk56NEw0LVRibDFCU1hnaGdDbjd3TXBDVkpnYVgtdUdkcUl2dFpIekRGbmJTRDJieGh4YzZoY2NnaDRTX1hnMHBSMUZVenpRR1VwWGNueGs3YXktNV9xV1k?oc=5",
+     "date": "Tue, 15 Dec 2026 01:51:20 GMT"
+    }
+   ]
+  },
+  {
+   "code": "6857",
+   "name": "アドバンテスト",
+   "r": -99.0,
+   "price": null,
+   "prev": 25780,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "6146",
+   "name": "ディスコ",
+   "r": -99.0,
+   "price": null,
+   "prev": 44730,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "ディスコ－東海東京が目標株価引き下げ AI-DC投資懸念で適用PER引き下げ〔DZH 個別株情報〕(時事通信) - Yahoo!ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU2h0RjF4ZThyY1FYbDlRZkZRX1JSNE8xZXU4ZGRVc0lQeXo4SXBOdk9aZC02c25vNjNrZGhqTmV0c3NuYVEwZk9iUHIzbXNfV3VQRElqcm5OS2xFMWI0ZzN5bDNwWG1Md3hGa2ttM3V6dXkwSWswNEhpUEZDVWRBdVV0aHB5SjA?oc=5",
+     "date": "Tue, 15 Dec 2026 04:12:48 GMT"
+    }
+   ]
+  },
+  {
+   "code": "6920",
+   "name": "レーザーテック",
+   "r": -99.0,
+   "price": null,
+   "prev": 36720,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "後場の日経平均は413円安でスタート、レーザーテックや丸紅などが下落(丸紅) 2026年12月15日[フィスコ] - みんかぶ",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LVG44eWJBVlkwMFVVeUJnNm9ENkNSaENGNUVaVTVLWTRPYzJwZkJSMURLSzBLNDdWbk01N1pQT0VPYlJwN3R4bGFoVlhBelZhRXRtNw?oc=5",
+     "date": "Tue, 15 Dec 2026 04:23:27 GMT"
+    }
+   ]
+  },
+  {
+   "code": "4502",
+   "name": "武田",
+   "r": -99.0,
+   "price": null,
+   "prev": 6858,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "4568",
+   "name": "第一三共",
+   "r": -99.0,
+   "price": null,
+   "prev": 2849,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "4519",
+   "name": "中外製薬",
+   "r": -99.0,
+   "price": null,
+   "prev": 6979,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "4503",
+   "name": "アステラス",
+   "r": -99.0,
+   "price": null,
+   "prev": 2630,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "8031",
+   "name": "三井物産",
+   "r": -99.0,
+   "price": null,
+   "prev": 4420,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "8001",
+   "name": "伊藤忠",
+   "r": -99.0,
+   "price": null,
+   "prev": 2190,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "8053",
+   "name": "住友商事",
+   "r": -99.0,
+   "price": null,
+   "prev": 1560,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "住友商事、4分割から半年で株価は分割前をわずか1.8%上回る水準 東証の投資単位引き下げ要請が後押し - BigGo ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CNVdHejRTU09SSVFQTE84bUd5akFLa0lxeGZqVHRoSmhJVFN3elI4eXJnZ2F2WEtsYV85VFhlVExYa0dlazZWUE1RaXRZcmFCUFZfaXU3dHJFVERnSlRVU1BaUVQ5Unc2WDM1UlJ0V0ppU1li?oc=5",
+     "date": "Wed, 16 Dec 2026 04:25:00 GMT"
+    }
+   ]
+  },
+  {
+   "code": "8002",
+   "name": "丸紅",
+   "r": -99.0,
+   "price": null,
+   "prev": 4369,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "9983",
+   "name": "ファーストリテ",
+   "r": -99.0,
+   "price": null,
+   "prev": 75530,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "日経平均寄与度ランキング（大引け）～日経平均は続落、ファーストリテやコナミGが2銘柄で約146円分押し下げ - 株探",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTeHNHNzZBSVZnYncwX0hQZWN0VXRKd2R4QTlBNVN0dHFfYmUyX2pLSV9FS1FjT1ZFZVZFZ1R4eVZhVS1FVFB6ODhLWm1fREhXZ2NSWV9WamdWWnZibmhESg?oc=5",
+     "date": "Wed, 16 Dec 2026 07:25:46 GMT"
+    },
+    {
+     "title": "日経平均は大幅続落、ファーストリテが1銘柄で約149円分押し下げ(フィスコ) - Yahoo!ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS3haR2JqbTRsOUVSdEdpVUV2eWZZalJILVFPRnVBWFhDRi0xMm90YTZUQUx1bnBfUVI5VnlGUUxxeGxCSXFjM2VGY05VbVB3LTlPc1F3NVp5V0Z2VkZzcTdPVXZhRmdXZ3hSWDJQeXAxeTdTaFYyTjA4RHJ1bEtMRVhzb243RG8?oc=5",
+     "date": "Wed, 16 Dec 2026 03:37:44 GMT"
+    },
+    {
+     "title": "日経平均寄与度ランキング（大引け）～日経平均は反落、アドバンテストやファーストリテが2銘柄で約237円分押し下げ(フィスコ) - Yahoo!ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONW5IVVozSVVySE9ZSWM1Q29rNGIxbGRoVm9wTE1UVHA4T0VrRHp1ZGhKQmZrV2xZZFZDTDk3S214Ql8tWG4yMG5OM3hjbDBNX3Q0S2FfUTJvRGxLTlJfRHNOcnpVLWJ0UkhSNF9vV2RkTHExZ1dyT3ZqcG1manJEQ3pTMktDdGM?oc=5",
+     "date": "Tue, 15 Dec 2026 08:10:26 GMT"
+    }
+   ]
+  },
+  {
+   "code": "3382",
+   "name": "セブン&アイ",
+   "r": -99.0,
+   "price": null,
+   "prev": 2166,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "2914",
+   "name": "JT",
+   "r": -99.0,
+   "price": null,
+   "prev": 5903,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "日本たばこ産業の株価が本日下落した理由とは？ - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ldkVpY3RxYTI3eldfdkkxVUVicXNSeFNFMnRxV3FqVkhWQlItaFdYeTYyUWpMd0NHUEE3S3JjbnBOQzBfLVpQMFdhMEtQbTc3UE43SlJhdVpkUTRKVGlDY3ZBeW91eW5vYmF4X2tBUDFkeXRBcW1Z?oc=5",
+     "date": "Wed, 16 Dec 2026 06:41:00 GMT"
+    }
+   ]
+  },
+  {
+   "code": "6367",
+   "name": "ダイキン",
+   "r": -99.0,
+   "price": null,
+   "prev": 23185,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "6954",
+   "name": "ファナック",
+   "r": -99.0,
+   "price": null,
+   "prev": 5575,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "7741",
+   "name": "HOYA",
+   "r": -99.0,
+   "price": null,
+   "prev": 24260,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "4543",
+   "name": "テルモ",
+   "r": -99.0,
+   "price": null,
+   "prev": 2544,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "6981",
+   "name": "村田製作所",
+   "r": -99.0,
+   "price": null,
+   "prev": 5281,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "6762",
+   "name": "TDK",
+   "r": -99.0,
+   "price": null,
+   "prev": 2518,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "6971",
+   "name": "京セラ",
+   "r": -99.0,
+   "price": null,
+   "prev": 2870,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "6594",
+   "name": "ニデック",
+   "r": -99.0,
+   "price": null,
+   "prev": 1880,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "7751",
+   "name": "キヤノン",
+   "r": -99.0,
+   "price": null,
+   "prev": 4824,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "4901",
+   "name": "富士フイルム",
+   "r": -99.0,
+   "price": null,
+   "prev": 3903,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "6702",
+   "name": "富士通",
+   "r": -99.0,
+   "price": null,
+   "prev": 3740,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "6701",
+   "name": "NEC",
+   "r": -99.0,
+   "price": null,
+   "prev": 5280,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "6752",
+   "name": "パナソニック",
+   "r": -99.0,
+   "price": null,
+   "prev": 2854,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "7011",
+   "name": "三菱重工",
+   "r": -99.0,
+   "price": null,
+   "prev": 3050,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "三菱重工－野村が目標株価引き下げ 防衛受注を上方修正、再評価を見込み推奨〔DZH 個別株情報〕(時事通信) - Yahoo!ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa1FMU1hfc3NzME53RWN6empxTnhqaHJpZ2lBWTd6ZDlBTzFsUm9IcXZsOURiMDl3NjJmLU5yLTFsT3pBMmYwWjV6dHA5YjhhWFJ1Sks4ODBaeXVUWUxkRlIwSnB2U1B0ZWdLdWJuQXpSUVV4bDFqSlo1MFhEWGpUMlphd3QzUGs?oc=5",
+     "date": "Wed, 16 Dec 2026 01:06:28 GMT"
+    }
+   ]
+  },
+  {
+   "code": "7012",
+   "name": "川崎重工",
+   "r": -99.0,
+   "price": null,
+   "prev": 1771,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "川崎重工－野村が目標株価引き下げ 防衛での再評価余地は大きい〔DZH 個別株情報〕(時事通信) - Yahoo!ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVGFoSHQzSHhWSHlfbGxXS3BmaWdjdWgwTFVrMHY1N3NVX0pOTE42emtJMzl5TXNLTXBoRjRtckExbGJRLWRYdnkzQVNIdC1WSnBfa3JtTTZpbmJYcjRoOXRiRW9UenFRV0lERWRNSzZadDdNZ1hyVG5DYkM5c1FZMTFQSkI5bDQ?oc=5",
+     "date": "Wed, 16 Dec 2026 01:00:47 GMT"
+    },
+    {
+     "title": "東京市場寄り付き：日経平均は大幅続落 川崎重工が続落、野村は目標株価を引き下げも防衛事業の再評価余地は大きいと指摘 JX金属が4日続落、インジウムリン基板に1200億円投じ2030年に生産能力を約10倍へ - Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTDZwQnhMUWd4X1RxTnZxb1BFMDVndEo1akItRXFyUUFOS0traWN5OEpvRkI1YUlPd1dWWnJqTmRPVTJBdlhacHZNMXRkeVhoaWtPVnlSVmpuc0FKLW1hbWRycWRjeGZzRU1BVUdDZXNfUzV6a2ZFeWJLeWJKTkVnQUxScllzZzhEaHdkRmZqODBXS3hJNW84bHRMYk9YSXNsMWpKZWZJNVJrV053bF9FcHVSaHExbF83M0VPcFNya0NGMUY4?oc=5",
+     "date": "Wed, 16 Dec 2026 00:49:25 GMT"
+    },
+    {
+     "title": "東京市場寄り付き：日経平均は大幅続落 川崎重工が続落、野村は目標株価を引き下げも防衛事業の再評価余地は大きいと指摘 JX金属が4日続落、インジウムリン基板に1200億円投じ2030年に生産能力を約10倍へ - Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRE1VTkFGRG0zOWdBRmFiUnhMMW9wd1RXdzM3T293SWIzTjZKZnVldzFzWFdaUDhERTRURFMxV3JDbXI4NHFBbVNwdlRJamZDbUZpR2tENDkydlBuMk9sbC1NaGItUTNCVW5DU0tzYXlxMDhIWEJ1a3AtaEVRS2dRd1N6XzhVQmtvNWc0MS1fc1JiZnVld3dpYjFEVEtoY21mQUxJblhqNWVVb1FqUU5USVVIcEdSRnpxUWdWT2NhWUprVnQx?oc=5",
+     "date": "Wed, 16 Dec 2026 00:49:25 GMT"
+    }
+   ]
+  },
+  {
+   "code": "7013",
+   "name": "IHI",
+   "r": -99.0,
+   "price": null,
+   "prev": 2456,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "5401",
+   "name": "日本製鉄",
+   "r": -99.0,
+   "price": null,
+   "prev": 670,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "5108",
+   "name": "ブリヂストン",
+   "r": -99.0,
+   "price": null,
+   "prev": 4338,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "9101",
+   "name": "日本郵船",
+   "r": -99.0,
+   "price": null,
+   "prev": 6462,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "9104",
+   "name": "商船三井",
+   "r": -99.0,
+   "price": null,
+   "prev": 6421,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "9107",
+   "name": "川崎汽船",
+   "r": -99.0,
+   "price": null,
+   "prev": 2962,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "9020",
+   "name": "JR東日本",
+   "r": -99.0,
+   "price": null,
+   "prev": 3971,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "9022",
+   "name": "JR東海",
+   "r": -99.0,
+   "price": null,
+   "prev": 4334,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "8766",
+   "name": "東京海上",
+   "r": -99.0,
+   "price": null,
+   "prev": 542,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "8725",
+   "name": "MS&AD",
+   "r": -99.0,
+   "price": null,
+   "prev": 4923,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "8801",
+   "name": "三井不動産",
+   "r": -99.0,
+   "price": null,
+   "prev": 1534,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "1925",
+   "name": "大和ハウス",
+   "r": -99.0,
+   "price": null,
+   "prev": 2270,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "1928",
+   "name": "積水ハウス",
+   "r": -99.0,
+   "price": null,
+   "prev": 3199,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "2502",
+   "name": "アサヒ",
+   "r": -99.0,
+   "price": null,
+   "prev": 1794,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "2503",
+   "name": "キリン",
+   "r": -99.0,
+   "price": null,
+   "prev": 3031,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "4911",
+   "name": "資生堂",
+   "r": -99.0,
+   "price": null,
+   "prev": 3981,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "資生堂が旧大阪工場跡地を譲渡、126億円の売却益計上へ 株価は大幅続落 - BigGo ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KSnBMYlFKT0RxNzVqWjlpelBJdHlxOXR1MEoyWmVQYlNnN1lQOVlDMGFvUDNFNk9IVGhhdldpVGdXSFREOTA5X2sxV3RYek5FLVRVcmFpTWlVT1E3YTYtaGE1eXhYUnZkQXh6dFZmUFNuTnRi?oc=5",
+     "date": "Wed, 16 Dec 2026 01:06:00 GMT"
+    },
+    {
+     "title": "資生堂－大幅続落 旧大阪工場の土地を譲渡 売却益126億円(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWUtBYzJ2RENZTkFrTDFiOWI1WGFUcGJqbVg1UTVSQ2RZczNEZlVueFFILWo3WVBiOVRmdnBOUVMtMldsQ1Ewa2FncEVQVTRrTmVfNjVWUkw3REY1OW5JS0VPNlBtaWZaLXdhRjluQjVkS05KaUdfMVdtQkIweDlLaHZoVEVIaUU?oc=5",
+     "date": "Wed, 16 Dec 2026 00:12:03 GMT"
+    }
+   ]
+  },
+  {
+   "code": "6301",
+   "name": "コマツ",
+   "r": -99.0,
+   "price": null,
+   "prev": 5825,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "6326",
+   "name": "クボタ",
+   "r": -99.0,
+   "price": null,
+   "prev": 2383,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "7269",
+   "name": "スズキ",
+   "r": -99.0,
+   "price": null,
+   "prev": 2114,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "7270",
+   "name": "SUBARU",
+   "r": -99.0,
+   "price": null,
+   "prev": 2702,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "6178",
+   "name": "日本郵政",
+   "r": -99.0,
+   "price": null,
+   "prev": 2145,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "トランスコスモス－後場下げ幅縮小 日本郵政およびＪＰツーウェイコンタクトと資本業務提携(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnQ2RjdaTVFPV2Q5ZE5xWDBOTWFnOFF1dVhRQlNGTzdYQjlHelEzTEgtYk1MRkhhQ002YXA3VWIzdGpFdVlUUW5iS01mS05IcUxENWlVNkRsN1ZDd3lNaFRDM2VpSFY5QUoyN2tXcUxoc2xVeWVVLXFfTW1LeUtod2Q2YUhBNVU?oc=5",
+     "date": "Wed, 16 Dec 2026 06:09:02 GMT"
+    }
+   ]
+  },
+  {
+   "code": "5020",
+   "name": "ENEOS",
+   "r": -99.0,
+   "price": null,
+   "prev": 1124,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "1605",
+   "name": "INPEX",
+   "r": -99.0,
+   "price": null,
+   "prev": 3144,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "4755",
+   "name": "楽天G",
+   "r": -99.0,
+   "price": null,
+   "prev": 562,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "6723",
+   "name": "ルネサス",
+   "r": -99.0,
+   "price": null,
+   "prev": 2757,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "8015",
+   "name": "豊田通商",
+   "r": -99.0,
+   "price": null,
+   "prev": 6032,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "3407",
+   "name": "旭化成",
+   "r": -99.0,
+   "price": null,
+   "prev": 1556,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "4005",
+   "name": "住友化学",
+   "r": -99.0,
+   "price": null,
+   "prev": 456,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "【アナリスト評価】住友化学、レーティング中立を据置き、目標株価550円に引下げ（日系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWTI1S0p5Ymc0bFlRZVBQQUREd3dHYU9TZm00WFIweG11eC1tdkpuY1dFZWlPdEs3MzVReTRUenBPUmJVLXg3RGs3QTF5VVd6d3A1MEhmS19PRGlpN0xQNVpSVWpveVdkczhkT205a3d4bXZFSURMNXlBVjhjWWZIcWFTOHBScm8?oc=5",
+     "date": "Tue, 15 Dec 2026 11:11:04 GMT"
+    }
+   ]
+  },
+  {
+   "code": "5802",
+   "name": "住友電工",
+   "r": -99.0,
+   "price": null,
+   "prev": 1440,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "住友電工－大和が目標株価引き下げ 情報通信の安定成長には期待 - Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42UFU2RWQ0MmxKOEZfNzYyaDQ1SGdxeXpiSG5xbnRYemlSNFlibEpKOGNnMDhnTGNzRWN0VEFxdE9SREdMM0ptWk1CRWtIRmJROG5tYzhlQjhqZw?oc=5",
+     "date": "Tue, 15 Dec 2026 00:25:00 GMT"
+    },
+    {
+     "title": "住友電工－大和が目標株価引き下げ 情報通信の安定成長には期待〔DZH 個別株情報〕(時事通信) - Yahoo!ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeGFWZ2ZUMVRNaHRsX3BMVU9SYThMRlc0RXVvN2Z2ZlppZ0gtRXEtUEcxdkdvRlFFVDRic19uclg2NFBhS096TjNUb2wyZ2JTeGhLU2kySGJUblRhWExkUGpPd3pPdXN0dUVtSW45ZFR2UWdVRjdEdjlzSnNNOEc5NTIxTVlyajg?oc=5",
+     "date": "Tue, 15 Dec 2026 00:48:51 GMT"
+    }
+   ]
+  },
+  {
+   "code": "6305",
+   "name": "日立建機",
+   "r": -99.0,
+   "price": null,
+   "prev": 4859,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "7832",
+   "name": "バンナムHD",
+   "r": -99.0,
+   "price": null,
+   "prev": 6934,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "9766",
+   "name": "コナミG",
+   "r": -99.0,
+   "price": null,
+   "prev": 30190,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "4307",
+   "name": "野村総研",
+   "r": -99.0,
+   "price": null,
+   "prev": 7028,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "2413",
+   "name": "エムスリー",
+   "r": -99.0,
+   "price": null,
+   "prev": 1764,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "9201",
+   "name": "JAL",
+   "r": -99.0,
+   "price": null,
+   "prev": 3714,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "9202",
+   "name": "ANA",
+   "r": -99.0,
+   "price": null,
+   "prev": 3553,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "285A",
+   "name": "キオクシア",
+   "r": -99.0,
+   "price": null,
+   "prev": 8752,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "4062",
+   "name": "イビデン",
+   "r": -99.0,
+   "price": null,
+   "prev": 5382,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "5803",
+   "name": "フジクラ",
+   "r": -99.0,
+   "price": null,
+   "prev": 2273,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "5801",
+   "name": "古河電工",
+   "r": -99.0,
+   "price": null,
+   "prev": 1975,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": [
+    {
+     "title": "古河電工－ＳＢＩが目標株価引き下げ 事業別の評価倍率を見直し - TradingView",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96RmIzaDdXVU1sdlV2d21uVVFLSVZnTFVxOVY4aFJJZVNjWDhKaG1VNEtnajBTMmh1akxVallmOGFNZUNiRXpzeDN2bkR2dkVBTl9TNHViMFJkSnZhM0lDTnBTTmliVHNYMU9xVTQzbw?oc=5",
+     "date": "Tue, 15 Dec 2026 01:04:28 GMT"
+    },
+    {
+     "title": "古河電工－大和が目標株価引き下げ 期待出来る製品は多く、EPS成長率の高さを評価〔DZH 個別株情報〕(時事通信) - Yahoo!ファイナンス",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRFpjbVNvNHFCOWdGSGFuWklva3RXRkc5WnQ5TW1sNzdnLWR5akI4bm04TnFBZlJ0X0VXY0hxcU1uOGt4bEZzRDNQSW9KTmxBVFNQYmpyTXd2STk3Ym5YWjc1V2ZHVmtmTVV0bTdVdExhMHROWG1EaUE2QV9tdkR4NGxhZXVNRmc?oc=5",
+     "date": "Tue, 15 Dec 2026 00:48:51 GMT"
+    },
+    {
+     "title": "東京市場寄り付き：日経平均は反落 古河電工が小幅高、大和は目標株価下げも有望製品と高いEPS成長率を評価 アドバンテスト反落、米ハイテク株安を嫌気しSOX指数は3％超下落 - Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaUQ2UDF6cnZhWTFDLWVXTjJaYjZVYWJ6QWwxSGl4M0ZvYlBvYlVEWHJmZEdYTjVCOUpLb25uY1FtS2FVT091M2I4Y3dJamttbXZiamlMNldxQk8zQlFzZFhLdUE4OXF1SFEwSkdkOHp4WWl4Y1BONFppWDJSaTBEb0VSM2M3QjNBQmV0NDRKS21FWkZoc2E4MkxtQ3BZVVppVUFBY2FTTVZMSFU0WGdpcWZvNkRUeWlnUXozS3V6ZGFCT0U?oc=5",
+     "date": "Tue, 15 Dec 2026 00:48:06 GMT"
+    }
+   ]
+  },
+  {
+   "code": "6525",
+   "name": "KOKUSAI",
+   "r": -99.0,
+   "price": null,
+   "prev": 5016,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "6976",
+   "name": "太陽誘電",
+   "r": -99.0,
+   "price": null,
+   "prev": 7332,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  },
+  {
+   "code": "8473",
+   "name": "SBI",
+   "r": -99.0,
+   "price": null,
+   "prev": 2524,
+   "note": "本日まだ売買不成立（ストップ気配・売買停止の可能性）",
+   "news": []
+  }
+ ]
 }
