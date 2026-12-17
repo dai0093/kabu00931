@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T07:42+09:00",
+ "at": "2026-12-18T07:45+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -71,6 +71,10 @@
   [
    "news",
    "lutnicksaystreasurysecretarywa"
+  ],
+  [
+   "news",
+   "wellsfargocutsmicronpricetarge"
   ],
   [
    "news",
@@ -251,12 +255,6 @@
  ],
  "night": [
   [
-   "Flash memory price drop trickles to SSDs as 30 portable models see up to 60% reduction - Notebookcheck",
-   "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSkd4M0dROUlrNUxWN0FLTWQ0YWNTY3A0d2k1YXpWeFQ5RFdSbEJ5WFBVSlRkcERQVGRERDJ0Z3Q1eXV4NmtfYXBFaHhBbzVodG8wUHRCbzR6TFVjNGVrYzV1R0swUUhabFpjN1dPWjE0Rm02ZjJnYk10WkRfb0ZMNjJCV01aOWRDczVmaEx3d05SYi1ya1Q1eXExNXJOeFh1TEx3bURhUTZsVzNTZXNvVnViWlI3SnNtSEgwUkVZM3VCRkFMQkpUTmlR?oc=5",
-   10,
-   "12/18 06:36"
-  ],
-  [
    "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback - Yahoo Finance",
    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWIzdTJJOGhtUmdVYzdINnM5RkFrbTNhV0VDODRRRTZwY1ZSVUhScU1MamNTTzJ5T3pEOF9XclFTdkZMYmNHMF9FZW1pd0QxalowQmlHTXdQbmpkOWhUZndxWEpKb3JUMXNpNkRZWC1EMTJpdGFWYWtBZHBMS25KXzZzemtqOW9EQlFXbnF4dEFRMnU3bzdVcg?oc=5",
    23,
@@ -369,6 +367,12 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jQ3dXb2Y4MG00TV9nMXhGZE5IY1B6TUs5TzlESTVFQ0tETlNvOTdXa1YzN1BRRnVVYUVFa3dTSl9zaGNLTUtBdmFBZUMtYmlwa21qdVc5WEF4c3hWUmNwOEdmd0pNVWNHLTdReWpfaXFnVU41?oc=5",
    11,
    "12/18 07:36"
+  ],
+  [
+   "Wells Fargo Cuts Micron Price Target to 860 Dollars - www.suaralandak.co.id",
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uSlVaTm1iLVdWUDlRQVZGWF9NMmJEeW5PR0hrbko1UzRkZWw4ZXR4QU11NVYxSzJua2x0Y0MwbDdnR1VJbTZ1RFdFU0R0a1NycGxvLTlvUGdzeVoxb2t2N0dLTl9FWkFGR3NuSk1sdDk?oc=5",
+   9,
+   "12/18 07:45"
   ]
  ],
  "avg_fh": null,
