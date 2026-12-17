@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T17:06+09:00",
+ "at": "2026-12-17T17:09+09:00",
  "date": "2026-12-17",
  "alerts": [
   {
@@ -1258,6 +1258,10 @@
   ],
   [
    "news",
+   "nvidianvdastockpriceprediction"
+  ],
+  [
+   "news",
    "openaienterpriserevenuefalls42"
   ],
   [
@@ -1347,6 +1351,12 @@
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGRSaExwdGdVbk80eTI2SDVOdGYydnB6cWZidWlzYXNJemhlNmxUSklTOG5kUGxBa19wQjB5MUVTNmRGOURpYnhZVEQ3R3F4NnhoX0RyM0puZENaM0dZZTRCSEdZRHNjVnZIQUlXeXBiQ19CdmJPODE3S3pfVHBOcmV4Sjd2ZG8?oc=5",
    3,
    "12/17 17:06"
+  ],
+  [
+   "NVIDIA (NVDA) Stock Price Prediction: Rebound stalls under $130 as BofA cuts target to $180 - blockchain.news",
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeFdUNEpZQ1g2dDJId2FveldCY0NQRmNxYzdaMDJSanRHMHQxMVNRU0lQLUNNeWZkQXZ4UkR0dDNhbkJzRi1GRHJqZWVjMWJod05sdmZYbWxGOW5FOHluSzlRSlNSTWx4VHViaUNiay1MVk9TLVhRSFd6VmdXdTA0NG95TDktZlprTG55S0tvazkxeEVBd0RyRjgzQXlVRW9H?oc=5",
+   10,
+   "12/17 17:09"
   ]
  ],
  "avg_fh": null,
