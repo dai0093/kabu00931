@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T07:05+09:00",
+ "at": "2026-12-18T07:08+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -154,6 +154,10 @@
   ],
   [
    "news",
+   "sndkstocksandiskrises6despitew"
+  ],
+  [
+   "news",
    "lutnickfacesbipartisanscrutiny"
   ],
   [
@@ -214,12 +218,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia boss Jensen Huang admits having more affairs - as shares fall further - Sky News",
-   "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3FhUnhvV1FQdUlORnRFSjRUeS1pZUxYV3A3eFVoLXU0bnpvOHZsenRrb1g0OUQ4T1hkZ3BycWdqcHJyd09wdlUyTU9rU0ZZd21KVGRVSGgxdjBHMkpGS0lMMjJmX3JHTnVldlQ3bHFJRzlWLW4tRjJ3ZTBVYndNMFl4MVJRQ0l6dmxCUUFRSk1JdHpTZGFSV1RDNjBoUW9QLTBVLXJRX29sdXo5aUJN?oc=5",
-   3,
-   "12/18 05:37"
-  ],
   [
    "‘Smuggling Happens’: Lutnick Throws Up Hands as Senators Grill Him on Nvidia Fiasco - Rolling Stone",
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOU9mVXJTOXd2eklFbFhneF93T3VmSmNtbUR3amhheXd3VnJfMXlqMUl1RVFxU0I5Q0FKcjVWQmhnYzNlSll5aUFqWFhVaXNNS1c4VTNJWlUtVVQyRmxHM0dhc2xWdm15dHhzbG9qTkd2R3BNZFNfTTcyWUpjZGwwSWRqc3FCdG5VN3FNTEpiYkhRcTJUYWhKZDF3YWZRVUpkNTFnQzRlZmNzMll1?oc=5",
@@ -333,6 +331,12 @@
    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX1E4b3RKeGxoRzlSbHVPd3NMUzRjaHhETE5KYUxuOFNqQ1AwU25zMzVJeHNRSVNBUXhQc0R1MHJSZ3lPSkJkeDVDVENHMW1tcVR1Q1E4R0V4Nmo3M1VyTUY2djFubzhTTUt0TW1FNDhCVnFwLUVXY0pzdjR6ZUpMS3B0bGpJOWlSZUtQNTFjUXBCVktCb01LVWw0Vk5YOEhhUlI4Umw2V0djV2tLa1Mw?oc=5",
    1,
    "12/18 07:05"
+  ],
+  [
+   "Sndk Stock: SanDisk rises 6% despite Wells Fargo cut - شبكة تواصل الإخبارية",
+   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vSzFWbHFoS25oclVuVlFCbGZBcGYzeVJpbnAtTFVTdnFOdGJqME1QMWFGWVZTdlB5V1JldFlCRXI4NHQzWG5FUjMyS0dnNkQ2QU9v?oc=5",
+   4,
+   "12/18 07:08"
   ]
  ],
  "avg_fh": null,
