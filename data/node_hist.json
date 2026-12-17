@@ -49,12 +49,6 @@
    "before_start": false,
    "st": "near"
   },
-  "NFCI": {
-   "since": "2026-12-10",
-   "lit_since": "2026-12-11",
-   "before_start": false,
-   "st": "lit"
-  },
   "金融機関株価": {
    "since": "2026-12-16",
    "lit_since": null,
