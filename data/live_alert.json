@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T07:45+09:00",
+ "at": "2026-12-18T07:48+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -154,6 +154,10 @@
   ],
   [
    "news",
+   "whatsmartpeoplearesayingabouth"
+  ],
+  [
+   "news",
    "nvidiascandalalicehuangtobeind"
   ],
   [
@@ -226,6 +230,10 @@
   ],
   [
    "news",
+   "stockmarkettodaydec17stockssur"
+  ],
+  [
+   "news",
    "lutnickdrawsbipartisanbacklash"
   ],
   [
@@ -254,18 +262,6 @@
   ]
  ],
  "night": [
-  [
-   "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback - Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWIzdTJJOGhtUmdVYzdINnM5RkFrbTNhV0VDODRRRTZwY1ZSVUhScU1MamNTTzJ5T3pEOF9XclFTdkZMYmNHMF9FZW1pd0QxalowQmlHTXdQbmpkOWhUZndxWEpKb3JUMXNpNkRZWC1EMTJpdGFWYWtBZHBMS25KXzZzemtqOW9EQlFXbnF4dEFRMnU3bzdVcg?oc=5",
-   23,
-   "12/18 06:36"
-  ],
-  [
-   "Tech Futures Fall On Micron After Nvidia Leads Another Big Rally - Investor's Business Daily",
-   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTl1ZTMtcFY4ak90aER5aXpoaWJnMVp3dnVqUV9KOFAzdnotMDZXeEx3R19DcjhtakRSazNETWdSaldiQzVNX1dyWXI5ejA2bjFEckE3OXJSV0lFb1JDWlJhcGdWdkxIcG51Tm5CRTFyNmFNUmdfbzFhdnlMUEszZ0FoSUZiazJ3dDYyT1FoWXZMdjQ2UHIyWEg4aUZKNmUwYlhWNW1ZLU5yejFJbE9UZUtLOXpNQQ?oc=5",
-   3,
-   "12/18 06:43"
-  ],
   [
    "Lutnick Faces Bipartisan Scrutiny Over AI Chip Export Controls, Enforcement Delays - MeriTalk",
    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUU1qLVdRMFVfWFhlVERTRGRxUW1iMUxwU2V1R3E5bmZFUEZxdUZRa284b3dlTGV6S3lZM3dXTlpJUUEyWkk0dndMWmN5MEU4TTZKTzhobTVHcG9HLWVnNHctcDBPcjB0X0ljc1kyUEtqUDk2TFhVNF9GYmFqVFU3dlJoazNJMFczUUZHRF9PbUZGS2lnUjV2NEdFRDlMbnJUQWtOQ0wxbVQ2MW1VNVE4aXJJenNGdzg?oc=5",
@@ -373,6 +369,18 @@
    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uSlVaTm1iLVdWUDlRQVZGWF9NMmJEeW5PR0hrbko1UzRkZWw4ZXR4QU11NVYxSzJua2x0Y0MwbDdnR1VJbTZ1RFdFU0R0a1NycGxvLTlvUGdzeVoxb2t2N0dLTl9FWkFGR3NuSk1sdDk?oc=5",
    9,
    "12/18 07:45"
+  ],
+  [
+   "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over? - The Motley Fool",
+   "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY0R0Ty1MT2I1V09ZenBLRmd3Q3NsR0NGN0xBVXVETmF1MUN5N2w1SU16MXM3V1E4ZHVLTVM1VG5ZU3R4enZSaFNMNGFNYklBZXYtOFpYM3NpMmZNb1R3dmJsQ1FnQUlUb3hUZlV6OW5QcEJhVTM1YkNlenN0d2d3b2JiZTlqV3U1TDVUb2h2OGFYaEdjNEQ0Q0pFOEIyaHVxbURXdk9EUk1TMWx6M0tUUUEwT0UxTnhEN0JGRE93U09LQ2xrS3FTdUlEUkVjZ0ZoVmYwTUVXSzJzcDhrRzROeENCVHRaUHctMERhV1pocHM?oc=5",
+   14,
+   "12/18 07:48"
+  ],
+  [
+   "What smart people are saying about Howard Lutnick's Senate grilling over Nvidia chip smuggling - Business Insider",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ043NnRWUTdDNFFHc1hIQXgxY05sTXEyQzdzNFA3aW1jQVA3cWxHVHhsT1lDNlljeWFMZ3E3UDNvb2xoX3A2cnFKNXdsN0R2VEdCWkN5R21HWVdhelNOS2JwVDROMEkyaExVUXVWalFfUG9SbVQzXzhLTTg2Wi1oWEpVM1hlZDlNaHVIeXVWQXVmTHBFQ3ItUGZSRWdLaHJPUzNTUUM1dmhFT0o3QWc?oc=5",
+   3,
+   "12/18 07:48"
   ]
  ],
  "avg_fh": null,
