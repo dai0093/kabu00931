@@ -67,6 +67,11 @@ if s.get("etf_stop"):
     parts.append(f"【逆指値の確認】1321：{s['etf_stop']['stop']:,}円 以下で売り（寄り前に入っているか確認）")
 for h in s.get("sells", []):
     parts.append(f"【売り・寄り】{h['name']}({h['code']})：{h.get('sell_signal','')}")
+try:  # 翌日の日経の向き（検証127：当たり62%、予測±1%以上なら82%）
+    _nx = json.load(open("data/nk_nextday.json"))
+    if _nx.get("date") == str(datetime.now(timezone(timedelta(hours=9))).date()):
+        parts.insert(0, f"【今日の日経の予測】{_nx['dir']} {_nx['pred']:+.2f}%（{_nx['target']:,}円前後）\n前夜SOX {_nx['sox']:+.2f}%・ドル円 {_nx['jpy']:+.2f}%／過去の当たり {_nx['hit_rate']}")
+except Exception: pass
 if s.get("market_date") and s["market_date"] >= today:
     parts.insert(0, "※判定が今日の日付です。場中の判定ではないか確認してください")
 if s.get("signals") or s.get("sells") or risk.get("off") or alert or s.get("etf_stop") or ev_lines:

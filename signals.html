@@ -127,6 +127,7 @@ input{width:100%;font:inherit;font-size:18px;padding:10px;border-radius:8px;bord
 <div style="font-size:11px;color:#8b98ad;text-align:right;margin:2px 4px">画面の版 12-11（振幅の定理）</div>
 <nav id="tabs"><button data-t="judge">判定</button><button data-t="crash">暴落</button><button data-t="ai">AI波及</button><button data-t="alloc">配分</button><button data-t="sect">業種</button><button data-t="logic">ロジック</button><button data-t="hold">保有</button></nav>
 <section class="tab" id="tab-judge">
+<div class="panel" id="nxt"></div>
 <div class="panel" id="nxd"></div>
 <div id="crashbar"></div>
 <div class="panel" id="view"></div>
@@ -1036,6 +1037,19 @@ fetch('data/nextday.json?'+Date.now()).then(r=>r.json()).then(N=>{const e=docume
  <div class="note" style="margin-top:8px">言い切りの成績：${P.hit}/${P.n} 当たり。続けてハズレは予測ごと（銘柄×寄り／終値）に数え、最も多いもので ${P.miss_run}回${P.miss_run>=2?'（あと1回で信頼性「低」）':''}</div>
  ${Object.entries(N.perf_by||{}).filter(([k,v])=>v.n).map(([k,v])=>`<div class="row"><span class="note">${k}</span><b class="note${v.miss_run>=2?' dn':''}">${v.seq}</b></div>`).join('')}
  ${old.map(x=>`<div class="row"><span class="note">${md(x.d)} ${x.nm}・${x.kind} ${x.dir}</span><b class="note">${x.res==='当たり'?'予測出来た':'予測出来なかった'}（${x.act>0?'+':''}${x.act}%）</b></div>`).join('')}`;}).catch(()=>{});
+</script>
+<script>
+/* 今日の日経の向き（検証127）：前夜SOX・ドル円からの予測と、毎日の答え合わせ */
+Promise.all([fetch('data/nk_nextday.json?'+Date.now()).then(r=>r.json()),fetch('data/pred_judge.json?'+Date.now()).then(r=>r.json()).catch(()=>null)]).then(([X,J])=>{
+ const e=document.getElementById('nxt');if(!e||!X)return;
+ const R=J&&J.src&&J.src['翌日'],c=X.pred>0?'#3fb950':'#ff5555',dd=X.date.slice(5).replace('-','/');
+ const rec=R&&R.items?R.items.filter(x=>x.res!=='待ち').slice(-5).reverse().map(x=>`<div class="row"><span>${x.d.slice(5).replace('-','/')}　予測 ${x.claim.replace('日経 ','')}</span><b style="color:${x.res==='当たり'?'#3fb950':'#ff5555'}">${x.res}</b></div><div class="note">${x.note}</div>`).join(''):'';
+ e.innerHTML=`<div class="ttl"><span class="nm">今日（${dd}）の日経の予測</span><span class="tag" style="background:${c}">${X.dir} ${X.pred>0?'+':''}${X.pred.toFixed(2)}%</span></div>
+ <div class="row"><span>予想の終値</span><b>${X.target.toLocaleString()}円前後</b></div>
+ <div class="note">基準 ${X.base_date.slice(5).replace('-','/')}終値 ${Math.round(X.base).toLocaleString()}円。${X.note}</div>
+ <div class="note">前夜の米国から今日の向きを当てる式（検証127）。2000年以降の答え合わせで当たり62%（いつも上なら52%）、予測が±1%以上の日は82%。5年ごとすべてで60〜64%。10日以上先の向きは当てられない（検証125）</div>
+ ${R?`<div class="ttl" style="margin-top:8px"><span class="nm">実際の成績：当たり ${R.hits}/${R.n}・信頼性 ${R.state}</span></div>`+rec:''}`;
+}).catch(()=>{});
 </script>
 </body>
 </html>

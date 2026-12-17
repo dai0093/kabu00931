@@ -102,6 +102,14 @@ for p in L.get("paths",[]):  # 1日ごとの幅（検証124）：期間の終わ
     T.append({"d":p["d"],"claim":p["claim"],"band":True,**r})
 json.dump(L,open("data/pred_ledger.json","w"),ensure_ascii=False,indent=1)
 out["src"]["Tool"]={**state(T),"items":T}
+# 翌日の日経の向き（検証127）：毎朝の予測を、その日の終値で答え合わせ
+NXT=[]
+for x in L.get("daily",[]):
+    a=nk.get(x["date"])
+    if a is None: NXT.append({"d":x["date"],"claim":f"日経 {x['dir']}（{x['pred']:+.2f}%）","res":"待ち","note":"引け後に判定"});continue
+    r=(a/x["base"]-1)*100;ok=(r>0)==(x["pred"]>0)
+    NXT.append({"d":x["date"],"claim":f"日経 {x['dir']}（{x['pred']:+.2f}%）","res":"当たり" if ok else "ハズレ","when":x["date"],"note":f"実績 {r:+.2f}%（{a:,.0f}円）"})
+out["src"]["翌日"]={**state(NXT),"items":NXT[-30:]}
 # 翌日の向き（nextday.py・検証129）：言い切った予測だけを数える。参考の日は数えない
 if os.path.exists("data/nextday.json"):
     N=json.load(open("data/nextday.json"));NI=[]
