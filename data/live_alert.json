@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T05:02+09:00",
+ "at": "2026-12-18T05:05+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -62,7 +62,15 @@
   ],
   [
    "news",
+   "consumerexternalssdpricesplung"
+  ],
+  [
+   "news",
    "wellsfargocutsmicronstockprice"
+  ],
+  [
+   "news",
+   "nvidiascandalalicehuangtobeind"
   ],
   [
    "news",
@@ -102,18 +110,6 @@
   ]
  ],
  "night": [
-  [
-   "Megaspeed likely involved in smuggling Nvidia chips to China: Lutnick at Senate hearing - Big News Network.com",
-   "https://news.google.com/rss/articles/CBMizAFBVV95cUxNX09EYWF3SW5VSEd3ME5FbzVqbWU2XzBUaUEzZW9UZUVjeDlRajVSWlFOX0NzY3dwLXF2bEJXLU9nYkVmMXQ2UUFZal9xQ1pxZS1POGVaczNsQ1Q5dGpmTHVMSXVqR1BYYzJLZGJzVjNfSllhZV9JekhfM1dvQUhBRlpYTTAyQmdyQTFndWxnUlhrWGFWYjFoZTEzLWhOd0U5ZFlLMnRXeWJ0OTlzRmpzQ2h2RmZPUWg0YW1Pb1FvNUlUeGM1dkZ1bHNERmU?oc=5",
-   15,
-   "12/18 03:12"
-  ],
-  [
-   "Megaspeed likely smuggled Nvidia chips into China, says US Commerce Secy - prameyanews.com",
-   "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd25UdUFZellrSTVrRDA5M3A5YjVlT3BhbEtTTEJKVXdKTGxqMjRzV3MtcWtMVVV0OVhyX2ZBUkN2VFNQc3RXbnp2UDJpX0hqSHRWMml0eTBsRjZXQjQ0eFBjMTRILWhPNzdQOE9vV0FZSnBZU3JRNHZVb1NsSWRWZXJWM2NvaTRBVU1EWExEQUE2cWljRVpqeHQ0R2FyVXRV?oc=5",
-   23,
-   "12/18 03:12"
-  ],
   [
    "Lutnick says Treasury Secretary ‘was wrong’ about chip firm accused of smuggling to China - BizPac Review",
    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUDFEM3prMFZGenB6WUs5SW1ta1VXVnM2TkRzNVZCWG8tWGxPWEJ1TUY2Y3lBUWF0M2VEUXUtdXBubDdtc19QODJUTUVLVmFNWlRuVDdWV1U2NDlxVlFlUllVRkJ6RHlGZ0ttTzZyaTBXejlZbFpHUkU0aHBfUnBGUkw1R1kyWFR0aEoyZTZPR3ZhZVg1MmxhYTVydlVvaG1kT2xMQ2FyVnFIU19wekVld1FWcXJ5M21hdFNVYTluOTRRdlpDOXVCeXd4bTl2cFphNGc?oc=5",
@@ -221,6 +217,18 @@
    "https://news.google.com/rss/articles/CBMihAJBVV95cUxNTm5wZHhReDZScl8wM0d5cFhnay1RSmdfQ3FVOFJrekdka3NQLU4xY2xnN2UyUGtYVmxucTJGczFvU1lUTkVDQzhCZWNKUDF5dlJiQXgwLVd3MDFhYWQtMkNCdGV4aXBxOXIzeTZHckxKNlp2cU16V09HLWJuNTBOTjNhSGE1ckdRRFkwR0tGY2dvRlZmTnhyUUpOMjR3aXZDS25ObWg1d3ctazlNbHN6dWkzNTU2VTFkN3dKVUpVbjJKX2UtWi15bjJHanpzWXdnLTVMd0VseXd2ekQzT3dudkJxVUV3RVhOREo4NGxMWHRURk8wS2NjRld5ODZQdnF2YXVfa9IBigJBVV95cUxQdnJiS0Q3NndZbWZVRzhqY3QzUkMxLTNjUC04MnczdHZsYzlQdDdtU0dSaWtHbmV2NTlpaVRWc212OEx6Z3pJbGhTcTFPMUszV0FXcUxuT3NfSHpQYU5uQmREc21XSS1STnZpRGxsak9FZDFjQldNeEh0TVgyUHBDN1hhN0l2YWRhVTlWVlRMUEVnQVhPNkRSVS1seEl6OUV0d0hVSHd5dUhWRS16eDdKSzlXMVg5TFhRTFlldEJza0tmV0E2V0FWalJkdk03c1A3VUNnTlNNWlZMbkVUZlNNRUY4ZFpKSjNXc1VhNGxPdGtyYkJqMC1TWnNMVTJaT0VxSHljb1lrcmNDUQ?oc=5",
    24,
    "12/18 05:02"
+  ],
+  [
+   "Nvidia scandal: Alice Huang to be indicted, US Commerce Sec says - 1News",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLXlwQ2VrRUhmQlcwME9yMmNJTVJiZWNhY0J5WGR4VE1FNGU4Z3dNQXRqOEpOdGZjbVk3ckpEcVpPZF91THNHMW9NZTNFQTNaeUFkV0pJTDdsNkJKT0lrckw0b3hiZ29uYnFveHI2RjkwRFh1b1RBTktBS0RYaHp6NUJnblRPeGRFRF9xaVIzVmhrcjcyOW1zTm9MRVRtWWc?oc=5",
+   4,
+   "12/18 05:05"
+  ],
+  [
+   "Consumer external SSD prices plunge by up to 60% in Japan — Buffalo slashes 30 drives amid oversupply, though prices remain far above pre-AI levels - Tom's Hardware",
+   "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQY2piQ3lUdGJVNmR2Nnh6dk1hNzRQNWRWSnFXMmlCVmN0eDlZeWZ3NkJDM0RGanJDYnJWa0ZodnA4ZV9UcWEwSDVCVEVFR3lrNVQ3Z1RJX0tiSkx2U2lGbVlVb1JySkZiQnNvZG1tYU5LZjAyZ2Q1U2FyZmhvdHF6TXh4VmcybnMxOVM1clN3WnQ0dXZSbERsWC1YRnJKNUhXR2dmMHR3RkFiS0V6Tk9EZkpWa1p5bzFUUnF2Vmo2d2lOeERGUGctOVpXNjRsUy1UTzB1TGhzOTJDUHZhb0ZHU0NIQm1iSjhSSGpoc0lvb2tOQm5sVUhBeUJuMW9MMkhxb3p5UC0tOHdRc1FtTVdrcmRnaXlJb3BWc3FTSFlOUU1xOUowSVJSdQ?oc=5",
+   5,
+   "12/18 05:05"
   ]
  ],
  "avg_fh": null,
