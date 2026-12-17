@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T05:21+09:00",
+ "at": "2026-12-18T05:24+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -118,16 +118,14 @@
   ],
   [
    "news",
+   "pushbackandfingerpointinginsid"
+  ],
+  [
+   "news",
    "lutnickpredictsindictmentsinnv"
   ]
  ],
  "night": [
-  [
-   "Lutnick: US Controls Make Nvidia Chips Harder to Smuggle - Al Arabiya English",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVlUaWY0RndIaUVuNWw3akFCdndNSk4wV0ZCMzBiaUowc3dQYldjYkhzVmg1ZkRnM3cxckk4Z2poMkZBNGVTV0p3WGFGWDJ2Zlg0b3oybWtxbTdoTlZ3VVREakNsclZYb05jMFl0MnhPRU9lSHM4Tzl5eGhkajZXQmlURGN1UmRmQnd5WUFsazdYZDhMcTE2MXVOcEprZ2dIa2JLRnhxeFhBcEV20gGyAUFVX3lxTE1pRW4yWV8ya0dBVVdONzhWMF92NGFkZWE3bE5kb1JSa211a200MzI2YXBFSkdUOHhoM2FRd1kzYUpLYk5Ba3hzM0F1UU02cFN2UDh5dXdvbTFSVGZSdENJOU1vSldUZHBOY3JoNEItWTF0Vm1iSWZ0V25kLTBjV2dqZ0E4a0E3dm00dzVmZGdUT2xVbDZtTmwxSHc0TEJlLTF5cEszRy04Q1JyejJETkoyTGc?oc=5",
-   7,
-   "12/18 03:37"
-  ],
   [
    "Lutnick draws bipartisan backlash over Nvidia chip smuggling concerns - Scripps News",
    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdTR0TUtCYkV1MWRWSklBczA1emFuUDVOODY3ZElFdjR6aFBrTWJjNjhVYkVPU0tUMVV1UFc2bDdla1AzSV8yS3ZMeWhJVFdOY1A5dWFXUE1OaWF3bkx4bm5uS1VBSi1WSWNVM3A3Sy1SX2NFN1Q4OERWMHo3eGZZUHBKT0lNVWNScm1SYnhsYjBwdW5CNXB2cUVWd04wdlRQT3NhUHYtekR5akladXVjOVlyVVZvS3hiMVNISm5WUTdWaDQ3YlN5QkZNT0FDUkE?oc=5",
@@ -241,6 +239,12 @@
    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1abWlxdTJhZWR2MURUdEJjUjIyX1VMbXRsNzJLM3RYaUlKc3BJcVJkOUJBd1pIc2lLakxiR1lYV2pTV0tpSU5CUUdta29rcHBKZnNScWtPOGExVlVOZVZMMVVobmRBbHVnWFNYN1lNU1M4Nm1sSkI5Y1JqMA?oc=5",
    1,
    "12/18 05:15"
+  ],
+  [
+   "Pushback and finger-pointing: Inside Lutnick’s hearing on Nvidia chip smuggling - BBC",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CNGFUbE1iNXFVb1p2TkJQcmJTMVRGTDFzUmZfd2gwcVZVR3JpQnBqTzRnaWpvdEMxUlIzdFZhaWtQRTRFNzJVUWw5bUNGNzctVVQ3TVNmRG5yYUU?oc=5",
+   1,
+   "12/18 05:24"
   ]
  ],
  "avg_fh": null,
