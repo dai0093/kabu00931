@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T06:24+09:00",
+ "at": "2026-12-18T06:27+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -146,6 +146,10 @@
   ],
   [
    "news",
+   "aibondboommayhitpeaknextyearsa"
+  ],
+  [
+   "news",
    "smugglinghappenslutnickthrowsu"
   ],
   [
@@ -162,12 +166,6 @@
   ]
  ],
  "night": [
-  [
-   "Alphabet stock rebounds as Gemini launch offsets concerns over AI spending slowdown - Invezz",
-   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMmVaUEl6bWJqeFpZekxSZFhKOEhRYjltT08wVnNid3Z3SS1SdTZSbVlhSThPR3BKWHNaM093QmhKV2lNcGZFbE4wT3F2SlE5UUlTT0RaOHdSTWRIR1hFQlVJNFIyQThuVExXVDZOR0dqZng1UVFtdkFkWkt3QS1lcDhwX3lySW9OQUNmNUpMcHpaVElYdUVkV2VYSE1BSVgxcTdGUWtSakxtbUozNkJaYmZBY041bWdRLTZXOGhFSQ?oc=5",
-   0,
-   "12/18 04:21"
-  ],
   [
    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing - Yahoo",
    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeDZvSHl6ZDNxbEhZejMyOXRKdzBnZHRvSHhSWW13bWtwRTFZN3lTNDR2ZGhuUlAxU1I1Qm1URzB6M0RhbnhXdmVwNWpCUXh6bEdFNWRZZVBFbDViZDVqaTFzbTJlYzJmUkhPSE15eDhfcUtyUnhCTlZnX0ppOXN6Y1BIUVdpTlUyek5JbmpkemRrRER0VHlR?oc=5",
@@ -281,6 +279,12 @@
    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEUWtZNmwxX1M4VXZBYlZySm1UTG54VkhvR0JGMDBxMk81UktBeVN1bndjV2xGVy1wbURycUhaek9qdW5maWhGZDJ2dmdZV1l2MTc2VmVsRzV6U21MUHA1NHBaR3N5d0pZSXc?oc=5",
    8,
    "12/18 06:17"
+  ],
+  [
+   "AI Bond Boom May Hit Peak Next Year, Says Morgan Stanley - Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMW1aVVc4YnI5ak1GMmhZQW80T1poeG9DSjQzVE9pZ0FCX0dJVllmV0gzVE5GT28zdkloTnBOaHAxYnYwV1lxTm5LUTZLMGQxRmpVUUpoRnQ4UVRFLXJHZmxENTFqbE02UHMwX3owZHRVVFRRWDE2dTU2anQtdTdvSlFSX0tlQUd2dVYwTFl1Y3NlZ2xBUEYzM3VsWm1pQVRTV1hycjAxZ2p0Zw?oc=5",
+   10,
+   "12/18 06:27"
   ]
  ],
  "avg_fh": null,
