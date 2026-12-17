@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T04:15+09:00",
+ "at": "2026-12-18T04:18+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -50,6 +50,10 @@
   ],
   [
    "news",
+   "wellsfargocutsmicronstockprice"
+  ],
+  [
+   "news",
    "lutnickdrawsbipartisanbacklash"
   ],
   [
@@ -74,12 +78,6 @@
   ]
  ],
  "night": [
-  [
-   "AI token prices fall as surging usage drives up GPU rental rates - Chosunbiz",
-   "https://news.google.com/rss/articles/CBMiekFVX3lxTE85Sk9fMmQxMk1tVWZ4VUhleU1OVWU2ZEdZRXFqQVRFbHFmWmtnUVJSTlNYUzM5T2NHdVFZcVlHeHlrQ1JYRHBoelM2WDZUNXFUZ1dFZ1k5aUo4RTVoX1dpUDloV3ROa1VRblZnRTFRVUNHRG9semZpdnhB0gGOAUFVX3lxTFBDY0xUYk9XaTJaVjdLcm0yMHBpdnUyZXEtUXlsOXVTZXg0RGQ4R3IxSWR6alZTbUVCeXNMYzh4bkV3cDVxWnNYOUd1Y3lzSzlGQUl3Sk53Mi1XSjZrWDMxV1hZNEltME52c19TSDBhWEhSUExsS1d2Y1hjYmRuaHZIblMwa2xRMUZxcWkxc2c?oc=5",
-   11,
-   "12/17 17:34"
-  ],
   [
    "Jim Cramer issues a stark warning on Micron stock hours before earnings - Invezz",
    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWV9mQ0ZPODEyTjdKOEFkYVByYm03NU1NWjRPejBKN2RMOTBoT0NqaGFNaTNtbXl4Mi01VjIxcmlOb3BFZnVSZ3ptV0R0b29WUnAzTmpyMmlHc1ZLb3liYWktMWJlellyZ042V3pTY054WjU0NmdFd2g1MXNHVlVJSFBoNEZOVkRvS2VmTTlESHdfbFVwOWVNUElDV1ExUjhmaGJld2l2dXgwMU1zMTBV?oc=5",
@@ -193,6 +191,12 @@
    "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNV25oanYxdm8xcnc0Yk1DOXVpcG1HcHlXZjcyMjIzdzJUTXRablFQVUprQWdicFVRUUlqTUlSYWVSUVgza0JNNk1zRl9OcVhkSV92RGlZOVBJVXUtbEpTX1pobFNmNno2YWtjV0dDQWNhRl8tTm9iVlBueVpVUlY2Yzc0ZVdNWkI4bkVJQjdRX25jSnpBMUtqUVBVRG90Y1lpeHBIWlU1Z042Z0ZxQzVGMHYyODBPLXItSkR1ZlF6ekU4OXNnb2hvbnlfazNWU28yTVp5VmR4LVpxVXFtTHZsOTJNTld0c0VUU1FMLXVpQnBZUG90NjVpeUFIWdIBgAJBVV95cUxPdVNUd2k0UVhhN1ZVZkdJeks4SWsydWRpeEgyMjdSRFF1ZUowZXNhTVltZkdJZmdMUzBoQjIzNTZFek5WNkh4R29oSWdQSkxWNnJRbTl1eEdwelZBeHM2M004OEVRRDRqNzMxTFBmR0luNW5BeHI4THhqV0pIWTdCUGxNUXZCdTNNWHcxWGhCUWZaN1RIZFExdDhQbHdnSDJRZDFkc1ZNYTJ6UGJ2bjI1d0FiMUh1QzRYOGlDcmRkcHFVWG9oS1F1NUNqTXRTaHdJVTNURmNlZDBVY2Z0Nk9HMFVsa1hjdFJKVUdqWHBkdXEtenFsZjktR3pyWldINzNV?oc=5",
    4,
    "12/18 04:12"
+  ],
+  [
+   "Wells Fargo Cuts Micron Stock Price Target for 12 Months by Over 38% - Coinpedia",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVTdaV3lKTHR4T1U2dGViUkoydm5sSFQ1YTRpX2hPVWM5VW5RTmJocUl0Y29qWkVxZzRSQzhRcHRwQXlOQldfczRkQ0JSRVhNNlBwbmNnRm5WaWxydDlnel92U3lGb1g1a081cGhLRWxtZzhyS0FyWkdwZlNOVUhKVV9uTkpyajlLSkFIMXNOaXRpdVltQ2NKUl9adHdoNnVCemt4aS1HYW9RMmRRdHfSAa4BQVVfeXFMTlU3Wld5Skx0eE9VNnRlYlJKMnZubEhUNWE0aV9oT1VjOVVuUU5iaHFJdGNvalpFcWc0UkM4UXB0cEF5TkJXX3M0ZENCUkVYTTZQcG5jZ0ZuVmlscnQ5Z3pfdlN5Rm9YNWtPNXBoS0VsbWc4cktBclpHcGZTTlVISlVfbk5Kcmo5S0pBSDFzTml0aXVZbUNjSlJfWnR3aDZ1QnpreGktR2FvUTJkUXR3?oc=5",
+   3,
+   "12/18 04:18"
   ]
  ],
  "avg_fh": null,
