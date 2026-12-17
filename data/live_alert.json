@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T07:01+09:00",
+ "at": "2026-12-18T07:05+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -59,6 +59,10 @@
   [
    "news",
    "lutnicksaystreasurysecretarywa"
+  ],
+  [
+   "news",
+   "micronstockfallsdespitestronge"
   ],
   [
    "news",
@@ -170,6 +174,10 @@
   ],
   [
    "news",
+   "ubscutsnvidiapricetargetto170a"
+  ],
+  [
+   "news",
    "smugglinghappenslutnickdefends"
   ],
   [
@@ -198,28 +206,14 @@
   ],
   [
    "news",
+   "howardlutnickdeflectsblameinnv"
+  ],
+  [
+   "news",
    "lutnicksayshewillrequiretechto"
   ]
  ],
  "night": [
-  [
-   "Pushback and finger-pointing: Inside Lutnick’s hearing on Nvidia chip smuggling - BBC",
-   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CNGFUbE1iNXFVb1p2TkJQcmJTMVRGTDFzUmZfd2gwcVZVR3JpQnBqTzRnaWpvdEMxUlIzdFZhaWtQRTRFNzJVUWw5bUNGNzctVVQ3TVNmRG5yYUU?oc=5",
-   1,
-   "12/18 05:24"
-  ],
-  [
-   "Howard Lutnick shifts blame for Nvidia chip smuggling scandal in Congressional hearing - USA Today",
-   "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVzZwU3FGcFVfRzA3VElHNDVzVGxZX2QzRGw5SEdYMEFrMF9UV04xc3hGSkVIbzRPZnpCN1pGV2hmWVlGYlM4bHhtdDJIc1pDOU1FUU1faG5zMTl2YW5taGh4LURXdEdxRzduZkVQVFJOVnBKN1B2aEFLclRycWlzWVBlVFpsS1o5cklzQ2l5UkxGUUhxY0xTV3NLMUZjTW9yYVVRYVBzaU4tYmp1U1E0UWJiRVBDNGNDckpvLTFLNFlkYjlLdnp0aE9wd2VWWFhjcWdhd0Uzazc3YlFHYVZzTTV0akt4TnBjdkhzOGtmeWVUdw?oc=5",
-   2,
-   "12/18 05:34"
-  ],
-  [
-   "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China — Commerce Secretary tells senators that chips likely did not go directly from Nvidia to Megaspeed - Tom's Hardware",
-   "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPQ1l0NWlnbzJ1aVFyTzY4QVB5Ymt4UXdTZUZLYWI0WGZxejV6UUpTREE4bHpXdEY4WHdGdm5rcWxXeTRNNC1RX3dZLUZLNEloQnMxUTZlamN0NXdDOVBWR0RVeHJ4UzI4c2pwaHh5NlUxa3BjeUFXMnRfVksydkxUZ1I4UWhsVkRJTGdrMEpzc0NtcHVEMGFISnZzdnpLaWp5eDlwVF8zOHRNejBGY3A2b3BKVTUycF9RSWw1a0NQZndLVWE3bVhzNWhvOWtCYUlUTnhEN2VjTjhKTHBjMVEwY2VkdEw0WldsRTZMUXNsQk1jcng2RGhQWnJPN0JmS0pFa1haWTBsdWFDTzJOQ19rWHFrX1FjckpCdVJoOEJ4aE1Ka2p0NGZTN0l3TWZvbTN1cmxRMVZxWnBYSURha29yVUZ3?oc=5",
-   3,
-   "12/18 05:34"
-  ],
   [
    "Nvidia boss Jensen Huang admits having more affairs - as shares fall further - Sky News",
    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3FhUnhvV1FQdUlORnRFSjRUeS1pZUxYV3A3eFVoLXU0bnpvOHZsenRrb1g0OUQ4T1hkZ3BycWdqcHJyd09wdlUyTU9rU0ZZd21KVGRVSGgxdjBHMkpGS0lMMjJmX3JHTnVldlQ3bHFJRzlWLW4tRjJ3ZTBVYndNMFl4MVJRQ0l6dmxCUUFRSk1JdHpTZGFSV1RDNjBoUW9QLTBVLXJRX29sdXo5aUJN?oc=5",
@@ -321,6 +315,24 @@
    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaG1HZjMtbllfalZUVHY4VkUtZGhXTVA3RGlCcUpJeFFQbEZDLWhpbXdnQTJEUHFWX1V6aThERkIxb1FyRUJiY2h3aEVCZldpczc2YzJjbmpUSmEyRi14MmhMcHE2V2dKc2lzcGxKc1JoNlNEbEJ1TW5qdzB1UU1EdlU5NnlFM2lSbjM3c0psd3p1MnkzUjk4X1dfUzNQWHVzQnlJWGh3?oc=5",
    1,
    "12/18 07:01"
+  ],
+  [
+   "Howard Lutnick Deflects Blame in Nvidia Chip Smuggling Hearing - Gizmodo",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMWlDcnl0ai1MZFNOaE9LeXM5UGR2ZXQyeXlEY0ZpNEhPSlVRdFFEOFhtbmRrY3gxZklESEdzQy14WGR1MlVVcm5aQkp6ZU85bGJEUFBpWU1kSTBLa3pBVElDNHlUUlR1OHk1dmpnSEJBOVl6bEtfcGgwZnVkdW9GbXRMNjRmaVRhTEpPRWQwcVNSTHl4UE9MSWZOVUpITDJPUWZoTlRfMGVVZExyQ0NiM0pMdw?oc=5",
+   4,
+   "12/18 07:05"
+  ],
+  [
+   "UBS cuts Nvidia price target to $170 after filing delay - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QbkpVbnRfck53dHJVTDd6UHo3eEl6ZGU1TGhKaDE5VnViajllbGtOT0hMdlNNTFJZM0hkUXgycGxIM1F2cGtFN3c4cGE2MFV3cFBsakhwZEdfYmRIOEw5VlVxOXFZTjZ6SzQzTlkxVQ?oc=5",
+   3,
+   "12/18 07:05"
+  ],
+  [
+   "Micron stock falls despite strong earnings, $68B revenue outlook and buyback - Invezz",
+   "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX1E4b3RKeGxoRzlSbHVPd3NMUzRjaHhETE5KYUxuOFNqQ1AwU25zMzVJeHNRSVNBUXhQc0R1MHJSZ3lPSkJkeDVDVENHMW1tcVR1Q1E4R0V4Nmo3M1VyTUY2djFubzhTTUt0TW1FNDhCVnFwLUVXY0pzdjR6ZUpMS3B0bGpJOWlSZUtQNTFjUXBCVktCb01LVWw0Vk5YOEhhUlI4Umw2V0djV2tLa1Mw?oc=5",
+   1,
+   "12/18 07:05"
   ]
  ],
  "avg_fh": null,
