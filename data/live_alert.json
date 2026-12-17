@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T07:23+09:00",
+ "at": "2026-12-18T07:26+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -99,6 +99,10 @@
   [
    "news",
    "senatorsdrillinonlutnickovernv"
+  ],
+  [
+   "news",
+   "analystdowngradesresetvaluatio"
   ],
   [
    "news",
@@ -239,12 +243,6 @@
  ],
  "night": [
   [
-   "Wells Fargo Downgrades Micron and Cuts Target to 860 - cwibc.co.id",
-   "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEUWtZNmwxX1M4VXZBYlZySm1UTG54VkhvR0JGMDBxMk81UktBeVN1bndjV2xGVy1wbURycUhaek9qdW5maWhGZDJ2dmdZV1l2MTc2VmVsRzV6U21MUHA1NHBaR3N5d0pZSXc?oc=5",
-   8,
-   "12/18 06:17"
-  ],
-  [
    "AI Bond Boom May Hit Peak Next Year, Says Morgan Stanley - Bloomberg.com",
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMW1aVVc4YnI5ak1GMmhZQW80T1poeG9DSjQzVE9pZ0FCX0dJVllmV0gzVE5GT28zdkloTnBOaHAxYnYwV1lxTm5LUTZLMGQxRmpVUUpoRnQ4UVRFLXJHZmxENTFqbE02UHMwX3owZHRVVFRRWDE2dTU2anQtdTdvSlFSX0tlQUd2dVYwTFl1Y3NlZ2xBUEYzM3VsWm1pQVRTV1hycjAxZ2p0Zw?oc=5",
    10,
@@ -357,6 +355,12 @@
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM2p2YzJPTWRhdnVYdTllU3dTUV9LalRxTXozVWFSTXpCcU5Rcjk0R3QtNTdwUGdxN2hTMnlWMF9HRHVDdl95d3RPS0tDNV9rMGpBR0lIbWxOZFJoeGJWMDU3d2dXOWRZUUlsbTdKSmR4Y2NaSXR3QWVTMkQ1aWRpYnVuQ1U2MzNBY3R0S0VB?oc=5",
    1,
    "12/18 07:23"
+  ],
+  [
+   "Analyst downgrades reset valuations for Nvidia and four other stocks - JournalArta",
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNckxpb0xhdkpCbUVNaGVHVHp0TG9Wa2hiUkFLSTNaMFhBaC1zN1BVUVVwWF9BMmJ0WTIyWnRvSW1nM1YyRkNJeFRYcmd6Wi1lakdsN2twTWJBVHp3NUR4VkZBTEhneUZpMUZuMEZYdlNYN2tXMGx0TEVYNzZnTlJVdkh3LXhhakVlbV9YNGRSYnhkdi1xNDlsRkFHTFlBTmlDNXlFcHJUcWpIUmc?oc=5",
+   20,
+   "12/18 07:26"
   ]
  ],
  "avg_fh": null,
