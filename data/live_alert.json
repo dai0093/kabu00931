@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T07:55+09:00",
+ "at": "2026-12-18T07:58+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -19,6 +19,10 @@
   [
    "news",
    "micronfacesstockpressureaswell"
+  ],
+  [
+   "news",
+   "smartphoneshipmentstofallbelow"
   ],
   [
    "news",
@@ -55,6 +59,10 @@
   [
    "news",
    "techfuturesfallonmicronafternv"
+  ],
+  [
+   "news",
+   "ddr5spotpricesfalldramcontract"
   ],
   [
    "news",
@@ -271,18 +279,6 @@
  ],
  "night": [
   [
-   "'Smuggling happens': Lutnick defends his department's role in Nvidia scandal - CBC",
-   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JejF4Vlh4VU5lSUFxeGZtajVja2VhRHBUS2FQcVVoRnpjQ0tuYmwxQ2JDM2plM0hDWjZobG5BTVFzUGF3Nll6QW5ES3JRYkZjRkVFeUhwSjY?oc=5",
-   3,
-   "12/18 06:52"
-  ],
-  [
-   "Lutnick blames Bessent over Nvidia chip smuggling in fiery defence - AFR",
-   "https://news.google.com/rss/articles/CBMivwFBVV95cUxNclFqaVhRMk1JUVJEeVhQM3FaRGFCeGttS01FcElSNk9oMklwYllRUU9oa3FITUYwWDZrdWwweEk0b2pYOG52cEhNUVBtdnUxQUtfeWNIS3VPTG1BVHd6enA5dmF1UXJZWWdZYWlWeDFIem4tZDYzZmZ3b2RKVHNrTEd3NEIzdTl4QjhGSGplMlc2MWtlaF82VWdaSzB4ZWlHNmxXTWxpc3ZZVVFQSGhIdDZlWmduVUR3eFd1Tkp4dw?oc=5",
-   19,
-   "12/18 06:55"
-  ],
-  [
    "Micron shares fell 4.4% after hours despite bea... - Pluang",
    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaG1HZjMtbllfalZUVHY4VkUtZGhXTVA3RGlCcUpJeFFQbEZDLWhpbXdnQTJEUHFWX1V6aThERkIxb1FyRUJiY2h3aEVCZldpczc2YzJjbmpUSmEyRi14MmhMcHE2V2dKc2lzcGxKc1JoNlNEbEJ1TW5qdzB1UU1EdlU5NnlFM2lSbjM3c0psd3p1MnkzUjk4X1dfUzNQWHVzQnlJWGh3?oc=5",
    1,
@@ -389,6 +385,18 @@
    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQUluNUs5VngtOExDcTgzOUUwU3pMMHowZXhyYk16YkRRUEdKeEx4QVRVVEQtTUUtOE5MeGFrd1dpX2tDVFNRSnZQblV2ckFVTDEzelBJZS1NT0FWODNTX1BhMXFZeEVqb2dSeV9CNWQxOFMtbThBZHBKUlY1WTNkYlphaGdRLU5XdDFXSkNyNEViYVZhdkpKdDQ1SnpXdlpmeEhFN2hfS0didGxUS1JNZVRHa0lHVWxYNC15TjJkR0txam1vdzdqY2tRaw?oc=5",
    17,
    "12/18 07:55"
+  ],
+  [
+   "Smartphone Shipments to Fall Below 1 Billion in 2027 as Memory Prices Surge - www.thelec.net",
+   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kQ2lJMjZEV3FkLWgwSFhDZ1phTDgxRUR6MWRRdktSTnUxaGUzMHN1Rk5iZTB1TmhxQmdKNVZRbGVmU01fc0tSX1VjQ2pNR3BBQ0kxazItSGdibFZmaVhVc3VjdW9PY0E?oc=5",
+   7,
+   "12/18 07:58"
+  ],
+  [
+   "DDR5 Spot Prices Fall, DRAM Contract Prices May Decline in 2027 - www.thelec.net",
+   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyazJfd3g0NlpnTmplMXBvSFMyZjViN3FMb1E5V1p3bGF0QjMwYkJmNmREcE83MVVVWTlJSXQ2RWFCV2pucXliZFo3VG42dkZYNUVmb1A1ZTBkMHlpWmZycHNBSXlwMGs?oc=5",
+   7,
+   "12/18 07:58"
   ]
  ],
  "avg_fh": null,
