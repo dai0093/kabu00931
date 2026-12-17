@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-17",
- "updatedAt": "2026-12-17T20:17+09:00",
+ "updatedAt": "2026-12-17T23:41+09:00",
  "provisional": false,
  "policy": "C",
  "target": 0.0,
@@ -11,8 +11,10 @@
  "credit_d20": -2.03,
  "credit_fake": {
   "fake": false,
-  "h20": -2.03,
-  "kre": -21.9
+  "h20": -1.19,
+  "kre": -21.1,
+  "low_date": "2026-12-16",
+  "kre_at_low": -21.9
  },
  "rebound": {
   "sox5": 1.54,
