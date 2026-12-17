@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T03:44+09:00",
+ "at": "2026-12-18T03:47+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -30,6 +30,10 @@
   ],
   [
    "news",
+   "lutnickdrawsbipartisanbacklash"
+  ],
+  [
+   "news",
    "commercesecretarylutnickgrille"
   ],
   [
@@ -46,12 +50,6 @@
   ]
  ],
  "night": [
-  [
-   "Apple (AAPL) Holds Top US Market Cap as AI Bubble Fears Shift Investor Money - GuruFocus",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxObmI0YkJzMzR6WlRtazVPTkd3YkVnUWZvREduVG1JOE45Y2F0aEN5cDc4Q2RCVWdWZWtGMEUzQmZjVENHaUlWNTE0UjNPVVlKYlFCUUEtOXRZeUdIWmI5SjlCb013YVplWjRFN0JqUmxMSkpSRGtUVWx4dU1mRXRmSV9RUzF4Q0xrUG5VRkk3UE9hZVhIZjJlRjZmY29PSUZMdGVSMWI1SGdsT2JNNXhHbklOcw?oc=5",
-   1,
-   "12/17 16:38"
-  ],
   [
    "Stress-Testing an AI Bubble Burst: Apple Is the Top Pick to Benefit From a Memory Price Crash - BigGo Finance",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WTVgtUGJhVElIODlMOHZCSlRHOVRQbjg1b1JiSlE0dkJ1UHdtb3p1SDBTVHA5WHJUeDFCSnhMNGFZNEl0Z2NweGthVkdlM1ZqNllIVXJhclkycEgxY3NvcjVic2ZhcW5WY1M0Ykw0bFUxN0tKTlE?oc=5",
@@ -165,6 +163,12 @@
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVlUaWY0RndIaUVuNWw3akFCdndNSk4wV0ZCMzBiaUowc3dQYldjYkhzVmg1ZkRnM3cxckk4Z2poMkZBNGVTV0p3WGFGWDJ2Zlg0b3oybWtxbTdoTlZ3VVREakNsclZYb05jMFl0MnhPRU9lSHM4Tzl5eGhkajZXQmlURGN1UmRmQnd5WUFsazdYZDhMcTE2MXVOcEprZ2dIa2JLRnhxeFhBcEV20gGyAUFVX3lxTE1pRW4yWV8ya0dBVVdONzhWMF92NGFkZWE3bE5kb1JSa211a200MzI2YXBFSkdUOHhoM2FRd1kzYUpLYk5Ba3hzM0F1UU02cFN2UDh5dXdvbTFSVGZSdENJOU1vSldUZHBOY3JoNEItWTF0Vm1iSWZ0V25kLTBjV2dqZ0E4a0E3dm00dzVmZGdUT2xVbDZtTmwxSHc0TEJlLTF5cEszRy04Q1JyejJETkoyTGc?oc=5",
    7,
    "12/18 03:37"
+  ],
+  [
+   "Lutnick draws bipartisan backlash over Nvidia chip smuggling concerns - Scripps News",
+   "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdTR0TUtCYkV1MWRWSklBczA1emFuUDVOODY3ZElFdjR6aFBrTWJjNjhVYkVPU0tUMVV1UFc2bDdla1AzSV8yS3ZMeWhJVFdOY1A5dWFXUE1OaWF3bkx4bm5uS1VBSi1WSWNVM3A3Sy1SX2NFN1Q4OERWMHo3eGZZUHBKT0lNVWNScm1SYnhsYjBwdW5CNXB2cUVWd04wdlRQT3NhUHYtekR5akladXVjOVlyVVZvS3hiMVNISm5WUTdWaDQ3YlN5QkZNT0FDUkE?oc=5",
+   13,
+   "12/18 03:47"
   ]
  ],
  "avg_fh": null,
