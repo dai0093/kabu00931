@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T06:30+09:00",
+ "at": "2026-12-18T06:33+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -94,6 +94,10 @@
   ],
   [
    "news",
+   "lutnickdefendsnvidiachiefamidc"
+  ],
+  [
+   "news",
    "megaspeedlikelysmugglednvidiac"
   ],
   [
@@ -166,12 +170,6 @@
   ]
  ],
  "night": [
-  [
-   "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing - Yahoo",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeDZvSHl6ZDNxbEhZejMyOXRKdzBnZHRvSHhSWW13bWtwRTFZN3lTNDR2ZGhuUlAxU1I1Qm1URzB6M0RhbnhXdmVwNWpCUXh6bEdFNWRZZVBFbDViZDVqaTFzbTJlYzJmUkhPSE15eDhfcUtyUnhCTlZnX0ppOXN6Y1BIUVdpTlUyek5JbmpkemRrRER0VHlR?oc=5",
-   8,
-   "12/18 04:40"
-  ],
   [
    "Senators drill in on Lutnick over Nvidia chip smuggling - Roll Call",
    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWlZJdjJwTkluQXAyZDA4NmdVNUVRRm1Cb2UzX1ZqRTRlZGZON0t2dlFkdXR1LUZ1Z2dCMFNmNFNmNF9jZVRHVURNLUZ5a3dyTHpYRDc0dEt4WVBmeDJJSUZrdEMtUWFmbmRXLUhJWDdPMGo4TllybllEb1FTUzV5YUV1QUVaay0zTGhvUmNRYmo3dGNj?oc=5",
@@ -285,6 +283,12 @@
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMW1aVVc4YnI5ak1GMmhZQW80T1poeG9DSjQzVE9pZ0FCX0dJVllmV0gzVE5GT28zdkloTnBOaHAxYnYwV1lxTm5LUTZLMGQxRmpVUUpoRnQ4UVRFLXJHZmxENTFqbE02UHMwX3owZHRVVFRRWDE2dTU2anQtdTdvSlFSX0tlQUd2dVYwTFl1Y3NlZ2xBUEYzM3VsWm1pQVRTV1hycjAxZ2p0Zw?oc=5",
    10,
    "12/18 06:27"
+  ],
+  [
+   "Lutnick defends Nvidia chief amid chip-smuggling probe - KarloBag.eu",
+   "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWDRXVGpHOVpRbkwzLW1WUEwwd2kzVjl4VFRXMVNmdzRXM0lWUVBNcnMtQmNwV1lBNVlIbGh5eTRoM1Z1bHRDU0hvWm5TY01CUGR2cFNUZ0JOZS1HdUd3RnN3eVBIVUVkUEhqX1hqOGwyamFvc2VSTTh6bFFmQ2U0cEdQWGRYXzBNT3BPUEdyQy1iYS0xT19ZbTkzbGowZWM5WjNyV1dIWHZNRWk4VVpCb2VzR2FGZzhnT0xSRGZn?oc=5",
+   4,
+   "12/18 06:33"
   ]
  ],
  "avg_fh": null,
