@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T16:16+09:00",
+ "at": "2026-12-17T16:19+09:00",
  "date": "2026-12-17",
  "alerts": [
   {
@@ -91,6 +91,10 @@
   [
    "news",
    "daxfalls066atmiddayasaiconcern"
+  ],
+  [
+   "news",
+   "evenasaitokenpricesfallcorpora"
   ],
   [
    "news",
@@ -1307,6 +1311,12 @@
    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVE1GMFlLNEFhTkdaM0VjRFpmT3pHVjJ3d0xlWVVVSUxRWDkzLUZJR0lqRkd3eEQtZWhiZ0xpa0JVUTRHcGdaREozUGJVTkE3TGhZUXFYZXF3eFpESmhuYzZIdkpUZmE1emQ3X3RCekZsNkYxaU1QeTRxWGFCdTVJLVNlUjloeE5HdklHTVlabk9NTVk5U05KaGtoaHBlY2cxTnc?oc=5",
    6,
    "12/17 16:16"
+  ],
+  [
+   "Even as AI Token Prices Fall, Corporate Operating Costs Are Moving in Reverse… Inference Optimization Is Key - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wQmt6NXhOQ2Zyb2ZUUHZ5dXJpWENYVTY3UzJLWXZ1VGxMbXFXUExnZEh4cXFRb000anF2UEVxZ2tOSG9EOV8yMm9rU0xPaURHMnpuZ1hFRVFfRllKTVJNbGpjck50eFlaVnk3Zi12bFl0UlE0anc?oc=5",
+   14,
+   "12/17 16:19"
   ]
  ],
  "avg_fh": null,
