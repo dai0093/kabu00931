@@ -36,6 +36,7 @@ jobs:
           PY
         env:
           GH_TOKEN: ${{ github.token }}
+      - run: python3 scanner/nextday.py || echo 翌日の向き失敗   # nextday.ymlの定時実行が数時間遅れることがある（12/17の16:17分が23:26に実行）ため、寄り前に必ず固定する
       - run: python3 scanner/morning.py
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
@@ -45,7 +46,7 @@ jobs:
       - run: |
           git config user.name "kabu-bot"
           git config user.email "kabu-bot@users.noreply.github.com"
-          git add data/morning_sent.txt data/morning.json data/signals.json data/ai_events.json && git commit -m "morning sent" && git pull --rebase -X theirs && git push || echo "no change"
+          git add data/nextday.json data/morning_sent.txt data/morning.json data/signals.json data/ai_events.json && git commit -m "morning sent" && git pull --rebase -X theirs && git push || echo "no change"
       - name: 途中判定ループが動いていなければ起動
         if: always()
         env:

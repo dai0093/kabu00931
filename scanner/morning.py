@@ -67,6 +67,11 @@ if s.get("etf_stop"):
     parts.append(f"【逆指値の確認】1321：{s['etf_stop']['stop']:,}円 以下で売り（寄り前に入っているか確認）")
 for h in s.get("sells", []):
     parts.append(f"【売り・寄り】{h['name']}({h['code']})：{h.get('sell_signal','')}")
+try:  # 今日の向き（nextday.py・検証129）：寄り前に固定した「言い切り」だけ載せる
+    _N = json.load(open("data/nextday.json")); _d = str(datetime.now(timezone(timedelta(hours=9))).date())
+    _L = [x for x in _N.get("items", []) if x.get("d") == _d and x.get("decl")]
+    if _L: parts.insert(0, "【今日の向き（寄り前に固定）】\n" + "\n".join(f"{x['nm']}・{x['kind']}：{x['dir']} {x['p']:+.2f}%" for x in _L))
+except Exception: pass
 if s.get("market_date") and s["market_date"] >= today:
     parts.insert(0, "※判定が今日の日付です。場中の判定ではないか確認してください")
 if s.get("signals") or s.get("sells") or risk.get("off") or alert or s.get("etf_stop") or ev_lines:
