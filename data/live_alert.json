@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T05:08+09:00",
+ "at": "2026-12-18T05:12+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -74,6 +74,10 @@
   ],
   [
    "news",
+   "micronstockmufaceswellsfargodo"
+  ],
+  [
+   "news",
    "lutnickdrawsbipartisanbacklash"
   ],
   [
@@ -110,12 +114,6 @@
   ]
  ],
  "night": [
-  [
-   "Lutnick says Treasury Secretary ‘was wrong’ about chip firm accused of smuggling to China - BizPac Review",
-   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUDFEM3prMFZGenB6WUs5SW1ta1VXVnM2TkRzNVZCWG8tWGxPWEJ1TUY2Y3lBUWF0M2VEUXUtdXBubDdtc19QODJUTUVLVmFNWlRuVDdWV1U2NDlxVlFlUllVRkJ6RHlGZ0ttTzZyaTBXejlZbFpHUkU0aHBfUnBGUkw1R1kyWFR0aEoyZTZPR3ZhZVg1MmxhYTVydlVvaG1kT2xMQ2FyVnFIU19wekVld1FWcXJ5M21hdFNVYTluOTRRdlpDOXVCeXd4bTl2cFphNGc?oc=5",
-   27,
-   "12/18 03:12"
-  ],
   [
    "Lutnick Defends Chip Export Controls During Senate Probe - cwibc.co.id",
    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aODNOeUVTMU1PT1VDcHRic0o3Y3NDQXltVmZfelFmdUMxeEhZN2JrUTQ3a1QybU1GUk9hZVlGMVRsMk5mb19iV2xiVlpNNGsyZ3J4cFRjRDRreDJWNGN4aW9JcGY1TVB0cTRn?oc=5",
@@ -229,6 +227,12 @@
    "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQY2piQ3lUdGJVNmR2Nnh6dk1hNzRQNWRWSnFXMmlCVmN0eDlZeWZ3NkJDM0RGanJDYnJWa0ZodnA4ZV9UcWEwSDVCVEVFR3lrNVQ3Z1RJX0tiSkx2U2lGbVlVb1JySkZiQnNvZG1tYU5LZjAyZ2Q1U2FyZmhvdHF6TXh4VmcybnMxOVM1clN3WnQ0dXZSbERsWC1YRnJKNUhXR2dmMHR3RkFiS0V6Tk9EZkpWa1p5bzFUUnF2Vmo2d2lOeERGUGctOVpXNjRsUy1UTzB1TGhzOTJDUHZhb0ZHU0NIQm1iSjhSSGpoc0lvb2tOQm5sVUhBeUJuMW9MMkhxb3p5UC0tOHdRc1FtTVdrcmRnaXlJb3BWc3FTSFlOUU1xOUowSVJSdQ?oc=5",
    5,
    "12/18 05:05"
+  ],
+  [
+   "Micron Stock (MU) Faces Wells Fargo Downgrade Ahead of Q1 Earnings; Price Target Slashed to $860 - Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYzJNcG95STI4TGlJM0xGUWIxT3RTNl9UMVczdTlJLUF6NEcwQ3gtNDdPb29jSEFQU3JaN1dBaVpFSFhYMG82RTlmTkEzMzdVNl92bnVtbVpPZjk5TnRUNHpiVzAwZHlmR0RrR3dhX3RZdzlqUzg0bk9GYW90UGxfcEpDOS1UNUpZQUd1M2FjcTMwb1BkcEtR?oc=5",
+   25,
+   "12/18 05:12"
   ]
  ],
  "avg_fh": null,
