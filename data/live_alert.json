@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T06:33+09:00",
+ "at": "2026-12-18T06:36+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -30,7 +30,15 @@
   ],
   [
    "news",
+   "flashmemorypricedroptricklesto"
+  ],
+  [
+   "news",
    "micronstockmufaceswellsfargodo"
+  ],
+  [
+   "news",
+   "micronstockfalls5despiterecord"
   ],
   [
    "news",
@@ -171,18 +179,6 @@
  ],
  "night": [
   [
-   "Senators drill in on Lutnick over Nvidia chip smuggling - Roll Call",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWlZJdjJwTkluQXAyZDA4NmdVNUVRRm1Cb2UzX1ZqRTRlZGZON0t2dlFkdXR1LUZ1Z2dCMFNmNFNmNF9jZVRHVURNLUZ5a3dyTHpYRDc0dEt4WVBmeDJJSUZrdEMtUWFmbmRXLUhJWDdPMGo4TllybllEb1FTUzV5YUV1QUVaay0zTGhvUmNRYmo3dGNj?oc=5",
-   1,
-   "12/18 04:56"
-  ],
-  [
-   "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China - TechCrunch",
-   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ2o3eVlzYU5KY1FpR2VBbnBveU4zQV83STNROTMzVjBrOHQ3STJucDY1Zi1jaUVoZ1N0dXFoNDdGSUIza3MzeGxtWWxVWWJVUDcwdHEweUdaaU4xREZ3SGpsaldtdDVDWEh5QjBBMDZEMEpjdkh6U3JIU1JNek92R2ZDanhrZTNLcjJTbzJIR2lvTDBaMkhNN3hKQkFGZHZMRWNNek1mXzBDOF9XcmJIUXdR?oc=5",
-   6,
-   "12/18 05:02"
-  ],
-  [
    "‘Smuggling to China is always happening!’: Lummis puts Lutnick under pressure over chip controls - The Economic Times",
    "https://news.google.com/rss/articles/CBMihAJBVV95cUxNTm5wZHhReDZScl8wM0d5cFhnay1RSmdfQ3FVOFJrekdka3NQLU4xY2xnN2UyUGtYVmxucTJGczFvU1lUTkVDQzhCZWNKUDF5dlJiQXgwLVd3MDFhYWQtMkNCdGV4aXBxOXIzeTZHckxKNlp2cU16V09HLWJuNTBOTjNhSGE1ckdRRFkwR0tGY2dvRlZmTnhyUUpOMjR3aXZDS25ObWg1d3ctazlNbHN6dWkzNTU2VTFkN3dKVUpVbjJKX2UtWi15bjJHanpzWXdnLTVMd0VseXd2ekQzT3dudkJxVUV3RVhOREo4NGxMWHRURk8wS2NjRld5ODZQdnF2YXVfa9IBigJBVV95cUxQdnJiS0Q3NndZbWZVRzhqY3QzUkMxLTNjUC04MnczdHZsYzlQdDdtU0dSaWtHbmV2NTlpaVRWc212OEx6Z3pJbGhTcTFPMUszV0FXcUxuT3NfSHpQYU5uQmREc21XSS1STnZpRGxsak9FZDFjQldNeEh0TVgyUHBDN1hhN0l2YWRhVTlWVlRMUEVnQVhPNkRSVS1seEl6OUV0d0hVSHd5dUhWRS16eDdKSzlXMVg5TFhRTFlldEJza0tmV0E2V0FWalJkdk03c1A3VUNnTlNNWlZMbkVUZlNNRUY4ZFpKSjNXc1VhNGxPdGtyYkJqMC1TWnNMVTJaT0VxSHljb1lrcmNDUQ?oc=5",
    24,
@@ -289,6 +285,18 @@
    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWDRXVGpHOVpRbkwzLW1WUEwwd2kzVjl4VFRXMVNmdzRXM0lWUVBNcnMtQmNwV1lBNVlIbGh5eTRoM1Z1bHRDU0hvWm5TY01CUGR2cFNUZ0JOZS1HdUd3RnN3eVBIVUVkUEhqX1hqOGwyamFvc2VSTTh6bFFmQ2U0cEdQWGRYXzBNT3BPUEdyQy1iYS0xT19ZbTkzbGowZWM5WjNyV1dIWHZNRWk4VVpCb2VzR2FGZzhnT0xSRGZn?oc=5",
    4,
    "12/18 06:33"
+  ],
+  [
+   "Flash memory price drop trickles to SSDs as 30 portable models see up to 60% reduction - Notebookcheck",
+   "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSkd4M0dROUlrNUxWN0FLTWQ0YWNTY3A0d2k1YXpWeFQ5RFdSbEJ5WFBVSlRkcERQVGRERDJ0Z3Q1eXV4NmtfYXBFaHhBbzVodG8wUHRCbzR6TFVjNGVrYzV1R0swUUhabFpjN1dPWjE0Rm02ZjJnYk10WkRfb0ZMNjJCV01aOWRDczVmaEx3d05SYi1ya1Q1eXExNXJOeFh1TEx3bURhUTZsVzNTZXNvVnViWlI3SnNtSEgwUkVZM3VCRkFMQkpUTmlR?oc=5",
+   10,
+   "12/18 06:36"
+  ],
+  [
+   "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback - Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWIzdTJJOGhtUmdVYzdINnM5RkFrbTNhV0VDODRRRTZwY1ZSVUhScU1MamNTTzJ5T3pEOF9XclFTdkZMYmNHMF9FZW1pd0QxalowQmlHTXdQbmpkOWhUZndxWEpKb3JUMXNpNkRZWC1EMTJpdGFWYWtBZHBMS25KXzZzemtqOW9EQlFXbnF4dEFRMnU3bzdVcg?oc=5",
+   23,
+   "12/18 06:36"
   ]
  ],
  "avg_fh": null,
