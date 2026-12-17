@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T15:57+09:00",
+ "at": "2026-12-17T16:00+09:00",
  "date": "2026-12-17",
  "alerts": [
   {
@@ -217,6 +217,10 @@
   [
    "news",
    "aifearpeaksascapexcontinuestos"
+  ],
+  [
+   "news",
+   "chineseaifirmsturntorentingusb"
   ],
   [
    "news",
@@ -586,6 +590,10 @@
   [
    "news",
    "fundsinvestinstocksbutfearanai"
+  ],
+  [
+   "news",
+   "usofficialsflaggedindustrialsc"
   ],
   [
    "news",
@@ -1082,6 +1090,10 @@
   ],
   [
    "news",
+   "aijobscamstargetrussianarmyrec"
+  ],
+  [
+   "news",
    "bitcoinandnvidiadrop47and48res"
   ],
   [
@@ -1267,6 +1279,24 @@
    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaElQRkRkcVlUVWRZTjA4aTlyU1pnbDlpeDM2Wk9PVEN3MkhGVUltXzVoWXlSTy1WbzZmbUF2Y0Z0VXYzbWI4d0txdDdkU3B2bkJtMmdOMjdRRzlDU0FWUlhtQWgzUjBPb19aX1JhRG5PUlNlQjZ0S0Q2X3VDdkExdEg0dFlsUlQwb3FmRC1XbWJiaGJJTUVJdjRKSlIwZHZGRmVfdlg1aVhnTVI2b2E5TA?oc=5",
    3,
    "12/17 15:57"
+  ],
+  [
+   "AI Job Scams Target Russian Army Recruits, Priyank Kharge Issues Karnataka Warning - PanAsiaBiz",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jZ0lCNGxDTW9IN3NnVTl5MWJaYWpnM2szVHZjTk8tT0h6RFhfNW5FTlgwSDl3OTNGN1JXVjRsMTJ6Sk1XZXhlX3VCWThoNWpHT0VGOTh6RjVLZlFnc3pMcGtQdEE5MGYtUWl4ODVlRjQzV1dZ?oc=5",
+   12,
+   "12/17 16:00"
+  ],
+  [
+   "US officials flagged 'industrial-scale' Nvidia chip smuggling, Team Trump didn't act - India Today",
+   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdFZBeHhUbGFmUkxpVVVtNWE4MlJSUnZpSmxjS0UxNTFmSDBqUEUxTzlRSl83amJtd1ZwcDJVS0p6LVhYWjJtcmdSZUxyNmxZVWFpNW5tY3h0UGxTa1RKSmljSVZ4bW1zLUpVUC1vd1p4X3ZGRWQ5ZmtEc0RHUkhadDBFaW0yU0RXbGNkeWktVEZrOFVvcldZLXVxazhmMEFmWlF2QmhHQlNITTdLYkFtbUZQeVEtSHdEMVc2b3hlS0FKMVByYnVGSWdhaDN0ZkJJRmfSAdIBQVVfeXFMUHRWQXh4VGxhZlJMaVVVbTVhODJSUlJ2aUpsY0tFMTUxZkgwalBFMU85UUpfN2pibXdWcHAyVUtKei1YWFoybXJnUmVMcjZsWVVhaTVubWN4dFBsU2tUSkppY0lWeG1tcy1KVVAtb3daeF92RkVkOWZrRHNER1JIWnQwRWltMlNEV2xjZHlpLVRGazhVb3JXWS11cWs4ZjBBZlpRdkJoR0JTSE03S2JBbW1GUHlRLUh3RDFXNm94ZUtBSjFQcmJ1RklnYWgzdGZCSUZn?oc=5",
+   4,
+   "12/17 16:00"
+  ],
+  [
+   "Chinese AI Firms Turn to Renting U.S.-Based Computing Power; Congress Calls for Closing Loophole as Smuggled Chips Estimated at 38% - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JUExmU0ZJVE9zVHdKNmlyNUxlaW1mbmVteHExbWNlMjdYV0xJVW1HdEp5OHRlcXBpNjg4azBmRmdvcG9Ebk1uOHNxcmUydmtLWG5hUFo0LWFyOEZ5MlFDcjN1emVFUWVLZWpOWlBmUG5BSW5Qa3c?oc=5",
+   25,
+   "12/17 16:00"
   ]
  ],
  "avg_fh": null,
