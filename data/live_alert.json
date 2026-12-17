@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T06:52+09:00",
+ "at": "2026-12-18T06:55+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -79,6 +79,10 @@
   [
    "news",
    "senatorsdrillinonlutnickovernv"
+  ],
+  [
+   "news",
+   "lutnickblamesbessentovernvidia"
   ],
   [
    "news",
@@ -195,12 +199,6 @@
  ],
  "night": [
   [
-   "Senate blasts Commerce secretary over failures in Nvidia microchip smuggling scandal - Courthouse News",
-   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclpOTDZJcnBYWEw2Y250bjJodWViVVRjNlJWRzdmT01Eal9rdE5XLW9PWXUwYXNLVkxPTnhmTjdyNTFVdkQxMFRIUVJoQ1NjOTZSNEhydHJHTTRSRWFJdW5rWTJSQTUxaFdjTWk0RG90NEhiWWYwOHh2RTVSbmpSWm9UeUR6WXVJTkljTTAtc1FzNDhjUVhHdzM0TVJMRkMzMkxiRV9wVk1aVWRDQU5NQzVhUXFJT0VEcUcwdFpyN282Zw?oc=5",
-   1,
-   "12/18 05:15"
-  ],
-  [
    "An article argues Nvidia’s sell-off may offer a buying opportunity, citing revenue growth, strong margins and AI spending. - Pluang",
    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1abWlxdTJhZWR2MURUdEJjUjIyX1VMbXRsNzJLM3RYaUlKc3BJcVJkOUJBd1pIc2lLakxiR1lYV2pTV0tpSU5CUUdta29rcHBKZnNScWtPOGExVlVOZVZMMVVobmRBbHVnWFNYN1lNU1M4Nm1sSkI5Y1JqMA?oc=5",
    1,
@@ -313,6 +311,12 @@
    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JejF4Vlh4VU5lSUFxeGZtajVja2VhRHBUS2FQcVVoRnpjQ0tuYmwxQ2JDM2plM0hDWjZobG5BTVFzUGF3Nll6QW5ES3JRYkZjRkVFeUhwSjY?oc=5",
    3,
    "12/18 06:52"
+  ],
+  [
+   "Lutnick blames Bessent over Nvidia chip smuggling in fiery defence - AFR",
+   "https://news.google.com/rss/articles/CBMivwFBVV95cUxNclFqaVhRMk1JUVJEeVhQM3FaRGFCeGttS01FcElSNk9oMklwYllRUU9oa3FITUYwWDZrdWwweEk0b2pYOG52cEhNUVBtdnUxQUtfeWNIS3VPTG1BVHd6enA5dmF1UXJZWWdZYWlWeDFIem4tZDYzZmZ3b2RKVHNrTEd3NEIzdTl4QjhGSGplMlc2MWtlaF82VWdaSzB4ZWlHNmxXTWxpc3ZZVVFQSGhIdDZlWmduVUR3eFd1Tkp4dw?oc=5",
+   19,
+   "12/18 06:55"
   ]
  ],
  "avg_fh": null,
