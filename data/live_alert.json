@@ -1,7 +1,22 @@
 {
- "at": "2026-12-18T07:58+09:00",
+ "at": "2026-12-18T08:01+09:00",
  "date": "2026-12-18",
- "alerts": [],
+ "alerts": [
+  {
+   "d": "2026-12-18",
+   "t": "08:01",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/17 15:32 ASML Buyback Disclosures and Analyst Target Cuts Frame a Busy Week for the Dutch Chip Equipment Make - AD HOC NEWS\n・12/17 15:42 Nvidia boss Jensen Huang admits having more affairs - as shares fall further - Sky News\n・12/17 15:57 Nvidia Stock $123: New York Probe, Lutnick Hearing Today -",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "08:01",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Howard Lutnick Gives Heated Senate Testimony on Nvidia and Chip Smuggling - WSJ（1分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  }
+ ],
  "stocks": [],
  "keys": [
   [
@@ -11,6 +26,11 @@
   [
    "news",
    "lutnickuscontrolsmakenvidiachi"
+  ],
+  [
+   "newspush",
+   "2026-12-18",
+   1797548487.1755538
   ],
   [
    "news",
@@ -23,6 +43,10 @@
   [
    "news",
    "smartphoneshipmentstofallbelow"
+  ],
+  [
+   "news",
+   "howardlutnickgivesheatedsenate"
   ],
   [
    "news",
@@ -277,128 +301,7 @@
    "lutnicksayshewillrequiretechto"
   ]
  ],
- "night": [
-  [
-   "Micron shares fell 4.4% after hours despite bea... - Pluang",
-   "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaG1HZjMtbllfalZUVHY4VkUtZGhXTVA3RGlCcUpJeFFQbEZDLWhpbXdnQTJEUHFWX1V6aThERkIxb1FyRUJiY2h3aEVCZldpczc2YzJjbmpUSmEyRi14MmhMcHE2V2dKc2lzcGxKc1JoNlNEbEJ1TW5qdzB1UU1EdlU5NnlFM2lSbjM3c0psd3p1MnkzUjk4X1dfUzNQWHVzQnlJWGh3?oc=5",
-   1,
-   "12/18 07:01"
-  ],
-  [
-   "Howard Lutnick Deflects Blame in Nvidia Chip Smuggling Hearing - Gizmodo",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMWlDcnl0ai1MZFNOaE9LeXM5UGR2ZXQyeXlEY0ZpNEhPSlVRdFFEOFhtbmRrY3gxZklESEdzQy14WGR1MlVVcm5aQkp6ZU85bGJEUFBpWU1kSTBLa3pBVElDNHlUUlR1OHk1dmpnSEJBOVl6bEtfcGgwZnVkdW9GbXRMNjRmaVRhTEpPRWQwcVNSTHl4UE9MSWZOVUpITDJPUWZoTlRfMGVVZExyQ0NiM0pMdw?oc=5",
-   4,
-   "12/18 07:05"
-  ],
-  [
-   "UBS cuts Nvidia price target to $170 after filing delay - Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QbkpVbnRfck53dHJVTDd6UHo3eEl6ZGU1TGhKaDE5VnViajllbGtOT0hMdlNNTFJZM0hkUXgycGxIM1F2cGtFN3c4cGE2MFV3cFBsakhwZEdfYmRIOEw5VlVxOXFZTjZ6SzQzTlkxVQ?oc=5",
-   3,
-   "12/18 07:05"
-  ],
-  [
-   "Micron stock falls despite strong earnings, $68B revenue outlook and buyback - Invezz",
-   "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX1E4b3RKeGxoRzlSbHVPd3NMUzRjaHhETE5KYUxuOFNqQ1AwU25zMzVJeHNRSVNBUXhQc0R1MHJSZ3lPSkJkeDVDVENHMW1tcVR1Q1E4R0V4Nmo3M1VyTUY2djFubzhTTUt0TW1FNDhCVnFwLUVXY0pzdjR6ZUpMS3B0bGpJOWlSZUtQNTFjUXBCVktCb01LVWw0Vk5YOEhhUlI4Umw2V0djV2tLa1Mw?oc=5",
-   1,
-   "12/18 07:05"
-  ],
-  [
-   "Sndk Stock: SanDisk rises 6% despite Wells Fargo cut - شبكة تواصل الإخبارية",
-   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vSzFWbHFoS25oclVuVlFCbGZBcGYzeVJpbnAtTFVTdnFOdGJqME1QMWFGWVZTdlB5V1JldFlCRXI4NHQzWG5FUjMyS0dnNkQ2QU9v?oc=5",
-   4,
-   "12/18 07:08"
-  ],
-  [
-   "AI Growth May Slow, But 2 of DBS' Favourite S'pore Tech Stocks Still Have Plenty of Runway - NextInsight",
-   "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWHRXZnVEN2tTakFuTFVoR1RaaGdYcU90Z0luVjE5Z05sRG9WckhIQkFmTzFMWmdHamlZQkw1WWRkbmUtX3M3cmRDdEt2QTdlRzJwVjNfa2l5LXNER2VldDdFRDVDVHhLWjdUODVtWlZiQ0RoWVlhcldjdlhEWXlSOFhKVVZORS1NbnhuY0NISW15bkFzaXVnVEk4WW1fOG9ySE9ieFdkNVd2WldsWUlKdzcySVJEVGJpZXAxYlFLdDhKbWZtUG1uVmgtSG9TdXo4Q2ZNMUJlaURzOW0wY1o0XzA0X2pBYXVJQ0lrYw?oc=5",
-   23,
-   "12/18 07:11"
-  ],
-  [
-   "Lutnick Deflects Chip-Smuggling Blame in Senate Hearing, Nvidia Rallies 11.9% as Market Sees CEO 'Safe for Now' - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xbDkweFRhQThRMHVLaDRULVNRdXVqY1NST3VuYnRhZzZnQkh4dGVmVHJ6NmlFV21QRTNSNmFwWktGb1hMSnp0WE1DZnB3VkdYeHY1cGQ5NVZxdEpSNUJDLWdjZng3ZFNlT1ZpdkRTMFkxRVY3UFE?oc=5",
-   9,
-   "12/18 07:14"
-  ],
-  [
-   "Micron Faces Stock Pressure as Wells Fargo Cuts Price Target - Demokratis.co.id",
-   "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xeHpkS0p1U1NmZndyREZyQkRLUDZoOTdsWWdIWmV5VGM2VGpYNzMyeEd5bGx0RGRmZVpVZm1obEVKMDIxa213OUV4SUxxa1dkU2Q4dFg3ZTdKaTFTT1l6TnJ4TzFIcXRwZlQtNEtQdWg?oc=5",
-   6,
-   "12/18 07:14"
-  ],
-  [
-   "SanDisk Shares Gain as Memory Stocks Rally Despite Target Cut - cwibc.co.id",
-   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KVE9OZVFDdWVYVXhOTzYzcm5fV2NKVFhzdFVuSDlQMDlHQzZsWXJOM0VGSFhaY1JsNGw3UjVvLTlSQkY0ODdvMW5MdnB4RjUxaWhDNWVZVFZGY3AyRXJR?oc=5",
-   9,
-   "12/18 07:17"
-  ],
-  [
-   "UBS cut its Nvidia price target from $220 to $1... - Pluang",
-   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM2p2YzJPTWRhdnVYdTllU3dTUV9LalRxTXozVWFSTXpCcU5Rcjk0R3QtNTdwUGdxN2hTMnlWMF9HRHVDdl95d3RPS0tDNV9rMGpBR0lIbWxOZFJoeGJWMDU3d2dXOWRZUUlsbTdKSmR4Y2NaSXR3QWVTMkQ1aWRpYnVuQ1U2MzNBY3R0S0VB?oc=5",
-   1,
-   "12/18 07:23"
-  ],
-  [
-   "Analyst downgrades reset valuations for Nvidia and four other stocks - JournalArta",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNckxpb0xhdkpCbUVNaGVHVHp0TG9Wa2hiUkFLSTNaMFhBaC1zN1BVUVVwWF9BMmJ0WTIyWnRvSW1nM1YyRkNJeFRYcmd6Wi1lakdsN2twTWJBVHp3NUR4VkZBTEhneUZpMUZuMEZYdlNYN2tXMGx0TEVYNzZnTlJVdkh3LXhhakVlbV9YNGRSYnhkdi1xNDlsRkFHTFlBTmlDNXlFcHJUcWpIUmc?oc=5",
-   20,
-   "12/18 07:26"
-  ],
-  [
-   "Commerce Secretary Faces Senate Questions Over Nvidia Chips Smuggled to China - NBC Palm Springs",
-   "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRkNHZTJRbDdyNkgxekw3ekVQOXZTYWktZXh6MmV4aWNyVU13Y2dZYmdFaVkza0drZWhKWFN6Y2M0N2ZJYmJjeWtUMWlwWk9RVW5nNkdmdVlNX3pOR1hBRm5zZUFHeXczY1BlbGNSRDhFOFBxUVc1MUM1VnM2Qk1rYUN2R2VDN29KcHZtNzRQSjFpeFVOUnVuWHZjZXJBb3VsRnk0azZ2ckNnYjdmUGpRbjRlZ0tHMzVoNTc3NmhWUVJId1BhWWZ5czVzSQ?oc=5",
-   6,
-   "12/18 07:36"
-  ],
-  [
-   "AI関連の売り圧力が一服、半導体株主導で反発 ダウ平均は1057ポイント急騰、エヌビディアは約12%上昇 - BigGo ファイナンス",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jQ3dXb2Y4MG00TV9nMXhGZE5IY1B6TUs5TzlESTVFQ0tETlNvOTdXa1YzN1BRRnVVYUVFa3dTSl9zaGNLTUtBdmFBZUMtYmlwa21qdVc5WEF4c3hWUmNwOEdmd0pNVWNHLTdReWpfaXFnVU41?oc=5",
-   11,
-   "12/18 07:36"
-  ],
-  [
-   "Wells Fargo Cuts Micron Price Target to 860 Dollars - www.suaralandak.co.id",
-   "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uSlVaTm1iLVdWUDlRQVZGWF9NMmJEeW5PR0hrbko1UzRkZWw4ZXR4QU11NVYxSzJua2x0Y0MwbDdnR1VJbTZ1RFdFU0R0a1NycGxvLTlvUGdzeVoxb2t2N0dLTl9FWkFGR3NuSk1sdDk?oc=5",
-   9,
-   "12/18 07:45"
-  ],
-  [
-   "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over? - The Motley Fool",
-   "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY0R0Ty1MT2I1V09ZenBLRmd3Q3NsR0NGN0xBVXVETmF1MUN5N2w1SU16MXM3V1E4ZHVLTVM1VG5ZU3R4enZSaFNMNGFNYklBZXYtOFpYM3NpMmZNb1R3dmJsQ1FnQUlUb3hUZlV6OW5QcEJhVTM1YkNlenN0d2d3b2JiZTlqV3U1TDVUb2h2OGFYaEdjNEQ0Q0pFOEIyaHVxbURXdk9EUk1TMWx6M0tUUUEwT0UxTnhEN0JGRE93U09LQ2xrS3FTdUlEUkVjZ0ZoVmYwTUVXSzJzcDhrRzROeENCVHRaUHctMERhV1pocHM?oc=5",
-   14,
-   "12/18 07:48"
-  ],
-  [
-   "What smart people are saying about Howard Lutnick's Senate grilling over Nvidia chip smuggling - Business Insider",
-   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ043NnRWUTdDNFFHc1hIQXgxY05sTXEyQzdzNFA3aW1jQVA3cWxHVHhsT1lDNlljeWFMZ3E3UDNvb2xoX3A2cnFKNXdsN0R2VEdCWkN5R21HWVdhelNOS2JwVDROMEkyaExVUXVWalFfUG9SbVQzXzhLTTg2Wi1oWEpVM1hlZDlNaHVIeXVWQXVmTHBFQ3ItUGZSRWdLaHJPUzNTUUM1dmhFT0o3QWc?oc=5",
-   3,
-   "12/18 07:48"
-  ],
-  [
-   "AI Selloff Pauses as Chip Stocks Lead Rebound; Dow Surges 1,057 Points, Nvidia Jumps Nearly 12% - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE81ZjR0X1lITmQ3UVYxYVo2TDQ3N0ctcWtKQXRNQ0l1UlBVdWFQS25yS2FtMjRzLUJGZ0dQWTczSE9rdzBwUzBzcndSYmZJalVSdEZHTGJtNFJoSVRDNEp2WVNKdlV3SHdPbnlxQ0lOLVVuTHlaWWc?oc=5",
-   25,
-   "12/18 07:55"
-  ],
-  [
-   "Micron warns of demand pressures even as it forecasts revenue above estimates - The Business Times",
-   "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQUluNUs5VngtOExDcTgzOUUwU3pMMHowZXhyYk16YkRRUEdKeEx4QVRVVEQtTUUtOE5MeGFrd1dpX2tDVFNRSnZQblV2ckFVTDEzelBJZS1NT0FWODNTX1BhMXFZeEVqb2dSeV9CNWQxOFMtbThBZHBKUlY1WTNkYlphaGdRLU5XdDFXSkNyNEViYVZhdkpKdDQ1SnpXdlpmeEhFN2hfS0didGxUS1JNZVRHa0lHVWxYNC15TjJkR0txam1vdzdqY2tRaw?oc=5",
-   17,
-   "12/18 07:55"
-  ],
-  [
-   "Smartphone Shipments to Fall Below 1 Billion in 2027 as Memory Prices Surge - www.thelec.net",
-   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kQ2lJMjZEV3FkLWgwSFhDZ1phTDgxRUR6MWRRdktSTnUxaGUzMHN1Rk5iZTB1TmhxQmdKNVZRbGVmU01fc0tSX1VjQ2pNR3BBQ0kxazItSGdibFZmaVhVc3VjdW9PY0E?oc=5",
-   7,
-   "12/18 07:58"
-  ],
-  [
-   "DDR5 Spot Prices Fall, DRAM Contract Prices May Decline in 2027 - www.thelec.net",
-   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyazJfd3g0NlpnTmplMXBvSFMyZjViN3FMb1E5V1p3bGF0QjMwYkJmNmREcE83MVVVWTlJSXQ2RWFCV2pucXliZFo3VG42dkZYNUVmb1A1ZTBkMHlpWmZycHNBSXlwMGs?oc=5",
-   7,
-   "12/18 07:58"
-  ]
- ],
+ "night": [],
  "avg_fh": null,
  "avg_fp": null
 }
