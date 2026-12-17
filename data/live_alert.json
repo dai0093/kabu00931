@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T17:12+09:00",
+ "at": "2026-12-17T17:15+09:00",
  "date": "2026-12-17",
  "alerts": [
   {
@@ -1283,6 +1283,10 @@
   [
    "news",
    "hanasecuritiessouthkoreassamsu"
+  ],
+  [
+   "news",
+   "aheadofmicronsearningsthememor"
   ]
  ],
  "night": [
@@ -1357,6 +1361,12 @@
    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeFdUNEpZQ1g2dDJId2FveldCY0NQRmNxYzdaMDJSanRHMHQxMVNRU0lQLUNNeWZkQXZ4UkR0dDNhbkJzRi1GRHJqZWVjMWJod05sdmZYbWxGOW5FOHluSzlRSlNSTWx4VHViaUNiay1MVk9TLVhRSFd6VmdXdTA0NG95TDktZlprTG55S0tvazkxeEVBd0RyRjgzQXlVRW9H?oc=5",
    10,
    "12/17 17:09"
+  ],
+  [
+   "Ahead of Micron's Earnings, the 'Memory Peak' Debate Rages… Stock Rebounds 35% in a Month - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqRFlUVlg1bjV5Q3BrT3Y5eTM2aURoS0JWR0I2Y1FYLXdVblJwbGQzOEZxLVdhdWpNSUhjQ1dNRFgwU0lMU1FaT2dnbm45WUlWTG50dTY1eW5HTDl3NGoxSUlWUVpOdXc0OHRWT3hIVHVFeVBNdnc?oc=5",
+   19,
+   "12/17 17:15"
   ]
  ],
  "avg_fh": null,
