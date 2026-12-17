@@ -41,26 +41,26 @@
   "source": "https://finance.yahoo.com/quote/%5ESOX/"
  },
  "nkf": {
-  "value": 3.27,
+  "value": 1.99,
   "observedAt": "2026-12-16",
   "change": "CME日経先物 前日比%（Yahoo）",
   "source": "https://finance.yahoo.com/quote/NKD%3DF/"
  },
  "hy_px": {
-  "value": -2.76,
-  "observedAt": "2026-12-15",
+  "value": -2.03,
+  "observedAt": "2026-12-16",
   "change": "HYG÷IEF 20日変化%（HY OASの代替・検証46）",
   "source": "https://finance.yahoo.com/quote/HYG/"
  },
  "nfci_px": {
-  "value": 1.98,
-  "observedAt": "2026-12-15",
+  "value": 1.54,
+  "observedAt": "2026-12-16",
   "change": "金融ストレス合成（VIX・社債・米銀のzスコア平均、NFCIの代替・検証46）",
   "source": "https://finance.yahoo.com/quote/%5EVIX/"
  },
  "pc_px": {
-  "value": -9.13,
-  "observedAt": "2026-12-15",
+  "value": -8.88,
+  "observedAt": "2026-12-16",
   "change": "私募信用運用会社株（BX・APO・KKR・ARES）5日中央値%（代替・検証46）",
   "source": "https://finance.yahoo.com/quote/BX/"
  },
@@ -70,5 +70,5 @@
   "change": "仏−独10年 月次平均（ECB）",
   "source": "https://data.ecb.europa.eu/"
  },
- "_at": "2026-12-17T11:17+09:00"
+ "_at": "2026-12-17T15:46+09:00"
 }
