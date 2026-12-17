@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T14:07+09:00",
+ "at": "2026-12-17T14:10+09:00",
  "date": "2026-12-17",
  "alerts": [
   {
@@ -41,123 +41,58 @@
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 27750.0,
-   "fh": -0.0,
-   "fp": 7.3,
-   "hi_t": "13:40"
+   "px": 27720.0,
+   "fh": -0.2,
+   "fp": 7.2,
+   "hi_t": "13:50"
   },
   {
    "n": "キオクシア",
-   "px": 9755.0,
-   "fh": -0.1,
-   "fp": 11.2,
-   "hi_t": "13:40"
+   "px": 9735.0,
+   "fh": -0.3,
+   "fp": 10.9,
+   "hi_t": "13:50"
   },
   {
    "n": "イビデン",
-   "px": 5898.0,
-   "fh": -0.6,
-   "fp": 9.6,
+   "px": 5893.0,
+   "fh": -0.7,
+   "fp": 9.5,
    "hi_t": "11:25"
   },
   {
    "n": "フジクラ",
-   "px": 2384.5,
-   "fh": -1.0,
-   "fp": 4.3,
+   "px": 2382.0,
+   "fh": -1.1,
+   "fp": 4.2,
    "hi_t": "11:20"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8549.0,
-   "fh": -0.1,
-   "fp": 5.3,
+   "px": 8542.0,
+   "fh": -0.2,
+   "fp": 5.2,
    "hi_t": "11:10"
   },
   {
    "n": "ソフトバンクG",
-   "px": 4157.0,
-   "fh": -0.1,
-   "fp": 9.4,
+   "px": 4151.0,
+   "fh": -0.3,
+   "fp": 9.2,
    "hi_t": "12:45"
   },
   {
    "n": "半導体ETF",
-   "px": 3189.0,
-   "fh": -0.0,
-   "fp": 5.0,
+   "px": 3186.0,
+   "fh": -0.1,
+   "fp": 4.9,
    "hi_t": "13:40"
   }
  ],
  "keys": [
   [
    "news",
-   "jpmorganexecutivewarnsslowinga"
-  ],
-  [
-   "news",
-   "lutnickfacesresignationpressur"
-  ],
-  [
-   "news",
-   "memorychippricessettofallin202"
-  ],
-  [
-   "news",
-   "nvidiarevenueforecast2027guida"
-  ],
-  [
-   "newspush",
-   "2026-12-17",
-   1797469877.6997721
-  ],
-  [
-   "news",
-   "howthespeedoflightcouldhelpthe"
-  ],
-  [
-   "news",
-   "holdyourbreathandhitsellmarket"
-  ],
-  [
-   "news",
-   "nvidiastockpricehits19monthlow"
-  ],
-  [
-   "news",
-   "wedbushcutsmicrontechnologypri"
-  ],
-  [
-   "news",
-   "nvidiachipschinasmugglingrowtr"
-  ],
-  [
-   "news",
-   "irenslides2as515billionaispend"
-  ],
-  [
-   "news",
-   "slowingaiinvestmentandcapacity"
-  ],
-  [
-   "news",
-   "nvidianasdaqnvdastockpricetarg"
-  ],
-  [
-   "news",
    "below130asharenvidiatradesatle"
-  ],
-  [
-   "news",
-   "chineseexecutiveinvolvedinnvid"
-  ],
-  [
-   "news",
-   "polymarkettraderspricenvidiabe"
-  ],
-  [
-   "news",
-   "asmlsharesgainasbofacallsmemor"
   ],
   [
    "news",
@@ -165,47 +100,7 @@
   ],
   [
    "news",
-   "daiwaranksnvidia1stof1023stock"
-  ],
-  [
-   "news",
-   "nvidiasharesfall46percentdespi"
-  ],
-  [
-   "news",
-   "nvidiastocknvdafallsmorethan50"
-  ],
-  [
-   "news",
-   "usindictschineseexecutiveforsm"
-  ],
-  [
-   "news",
-   "nvidiashiftsoverseasgpustorent"
-  ],
-  [
-   "news",
-   "nvidiastockforecast2027wallstr"
-  ],
-  [
-   "news",
-   "anthropicstockfallsaheadoflock"
-  ],
-  [
-   "news",
-   "micronstockfacesawaveofpriceta"
-  ],
-  [
-   "news",
    "microsoftnasdaqmsftslumpsaswor"
-  ],
-  [
-   "news",
-   "bofacutsnvidiatarget36to180now"
-  ],
-  [
-   "news",
-   "whydannilesjustissuedastarkwar"
   ],
   [
    "news",
@@ -213,39 +108,11 @@
   ],
   [
    "news",
-   "oraclesearningschallengeaislow"
-  ],
-  [
-   "news",
-   "nvidiahaslost29trillioninmarke"
-  ],
-  [
-   "news",
-   "appleceojohnternuswarnsofunpre"
-  ],
-  [
-   "news",
    "4兆ドル規模の12月急落がai相場を試す中半導体株が反発を主"
   ],
   [
    "news",
-   "dsinvestmentsecuritiessouthkor"
-  ],
-  [
-   "news",
-   "susquehannacutsmicronpricetarg"
-  ],
-  [
-   "news",
    "nvidiasharesaredown48fromtheir"
-  ],
-  [
-   "news",
-   "epochaiestimatessmuggledaichip"
-  ],
-  [
-   "news",
-   "statedeptofficialsflaggedsmugg"
   ],
   [
    "news",
@@ -257,47 +124,11 @@
   ],
   [
    "news",
-   "anthropicsharesdeclineaheadofm"
-  ],
-  [
-   "news",
-   "nvidiasharesfall07nearly50belo"
-  ],
-  [
-   "news",
-   "drampricescouldfallfrom2028omd"
-  ],
-  [
-   "news",
-   "opinionsandiskisatrilliondolla"
-  ],
-  [
-   "news",
    "alibabaexecutivesfirmlinkedtoa"
   ],
   [
    "news",
-   "米半導体指数6急騰kospi反発期待外国人9営業日連続売りが"
-  ],
-  [
-   "news",
-   "salesforcestockfallsaskeybancd"
-  ],
-  [
-   "news",
    "usdiplomatsflagged12billionnvi"
-  ],
-  [
-   "news",
-   "bofasayschipstockscouldfallano"
-  ],
-  [
-   "news",
-   "memorypriceshockpushessmartpho"
-  ],
-  [
-   "news",
-   "anthropicsharesfall3aheadofdec"
   ],
   [
    "news",
@@ -309,22 +140,6 @@
   ],
   [
    "news",
-   "smuggledblackwellsareanirrelev"
-  ],
-  [
-   "news",
-   "nvidiastocksdropjensenhuangdis"
-  ],
-  [
-   "news",
-   "openaisenterpriserevenuefalls4"
-  ],
-  [
-   "news",
-   "nvidiasharesfalltolowestcloses"
-  ],
-  [
-   "news",
    "daxfalls066atmiddayasaiconcern"
   ],
   [
@@ -333,51 +148,7 @@
   ],
   [
    "news",
-   "micronnearsearningsreleaseasba"
-  ],
-  [
-   "news",
-   "statedeptofficialswarnedaichip"
-  ],
-  [
-   "news",
-   "nvidiasharesfallasleadershipan"
-  ],
-  [
-   "news",
    "bipartisansenategroupdemandslu"
-  ],
-  [
-   "news",
-   "thesp500outlook2027recessionar"
-  ],
-  [
-   "news",
-   "europeanstocksfallforfifthsess"
-  ],
-  [
-   "news",
-   "susquehannacutsmicrontargetto1"
-  ],
-  [
-   "news",
-   "watchfreshjensenhuangrevelatio"
-  ],
-  [
-   "news",
-   "aistockshaveplungeddidtheaibub"
-  ],
-  [
-   "news",
-   "nvidiastocksfall269afterreuter"
-  ],
-  [
-   "news",
-   "aiinvestmentnearlydoubledthisy"
-  ],
-  [
-   "news",
-   "nvidiastockforecast2027whydidb"
   ],
   [
    "news",
@@ -385,55 +156,11 @@
   ],
   [
    "news",
-   "twentythreedeskshavenowpriceda"
-  ],
-  [
-   "news",
-   "cathiewoodsarksellsanother69mi"
-  ],
-  [
-   "news",
-   "nvidiachipsmugglingandconflict"
-  ],
-  [
-   "news",
-   "台湾株一時1000ポイント超の急落から反発アナリスト周代運氏"
-  ],
-  [
-   "news",
-   "cheapmicronstockat743afterpeak"
-  ],
-  [
-   "news",
    "nvidianvdasharesreboundasceoco"
   ],
   [
    "news",
-   "compliancewontstopchipsmuggler"
-  ],
-  [
-   "news",
-   "anthropicsfirstlockupexpiratio"
-  ],
-  [
-   "news",
-   "bofasees10to15moredownsideforc"
-  ],
-  [
-   "news",
    "nasdaq100nvidiaandmicronleadte"
-  ],
-  [
-   "news",
-   "オープンaiメタが韓国市場に攻勢カカオはai事業再編を2度延"
-  ],
-  [
-   "news",
-   "bankofamericacutsnvidianvdapri"
-  ],
-  [
-   "news",
-   "anthropicsharesfallas303millio"
   ],
   [
    "newspush",
@@ -442,67 +169,7 @@
   ],
   [
    "news",
-   "chineseexecutiveshuweishaoresi"
-  ],
-  [
-   "news",
-   "nvdaalerthagensbermanupdatesnv"
-  ],
-  [
-   "news",
-   "nvidiainvestorsmaybemistakinga"
-  ],
-  [
-   "news",
-   "whythestockmarketfelltodaydowd"
-  ],
-  [
-   "news",
-   "statedepartmentcablesaysatleas"
-  ],
-  [
-   "news",
-   "ifaifundraisingstallstsmcscowo"
-  ],
-  [
-   "news",
-   "qualcommisdown13in2026asitspho"
-  ],
-  [
-   "news",
-   "openaireportedlymissesmostnove"
-  ],
-  [
-   "news",
-   "senatorsdemandlutnickrevokenvi"
-  ],
-  [
-   "news",
-   "cathiewoodmakesboldnvidiastock"
-  ],
-  [
-   "news",
    "nvidiasdelayed10qflagsineffect"
-  ],
-  [
-   "news",
-   "thisholdingfeelsthepressurewit"
-  ],
-  [
-   "news",
-   "citizensjmps180targetsayscorew"
-  ],
-  [
-   "news",
-   "bofaseesanother10to15percentde"
-  ],
-  [
-   "news",
-   "oraclestockpricetargetcutto160"
-  ],
-  [
-   "news",
-   "fiveresilientdowjonesstocksfla"
   ],
   [
    "news",
@@ -510,59 +177,7 @@
   ],
   [
    "news",
-   "nvidiastockpricetargetcutto180"
-  ],
-  [
-   "news",
-   "nvidiastockevercorecutstargett"
-  ],
-  [
-   "news",
-   "samsungelectronicsstockkiwoomc"
-  ],
-  [
-   "news",
-   "アドバンテスト注目銘柄買いか売りかフィスコのズバリ判定半導体"
-  ],
-  [
-   "news",
-   "decelerationnotdeclinebankofam"
-  ],
-  [
-   "news",
-   "bankofamericasurveyshows56offu"
-  ],
-  [
-   "news",
-   "wallstreetfallsasnvidiaaistock"
-  ],
-  [
-   "news",
    "sandiskhasplunged71fromitspeak"
-  ],
-  [
-   "news",
-   "hanasecuritiessamsungelectroni"
-  ],
-  [
-   "news",
-   "jimcramerestimatecutsarewhythe"
-  ],
-  [
-   "news",
-   "statedeptwarnedofmassivenvidia"
-  ],
-  [
-   "news",
-   "analystscutmicronpricetargetsa"
-  ],
-  [
-   "news",
-   "micronstocksnewresiliencedefie"
-  ],
-  [
-   "news",
-   "エバコアエヌビディア目標株価を151ドルに引き下げネオクラウ"
   ],
   [
    "news",
@@ -570,71 +185,11 @@
   ],
   [
    "news",
-   "jamiedimonjpmorganhaswalkedawa"
-  ],
-  [
-   "news",
-   "hsbcranksnvidia1stof2168stocks"
-  ],
-  [
-   "news",
-   "56offundmanagersexpectabigaisp"
-  ],
-  [
-   "news",
-   "serverddr5spotpricesfallnearly"
-  ],
-  [
-   "news",
-   "nvidiasharesfell31erasinggains"
-  ],
-  [
-   "news",
-   "berkshirehathawaystockhitrecor"
-  ],
-  [
-   "news",
-   "jefferiescutitsmicrontargetto1"
-  ],
-  [
-   "news",
-   "shuweisamshaochineseexecutiver"
-  ],
-  [
-   "news",
-   "fedvicechairwarnsaidatacenterd"
-  ],
-  [
-   "news",
    "bofacutnvidiaslate2027pricetar"
   ],
   [
    "news",
-   "nvidiasharesfall33percentasinv"
-  ],
-  [
-   "news",
-   "nvidiastockholdyourbreathandse"
-  ],
-  [
-   "news",
-   "micronsstockmaybeheadingforano"
-  ],
-  [
-   "news",
    "theweekaheadinaiopenairevenuer"
-  ],
-  [
-   "news",
-   "why1veterananalystfirmcutsmicr"
-  ],
-  [
-   "news",
-   "sandiskstocksusquehannacutspri"
-  ],
-  [
-   "news",
-   "nvidiastockgains156butremainsb"
   ],
   [
    "news",
@@ -646,43 +201,7 @@
   ],
   [
    "news",
-   "smugglednvidiachipsareashrinki"
-  ],
-  [
-   "news",
-   "oraclebeatsearningsestimatesbu"
-  ],
-  [
-   "news",
-   "anthropicsharesfall4aheadofmaj"
-  ],
-  [
-   "news",
-   "bitcoinandnvidiadrop47and48res"
-  ],
-  [
-   "news",
-   "nvidiashuangfacesfreshscrutiny"
-  ],
-  [
-   "news",
    "tsmcstocksfall121asnvidiachina"
-  ],
-  [
-   "news",
-   "usstockscloseloweronrateaiinve"
-  ],
-  [
-   "news",
-   "nvidiasharesdown50almost29tril"
-  ],
-  [
-   "news",
-   "nvidiapricetargetcutto151bytop"
-  ],
-  [
-   "news",
-   "datacenterfinancingisgoneelonm"
   ],
   [
    "news",
@@ -690,31 +209,11 @@
   ],
   [
    "news",
-   "anthropicstockfallsasstatessue"
-  ],
-  [
-   "news",
    "applerentedaihiddencostsandapr"
   ],
   [
    "news",
-   "neverseenathreatenvironmentlik"
-  ],
-  [
-   "news",
    "anthropicstockantfallsinpremar"
-  ],
-  [
-   "news",
-   "tdbankranksnvidia1stof1886stoc"
-  ],
-  [
-   "news",
-   "omdiaseesdrampricestofall12in2"
-  ],
-  [
-   "news",
-   "nvidiasharesfall45percentasval"
   ],
   [
    "news",
@@ -730,38 +229,6 @@
   ],
   [
    "news",
-   "dowfalls640pointsasnvidiastock"
-  ],
-  [
-   "news",
-   "broadcomtradesbelow350asalexsi"
-  ],
-  [
-   "news",
-   "kioxiastockjpmorgancutstargett"
-  ],
-  [
-   "news",
-   "nvidiashareshit52weeklowasvalu"
-  ],
-  [
-   "news",
-   "nvidiahistoryshowsrecoveryafte"
-  ],
-  [
-   "news",
-   "nvdafedofficialrevisitsdotcomb"
-  ],
-  [
-   "news",
-   "nvidiasharesweeklyforecasttech"
-  ],
-  [
-   "news",
-   "nvidiafacescallstocut2027reven"
-  ],
-  [
-   "news",
    "serverddr5memoryspotpriceshave"
   ],
   [
@@ -774,6 +241,300 @@
   ],
   [
    "news",
+   "theystilllikeitmorganstanleycu"
+  ],
+  [
+   "news",
+   "wallstreetbreakfastpodcastnvid"
+  ],
+  [
+   "news",
+   "nvidiasmarketvaluedrops29trill"
+  ],
+  [
+   "news",
+   "nvidiapricetargetcutovergrowin"
+  ],
+  [
+   "news",
+   "whyistheusstockmarketrisingtod"
+  ],
+  [
+   "newspush",
+   "2026-12-17",
+   1797462251.0878956
+  ],
+  [
+   "news",
+   "aifearpeaksascapexcontinuestos"
+  ],
+  [
+   "news",
+   "micronmuanalystreiteratesoutpe"
+  ],
+  [
+   "news",
+   "statedepartmentwarnedofindustr"
+  ],
+  [
+   "news",
+   "jpmorganseesaiinfrastructuresp"
+  ],
+  [
+   "news",
+   "5resilientdowgiantsflashwarnin"
+  ],
+  [
+   "news",
+   "burrydropslastnvidiaputsbuysca"
+  ],
+  [
+   "news",
+   "alibabaexecutivesfirmwasacusto"
+  ],
+  [
+   "news",
+   "microntechnologystockmorgansta"
+  ],
+  [
+   "news",
+   "slowingairevenuegrowthandrisin"
+  ],
+  [
+   "news",
+   "alphabetnvidiaswoesmayslowcape"
+  ],
+  [
+   "news",
+   "anthropicsharesfallaheadofpart"
+  ],
+  [
+   "news",
+   "polymarkettradersprice86oddsof"
+  ],
+  [
+   "news",
+   "bankofamericasurveyfinds56expe"
+  ],
+  [
+   "news",
+   "memorystocksextendrallyasjpmor"
+  ],
+  [
+   "news",
+   "chineseexecutiveresignsafterus"
+  ],
+  [
+   "news",
+   "aibubblehyperscalercreditrisks"
+  ],
+  [
+   "news",
+   "historyfavorsnvidiabullsthesto"
+  ],
+  [
+   "news",
+   "theaiselloffhasgonetoofar3tops"
+  ],
+  [
+   "news",
+   "economists2027outlookflagsaibu"
+  ],
+  [
+   "news",
+   "anthropicsharesfall4aheadof37b"
+  ],
+  [
+   "news",
+   "analystscutmicronpricetargetsa"
+  ],
+  [
+   "news",
+   "jpmorganexecutivewarnsslowinga"
+  ],
+  [
+   "newspush",
+   "2026-12-17",
+   1797469877.6997721
+  ],
+  [
+   "news",
+   "irenslides2as515billionaispend"
+  ],
+  [
+   "news",
+   "chineseexecutiveinvolvedinnvid"
+  ],
+  [
+   "news",
+   "polymarkettraderspricenvidiabe"
+  ],
+  [
+   "news",
+   "usindictschineseexecutiveforsm"
+  ],
+  [
+   "news",
+   "micronstockfacesawaveofpriceta"
+  ],
+  [
+   "news",
+   "bofacutsnvidiatarget36to180now"
+  ],
+  [
+   "news",
+   "appleceojohnternuswarnsofunpre"
+  ],
+  [
+   "news",
+   "susquehannacutsmicronpricetarg"
+  ],
+  [
+   "news",
+   "epochaiestimatessmuggledaichip"
+  ],
+  [
+   "news",
+   "salesforcestockfallsaskeybancd"
+  ],
+  [
+   "news",
+   "bofasayschipstockscouldfallano"
+  ],
+  [
+   "news",
+   "thesp500outlook2027recessionar"
+  ],
+  [
+   "news",
+   "europeanstocksfallforfifthsess"
+  ],
+  [
+   "news",
+   "aistockshaveplungeddidtheaibub"
+  ],
+  [
+   "news",
+   "nvidiastocksfall269afterreuter"
+  ],
+  [
+   "news",
+   "twentythreedeskshavenowpriceda"
+  ],
+  [
+   "news",
+   "台湾株一時1000ポイント超の急落から反発アナリスト周代運氏"
+  ],
+  [
+   "news",
+   "cheapmicronstockat743afterpeak"
+  ],
+  [
+   "news",
+   "compliancewontstopchipsmuggler"
+  ],
+  [
+   "news",
+   "anthropicsfirstlockupexpiratio"
+  ],
+  [
+   "news",
+   "オープンaiメタが韓国市場に攻勢カカオはai事業再編を2度延"
+  ],
+  [
+   "news",
+   "chineseexecutiveshuweishaoresi"
+  ],
+  [
+   "news",
+   "ifaifundraisingstallstsmcscowo"
+  ],
+  [
+   "news",
+   "qualcommisdown13in2026asitspho"
+  ],
+  [
+   "news",
+   "senatorsdemandlutnickrevokenvi"
+  ],
+  [
+   "news",
+   "citizensjmps180targetsayscorew"
+  ],
+  [
+   "news",
+   "bofaseesanother10to15percentde"
+  ],
+  [
+   "news",
+   "nvidiastockpricetargetcutto180"
+  ],
+  [
+   "news",
+   "samsungelectronicsstockkiwoomc"
+  ],
+  [
+   "news",
+   "エバコアエヌビディア目標株価を151ドルに引き下げネオクラウ"
+  ],
+  [
+   "news",
+   "serverddr5spotpricesfallnearly"
+  ],
+  [
+   "news",
+   "berkshirehathawaystockhitrecor"
+  ],
+  [
+   "news",
+   "fedvicechairwarnsaidatacenterd"
+  ],
+  [
+   "news",
+   "nvidiasharesfall33percentasinv"
+  ],
+  [
+   "news",
+   "nvidiastockholdyourbreathandse"
+  ],
+  [
+   "news",
+   "sandiskstocksusquehannacutspri"
+  ],
+  [
+   "news",
+   "nvidiastockgains156butremainsb"
+  ],
+  [
+   "news",
+   "smugglednvidiachipsareashrinki"
+  ],
+  [
+   "news",
+   "anthropicsharesfall4aheadofmaj"
+  ],
+  [
+   "news",
+   "anthropicstockfallsasstatessue"
+  ],
+  [
+   "news",
+   "neverseenathreatenvironmentlik"
+  ],
+  [
+   "news",
+   "memorypricesurgepushessmartpho"
+  ],
+  [
+   "news",
+   "broadcomtradesbelow350asalexsi"
+  ],
+  [
+   "news",
+   "statedeptcablereportedlyflagge"
+  ],
+  [
+   "news",
    "bofasecuritiescutsnvidiapricet"
   ],
   [
@@ -782,59 +543,7 @@
   ],
   [
    "news",
-   "nvidiastockhits52weeklowwhytwo"
-  ],
-  [
-   "news",
-   "supermicroboostslobbyingspendi"
-  ],
-  [
-   "news",
    "scotiabankranksnvidia1stof879s"
-  ],
-  [
-   "news",
-   "nvidiasharesslip07sittingnearl"
-  ],
-  [
-   "news",
-   "theystilllikeitmorganstanleycu"
-  ],
-  [
-   "news",
-   "nvidiahitsyearlylowasdowextend"
-  ],
-  [
-   "news",
-   "nvidiavsanthropicbofasees40ups"
-  ],
-  [
-   "news",
-   "wallstreetbreakfastpodcastnvid"
-  ],
-  [
-   "news",
-   "nvidiastockdeclines3erasing50o"
-  ],
-  [
-   "news",
-   "nvidiarevenueestimatescutasneo"
-  ],
-  [
-   "news",
-   "nvidiasmarketvaluedrops29trill"
-  ],
-  [
-   "news",
-   "メリッツ証券kospi急落の主因は外国人売りではなく半導体株"
-  ],
-  [
-   "news",
-   "newyorkstocksfallasfedtighteni"
-  ],
-  [
-   "news",
-   "nvidianvdastockhalvesfrompeaka"
   ],
   [
    "news",
@@ -858,112 +567,7 @@
   ],
   [
    "news",
-   "senatorstargetnvidiaschinalice"
-  ],
-  [
-   "news",
-   "nvidiapricetargetcutovergrowin"
-  ],
-  [
-   "news",
-   "micronmadeitsbednowinvestorsha"
-  ],
-  [
-   "news",
-   "isthefedunderestimatingtherisk"
-  ],
-  [
-   "news",
    "nvidiastockhasbeencutinhalfwhy"
-  ],
-  [
-   "news",
-   "whyistheusstockmarketrisingtod"
-  ],
-  [
-   "newspush",
-   "2026-12-17",
-   1797462251.0878956
-  ],
-  [
-   "news",
-   "aifearpeaksascapexcontinuestos"
-  ],
-  [
-   "news",
-   "samsungphonescoulddropsnapdrag"
-  ],
-  [
-   "news",
-   "micronmuanalystreiteratesoutpe"
-  ],
-  [
-   "news",
-   "dramspotpricesfallasmemorysupe"
-  ],
-  [
-   "news",
-   "hanasecuritiessouthkoreassamsu"
-  ],
-  [
-   "news",
-   "statedepartmentwarnedofindustr"
-  ],
-  [
-   "news",
-   "susanmakessensenvidiastocksell"
-  ],
-  [
-   "news",
-   "nvidiastockhasdropped48isittim"
-  ],
-  [
-   "news",
-   "jpmorganseesmemorypricespeakin"
-  ],
-  [
-   "news",
-   "jpmorganseesaiinfrastructuresp"
-  ],
-  [
-   "news",
-   "logitechlogisharesdroponopenai"
-  ],
-  [
-   "news",
-   "5resilientdowgiantsflashwarnin"
-  ],
-  [
-   "news",
-   "gevernovasharesjump84asjabilsa"
-  ],
-  [
-   "news",
-   "usofficialsintaiwanwarnedsixmo"
-  ],
-  [
-   "news",
-   "burrydropslastnvidiaputsbuysca"
-  ],
-  [
-   "news",
-   "salesforcestockisdowngradedtos"
-  ],
-  [
-   "news",
-   "alibabaexecutivesfirmwasacusto"
-  ],
-  [
-   "news",
-   "xiaomisratingoutlookcuttostabl"
-  ],
-  [
-   "news",
-   "jensenhuangadmitsmoreaffairsas"
-  ],
-  [
-   "news",
-   "memorychippricesmayfallin2028a"
   ],
   [
    "news",
@@ -975,19 +579,7 @@
   ],
   [
    "news",
-   "goldcouldrally1020ifaistockbub"
-  ],
-  [
-   "news",
-   "nvidiapartnersupermicrostepsup"
-  ],
-  [
-   "news",
-   "nvidiasharesfall46percentasear"
-  ],
-  [
-   "news",
-   "nvidiastockfalls51frompeakasch"
+   "usstatedepartmentflagstaiwanro"
   ],
   [
    "news",
@@ -995,7 +587,7 @@
   ],
   [
    "news",
-   "howardlutnicktofaceussenateove"
+   "nvidiastockfalls51frompeakasch"
   ],
   [
    "news",
@@ -1007,23 +599,7 @@
   ],
   [
    "news",
-   "microntechnologystockmorgansta"
-  ],
-  [
-   "news",
-   "nvidiasharesare51belowtheiroct"
-  ],
-  [
-   "news",
-   "nvidiasharestrytosteadynear52w"
-  ],
-  [
-   "news",
    "copperfallstooneyearlowasaispe"
-  ],
-  [
-   "news",
-   "nvidialeadswallstreethighereve"
   ],
   [
    "news",
@@ -1031,27 +607,7 @@
   ],
   [
    "news",
-   "slowingairevenuegrowthandrisin"
-  ],
-  [
-   "news",
-   "uscongresspushesspeedoflightlo"
-  ],
-  [
-   "news",
-   "alibabaexecutivesfirmwasaclien"
-  ],
-  [
-   "news",
-   "alphabetnvidiaswoesmayslowcape"
-  ],
-  [
-   "news",
    "usstockfuturesmutedasaistockss"
-  ],
-  [
-   "news",
-   "asmlandlamresearchstockfallasc"
   ],
   [
    "news",
@@ -1059,43 +615,7 @@
   ],
   [
    "news",
-   "oraclejumps11ascloudinfrastruc"
-  ],
-  [
-   "news",
-   "anthropicsharesfallaheadofpart"
-  ],
-  [
-   "news",
-   "polymarkettradersprice86oddsof"
-  ],
-  [
-   "news",
-   "bankofamericasurveyfinds56expe"
-  ],
-  [
-   "news",
    "fundsinvestinstocksbutfearanai"
-  ],
-  [
-   "news",
-   "memorystocksextendrallyasjpmor"
-  ],
-  [
-   "news",
-   "米株夜間取引半導体株は上昇エヌビディア約1高暗号資産関連株が"
-  ],
-  [
-   "news",
-   "jensenhuangsalarycutto1nvidiaf"
-  ],
-  [
-   "news",
-   "chineseexecutiveresignsafterus"
-  ],
-  [
-   "news",
-   "aiinfrastructurebuildoutmights"
   ],
   [
    "news",
@@ -1103,35 +623,11 @@
   ],
   [
    "news",
-   "usequityindexesfallasfinancial"
-  ],
-  [
-   "news",
    "nyダウ786ドル安frb追加利上げ観測が重荷nvidia株"
   ],
   [
    "news",
-   "aibubblehyperscalercreditrisks"
-  ],
-  [
-   "news",
-   "nvidiastockfallsbelowhalfitsre"
-  ],
-  [
-   "news",
-   "dramchippricesforecasttofall12"
-  ],
-  [
-   "news",
-   "howtheusandnvidiaaretacklingai"
-  ],
-  [
-   "news",
-   "burrysnvidiabetssince2025stock"
-  ],
-  [
-   "news",
-   "27年スマホの再生メモリー搭載5000万台超価格高騰で調査会"
+   "nvidiacorpanalystseyeguidancec"
   ],
   [
    "newspush",
@@ -1140,19 +636,7 @@
   ],
   [
    "news",
-   "nvidiacorpanalystseyeguidancec"
-  ],
-  [
-   "news",
-   "bankofamericasurveyflagsaibubb"
-  ],
-  [
-   "news",
    "速報エヌビディア株が急落3近く安の120031ドル終値ベース"
-  ],
-  [
-   "news",
-   "nvidiasharesfall50frompeakasje"
   ],
   [
    "news",
@@ -1172,11 +656,275 @@
   ],
   [
    "news",
-   "historyfavorsnvidiabullsthesto"
+   "drampricesseenpeakingin2027ami"
   ],
   [
    "news",
-   "drampricesseenpeakingin2027ami"
+   "sumitomotrustranksnvidia1stof9"
+  ],
+  [
+   "news",
+   "applestockfallsdespitemicronme"
+  ],
+  [
+   "news",
+   "memorypricesurgefreezessmartph"
+  ],
+  [
+   "news",
+   "warnertoprobemegaspeedparentce"
+  ],
+  [
+   "news",
+   "lutnickfacesresignationpressur"
+  ],
+  [
+   "news",
+   "nvidiarevenueforecast2027guida"
+  ],
+  [
+   "news",
+   "nvidiastockpricehits19monthlow"
+  ],
+  [
+   "news",
+   "nvidiachipschinasmugglingrowtr"
+  ],
+  [
+   "news",
+   "slowingaiinvestmentandcapacity"
+  ],
+  [
+   "news",
+   "nvidianasdaqnvdastockpricetarg"
+  ],
+  [
+   "news",
+   "nvidiashiftsoverseasgpustorent"
+  ],
+  [
+   "news",
+   "oraclesearningschallengeaislow"
+  ],
+  [
+   "news",
+   "nvidiahaslost29trillioninmarke"
+  ],
+  [
+   "news",
+   "statedeptofficialsflaggedsmugg"
+  ],
+  [
+   "news",
+   "anthropicsharesdeclineaheadofm"
+  ],
+  [
+   "news",
+   "米半導体指数6急騰kospi反発期待外国人9営業日連続売りが"
+  ],
+  [
+   "news",
+   "nvidiastocksdropjensenhuangdis"
+  ],
+  [
+   "news",
+   "nvidiasharesfalltolowestcloses"
+  ],
+  [
+   "news",
+   "micronnearsearningsreleaseasba"
+  ],
+  [
+   "news",
+   "susquehannacutsmicrontargetto1"
+  ],
+  [
+   "news",
+   "aiinvestmentnearlydoubledthisy"
+  ],
+  [
+   "news",
+   "nvidiastockforecast2027whydidb"
+  ],
+  [
+   "news",
+   "cathiewoodsarksellsanother69mi"
+  ],
+  [
+   "news",
+   "bofasees10to15moredownsideforc"
+  ],
+  [
+   "news",
+   "nvidiainvestorsmaybemistakinga"
+  ],
+  [
+   "news",
+   "statedepartmentcablesaysatleas"
+  ],
+  [
+   "news",
+   "thisholdingfeelsthepressurewit"
+  ],
+  [
+   "news",
+   "oraclestockpricetargetcutto160"
+  ],
+  [
+   "news",
+   "nvidiastockevercorecutstargett"
+  ],
+  [
+   "news",
+   "アドバンテスト注目銘柄買いか売りかフィスコのズバリ判定半導体"
+  ],
+  [
+   "news",
+   "hanasecuritiessamsungelectroni"
+  ],
+  [
+   "news",
+   "jimcramerestimatecutsarewhythe"
+  ],
+  [
+   "news",
+   "statedeptwarnedofmassivenvidia"
+  ],
+  [
+   "news",
+   "jamiedimonjpmorganhaswalkedawa"
+  ],
+  [
+   "news",
+   "hsbcranksnvidia1stof2168stocks"
+  ],
+  [
+   "news",
+   "nvidiasharesfell31erasinggains"
+  ],
+  [
+   "news",
+   "jefferiescutitsmicrontargetto1"
+  ],
+  [
+   "news",
+   "why1veterananalystfirmcutsmicr"
+  ],
+  [
+   "news",
+   "oraclebeatsearningsestimatesbu"
+  ],
+  [
+   "news",
+   "usstockscloseloweronrateaiinve"
+  ],
+  [
+   "news",
+   "nvidiasharesdown50almost29tril"
+  ],
+  [
+   "news",
+   "datacenterfinancingisgoneelonm"
+  ],
+  [
+   "news",
+   "omdiaseesdrampricestofall12in2"
+  ],
+  [
+   "news",
+   "dowfalls640pointsasnvidiastock"
+  ],
+  [
+   "news",
+   "nvidiashareshit52weeklowasvalu"
+  ],
+  [
+   "news",
+   "supermicroboostslobbyingspendi"
+  ],
+  [
+   "news",
+   "nvidiarevenueestimatescutasneo"
+  ],
+  [
+   "news",
+   "メリッツ証券kospi急落の主因は外国人売りではなく半導体株"
+  ],
+  [
+   "news",
+   "newyorkstocksfallasfedtighteni"
+  ],
+  [
+   "news",
+   "micronmadeitsbednowinvestorsha"
+  ],
+  [
+   "news",
+   "isthefedunderestimatingtherisk"
+  ],
+  [
+   "news",
+   "dramspotpricesfallasmemorysupe"
+  ],
+  [
+   "news",
+   "susanmakessensenvidiastocksell"
+  ],
+  [
+   "news",
+   "nvidiastockhasdropped48isittim"
+  ],
+  [
+   "news",
+   "jpmorganseesmemorypricespeakin"
+  ],
+  [
+   "news",
+   "gevernovasharesjump84asjabilsa"
+  ],
+  [
+   "news",
+   "logitechlogisharesdroponopenai"
+  ],
+  [
+   "news",
+   "goldcouldrally1020ifaistockbub"
+  ],
+  [
+   "news",
+   "nvidiapartnersupermicrostepsup"
+  ],
+  [
+   "news",
+   "nvidiasharesfall46percentasear"
+  ],
+  [
+   "news",
+   "howardlutnicktofaceussenateove"
+  ],
+  [
+   "news",
+   "nvidiasharesare51belowtheiroct"
+  ],
+  [
+   "news",
+   "oraclejumps11ascloudinfrastruc"
+  ],
+  [
+   "news",
+   "usequityindexesfallasfinancial"
+  ],
+  [
+   "news",
+   "nvidiastockfallsbelowhalfitsre"
+  ],
+  [
+   "news",
+   "27年スマホの再生メモリー搭載5000万台超価格高騰で調査会"
+  ],
+  [
+   "news",
+   "nvidiasharesfall50frompeakasje"
   ],
   [
    "news",
@@ -1184,19 +932,7 @@
   ],
   [
    "news",
-   "openaienterpriserevenuefalls42"
-  ],
-  [
-   "news",
-   "usequityindexesdropamidsectorw"
-  ],
-  [
-   "news",
    "micronstockfacesafresh2028warn"
-  ],
-  [
-   "news",
-   "sumitomotrustranksnvidia1stof9"
   ],
   [
    "news",
@@ -1208,35 +944,11 @@
   ],
   [
    "news",
-   "applestockfallsdespitemicronme"
-  ],
-  [
-   "news",
    "michaelburryswappedhislastnvid"
   ],
   [
    "news",
    "evercoreslashesnvidiatargetto1"
-  ],
-  [
-   "news",
-   "theaiselloffhasgonetoofar3tops"
-  ],
-  [
-   "news",
-   "economists2027outlookflagsaibu"
-  ],
-  [
-   "news",
-   "memorypricesurgefreezessmartph"
-  ],
-  [
-   "news",
-   "nvidiadropsbyhalfwillchipstock"
-  ],
-  [
-   "news",
-   "anthropicsharesfall4aheadof37b"
   ],
   [
    "news",
@@ -1248,18 +960,314 @@
   ],
   [
    "news",
-   "statedeptcablereportedlyflagge"
-  ],
-  [
-   "news",
    "asmls2028outlookdentedbymemory"
   ],
   [
    "news",
-   "warnertoprobemegaspeedparentce"
+   "memorychippricessettofallin202"
+  ],
+  [
+   "news",
+   "howthespeedoflightcouldhelpthe"
+  ],
+  [
+   "news",
+   "holdyourbreathandhitsellmarket"
+  ],
+  [
+   "news",
+   "wedbushcutsmicrontechnologypri"
+  ],
+  [
+   "news",
+   "asmlsharesgainasbofacallsmemor"
+  ],
+  [
+   "news",
+   "nvidiasharesfall46percentdespi"
+  ],
+  [
+   "news",
+   "nvidiastocknvdafallsmorethan50"
+  ],
+  [
+   "news",
+   "nvidiastockforecast2027wallstr"
+  ],
+  [
+   "news",
+   "anthropicstockfallsaheadoflock"
+  ],
+  [
+   "news",
+   "whydannilesjustissuedastarkwar"
+  ],
+  [
+   "news",
+   "dsinvestmentsecuritiessouthkor"
+  ],
+  [
+   "news",
+   "nvidiasharesfall07nearly50belo"
+  ],
+  [
+   "news",
+   "drampricescouldfallfrom2028omd"
+  ],
+  [
+   "news",
+   "opinionsandiskisatrilliondolla"
+  ],
+  [
+   "news",
+   "memorypriceshockpushessmartpho"
+  ],
+  [
+   "news",
+   "anthropicsharesfall3aheadofdec"
+  ],
+  [
+   "news",
+   "openaisenterpriserevenuefalls4"
+  ],
+  [
+   "news",
+   "smuggledblackwellsareanirrelev"
+  ],
+  [
+   "news",
+   "statedeptofficialswarnedaichip"
+  ],
+  [
+   "news",
+   "nvidiasharesfallasleadershipan"
+  ],
+  [
+   "news",
+   "watchfreshjensenhuangrevelatio"
+  ],
+  [
+   "news",
+   "nvidiachipsmugglingandconflict"
+  ],
+  [
+   "news",
+   "bankofamericacutsnvidianvdapri"
+  ],
+  [
+   "news",
+   "anthropicsharesfallas303millio"
+  ],
+  [
+   "news",
+   "nvdaalerthagensbermanupdatesnv"
+  ],
+  [
+   "news",
+   "whythestockmarketfelltodaydowd"
+  ],
+  [
+   "news",
+   "openaireportedlymissesmostnove"
+  ],
+  [
+   "news",
+   "cathiewoodmakesboldnvidiastock"
+  ],
+  [
+   "news",
+   "fiveresilientdowjonesstocksfla"
+  ],
+  [
+   "news",
+   "decelerationnotdeclinebankofam"
+  ],
+  [
+   "news",
+   "bankofamericasurveyshows56offu"
+  ],
+  [
+   "news",
+   "wallstreetfallsasnvidiaaistock"
+  ],
+  [
+   "news",
+   "micronstocksnewresiliencedefie"
+  ],
+  [
+   "news",
+   "56offundmanagersexpectabigaisp"
+  ],
+  [
+   "news",
+   "shuweisamshaochineseexecutiver"
+  ],
+  [
+   "news",
+   "micronsstockmaybeheadingforano"
+  ],
+  [
+   "news",
+   "bitcoinandnvidiadrop47and48res"
+  ],
+  [
+   "news",
+   "nvidiashuangfacesfreshscrutiny"
+  ],
+  [
+   "news",
+   "nvidiapricetargetcutto151bytop"
+  ],
+  [
+   "news",
+   "tdbankranksnvidia1stof1886stoc"
+  ],
+  [
+   "news",
+   "nvidiasharesfall45percentasval"
+  ],
+  [
+   "news",
+   "kioxiastockjpmorgancutstargett"
+  ],
+  [
+   "news",
+   "nvidiahistoryshowsrecoveryafte"
+  ],
+  [
+   "news",
+   "nvidiafacescallstocut2027reven"
+  ],
+  [
+   "news",
+   "nvdafedofficialrevisitsdotcomb"
+  ],
+  [
+   "news",
+   "nvidiasharesweeklyforecasttech"
+  ],
+  [
+   "news",
+   "nvidiastockhits52weeklowwhytwo"
+  ],
+  [
+   "news",
+   "nvidiasharesslip07sittingnearl"
+  ],
+  [
+   "news",
+   "nvidiahitsyearlylowasdowextend"
+  ],
+  [
+   "news",
+   "nvidiavsanthropicbofasees40ups"
+  ],
+  [
+   "news",
+   "nvidiastockdeclines3erasing50o"
+  ],
+  [
+   "news",
+   "nvidianvdastockhalvesfrompeaka"
+  ],
+  [
+   "news",
+   "senatorstargetnvidiaschinalice"
+  ],
+  [
+   "news",
+   "samsungphonescoulddropsnapdrag"
+  ],
+  [
+   "news",
+   "usofficialsintaiwanwarnedsixmo"
+  ],
+  [
+   "news",
+   "salesforcestockisdowngradedtos"
+  ],
+  [
+   "news",
+   "xiaomisratingoutlookcuttostabl"
+  ],
+  [
+   "news",
+   "jensenhuangadmitsmoreaffairsas"
+  ],
+  [
+   "news",
+   "memorychippricesmayfallin2028a"
+  ],
+  [
+   "news",
+   "nvidiasharestrytosteadynear52w"
+  ],
+  [
+   "news",
+   "nvidialeadswallstreethighereve"
+  ],
+  [
+   "news",
+   "uscongresspushesspeedoflightlo"
+  ],
+  [
+   "news",
+   "alibabaexecutivesfirmwasaclien"
+  ],
+  [
+   "news",
+   "asmlandlamresearchstockfallasc"
+  ],
+  [
+   "news",
+   "米株夜間取引半導体株は上昇エヌビディア約1高暗号資産関連株が"
+  ],
+  [
+   "news",
+   "jensenhuangsalarycutto1nvidiaf"
+  ],
+  [
+   "news",
+   "aiinfrastructurebuildoutmights"
+  ],
+  [
+   "news",
+   "dramchippricesforecasttofall12"
+  ],
+  [
+   "news",
+   "howtheusandnvidiaaretacklingai"
+  ],
+  [
+   "news",
+   "burrysnvidiabetssince2025stock"
+  ],
+  [
+   "news",
+   "bankofamericasurveyflagsaibubb"
+  ],
+  [
+   "news",
+   "openaienterpriserevenuefalls42"
+  ],
+  [
+   "news",
+   "usequityindexesdropamidsectorw"
+  ],
+  [
+   "news",
+   "nvidiadropsbyhalfwillchipstock"
+  ],
+  [
+   "news",
+   "daiwaranksnvidia1stof1023stock"
+  ],
+  [
+   "news",
+   "hanasecuritiessouthkoreassamsu"
   ]
  ],
  "night": [],
- "avg_fh": -0.3,
- "avg_fp": 7.4
+ "avg_fh": -0.4,
+ "avg_fp": 7.3
 }
