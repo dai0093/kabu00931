@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T05:43+09:00",
+ "at": "2026-12-18T05:46+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -90,6 +90,10 @@
   ],
   [
    "news",
+   "hedgefundshortparticipationins"
+  ],
+  [
+   "news",
    "micronstockmufaceswellsfargodo"
   ],
   [
@@ -142,12 +146,6 @@
   ]
  ],
  "night": [
-  [
-   "Lutnick Predicts Indictments in Nvidia Chip Smuggling Scandal at Senate Hearing - Law Commentary",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVkl1aWNEdC14VEdXd0EwQXRXalRrVVpqQjFya0RhaEtIcUVfZGMyWTRPTDdTa3UtSmUzOXJYcFBmOHpyRG1mQVREZ0hjbjJYMjZMeFRIOFNWTmZhUDR5RGJPSmZyNDdyUUR5eC02S3BXRFZVVlhpZnU1NmNOOVlxS1ZYbGFsTEw2OTA2akVJTG1BZXZk?oc=5",
-   3,
-   "12/18 04:09"
-  ],
   [
    "Sony CEO Says PS5 Is ‘Doing Very Well’ Despite Price Hikes, Sees No Need to Rush PS6 but Wants AI to ‘Replace Work’ and Cut Costs - The Nerd Stash",
    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOczZvWmJnRHF2WkVvQW5PSkNkZlJYRzRpZkJKUVZQdEhmaUQzZW00STNjVVNybE5wS1Y1STRVZ3prMjNsdG9UMHctZDZzZFN5Y1hmTlNnQzN1MDlpZTF5N2wwMGt3R01wZGIyeW8xY2R2aWVEV0YwN0Qyd1Rsa0FMcV9VU29KWDJVYm84R1RZZTBWYnk2MXdCWDBrVFZPcmZUNVJPLVFHbldneUZDMF9MQmRlZzhxVzQzUG1TTk1ETHQ3R1VmdnRqc2ZYTTFPZEpjRVpDRC04OHFBT0p3Nlg2NTBFZWE?oc=5",
@@ -261,6 +259,12 @@
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOU9mVXJTOXd2eklFbFhneF93T3VmSmNtbUR3amhheXd3VnJfMXlqMUl1RVFxU0I5Q0FKcjVWQmhnYzNlSll5aUFqWFhVaXNNS1c4VTNJWlUtVVQyRmxHM0dhc2xWdm15dHhzbG9qTkd2R3BNZFNfTTcyWUpjZGwwSWRqc3FCdG5VN3FNTEpiYkhRcTJUYWhKZDF3YWZRVUpkNTFnQzRlZmNzMll1?oc=5",
    5,
    "12/18 05:40"
+  ],
+  [
+   "Hedge Fund Short Participation In Six Magnificent Seven Stocks Hits 2026 Highs Amid AI Sell-Off, According to Data Insights - Hedge Fund Alpha",
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTRKTEZycUZNYzVuZ0lwNmkyOURNUzNTZHdTVVBFR0VJUk1jVkhXTzQ0NGR6ampwcWVkTmxoNmJkeVhZRFNra19iWWVqTjhoZjdIOE9KMGhRejBHRjFTRmtxYi0yaWJtemhQVVlScnN4OV9nb0F6c1hHWFFmVHl2cjhnaWw5X2x5WTNlaVNVUERJUQ?oc=5",
+   1,
+   "12/18 05:46"
   ]
  ],
  "avg_fh": null,
