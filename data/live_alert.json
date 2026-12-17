@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T16:13+09:00",
+ "at": "2026-12-17T16:16+09:00",
  "date": "2026-12-17",
  "alerts": [
   {
@@ -510,6 +510,10 @@
   [
    "news",
    "scotiabankranksnvidia1stof879s"
+  ],
+  [
+   "news",
+   "usdiplomatswarnof12bnvidiachip"
   ],
   [
    "news",
@@ -1297,6 +1301,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JUExmU0ZJVE9zVHdKNmlyNUxlaW1mbmVteHExbWNlMjdYV0xJVW1HdEp5OHRlcXBpNjg4azBmRmdvcG9Ebk1uOHNxcmUydmtLWG5hUFo0LWFyOEZ5MlFDcjN1emVFUWVLZWpOWlBmUG5BSW5Qa3c?oc=5",
    25,
    "12/17 16:00"
+  ],
+  [
+   "US diplomats warn of $1.2B NVIDIA chip smuggling to China - NewsBytes",
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVE1GMFlLNEFhTkdaM0VjRFpmT3pHVjJ3d0xlWVVVSUxRWDkzLUZJR0lqRkd3eEQtZWhiZ0xpa0JVUTRHcGdaREozUGJVTkE3TGhZUXFYZXF3eFpESmhuYzZIdkpUZmE1emQ3X3RCekZsNkYxaU1QeTRxWGFCdTVJLVNlUjloeE5HdklHTVlabk9NTVk5U05KaGtoaHBlY2cxTnc?oc=5",
+   6,
+   "12/17 16:16"
   ]
  ],
  "avg_fh": null,
