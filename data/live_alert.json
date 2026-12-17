@@ -1,17 +1,9 @@
 {
- "at": "2026-12-18T06:14+09:00",
+ "at": "2026-12-18T06:17+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
  "keys": [
-  [
-   "news",
-   "senatorsseeknvidiaboardtestimo"
-  ],
-  [
-   "news",
-   "lutnickfacescallstoquitasherej"
-  ],
   [
    "news",
    "alphabetstockreboundsasgeminil"
@@ -22,31 +14,7 @@
   ],
   [
    "news",
-   "lutnickdeflectsresponsibilityf"
-  ],
-  [
-   "news",
-   "anarticlearguesnvidiasselloffm"
-  ],
-  [
-   "news",
-   "watchlawmakersgrillcommercesec"
-  ],
-  [
-   "news",
    "looksmugglinghappenstrumpcomme"
-  ],
-  [
-   "news",
-   "lutnicksaystreasurysecretarywa"
-  ],
-  [
-   "news",
-   "senateblastscommercesecretaryo"
-  ],
-  [
-   "news",
-   "megaspeedlikelysmugglednvidiac"
   ],
   [
    "news",
@@ -54,19 +22,27 @@
   ],
   [
    "news",
-   "retailddr5keepsclimbingdespite"
-  ],
-  [
-   "news",
-   "lutnicksayssmugglednvidiachips"
-  ],
-  [
-   "news",
    "lutnickdefendschipexportcontro"
   ],
   [
    "news",
-   "sonyceosaysps5isdoingverywelld"
+   "consumerexternalssdpricesplung"
+  ],
+  [
+   "news",
+   "micronstockmufaceswellsfargodo"
+  ],
+  [
+   "news",
+   "lutnickfacescallstoquitasherej"
+  ],
+  [
+   "news",
+   "watchlawmakersgrillcommercesec"
+  ],
+  [
+   "news",
+   "lutnicksaystreasurysecretarywa"
   ],
   [
    "news",
@@ -82,19 +58,7 @@
   ],
   [
    "news",
-   "consumerexternalssdpricesplung"
-  ],
-  [
-   "news",
    "nvidiabossjensenhuangadmitshav"
-  ],
-  [
-   "news",
-   "wellsfargocutsmicronstockprice"
-  ],
-  [
-   "news",
-   "nvidiascandalalicehuangtobeind"
   ],
   [
    "news",
@@ -102,27 +66,47 @@
   ],
   [
    "news",
-   "micronstockmufaceswellsfargodo"
+   "senatorsdrillinonlutnickovernv"
   ],
   [
    "news",
-   "lutnickdrawsbipartisanbacklash"
+   "smugglingtochinaisalwayshappen"
   ],
   [
    "news",
-   "broadcomsoars14inaweekona100gr"
+   "lutnickpredictsindictmentsinnv"
   ],
   [
    "news",
-   "smugglinghappenslutnickthrowsu"
+   "howardlutnickshiftsblamefornvi"
+  ],
+  [
+   "news",
+   "senatorsseeknvidiaboardtestimo"
+  ],
+  [
+   "news",
+   "lutnickdeflectsresponsibilityf"
+  ],
+  [
+   "news",
+   "anarticlearguesnvidiasselloffm"
+  ],
+  [
+   "news",
+   "megaspeedlikelysmugglednvidiac"
+  ],
+  [
+   "news",
+   "sonyceosaysps5isdoingverywelld"
+  ],
+  [
+   "news",
+   "nvidiascandalalicehuangtobeind"
   ],
   [
    "news",
    "commercesecretarylutnickgrille"
-  ],
-  [
-   "news",
-   "senatorsdrillinonlutnickovernv"
   ],
   [
    "news",
@@ -134,7 +118,39 @@
   ],
   [
    "news",
-   "lutnicksayshewillrequiretechto"
+   "pushbackandfingerpointinginsid"
+  ],
+  [
+   "news",
+   "wellsfargodowngradesmicronandc"
+  ],
+  [
+   "news",
+   "senateblastscommercesecretaryo"
+  ],
+  [
+   "news",
+   "lutnicksayssmugglednvidiachips"
+  ],
+  [
+   "news",
+   "retailddr5keepsclimbingdespite"
+  ],
+  [
+   "news",
+   "wellsfargocutsmicronstockprice"
+  ],
+  [
+   "news",
+   "lutnickdrawsbipartisanbacklash"
+  ],
+  [
+   "news",
+   "smugglinghappenslutnickthrowsu"
+  ],
+  [
+   "news",
+   "broadcomsoars14inaweekona100gr"
   ],
   [
    "news",
@@ -142,28 +158,10 @@
   ],
   [
    "news",
-   "smugglingtochinaisalwayshappen"
-  ],
-  [
-   "news",
-   "pushbackandfingerpointinginsid"
-  ],
-  [
-   "news",
-   "lutnickpredictsindictmentsinnv"
-  ],
-  [
-   "news",
-   "howardlutnickshiftsblamefornvi"
+   "lutnicksayshewillrequiretechto"
   ]
  ],
  "night": [
-  [
-   "Watch Lawmakers grill Commerce Secretary Howard Lutnick over NVIDIA AI chip smuggling - The Big Money Show - FOX One",
-   "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWHE5UGdRY3NpVVhyZDAzZVhiRl8xSzJnbndRNEZMcHVrNWhDWmNTdEpIN0pEMkhTdE11THRKZWFoa3g0cXRMRHdFOGtJdUdqN18wcUROVzRVa2psSVZrYlN3MWJCSFNhdnJkVjFYdUh5Q1I3QTdJNElmUDNhNTR3bTI1d3RNRDk0YUw5djNoeS1vRWZodEJPc0VJSWNteHh2ZjYtbWZDcnE3T0VpR1VJajIwRGJhZHQzYVNlMHk0bmV2eGY1SnljSUMwWQ?oc=5",
-   16,
-   "12/18 04:21"
-  ],
   [
    "Alphabet stock rebounds as Gemini launch offsets concerns over AI spending slowdown - Invezz",
    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMmVaUEl6bWJqeFpZekxSZFhKOEhRYjltT08wVnNid3Z3SS1SdTZSbVlhSThPR3BKWHNaM093QmhKV2lNcGZFbE4wT3F2SlE5UUlTT0RaOHdSTWRIR1hFQlVJNFIyQThuVExXVDZOR0dqZng1UVFtdkFkWkt3QS1lcDhwX3lySW9OQUNmNUpMcHpaVElYdUVkV2VYSE1BSVgxcTdGUWtSakxtbUozNkJaYmZBY041bWdRLTZXOGhFSQ?oc=5",
@@ -277,6 +275,12 @@
    "https://news.google.com/rss/articles/CBMipwFBVV95cUxORWszOW5paUhVUlZyb3hqcEphellGRmJDU2N2MVJVSTZLc25sWDAxTjdCYUFYZXNHUFJXX2ItSzJrT3AzbmVQNXVsT0tPM1pmNHlzTTUtY3B5QzdWYlpwZ2JOV2w5bzNmLVlGcFQ2M2RqTVhCdGlmUEE4bW11TGR0Q1AtLThqWVlJNVZJaC1aSXVtQUFBOXBmYXZUOUNxYmp5UUdBYWxobw?oc=5",
    0,
    "12/18 06:14"
+  ],
+  [
+   "Wells Fargo Downgrades Micron and Cuts Target to 860 - cwibc.co.id",
+   "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEUWtZNmwxX1M4VXZBYlZySm1UTG54VkhvR0JGMDBxMk81UktBeVN1bndjV2xGVy1wbURycUhaek9qdW5maWhGZDJ2dmdZV1l2MTc2VmVsRzV6U21MUHA1NHBaR3N5d0pZSXc?oc=5",
+   8,
+   "12/18 06:17"
   ]
  ],
  "avg_fh": null,
