@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T06:11+09:00",
+ "at": "2026-12-18T06:14+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -31,6 +31,10 @@
   [
    "news",
    "watchlawmakersgrillcommercesec"
+  ],
+  [
+   "news",
+   "looksmugglinghappenstrumpcomme"
   ],
   [
    "news",
@@ -155,12 +159,6 @@
  ],
  "night": [
   [
-   "Wells Fargo Cuts Micron Stock Price Target for 12 Months by Over 38% - Coinpedia",
-   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVTdaV3lKTHR4T1U2dGViUkoydm5sSFQ1YTRpX2hPVWM5VW5RTmJocUl0Y29qWkVxZzRSQzhRcHRwQXlOQldfczRkQ0JSRVhNNlBwbmNnRm5WaWxydDlnel92U3lGb1g1a081cGhLRWxtZzhyS0FyWkdwZlNOVUhKVV9uTkpyajlLSkFIMXNOaXRpdVltQ2NKUl9adHdoNnVCemt4aS1HYW9RMmRRdHfSAa4BQVVfeXFMTlU3Wld5Skx0eE9VNnRlYlJKMnZubEhUNWE0aV9oT1VjOVVuUU5iaHFJdGNvalpFcWc0UkM4UXB0cEF5TkJXX3M0ZENCUkVYTTZQcG5jZ0ZuVmlscnQ5Z3pfdlN5Rm9YNWtPNXBoS0VsbWc4cktBclpHcGZTTlVISlVfbk5Kcmo5S0pBSDFzTml0aXVZbUNjSlJfWnR3aDZ1QnpreGktR2FvUTJkUXR3?oc=5",
-   3,
-   "12/18 04:18"
-  ],
-  [
    "Watch Lawmakers grill Commerce Secretary Howard Lutnick over NVIDIA AI chip smuggling - The Big Money Show - FOX One",
    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWHE5UGdRY3NpVVhyZDAzZVhiRl8xSzJnbndRNEZMcHVrNWhDWmNTdEpIN0pEMkhTdE11THRKZWFoa3g0cXRMRHdFOGtJdUdqN18wcUROVzRVa2psSVZrYlN3MWJCSFNhdnJkVjFYdUh5Q1I3QTdJNElmUDNhNTR3bTI1d3RNRDk0YUw5djNoeS1vRWZodEJPc0VJSWNteHh2ZjYtbWZDcnE3T0VpR1VJajIwRGJhZHQzYVNlMHk0bmV2eGY1SnljSUMwWQ?oc=5",
    16,
@@ -273,6 +271,12 @@
    "https://news.google.com/rss/articles/CBMizwJBVV95cUxQRkpNblNXQzNMLWJlSk1ZYUdRYVlJdGQ1QXRTVFZfbkJwRk12N0JlNDFrQjQ0M3Rhcy00N0tSbklwaVowZEZUQ2MzWXlIRGdfN09rd25kSHhObWFsdk1WaWNEQlFsX3FxYXhjM1ZfaklnN09xSWFjeGpxblBoTDgxU1phb2Z5bXk1Q0lfWXlfUjQ4MEdteVpUa3kzeFY1Z0FvRldvVnlmaE42TGE0NnVLVVlMWE9hcXRLa0ZHWC1zWjVBSjJvZW9MeFppVFVrMC1PUHFnRmRTUDByS3ZWY3NHMGFxT1dkSS05UHd4UW9iU21kM1gxdXNRVkhCZGZhLS1HQnZvYUl5c3htOUxLVGNtRXh5UGdNdDJ2SkdMX0NaMF9zT2xtbkd3MktZQ1VCUGhYUzRxdGJ0ZWVHSW5EN3BScUxFSGhYcTJOLVg0am9Ocw?oc=5",
    2,
    "12/18 05:49"
+  ],
+  [
+   "'Look, Smuggling Happens': Trump Commerce Secretary Howard Lutnick Defends His Record on Nvidia Chips Reaching China — and Predicts an Indictment 'Very, Very Soon' - RadarOnline",
+   "https://news.google.com/rss/articles/CBMipwFBVV95cUxORWszOW5paUhVUlZyb3hqcEphellGRmJDU2N2MVJVSTZLc25sWDAxTjdCYUFYZXNHUFJXX2ItSzJrT3AzbmVQNXVsT0tPM1pmNHlzTTUtY3B5QzdWYlpwZ2JOV2w5bzNmLVlGcFQ2M2RqTVhCdGlmUEE4bW11TGR0Q1AtLThqWVlJNVZJaC1aSXVtQUFBOXBmYXZUOUNxYmp5UUdBYWxobw?oc=5",
+   0,
+   "12/18 06:14"
   ]
  ],
  "avg_fh": null,
