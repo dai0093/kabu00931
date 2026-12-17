@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T04:37+09:00",
+ "at": "2026-12-18T04:40+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -7,6 +7,10 @@
   [
    "news",
    "senatorsseeknvidiaboardtestimo"
+  ],
+  [
+   "news",
+   "lutnickfacescallstoquitasherej"
   ],
   [
    "news",
@@ -86,12 +90,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia’s board told to testify publicly about chip smuggling next year - TechCrunch",
-   "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQmFVd0IzZ21yQ2VWQ1g3Mmg1YmpCM0ZvMTlNdzVtVVBlQ21Wbkx0MkpkQjI0VE1ZUmY3Q2xZR1hIejltbk0tU2doenNESmpYaXAyb0RqbFc3NmR0OWYtRHFGMTJ3V3dxM2ZmTV9heE9MN1NUUGhpa0ZwaDJvcGRvcDVvelo2T1lmWExpQjZLb2tpMlQ4azY4M2VwV0MtXzFtaVdPbjFkZw?oc=5",
-   29,
-   "12/18 03:12"
-  ],
   [
    "Commerce Secretary Lutnick grilled over Nvidia chip smuggling - KVUE",
    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd21JLWxjTDlvUU5pZ0xBZ2JCcjQwb0pZcHpDbjE3RkVhQVYzODlaZzVkUFV5M09nNjNJSHUyblp4T24yRk5SOVdMV2JodjZxZldORTZPZWtPdTRoVUl2QVhBTGlWYXhpWE1pbEdQSmg2cTVhUkw4OE1LeFdJZk1xQW45THVJUVBQM0lBc2NJd1hyQmkxbHNSbUdvdDRDYTdKQzlQWDEyQ2hZRjNiSTcwaFFONzZINmpCLWw3MEFxU0Q5TFk1YjhoNQ?oc=5",
@@ -205,6 +203,12 @@
    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMmVaUEl6bWJqeFpZekxSZFhKOEhRYjltT08wVnNid3Z3SS1SdTZSbVlhSThPR3BKWHNaM093QmhKV2lNcGZFbE4wT3F2SlE5UUlTT0RaOHdSTWRIR1hFQlVJNFIyQThuVExXVDZOR0dqZng1UVFtdkFkWkt3QS1lcDhwX3lySW9OQUNmNUpMcHpaVElYdUVkV2VYSE1BSVgxcTdGUWtSakxtbUozNkJaYmZBY041bWdRLTZXOGhFSQ?oc=5",
    0,
    "12/18 04:21"
+  ],
+  [
+   "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing - Yahoo",
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeDZvSHl6ZDNxbEhZejMyOXRKdzBnZHRvSHhSWW13bWtwRTFZN3lTNDR2ZGhuUlAxU1I1Qm1URzB6M0RhbnhXdmVwNWpCUXh6bEdFNWRZZVBFbDViZDVqaTFzbTJlYzJmUkhPSE15eDhfcUtyUnhCTlZnX0ppOXN6Y1BIUVdpTlUyek5JbmpkemRrRER0VHlR?oc=5",
+   8,
+   "12/18 04:40"
   ]
  ],
  "avg_fh": null,
