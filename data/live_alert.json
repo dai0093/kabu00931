@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T05:46+09:00",
+ "at": "2026-12-18T05:49+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -19,6 +19,10 @@
   [
    "news",
    "lutnickuscontrolsmakenvidiachi"
+  ],
+  [
+   "news",
+   "lutnickdeflectsresponsibilityf"
   ],
   [
    "news",
@@ -102,6 +106,10 @@
   ],
   [
    "news",
+   "broadcomsoars14inaweekona100gr"
+  ],
+  [
+   "news",
    "smugglinghappenslutnickthrowsu"
   ],
   [
@@ -146,18 +154,6 @@
   ]
  ],
  "night": [
-  [
-   "Sony CEO Says PS5 Is ‘Doing Very Well’ Despite Price Hikes, Sees No Need to Rush PS6 but Wants AI to ‘Replace Work’ and Cut Costs - The Nerd Stash",
-   "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOczZvWmJnRHF2WkVvQW5PSkNkZlJYRzRpZkJKUVZQdEhmaUQzZW00STNjVVNybE5wS1Y1STRVZ3prMjNsdG9UMHctZDZzZFN5Y1hmTlNnQzN1MDlpZTF5N2wwMGt3R01wZGIyeW8xY2R2aWVEV0YwN0Qyd1Rsa0FMcV9VU29KWDJVYm84R1RZZTBWYnk2MXdCWDBrVFZPcmZUNVJPLVFHbldneUZDMF9MQmRlZzhxVzQzUG1TTk1ETHQ3R1VmdnRqc2ZYTTFPZEpjRVpDRC04OHFBT0p3Nlg2NTBFZWE?oc=5",
-   3,
-   "12/18 04:09"
-  ],
-  [
-   "'China got high-end US tech': Van Hollen grills Lutnick on Nvidia scandal, chip smuggling - The Economic Times",
-   "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNV25oanYxdm8xcnc0Yk1DOXVpcG1HcHlXZjcyMjIzdzJUTXRablFQVUprQWdicFVRUUlqTUlSYWVSUVgza0JNNk1zRl9OcVhkSV92RGlZOVBJVXUtbEpTX1pobFNmNno2YWtjV0dDQWNhRl8tTm9iVlBueVpVUlY2Yzc0ZVdNWkI4bkVJQjdRX25jSnpBMUtqUVBVRG90Y1lpeHBIWlU1Z042Z0ZxQzVGMHYyODBPLXItSkR1ZlF6ekU4OXNnb2hvbnlfazNWU28yTVp5VmR4LVpxVXFtTHZsOTJNTld0c0VUU1FMLXVpQnBZUG90NjVpeUFIWdIBgAJBVV95cUxPdVNUd2k0UVhhN1ZVZkdJeks4SWsydWRpeEgyMjdSRFF1ZUowZXNhTVltZkdJZmdMUzBoQjIzNTZFek5WNkh4R29oSWdQSkxWNnJRbTl1eEdwelZBeHM2M004OEVRRDRqNzMxTFBmR0luNW5BeHI4THhqV0pIWTdCUGxNUXZCdTNNWHcxWGhCUWZaN1RIZFExdDhQbHdnSDJRZDFkc1ZNYTJ6UGJ2bjI1d0FiMUh1QzRYOGlDcmRkcHFVWG9oS1F1NUNqTXRTaHdJVTNURmNlZDBVY2Z0Nk9HMFVsa1hjdFJKVUdqWHBkdXEtenFsZjktR3pyWldINzNV?oc=5",
-   4,
-   "12/18 04:12"
-  ],
   [
    "Wells Fargo Cuts Micron Stock Price Target for 12 Months by Over 38% - Coinpedia",
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVTdaV3lKTHR4T1U2dGViUkoydm5sSFQ1YTRpX2hPVWM5VW5RTmJocUl0Y29qWkVxZzRSQzhRcHRwQXlOQldfczRkQ0JSRVhNNlBwbmNnRm5WaWxydDlnel92U3lGb1g1a081cGhLRWxtZzhyS0FyWkdwZlNOVUhKVV9uTkpyajlLSkFIMXNOaXRpdVltQ2NKUl9adHdoNnVCemt4aS1HYW9RMmRRdHfSAa4BQVVfeXFMTlU3Wld5Skx0eE9VNnRlYlJKMnZubEhUNWE0aV9oT1VjOVVuUU5iaHFJdGNvalpFcWc0UkM4UXB0cEF5TkJXX3M0ZENCUkVYTTZQcG5jZ0ZuVmlscnQ5Z3pfdlN5Rm9YNWtPNXBoS0VsbWc4cktBclpHcGZTTlVISlVfbk5Kcmo5S0pBSDFzTml0aXVZbUNjSlJfWnR3aDZ1QnpreGktR2FvUTJkUXR3?oc=5",
@@ -265,6 +261,18 @@
    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTRKTEZycUZNYzVuZ0lwNmkyOURNUzNTZHdTVVBFR0VJUk1jVkhXTzQ0NGR6ampwcWVkTmxoNmJkeVhZRFNra19iWWVqTjhoZjdIOE9KMGhRejBHRjFTRmtxYi0yaWJtemhQVVlScnN4OV9nb0F6c1hHWFFmVHl2cjhnaWw5X2x5WTNlaVNVUERJUQ?oc=5",
    1,
    "12/18 05:46"
+  ],
+  [
+   "Broadcom Soars 14% in a Week on a 100% Growth Guide While the Market Falls: Take Profits, or Buy More? - TIKR.com",
+   "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcWUwY0hpdFVMS0xUUWVlbF8tOVNvemZGU1lLWlBvT1MzUVEweGNnR2ZrYjRicnZzLXJGRkFsSkgxR3lzSWVIUlZvMXhfZ3o3VXRkSnpyYVM5TzJmY1c2cW05dlRuaEhwM1ZqaUtCUzc0RTVwWVZsaDk1WlU5TFBMR3NxTGtnWjg5aU02MjVkZm16VmVDVjEtWlZUa1U5NkNDbFY3OFdPTUdwd0ZtRFNRT184NVpITENacXhhMXdqcl81Ri1S?oc=5",
+   0,
+   "12/18 05:49"
+  ],
+  [
+   "Lutnick deflects responsibility for Nvidia chip smuggling to China: Key takeaways from the Commerce Secretary's hearing on export controls, Huang affair and national security - Yahoo",
+   "https://news.google.com/rss/articles/CBMizwJBVV95cUxQRkpNblNXQzNMLWJlSk1ZYUdRYVlJdGQ1QXRTVFZfbkJwRk12N0JlNDFrQjQ0M3Rhcy00N0tSbklwaVowZEZUQ2MzWXlIRGdfN09rd25kSHhObWFsdk1WaWNEQlFsX3FxYXhjM1ZfaklnN09xSWFjeGpxblBoTDgxU1phb2Z5bXk1Q0lfWXlfUjQ4MEdteVpUa3kzeFY1Z0FvRldvVnlmaE42TGE0NnVLVVlMWE9hcXRLa0ZHWC1zWjVBSjJvZW9MeFppVFVrMC1PUHFnRmRTUDByS3ZWY3NHMGFxT1dkSS05UHd4UW9iU21kM1gxdXNRVkhCZGZhLS1HQnZvYUl5c3htOUxLVGNtRXh5UGdNdDJ2SkdMX0NaMF9zT2xtbkd3MktZQ1VCUGhYUzRxdGJ0ZWVHSW5EN3BScUxFSGhYcTJOLVg0am9Ocw?oc=5",
+   2,
+   "12/18 05:49"
   ]
  ],
  "avg_fh": null,
