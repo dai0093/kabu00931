@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T17:31+09:00",
+ "at": "2026-12-17T17:34+09:00",
  "date": "2026-12-17",
  "alerts": [
   {
@@ -289,6 +289,10 @@
   [
    "news",
    "aibubblehyperscalercreditrisks"
+  ],
+  [
+   "news",
+   "aitokenpricesfallassurgingusag"
   ],
   [
    "news",
@@ -906,6 +910,10 @@
   ],
   [
    "news",
+   "jimcramerissuesastarkwarningon"
+  ],
+  [
+   "news",
    "usequityindexesfallasfinancial"
   ],
   [
@@ -1387,6 +1395,18 @@
    "https://news.google.com/rss/articles/CBMixgFBVV95cUxOelVtekhPQkVIN29OaEN4WDMwOWtJTXJ6UllYMHIxWUlYMkdBUUtaZG1fek5ScEE0MFZEQ05GeGdvYlF1SG1rY19zUUFjYVRLX1F6QlNNQWpFRXB6dXFhY0NfTWJZMVlhQ3dJbmdBdVdxZFpNWnJ5bWJnV1lQdTVwTUxJT3lZekhqT0ptS2RSZWFmNUhkLUlkbmVhUlRUREt1cDFXVVhNSk5IQVUwcllKNnVpVFMyYzd0MmdxbG4yN0pwSnQ2MnfSAcsBQVVfeXFMUFJGNlhWSEkwWHdqX0dpRTU3VWd0X2VUUHNPdVMzcGU3a2pocGVNN3lVaWFtMjl2anVjZTktZkFxY3lERVRhYTJPSWlTZWNhc0FQT3cyR1Z1T3RyRk01LUVPRVdxbDJFcUF4TTIzbXFONnRLV3dRZ0NwYV9BZFEyeVFGVEpudjhsb0JHbjk1cUlpSjYtdkxyNjRVZUU4aV9sWloxdVlTaFpKSlktNC1MVmFBM1MwSXdFeFpfYV9XNDN0VU1ocENNNzBlUUk?oc=5",
    11,
    "12/17 17:21"
+  ],
+  [
+   "AI token prices fall as surging usage drives up GPU rental rates - Chosunbiz",
+   "https://news.google.com/rss/articles/CBMiekFVX3lxTE85Sk9fMmQxMk1tVWZ4VUhleU1OVWU2ZEdZRXFqQVRFbHFmWmtnUVJSTlNYUzM5T2NHdVFZcVlHeHlrQ1JYRHBoelM2WDZUNXFUZ1dFZ1k5aUo4RTVoX1dpUDloV3ROa1VRblZnRTFRVUNHRG9semZpdnhB0gGOAUFVX3lxTFBDY0xUYk9XaTJaVjdLcm0yMHBpdnUyZXEtUXlsOXVTZXg0RGQ4R3IxSWR6alZTbUVCeXNMYzh4bkV3cDVxWnNYOUd1Y3lzSzlGQUl3Sk53Mi1XSjZrWDMxV1hZNEltME52c19TSDBhWEhSUExsS1d2Y1hjYmRuaHZIblMwa2xRMUZxcWkxc2c?oc=5",
+   11,
+   "12/17 17:34"
+  ],
+  [
+   "Jim Cramer issues a stark warning on Micron stock hours before earnings - Invezz",
+   "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWV9mQ0ZPODEyTjdKOEFkYVByYm03NU1NWjRPejBKN2RMOTBoT0NqaGFNaTNtbXl4Mi01VjIxcmlOb3BFZnVSZ3ptV0R0b29WUnAzTmpyMmlHc1ZLb3liYWktMWJlellyZ042V3pTY054WjU0NmdFd2g1MXNHVlVJSFBoNEZOVkRvS2VmTTlESHdfbFVwOWVNUElDV1ExUjhmaGJld2l2dXgwMU1zMTBV?oc=5",
+   1,
+   "12/17 17:34"
   ]
  ],
  "avg_fh": null,
