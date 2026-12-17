@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T15:29+09:00",
+ "at": "2026-12-17T15:32+09:00",
  "date": "2026-12-17",
  "alerts": [
   {
@@ -38,57 +38,7 @@
    "prio": "5"
   }
  ],
- "stocks": [
-  {
-   "n": "アドバンテスト",
-   "px": 27860.0,
-   "fh": -0.1,
-   "fp": 7.8,
-   "hi_t": "15:00"
-  },
-  {
-   "n": "キオクシア",
-   "px": 9737.0,
-   "fh": -0.6,
-   "fp": 11.0,
-   "hi_t": "14:40"
-  },
-  {
-   "n": "イビデン",
-   "px": 5897.0,
-   "fh": -0.6,
-   "fp": 9.6,
-   "hi_t": "11:25"
-  },
-  {
-   "n": "フジクラ",
-   "px": 2388.5,
-   "fh": -0.9,
-   "fp": 4.4,
-   "hi_t": "11:20"
-  },
-  {
-   "n": "東京エレクトロン",
-   "px": 8573.0,
-   "fh": -0.0,
-   "fp": 5.6,
-   "hi_t": "15:10"
-  },
-  {
-   "n": "ソフトバンクG",
-   "px": 4170.0,
-   "fh": -0.5,
-   "fp": 9.7,
-   "hi_t": "14:50"
-  },
-  {
-   "n": "半導体ETF",
-   "px": 3198.0,
-   "fh": -0.1,
-   "fp": 5.3,
-   "hi_t": "15:00"
-  }
- ],
+ "stocks": [],
  "keys": [
   [
    "news",
@@ -408,6 +358,10 @@
   [
    "news",
    "bofasayschipstockscouldfallano"
+  ],
+  [
+   "news",
+   "asmlbuybackdisclosuresandanaly"
   ],
   [
    "news",
@@ -1287,7 +1241,14 @@
    "hanasecuritiessouthkoreassamsu"
   ]
  ],
- "night": [],
- "avg_fh": -0.4,
- "avg_fp": 7.6
+ "night": [
+  [
+   "ASML Buyback Disclosures and Analyst Target Cuts Frame a Busy Week for the Dutch Chip Equipment Make - AD HOC NEWS",
+   "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOHRQYk41S3pCNkxWaDJGd1JIdUc0SU0yMFk1TkE1Vzk0QzFGeWlVY19Gb1lKbHNyckhGbzNiYjRsWUkwTjhTNFo0TWpMMDBPOTVFZU1ybjZKTEZBaHBmaXRHbW1uRmJfdXNqbDg1T2NBOGlvdEMzQTlGdUJaNDQ4UkVSNGctT0x1UnJMZ1ZJaHNLLXQwaEhodnQtMmppWDNLcldfajRTU1pwcHlEenlNR0ZEcDdGZmx6cFFoLS1JaVhOSXNlemdxdW9VTTJTOTJqbG1lU2Z4M2JvRzBTVUplUUh0aWVoOGtyT0tEQnN5bFdndXkzOUVTSHRpcw?oc=5",
+   9,
+   "12/17 15:32"
+  ]
+ ],
+ "avg_fh": null,
+ "avg_fp": null
 }
