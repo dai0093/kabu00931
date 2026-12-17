@@ -292,8 +292,15 @@
   "crash_out": false,
   "crash_why": "5日騰落 +4% / 値幅(ATR) 2.3% / 25日線乖離 +10%",
   "method": "高値更新",
-  "status": "open",
-  "sell_signal": "終値が25日線を割った → 明日の寄りで売り"
+  "status": "closed",
+  "sell_signal": "終値が25日線を割った → 明日の寄りで売り",
+  "buy": 6651.0,
+  "sell": 6900.0,
+  "entry_date": "2026-11-02",
+  "exit_date": "2026-12-17",
+  "reason": "25日線割れ",
+  "pnl": 49800.0,
+  "hit": true
  },
  {
   "date": "2026-11-05",
@@ -427,8 +434,15 @@
   "crash_out": false,
   "crash_why": "5日騰落 +6% / 値幅(ATR) 2.1% / 25日線乖離 +6%",
   "method": "高値更新",
-  "status": "open",
-  "sell_signal": "終値が25日線を割った → 明日の寄りで売り"
+  "status": "closed",
+  "sell_signal": "終値が25日線を割った → 明日の寄りで売り",
+  "buy": 3891.0,
+  "sell": 4101.0,
+  "entry_date": "2026-11-06",
+  "exit_date": "2026-12-17",
+  "reason": "25日線割れ",
+  "pnl": 63000.0,
+  "hit": true
  },
  {
   "date": "2026-11-12",
