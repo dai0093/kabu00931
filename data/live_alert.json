@@ -1,9 +1,37 @@
 {
- "at": "2026-12-18T03:34+09:00",
+ "at": "2026-12-18T03:37+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "senatorsseeknvidiaboardtestimo"
+  ],
+  [
+   "news",
+   "lutnickuscontrolsmakenvidiachi"
+  ],
+  [
+   "news",
+   "lutnicksaystreasurysecretarywa"
+  ],
+  [
+   "news",
+   "megaspeedlikelysmugglednvidiac"
+  ],
+  [
+   "news",
+   "lutnickdefendschipexportcontro"
+  ],
+  [
+   "news",
+   "megaspeedlikelyinvolvedinsmugg"
+  ],
+  [
+   "news",
+   "commercesecretarylutnickgrille"
+  ],
   [
    "news",
    "nvidiasboardtoldtotestifypubli"
@@ -14,40 +42,10 @@
   ],
   [
    "news",
-   "megaspeedlikelysmugglednvidiac"
-  ],
-  [
-   "news",
-   "senatorsseeknvidiaboardtestimo"
-  ],
-  [
-   "news",
    "lutnicksuggestsjensenhuangshou"
-  ],
-  [
-   "news",
-   "lutnickdefendschipexportcontro"
-  ],
-  [
-   "news",
-   "lutnicksaystreasurysecretarywa"
-  ],
-  [
-   "news",
-   "commercesecretarylutnickgrille"
-  ],
-  [
-   "news",
-   "megaspeedlikelyinvolvedinsmugg"
   ]
  ],
  "night": [
-  [
-   "Even as AI Token Prices Fall, Corporate Operating Costs Are Moving in Reverse… Inference Optimization Is Key - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wQmt6NXhOQ2Zyb2ZUUHZ5dXJpWENYVTY3UzJLWXZ1VGxMbXFXUExnZEh4cXFRb000anF2UEVxZ2tOSG9EOV8yMm9rU0xPaURHMnpuZ1hFRVFfRllKTVJNbGpjck50eFlaVnk3Zi12bFl0UlE0anc?oc=5",
-   14,
-   "12/17 16:19"
-  ],
   [
    "Apple (AAPL) Holds Top US Market Cap as AI Bubble Fears Shift Investor Money - GuruFocus",
    "https://news.google.com/rss/articles/CBMiswFBVV95cUxObmI0YkJzMzR6WlRtazVPTkd3YkVnUWZvREduVG1JOE45Y2F0aEN5cDc4Q2RCVWdWZWtGMEUzQmZjVENHaUlWNTE0UjNPVVlKYlFCUUEtOXRZeUdIWmI5SjlCb013YVplWjRFN0JqUmxMSkpSRGtUVWx4dU1mRXRmSV9RUzF4Q0xrUG5VRkk3UE9hZVhIZjJlRjZmY29PSUZMdGVSMWI1SGdsT2JNNXhHbklOcw?oc=5",
@@ -161,6 +159,12 @@
    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTUdFeldwckxFT3U5UExvaldmRHNsenhRblJFSjUxYVg4OWY1NGJ1RVdoYkllOWxOVEFvYVdLRG80YUJydVFhd1lRWXFzMVBsZWRFUmpQWENNWGFjTWt5TUJvc09oektoejlOVWJab3BvNjE4bHRUb3prRlAzTzFrSlZxMF9JOVdBM1VyY0lRbGFYWGQ3eDBydzB5SXBteTg5ckZZZWIwYWg0MmRiQWN4WThaeVZ5VDIxNlFRMUc3SjZlN192eEROZ2Jacy13S1Ezd3FXUDJVRUZRa2M3cGh6QlJ5Tm5yWmtHb3BsWkh0WG5Pdw?oc=5",
    2,
    "12/18 03:28"
+  ],
+  [
+   "Lutnick: US Controls Make Nvidia Chips Harder to Smuggle - Al Arabiya English",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVlUaWY0RndIaUVuNWw3akFCdndNSk4wV0ZCMzBiaUowc3dQYldjYkhzVmg1ZkRnM3cxckk4Z2poMkZBNGVTV0p3WGFGWDJ2Zlg0b3oybWtxbTdoTlZ3VVREakNsclZYb05jMFl0MnhPRU9lSHM4Tzl5eGhkajZXQmlURGN1UmRmQnd5WUFsazdYZDhMcTE2MXVOcEprZ2dIa2JLRnhxeFhBcEV20gGyAUFVX3lxTE1pRW4yWV8ya0dBVVdONzhWMF92NGFkZWE3bE5kb1JSa211a200MzI2YXBFSkdUOHhoM2FRd1kzYUpLYk5Ba3hzM0F1UU02cFN2UDh5dXdvbTFSVGZSdENJOU1vSldUZHBOY3JoNEItWTF0Vm1iSWZ0V25kLTBjV2dqZ0E4a0E3dm00dzVmZGdUT2xVbDZtTmwxSHc0TEJlLTF5cEszRy04Q1JyejJETkoyTGc?oc=5",
+   7,
+   "12/18 03:37"
   ]
  ],
  "avg_fh": null,
