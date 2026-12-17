@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T09:10+09:00",
+ "at": "2026-12-17T09:13+09:00",
  "date": "2026-12-17",
  "alerts": [
   {
@@ -21,6 +21,13 @@
    "t": "08:35",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Nvidia Shares Hit 52 Week Low as Valuation Falls - Peradaban.id（8分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "09:13",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Burry’s Nvidia Bets Since 2025: Stock 34% Below His Last 13F - FourWeekMBA（1分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
@@ -177,6 +184,11 @@
   [
    "news",
    "micronsoars8inchipreboundbefor"
+  ],
+  [
+   "newspush",
+   "2026-12-17",
+   1797466422.7230332
   ],
   [
    "news",
@@ -682,6 +694,10 @@
   [
    "news",
    "nasdaq100nvidiaandmicronleadte"
+  ],
+  [
+   "news",
+   "burrysnvidiabetssince2025stock"
   ],
   [
    "news",
