@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T03:53+09:00",
+ "at": "2026-12-18T03:56+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -22,11 +22,23 @@
   ],
   [
    "news",
+   "retailddr5keepsclimbingdespite"
+  ],
+  [
+   "news",
    "lutnickdefendschipexportcontro"
   ],
   [
    "news",
    "megaspeedlikelyinvolvedinsmugg"
+  ],
+  [
+   "news",
+   "raskinprobeswhetherdojfbishiel"
+  ],
+  [
+   "news",
+   "smugglinghappensoklutnickfaces"
   ],
   [
    "news",
@@ -50,24 +62,6 @@
   ]
  ],
  "night": [
-  [
-   "Stress-Testing an AI Bubble Burst: Apple Is the Top Pick to Benefit From a Memory Price Crash - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WTVgtUGJhVElIODlMOHZCSlRHOVRQbjg1b1JiSlE0dkJ1UHdtb3p1SDBTVHA5WHJUeDFCSnhMNGFZNEl0Z2NweGthVkdlM1ZqNllIVXJhclkycEgxY3NvcjVic2ZhcW5WY1M0Ykw0bFUxN0tKTlE?oc=5",
-   1,
-   "12/17 17:06"
-  ],
-  [
-   "AI Morning Brief: $1.2B Smuggling Cable; Lutnick Testifies - FourWeekMBA",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGRSaExwdGdVbk80eTI2SDVOdGYydnB6cWZidWlzYXNJemhlNmxUSklTOG5kUGxBa19wQjB5MUVTNmRGOURpYnhZVEQ3R3F4NnhoX0RyM0puZENaM0dZZTRCSEdZRHNjVnZIQUlXeXBiQ19CdmJPODE3S3pfVHBOcmV4Sjd2ZG8?oc=5",
-   3,
-   "12/17 17:06"
-  ],
-  [
-   "NVIDIA (NVDA) Stock Price Prediction: Rebound stalls under $130 as BofA cuts target to $180 - blockchain.news",
-   "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeFdUNEpZQ1g2dDJId2FveldCY0NQRmNxYzdaMDJSanRHMHQxMVNRU0lQLUNNeWZkQXZ4UkR0dDNhbkJzRi1GRHJqZWVjMWJod05sdmZYbWxGOW5FOHluSzlRSlNSTWx4VHViaUNiay1MVk9TLVhRSFd6VmdXdTA0NG95TDktZlprTG55S0tvazkxeEVBd0RyRjgzQXlVRW9H?oc=5",
-   10,
-   "12/17 17:09"
-  ],
   [
    "Ahead of Micron's Earnings, the 'Memory Peak' Debate Rages… Stock Rebounds 35% in a Month - BigGo Finance",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqRFlUVlg1bjV5Q3BrT3Y5eTM2aURoS0JWR0I2Y1FYLXdVblJwbGQzOEZxLVdhdWpNSUhjQ1dNRFgwU0lMU1FaT2dnbm45WUlWTG50dTY1eW5HTDl3NGoxSUlWUVpOdXc0OHRWT3hIVHVFeVBNdnc?oc=5",
@@ -169,6 +163,24 @@
    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdTR0TUtCYkV1MWRWSklBczA1emFuUDVOODY3ZElFdjR6aFBrTWJjNjhVYkVPU0tUMVV1UFc2bDdla1AzSV8yS3ZMeWhJVFdOY1A5dWFXUE1OaWF3bkx4bm5uS1VBSi1WSWNVM3A3Sy1SX2NFN1Q4OERWMHo3eGZZUHBKT0lNVWNScm1SYnhsYjBwdW5CNXB2cUVWd04wdlRQT3NhUHYtekR5akladXVjOVlyVVZvS3hiMVNISm5WUTdWaDQ3YlN5QkZNT0FDUkE?oc=5",
    13,
    "12/18 03:47"
+  ],
+  [
+   "Raskin probes whether DOJ, FBI shielded Nvidia’s Huang in chip-smuggling case - Maryland Daily Record",
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeU1POGJYWnJ1U19tV1B2akdfamdlMWhJN1g0X2JGQVZiX3hkbTF0WFpHMjQzRWtBVnFOVkp1Tzk4cFNocml3MDBYaW5FQV9fMHE2TzNYRlIzQUpCNDV1akRIclVtbV95dHB6d21OdlVtNXNjeVgzcllWTEdfbmVMR0MxeExqU2M0cjkzNkR1bHZFRjJ1TE8zc2FVRWdNNF9xOWpzNHF2Qm4?oc=5",
+   3,
+   "12/18 03:56"
+  ],
+  [
+   "‘Smuggling happens, OK?’ Lutnick faces intense grilling over Nvidia scandal - The Brunswick News",
+   "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONm12SjlxWFhXNHFYZm0zTWR2c1VsSUpoVFd2SkpINjVUVG5XcTQ2aVFsOUNKVjV6OWtuSHFlMzJHQllJQTVfVTQ2MFhIWUI4RXVlRmk1TzZPZlNScF9BcEJ0SFNWaTFmWkZpdUducnRSVlJKZ3R3Vl9oRjdjQVUtUmVwTW9iNWQ1RHBLeVZ5NVFHckR3UG40eVBWX3NvcEJFSnBVTTJabUhTdko1TlJ5RWVjUkV3aVRoa0tEUWg5bUJiUW5McFRvdmFZV1V3UlV1ZktVZ20td01tbjdnd2NEbXJSNld1NWtGclduRzJSVGVRRk9zRDlr?oc=5",
+   24,
+   "12/18 03:56"
+  ],
+  [
+   "Retail DDR5 Keeps Climbing Despite Sharp Drop in Server Memory Prices - TechPowerUp",
+   "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdGFqUEd0YmI1MEdRSG00YXNQV3BZXzNTUWNiMVY1X0t2NVNpMjRXU0dJLUJJcHNhbmNDT2JXZTBUYkoxNHRackcyaWhNZDFZR1MxQWVILWRmaTNFTDVmSEM2dXJPM3JvaTlGU3E2QTFJaUwwTFVwdmpsdFVWbjdlcDVKWnRuNUdDelRUN19ZeTEyZTJiWll1cF9DblNucDR0bXdqbmNnMNIBrAFBVV95cUxNUW5BV2dOOHlueGM1V082UUhfMFlUT2M2UWJxaFJlRThXQkVNZDVIa2NqaHR5SThWem5IYndzR3JvdnphMUF2akZFaTc1UXhOSnFpUzNBa042MEhXYkYtbERleVoyendtZ0wtd1J2Qm5uUktRbDFzUUozc2xsVVN6MWZjbU04ckgyTW9DNlNzSkUtYkRLLU40UlJUUEhLSkpKRWpabGY2NG1Vd2pP?oc=5",
+   9,
+   "12/18 03:56"
   ]
  ],
  "avg_fh": null,
