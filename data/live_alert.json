@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T04:18+09:00",
+ "at": "2026-12-18T04:21+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -10,7 +10,15 @@
   ],
   [
    "news",
+   "alphabetstockreboundsasgeminil"
+  ],
+  [
+   "news",
    "lutnickuscontrolsmakenvidiachi"
+  ],
+  [
+   "news",
+   "watchlawmakersgrillcommercesec"
   ],
   [
    "news",
@@ -78,18 +86,6 @@
   ]
  ],
  "night": [
-  [
-   "Jim Cramer issues a stark warning on Micron stock hours before earnings - Invezz",
-   "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWV9mQ0ZPODEyTjdKOEFkYVByYm03NU1NWjRPejBKN2RMOTBoT0NqaGFNaTNtbXl4Mi01VjIxcmlOb3BFZnVSZ3ptV0R0b29WUnAzTmpyMmlHc1ZLb3liYWktMWJlellyZ042V3pTY054WjU0NmdFd2g1MXNHVlVJSFBoNEZOVkRvS2VmTTlESHdfbFVwOWVNUElDV1ExUjhmaGJld2l2dXgwMU1zMTBV?oc=5",
-   1,
-   "12/17 17:34"
-  ],
-  [
-   "Dell shares fell after Nvidia's cloud sales pla... - Pluang",
-   "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHODVwaTZGWEhxRnd6RWlCRmJKUllvTHBRNjc0T0RVMjRSZEZOcDREMXJseWRiZWlTcVFueV90VzZLSXlXYkNuMzl2TnRjZlVPYk4ydUVxdnlBd0lPRTBPS1BzNTNCMVR3b2duYzNWdmVKMUVGSFN2cXlZOA?oc=5",
-   2,
-   "12/17 17:37"
-  ],
   [
    "Nvidia’s board told to testify publicly about chip smuggling next year - TechCrunch",
    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQmFVd0IzZ21yQ2VWQ1g3Mmg1YmpCM0ZvMTlNdzVtVVBlQ21Wbkx0MkpkQjI0VE1ZUmY3Q2xZR1hIejltbk0tU2doenNESmpYaXAyb0RqbFc3NmR0OWYtRHFGMTJ3V3dxM2ZmTV9heE9MN1NUUGhpa0ZwaDJvcGRvcDVvelo2T1lmWExpQjZLb2tpMlQ4azY4M2VwV0MtXzFtaVdPbjFkZw?oc=5",
@@ -197,6 +193,18 @@
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVTdaV3lKTHR4T1U2dGViUkoydm5sSFQ1YTRpX2hPVWM5VW5RTmJocUl0Y29qWkVxZzRSQzhRcHRwQXlOQldfczRkQ0JSRVhNNlBwbmNnRm5WaWxydDlnel92U3lGb1g1a081cGhLRWxtZzhyS0FyWkdwZlNOVUhKVV9uTkpyajlLSkFIMXNOaXRpdVltQ2NKUl9adHdoNnVCemt4aS1HYW9RMmRRdHfSAa4BQVVfeXFMTlU3Wld5Skx0eE9VNnRlYlJKMnZubEhUNWE0aV9oT1VjOVVuUU5iaHFJdGNvalpFcWc0UkM4UXB0cEF5TkJXX3M0ZENCUkVYTTZQcG5jZ0ZuVmlscnQ5Z3pfdlN5Rm9YNWtPNXBoS0VsbWc4cktBclpHcGZTTlVISlVfbk5Kcmo5S0pBSDFzTml0aXVZbUNjSlJfWnR3aDZ1QnpreGktR2FvUTJkUXR3?oc=5",
    3,
    "12/18 04:18"
+  ],
+  [
+   "Watch Lawmakers grill Commerce Secretary Howard Lutnick over NVIDIA AI chip smuggling - The Big Money Show - FOX One",
+   "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWHE5UGdRY3NpVVhyZDAzZVhiRl8xSzJnbndRNEZMcHVrNWhDWmNTdEpIN0pEMkhTdE11THRKZWFoa3g0cXRMRHdFOGtJdUdqN18wcUROVzRVa2psSVZrYlN3MWJCSFNhdnJkVjFYdUh5Q1I3QTdJNElmUDNhNTR3bTI1d3RNRDk0YUw5djNoeS1vRWZodEJPc0VJSWNteHh2ZjYtbWZDcnE3T0VpR1VJajIwRGJhZHQzYVNlMHk0bmV2eGY1SnljSUMwWQ?oc=5",
+   16,
+   "12/18 04:21"
+  ],
+  [
+   "Alphabet stock rebounds as Gemini launch offsets concerns over AI spending slowdown - Invezz",
+   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMmVaUEl6bWJqeFpZekxSZFhKOEhRYjltT08wVnNid3Z3SS1SdTZSbVlhSThPR3BKWHNaM093QmhKV2lNcGZFbE4wT3F2SlE5UUlTT0RaOHdSTWRIR1hFQlVJNFIyQThuVExXVDZOR0dqZng1UVFtdkFkWkt3QS1lcDhwX3lySW9OQUNmNUpMcHpaVElYdUVkV2VYSE1BSVgxcTdGUWtSakxtbUozNkJaYmZBY041bWdRLTZXOGhFSQ?oc=5",
+   0,
+   "12/18 04:21"
   ]
  ],
  "avg_fh": null,
