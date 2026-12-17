@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T04:09+09:00",
+ "at": "2026-12-18T04:12+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -19,6 +19,10 @@
   [
    "news",
    "megaspeedlikelysmugglednvidiac"
+  ],
+  [
+   "news",
+   "chinagothighendustechvanhollen"
   ],
   [
    "news",
@@ -70,12 +74,6 @@
   ]
  ],
  "night": [
-  [
-   "CoreWeave (CRWV) Stock Still Looks Undervalued As Shares Fell 41% YTD - Simply Wall St",
-   "https://news.google.com/rss/articles/CBMixgFBVV95cUxOelVtekhPQkVIN29OaEN4WDMwOWtJTXJ6UllYMHIxWUlYMkdBUUtaZG1fek5ScEE0MFZEQ05GeGdvYlF1SG1rY19zUUFjYVRLX1F6QlNNQWpFRXB6dXFhY0NfTWJZMVlhQ3dJbmdBdVdxZFpNWnJ5bWJnV1lQdTVwTUxJT3lZekhqT0ptS2RSZWFmNUhkLUlkbmVhUlRUREt1cDFXVVhNSk5IQVUwcllKNnVpVFMyYzd0MmdxbG4yN0pwSnQ2MnfSAcsBQVVfeXFMUFJGNlhWSEkwWHdqX0dpRTU3VWd0X2VUUHNPdVMzcGU3a2pocGVNN3lVaWFtMjl2anVjZTktZkFxY3lERVRhYTJPSWlTZWNhc0FQT3cyR1Z1T3RyRk01LUVPRVdxbDJFcUF4TTIzbXFONnRLV3dRZ0NwYV9BZFEyeVFGVEpudjhsb0JHbjk1cUlpSjYtdkxyNjRVZUU4aV9sWloxdVlTaFpKSlktNC1MVmFBM1MwSXdFeFpfYV9XNDN0VU1ocENNNzBlUUk?oc=5",
-   11,
-   "12/17 17:21"
-  ],
   [
    "AI token prices fall as surging usage drives up GPU rental rates - Chosunbiz",
    "https://news.google.com/rss/articles/CBMiekFVX3lxTE85Sk9fMmQxMk1tVWZ4VUhleU1OVWU2ZEdZRXFqQVRFbHFmWmtnUVJSTlNYUzM5T2NHdVFZcVlHeHlrQ1JYRHBoelM2WDZUNXFUZ1dFZ1k5aUo4RTVoX1dpUDloV3ROa1VRblZnRTFRVUNHRG9semZpdnhB0gGOAUFVX3lxTFBDY0xUYk9XaTJaVjdLcm0yMHBpdnUyZXEtUXlsOXVTZXg0RGQ4R3IxSWR6alZTbUVCeXNMYzh4bkV3cDVxWnNYOUd1Y3lzSzlGQUl3Sk53Mi1XSjZrWDMxV1hZNEltME52c19TSDBhWEhSUExsS1d2Y1hjYmRuaHZIblMwa2xRMUZxcWkxc2c?oc=5",
@@ -189,6 +187,12 @@
    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOczZvWmJnRHF2WkVvQW5PSkNkZlJYRzRpZkJKUVZQdEhmaUQzZW00STNjVVNybE5wS1Y1STRVZ3prMjNsdG9UMHctZDZzZFN5Y1hmTlNnQzN1MDlpZTF5N2wwMGt3R01wZGIyeW8xY2R2aWVEV0YwN0Qyd1Rsa0FMcV9VU29KWDJVYm84R1RZZTBWYnk2MXdCWDBrVFZPcmZUNVJPLVFHbldneUZDMF9MQmRlZzhxVzQzUG1TTk1ETHQ3R1VmdnRqc2ZYTTFPZEpjRVpDRC04OHFBT0p3Nlg2NTBFZWE?oc=5",
    3,
    "12/18 04:09"
+  ],
+  [
+   "'China got high-end US tech': Van Hollen grills Lutnick on Nvidia scandal, chip smuggling - The Economic Times",
+   "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNV25oanYxdm8xcnc0Yk1DOXVpcG1HcHlXZjcyMjIzdzJUTXRablFQVUprQWdicFVRUUlqTUlSYWVSUVgza0JNNk1zRl9OcVhkSV92RGlZOVBJVXUtbEpTX1pobFNmNno2YWtjV0dDQWNhRl8tTm9iVlBueVpVUlY2Yzc0ZVdNWkI4bkVJQjdRX25jSnpBMUtqUVBVRG90Y1lpeHBIWlU1Z042Z0ZxQzVGMHYyODBPLXItSkR1ZlF6ekU4OXNnb2hvbnlfazNWU28yTVp5VmR4LVpxVXFtTHZsOTJNTld0c0VUU1FMLXVpQnBZUG90NjVpeUFIWdIBgAJBVV95cUxPdVNUd2k0UVhhN1ZVZkdJeks4SWsydWRpeEgyMjdSRFF1ZUowZXNhTVltZkdJZmdMUzBoQjIzNTZFek5WNkh4R29oSWdQSkxWNnJRbTl1eEdwelZBeHM2M004OEVRRDRqNzMxTFBmR0luNW5BeHI4THhqV0pIWTdCUGxNUXZCdTNNWHcxWGhCUWZaN1RIZFExdDhQbHdnSDJRZDFkc1ZNYTJ6UGJ2bjI1d0FiMUh1QzRYOGlDcmRkcHFVWG9oS1F1NUNqTXRTaHdJVTNURmNlZDBVY2Z0Nk9HMFVsa1hjdFJKVUdqWHBkdXEtenFsZjktR3pyWldINzNV?oc=5",
+   4,
+   "12/18 04:12"
   ]
  ],
  "avg_fh": null,
