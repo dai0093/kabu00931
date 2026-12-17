@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T05:12+09:00",
+ "at": "2026-12-18T05:15+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -22,11 +22,19 @@
   ],
   [
    "news",
+   "anarticlearguesnvidiasselloffm"
+  ],
+  [
+   "news",
    "watchlawmakersgrillcommercesec"
   ],
   [
    "news",
    "lutnicksaystreasurysecretarywa"
+  ],
+  [
+   "news",
+   "senateblastscommercesecretaryo"
   ],
   [
    "news",
@@ -114,18 +122,6 @@
   ]
  ],
  "night": [
-  [
-   "Lutnick Defends Chip Export Controls During Senate Probe - cwibc.co.id",
-   "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aODNOeUVTMU1PT1VDcHRic0o3Y3NDQXltVmZfelFmdUMxeEhZN2JrUTQ3a1QybU1GUk9hZVlGMVRsMk5mb19iV2xiVlpNNGsyZ3J4cFRjRDRreDJWNGN4aW9JcGY1TVB0cTRn?oc=5",
-   23,
-   "12/18 03:12"
-  ],
-  [
-   "Commerce Secretary Howard Lutnick grilled by Senate over Nvidia AI chip smuggling - cbs19.tv",
-   "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTUdFeldwckxFT3U5UExvaldmRHNsenhRblJFSjUxYVg4OWY1NGJ1RVdoYkllOWxOVEFvYVdLRG80YUJydVFhd1lRWXFzMVBsZWRFUmpQWENNWGFjTWt5TUJvc09oektoejlOVWJab3BvNjE4bHRUb3prRlAzTzFrSlZxMF9JOVdBM1VyY0lRbGFYWGQ3eDBydzB5SXBteTg5ckZZZWIwYWg0MmRiQWN4WThaeVZ5VDIxNlFRMUc3SjZlN192eEROZ2Jacy13S1Ezd3FXUDJVRUZRa2M3cGh6QlJ5Tm5yWmtHb3BsWkh0WG5Pdw?oc=5",
-   2,
-   "12/18 03:28"
-  ],
   [
    "Lutnick: US Controls Make Nvidia Chips Harder to Smuggle - Al Arabiya English",
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVlUaWY0RndIaUVuNWw3akFCdndNSk4wV0ZCMzBiaUowc3dQYldjYkhzVmg1ZkRnM3cxckk4Z2poMkZBNGVTV0p3WGFGWDJ2Zlg0b3oybWtxbTdoTlZ3VVREakNsclZYb05jMFl0MnhPRU9lSHM4Tzl5eGhkajZXQmlURGN1UmRmQnd5WUFsazdYZDhMcTE2MXVOcEprZ2dIa2JLRnhxeFhBcEV20gGyAUFVX3lxTE1pRW4yWV8ya0dBVVdONzhWMF92NGFkZWE3bE5kb1JSa211a200MzI2YXBFSkdUOHhoM2FRd1kzYUpLYk5Ba3hzM0F1UU02cFN2UDh5dXdvbTFSVGZSdENJOU1vSldUZHBOY3JoNEItWTF0Vm1iSWZ0V25kLTBjV2dqZ0E4a0E3dm00dzVmZGdUT2xVbDZtTmwxSHc0TEJlLTF5cEszRy04Q1JyejJETkoyTGc?oc=5",
@@ -233,6 +229,18 @@
    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYzJNcG95STI4TGlJM0xGUWIxT3RTNl9UMVczdTlJLUF6NEcwQ3gtNDdPb29jSEFQU3JaN1dBaVpFSFhYMG82RTlmTkEzMzdVNl92bnVtbVpPZjk5TnRUNHpiVzAwZHlmR0RrR3dhX3RZdzlqUzg0bk9GYW90UGxfcEpDOS1UNUpZQUd1M2FjcTMwb1BkcEtR?oc=5",
    25,
    "12/18 05:12"
+  ],
+  [
+   "Senate blasts Commerce secretary over failures in Nvidia microchip smuggling scandal - Courthouse News",
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclpOTDZJcnBYWEw2Y250bjJodWViVVRjNlJWRzdmT01Eal9rdE5XLW9PWXUwYXNLVkxPTnhmTjdyNTFVdkQxMFRIUVJoQ1NjOTZSNEhydHJHTTRSRWFJdW5rWTJSQTUxaFdjTWk0RG90NEhiWWYwOHh2RTVSbmpSWm9UeUR6WXVJTkljTTAtc1FzNDhjUVhHdzM0TVJMRkMzMkxiRV9wVk1aVWRDQU5NQzVhUXFJT0VEcUcwdFpyN282Zw?oc=5",
+   1,
+   "12/18 05:15"
+  ],
+  [
+   "An article argues Nvidia’s sell-off may offer a buying opportunity, citing revenue growth, strong margins and AI spending. - Pluang",
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTE1abWlxdTJhZWR2MURUdEJjUjIyX1VMbXRsNzJLM3RYaUlKc3BJcVJkOUJBd1pIc2lLakxiR1lYV2pTV0tpSU5CUUdta29rcHBKZnNScWtPOGExVlVOZVZMMVVobmRBbHVnWFNYN1lNU1M4Nm1sSkI5Y1JqMA?oc=5",
+   1,
+   "12/18 05:15"
   ]
  ],
  "avg_fh": null,
