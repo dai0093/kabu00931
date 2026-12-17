@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T07:20+09:00",
+ "at": "2026-12-18T07:23+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -142,6 +142,10 @@
   ],
   [
    "news",
+   "ubscutitsnvidiapricetargetfrom"
+  ],
+  [
+   "news",
    "nvidiascandalalicehuangtobeind"
   ],
   [
@@ -234,12 +238,6 @@
   ]
  ],
  "night": [
-  [
-   "'Look, Smuggling Happens': Trump Commerce Secretary Howard Lutnick Defends His Record on Nvidia Chips Reaching China — and Predicts an Indictment 'Very, Very Soon' - RadarOnline",
-   "https://news.google.com/rss/articles/CBMipwFBVV95cUxORWszOW5paUhVUlZyb3hqcEphellGRmJDU2N2MVJVSTZLc25sWDAxTjdCYUFYZXNHUFJXX2ItSzJrT3AzbmVQNXVsT0tPM1pmNHlzTTUtY3B5QzdWYlpwZ2JOV2w5bzNmLVlGcFQ2M2RqTVhCdGlmUEE4bW11TGR0Q1AtLThqWVlJNVZJaC1aSXVtQUFBOXBmYXZUOUNxYmp5UUdBYWxobw?oc=5",
-   0,
-   "12/18 06:14"
-  ],
   [
    "Wells Fargo Downgrades Micron and Cuts Target to 860 - cwibc.co.id",
    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEUWtZNmwxX1M4VXZBYlZySm1UTG54VkhvR0JGMDBxMk81UktBeVN1bndjV2xGVy1wbURycUhaek9qdW5maWhGZDJ2dmdZV1l2MTc2VmVsRzV6U21MUHA1NHBaR3N5d0pZSXc?oc=5",
@@ -353,6 +351,12 @@
    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KVE9OZVFDdWVYVXhOTzYzcm5fV2NKVFhzdFVuSDlQMDlHQzZsWXJOM0VGSFhaY1JsNGw3UjVvLTlSQkY0ODdvMW5MdnB4RjUxaWhDNWVZVFZGY3AyRXJR?oc=5",
    9,
    "12/18 07:17"
+  ],
+  [
+   "UBS cut its Nvidia price target from $220 to $1... - Pluang",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM2p2YzJPTWRhdnVYdTllU3dTUV9LalRxTXozVWFSTXpCcU5Rcjk0R3QtNTdwUGdxN2hTMnlWMF9HRHVDdl95d3RPS0tDNV9rMGpBR0lIbWxOZFJoeGJWMDU3d2dXOWRZUUlsbTdKSmR4Y2NaSXR3QWVTMkQ1aWRpYnVuQ1U2MzNBY3R0S0VB?oc=5",
+   1,
+   "12/18 07:23"
   ]
  ],
  "avg_fh": null,
