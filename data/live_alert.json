@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T05:30+09:00",
+ "at": "2026-12-18T05:34+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -47,6 +47,10 @@
   [
    "news",
    "retailddr5keepsclimbingdespite"
+  ],
+  [
+   "news",
+   "lutnicksayssmugglednvidiachips"
   ],
   [
    "news",
@@ -123,21 +127,13 @@
   [
    "news",
    "lutnickpredictsindictmentsinnv"
+  ],
+  [
+   "news",
+   "howardlutnickshiftsblamefornvi"
   ]
  ],
  "night": [
-  [
-   "Lutnick draws bipartisan backlash over Nvidia chip smuggling concerns - Scripps News",
-   "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdTR0TUtCYkV1MWRWSklBczA1emFuUDVOODY3ZElFdjR6aFBrTWJjNjhVYkVPU0tUMVV1UFc2bDdla1AzSV8yS3ZMeWhJVFdOY1A5dWFXUE1OaWF3bkx4bm5uS1VBSi1WSWNVM3A3Sy1SX2NFN1Q4OERWMHo3eGZZUHBKT0lNVWNScm1SYnhsYjBwdW5CNXB2cUVWd04wdlRQT3NhUHYtekR5akladXVjOVlyVVZvS3hiMVNISm5WUTdWaDQ3YlN5QkZNT0FDUkE?oc=5",
-   13,
-   "12/18 03:47"
-  ],
-  [
-   "Raskin probes whether DOJ, FBI shielded Nvidia’s Huang in chip-smuggling case - Maryland Daily Record",
-   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeU1POGJYWnJ1U19tV1B2akdfamdlMWhJN1g0X2JGQVZiX3hkbTF0WFpHMjQzRWtBVnFOVkp1Tzk4cFNocml3MDBYaW5FQV9fMHE2TzNYRlIzQUpCNDV1akRIclVtbV95dHB6d21OdlVtNXNjeVgzcllWTEdfbmVMR0MxeExqU2M0cjkzNkR1bHZFRjJ1TE8zc2FVRWdNNF9xOWpzNHF2Qm4?oc=5",
-   3,
-   "12/18 03:56"
-  ],
   [
    "‘Smuggling happens, OK?’ Lutnick faces intense grilling over Nvidia scandal - The Brunswick News",
    "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONm12SjlxWFhXNHFYZm0zTWR2c1VsSUpoVFd2SkpINjVUVG5XcTQ2aVFsOUNKVjV6OWtuSHFlMzJHQllJQTVfVTQ2MFhIWUI4RXVlRmk1TzZPZlNScF9BcEJ0SFNWaTFmWkZpdUducnRSVlJKZ3R3Vl9oRjdjQVUtUmVwTW9iNWQ1RHBLeVZ5NVFHckR3UG40eVBWX3NvcEJFSnBVTTJabUhTdko1TlJ5RWVjUkV3aVRoa0tEUWg5bUJiUW5McFRvdmFZV1V3UlV1ZktVZ20td01tbjdnd2NEbXJSNld1NWtGclduRzJSVGVRRk9zRDlr?oc=5",
@@ -245,6 +241,18 @@
    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CNGFUbE1iNXFVb1p2TkJQcmJTMVRGTDFzUmZfd2gwcVZVR3JpQnBqTzRnaWpvdEMxUlIzdFZhaWtQRTRFNzJVUWw5bUNGNzctVVQ3TVNmRG5yYUU?oc=5",
    1,
    "12/18 05:24"
+  ],
+  [
+   "Howard Lutnick shifts blame for Nvidia chip smuggling scandal in Congressional hearing - USA Today",
+   "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVzZwU3FGcFVfRzA3VElHNDVzVGxZX2QzRGw5SEdYMEFrMF9UV04xc3hGSkVIbzRPZnpCN1pGV2hmWVlGYlM4bHhtdDJIc1pDOU1FUU1faG5zMTl2YW5taGh4LURXdEdxRzduZkVQVFJOVnBKN1B2aEFLclRycWlzWVBlVFpsS1o5cklzQ2l5UkxGUUhxY0xTV3NLMUZjTW9yYVVRYVBzaU4tYmp1U1E0UWJiRVBDNGNDckpvLTFLNFlkYjlLdnp0aE9wd2VWWFhjcWdhd0Uzazc3YlFHYVZzTTV0akt4TnBjdkhzOGtmeWVUdw?oc=5",
+   2,
+   "12/18 05:34"
+  ],
+  [
+   "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China — Commerce Secretary tells senators that chips likely did not go directly from Nvidia to Megaspeed - Tom's Hardware",
+   "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPQ1l0NWlnbzJ1aVFyTzY4QVB5Ymt4UXdTZUZLYWI0WGZxejV6UUpTREE4bHpXdEY4WHdGdm5rcWxXeTRNNC1RX3dZLUZLNEloQnMxUTZlamN0NXdDOVBWR0RVeHJ4UzI4c2pwaHh5NlUxa3BjeUFXMnRfVksydkxUZ1I4UWhsVkRJTGdrMEpzc0NtcHVEMGFISnZzdnpLaWp5eDlwVF8zOHRNejBGY3A2b3BKVTUycF9RSWw1a0NQZndLVWE3bVhzNWhvOWtCYUlUTnhEN2VjTjhKTHBjMVEwY2VkdEw0WldsRTZMUXNsQk1jcng2RGhQWnJPN0JmS0pFa1haWTBsdWFDTzJOQ19rWHFrX1FjckpCdVJoOEJ4aE1Ka2p0NGZTN0l3TWZvbTN1cmxRMVZxWnBYSURha29yVUZ3?oc=5",
+   3,
+   "12/18 05:34"
   ]
  ],
  "avg_fh": null,
