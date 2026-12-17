@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T06:49+09:00",
+ "at": "2026-12-18T06:52+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -162,6 +162,10 @@
   ],
   [
    "news",
+   "smugglinghappenslutnickdefends"
+  ],
+  [
+   "news",
    "wellsfargocutsmicronstockprice"
   ],
   [
@@ -190,12 +194,6 @@
   ]
  ],
  "night": [
-  [
-   "Micron Stock (MU) Faces Wells Fargo Downgrade Ahead of Q1 Earnings; Price Target Slashed to $860 - Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYzJNcG95STI4TGlJM0xGUWIxT3RTNl9UMVczdTlJLUF6NEcwQ3gtNDdPb29jSEFQU3JaN1dBaVpFSFhYMG82RTlmTkEzMzdVNl92bnVtbVpPZjk5TnRUNHpiVzAwZHlmR0RrR3dhX3RZdzlqUzg0bk9GYW90UGxfcEpDOS1UNUpZQUd1M2FjcTMwb1BkcEtR?oc=5",
-   25,
-   "12/18 05:12"
-  ],
   [
    "Senate blasts Commerce secretary over failures in Nvidia microchip smuggling scandal - Courthouse News",
    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclpOTDZJcnBYWEw2Y250bjJodWViVVRjNlJWRzdmT01Eal9rdE5XLW9PWXUwYXNLVkxPTnhmTjdyNTFVdkQxMFRIUVJoQ1NjOTZSNEhydHJHTTRSRWFJdW5rWTJSQTUxaFdjTWk0RG90NEhiWWYwOHh2RTVSbmpSWm9UeUR6WXVJTkljTTAtc1FzNDhjUVhHdzM0TVJMRkMzMkxiRV9wVk1aVWRDQU5NQzVhUXFJT0VEcUcwdFpyN282Zw?oc=5",
@@ -309,6 +307,12 @@
    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUGpnSV9KUWtmVmhHS0JrR2o5VTVkTXlmTWljWXZJQWxoUGFaa19ERFhFWFdXU2YtSmpPVnQ3ZDNVTVpqS3ltYTFDZmdkczJYV05BaTBlYnJ0WDQ4dXppeUxsc05UaVlCTXFxV1Bib2l2bWdYZno1V09MVDFkZGdOUzIwTWZsNVdJN3lCOWVEa2FHWDlqWFpLNkozYWE?oc=5",
    25,
    "12/18 06:49"
+  ],
+  [
+   "'Smuggling happens': Lutnick defends his department's role in Nvidia scandal - CBC",
+   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JejF4Vlh4VU5lSUFxeGZtajVja2VhRHBUS2FQcVVoRnpjQ0tuYmwxQ2JDM2plM0hDWjZobG5BTVFzUGF3Nll6QW5ES3JRYkZjRkVFeUhwSjY?oc=5",
+   3,
+   "12/18 06:52"
   ]
  ],
  "avg_fh": null,
