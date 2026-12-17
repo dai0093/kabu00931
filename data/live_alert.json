@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T17:03+09:00",
+ "at": "2026-12-17T17:06+09:00",
  "date": "2026-12-17",
  "alerts": [
   {
@@ -553,6 +553,10 @@
   ],
   [
    "news",
+   "stresstestinganaibubbleburstap"
+  ],
+  [
+   "news",
    "statedepartmentcablewarnedofin"
   ],
   [
@@ -1070,6 +1074,10 @@
   ],
   [
    "news",
+   "aimorningbrief12bsmugglingcabl"
+  ],
+  [
+   "news",
    "fiveresilientdowjonesstocksfla"
   ],
   [
@@ -1327,6 +1335,18 @@
    "https://news.google.com/rss/articles/CBMiswFBVV95cUxObmI0YkJzMzR6WlRtazVPTkd3YkVnUWZvREduVG1JOE45Y2F0aEN5cDc4Q2RCVWdWZWtGMEUzQmZjVENHaUlWNTE0UjNPVVlKYlFCUUEtOXRZeUdIWmI5SjlCb013YVplWjRFN0JqUmxMSkpSRGtUVWx4dU1mRXRmSV9RUzF4Q0xrUG5VRkk3UE9hZVhIZjJlRjZmY29PSUZMdGVSMWI1SGdsT2JNNXhHbklOcw?oc=5",
    1,
    "12/17 16:38"
+  ],
+  [
+   "Stress-Testing an AI Bubble Burst: Apple Is the Top Pick to Benefit From a Memory Price Crash - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WTVgtUGJhVElIODlMOHZCSlRHOVRQbjg1b1JiSlE0dkJ1UHdtb3p1SDBTVHA5WHJUeDFCSnhMNGFZNEl0Z2NweGthVkdlM1ZqNllIVXJhclkycEgxY3NvcjVic2ZhcW5WY1M0Ykw0bFUxN0tKTlE?oc=5",
+   1,
+   "12/17 17:06"
+  ],
+  [
+   "AI Morning Brief: $1.2B Smuggling Cable; Lutnick Testifies - FourWeekMBA",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGRSaExwdGdVbk80eTI2SDVOdGYydnB6cWZidWlzYXNJemhlNmxUSklTOG5kUGxBa19wQjB5MUVTNmRGOURpYnhZVEQ3R3F4NnhoX0RyM0puZENaM0dZZTRCSEdZRHNjVnZIQUlXeXBiQ19CdmJPODE3S3pfVHBOcmV4Sjd2ZG8?oc=5",
+   3,
+   "12/17 17:06"
   ]
  ],
  "avg_fh": null,
