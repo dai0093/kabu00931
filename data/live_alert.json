@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T03:25+09:00",
+ "at": "2026-12-18T03:28+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -7,6 +7,10 @@
   [
    "news",
    "nvidiasboardtoldtotestifypubli"
+  ],
+  [
+   "news",
+   "commercesecretaryhowardlutnick"
   ],
   [
    "news",
@@ -38,12 +42,6 @@
   ]
  ],
  "night": [
-  [
-   "US diplomats warn of $1.2B NVIDIA chip smuggling to China - NewsBytes",
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVE1GMFlLNEFhTkdaM0VjRFpmT3pHVjJ3d0xlWVVVSUxRWDkzLUZJR0lqRkd3eEQtZWhiZ0xpa0JVUTRHcGdaREozUGJVTkE3TGhZUXFYZXF3eFpESmhuYzZIdkpUZmE1emQ3X3RCekZsNkYxaU1QeTRxWGFCdTVJLVNlUjloeE5HdklHTVlabk9NTVk5U05KaGtoaHBlY2cxTnc?oc=5",
-   6,
-   "12/17 16:16"
-  ],
   [
    "Even as AI Token Prices Fall, Corporate Operating Costs Are Moving in Reverse… Inference Optimization Is Key - BigGo Finance",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wQmt6NXhOQ2Zyb2ZUUHZ5dXJpWENYVTY3UzJLWXZ1VGxMbXFXUExnZEh4cXFRb000anF2UEVxZ2tOSG9EOV8yMm9rU0xPaURHMnpuZ1hFRVFfRllKTVJNbGpjck50eFlaVnk3Zi12bFl0UlE0anc?oc=5",
@@ -157,6 +155,12 @@
    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aODNOeUVTMU1PT1VDcHRic0o3Y3NDQXltVmZfelFmdUMxeEhZN2JrUTQ3a1QybU1GUk9hZVlGMVRsMk5mb19iV2xiVlpNNGsyZ3J4cFRjRDRreDJWNGN4aW9JcGY1TVB0cTRn?oc=5",
    23,
    "12/18 03:12"
+  ],
+  [
+   "Commerce Secretary Howard Lutnick grilled by Senate over Nvidia AI chip smuggling - cbs19.tv",
+   "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTUdFeldwckxFT3U5UExvaldmRHNsenhRblJFSjUxYVg4OWY1NGJ1RVdoYkllOWxOVEFvYVdLRG80YUJydVFhd1lRWXFzMVBsZWRFUmpQWENNWGFjTWt5TUJvc09oektoejlOVWJab3BvNjE4bHRUb3prRlAzTzFrSlZxMF9JOVdBM1VyY0lRbGFYWGQ3eDBydzB5SXBteTg5ckZZZWIwYWg0MmRiQWN4WThaeVZ5VDIxNlFRMUc3SjZlN192eEROZ2Jacy13S1Ezd3FXUDJVRUZRa2M3cGh6QlJ5Tm5yWmtHb3BsWkh0WG5Pdw?oc=5",
+   2,
+   "12/18 03:28"
   ]
  ],
  "avg_fh": null,
