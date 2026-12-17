@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T04:59+09:00",
+ "at": "2026-12-18T05:02+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -86,7 +86,15 @@
   ],
   [
    "news",
+   "lutnicksayshewillrequiretechto"
+  ],
+  [
+   "news",
    "lutnicksuggestsjensenhuangshou"
+  ],
+  [
+   "news",
+   "smugglingtochinaisalwayshappen"
   ],
   [
    "news",
@@ -94,18 +102,6 @@
   ]
  ],
  "night": [
-  [
-   "Senators Seek Nvidia Board Testimony on Alleged AI Chip Smuggling - Unite.AI",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa05NQXdISlJTY2NvUDA4UG9JUjRLek1lbWUzbTh6OGV4eTNfM2NWNFFJUzB2aVY2QXBBdTJkZGUtaXpSeU0yVnNVaVJudmdyZjNUbGZyQTFydnNndFZEaUZUdlhhRkl4cV9tVjdkaUJTM19UWEVzeUlDN05iYjV1ZlBjLWtKd3htMHNoaktTSzE?oc=5",
-   4,
-   "12/18 03:12"
-  ],
-  [
-   "Lutnick suggests Jensen Huang should be investigated over alleged Nvidia chip smuggling - Washington Examiner",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSmdzaWpORUJmdmZNUFJZUnliY25vZFk0eHF5b3FaOFltb19LQk1PVFdkb0t1RWk4UERWV0NFWDRSMjlVaTc0OVRuVFJlYWViNlBBRy1ZUDliM3RaN2FobHdmUF9Jb0F4WnBFTFRnQTRJd2Y3MDZNQ25OdkFPaVhPNXRla1BFSlJIYlpReGNPVEpoMXhRejdmMEtiRks4clNZLWpQVFZha0RTZw?oc=5",
-   29,
-   "12/18 03:12"
-  ],
   [
    "Megaspeed likely involved in smuggling Nvidia chips to China: Lutnick at Senate hearing - Big News Network.com",
    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNX09EYWF3SW5VSEd3ME5FbzVqbWU2XzBUaUEzZW9UZUVjeDlRajVSWlFOX0NzY3dwLXF2bEJXLU9nYkVmMXQ2UUFZal9xQ1pxZS1POGVaczNsQ1Q5dGpmTHVMSXVqR1BYYzJLZGJzVjNfSllhZV9JekhfM1dvQUhBRlpYTTAyQmdyQTFndWxnUlhrWGFWYjFoZTEzLWhOd0U5ZFlLMnRXeWJ0OTlzRmpzQ2h2RmZPUWg0YW1Pb1FvNUlUeGM1dkZ1bHNERmU?oc=5",
@@ -213,6 +209,18 @@
    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWlZJdjJwTkluQXAyZDA4NmdVNUVRRm1Cb2UzX1ZqRTRlZGZON0t2dlFkdXR1LUZ1Z2dCMFNmNFNmNF9jZVRHVURNLUZ5a3dyTHpYRDc0dEt4WVBmeDJJSUZrdEMtUWFmbmRXLUhJWDdPMGo4TllybllEb1FTUzV5YUV1QUVaay0zTGhvUmNRYmo3dGNj?oc=5",
    1,
    "12/18 04:56"
+  ],
+  [
+   "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China - TechCrunch",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ2o3eVlzYU5KY1FpR2VBbnBveU4zQV83STNROTMzVjBrOHQ3STJucDY1Zi1jaUVoZ1N0dXFoNDdGSUIza3MzeGxtWWxVWWJVUDcwdHEweUdaaU4xREZ3SGpsaldtdDVDWEh5QjBBMDZEMEpjdkh6U3JIU1JNek92R2ZDanhrZTNLcjJTbzJIR2lvTDBaMkhNN3hKQkFGZHZMRWNNek1mXzBDOF9XcmJIUXdR?oc=5",
+   6,
+   "12/18 05:02"
+  ],
+  [
+   "‘Smuggling to China is always happening!’: Lummis puts Lutnick under pressure over chip controls - The Economic Times",
+   "https://news.google.com/rss/articles/CBMihAJBVV95cUxNTm5wZHhReDZScl8wM0d5cFhnay1RSmdfQ3FVOFJrekdka3NQLU4xY2xnN2UyUGtYVmxucTJGczFvU1lUTkVDQzhCZWNKUDF5dlJiQXgwLVd3MDFhYWQtMkNCdGV4aXBxOXIzeTZHckxKNlp2cU16V09HLWJuNTBOTjNhSGE1ckdRRFkwR0tGY2dvRlZmTnhyUUpOMjR3aXZDS25ObWg1d3ctazlNbHN6dWkzNTU2VTFkN3dKVUpVbjJKX2UtWi15bjJHanpzWXdnLTVMd0VseXd2ekQzT3dudkJxVUV3RVhOREo4NGxMWHRURk8wS2NjRld5ODZQdnF2YXVfa9IBigJBVV95cUxQdnJiS0Q3NndZbWZVRzhqY3QzUkMxLTNjUC04MnczdHZsYzlQdDdtU0dSaWtHbmV2NTlpaVRWc212OEx6Z3pJbGhTcTFPMUszV0FXcUxuT3NfSHpQYU5uQmREc21XSS1STnZpRGxsak9FZDFjQldNeEh0TVgyUHBDN1hhN0l2YWRhVTlWVlRMUEVnQVhPNkRSVS1seEl6OUV0d0hVSHd5dUhWRS16eDdKSzlXMVg5TFhRTFlldEJza0tmV0E2V0FWalJkdk03c1A3VUNnTlNNWlZMbkVUZlNNRUY4ZFpKSjNXc1VhNGxPdGtyYkJqMC1TWnNMVTJaT0VxSHljb1lrcmNDUQ?oc=5",
+   24,
+   "12/18 05:02"
   ]
  ],
  "avg_fh": null,
