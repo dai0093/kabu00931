@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T04:53+09:00",
+ "at": "2026-12-18T04:56+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -74,6 +74,10 @@
   ],
   [
    "news",
+   "senatorsdrillinonlutnickovernv"
+  ],
+  [
+   "news",
    "nvidiasboardtoldtotestifypubli"
   ],
   [
@@ -90,12 +94,6 @@
   ]
  ],
  "night": [
-  [
-   "Commerce Secretary Lutnick grilled over Nvidia chip smuggling - KVUE",
-   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd21JLWxjTDlvUU5pZ0xBZ2JCcjQwb0pZcHpDbjE3RkVhQVYzODlaZzVkUFV5M09nNjNJSHUyblp4T24yRk5SOVdMV2JodjZxZldORTZPZWtPdTRoVUl2QVhBTGlWYXhpWE1pbEdQSmg2cTVhUkw4OE1LeFdJZk1xQW45THVJUVBQM0lBc2NJd1hyQmkxbHNSbUdvdDRDYTdKQzlQWDEyQ2hZRjNiSTcwaFFONzZINmpCLWw3MEFxU0Q5TFk1YjhoNQ?oc=5",
-   10,
-   "12/18 03:12"
-  ],
   [
    "Senators Seek Nvidia Board Testimony on Alleged AI Chip Smuggling - Unite.AI",
    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa05NQXdISlJTY2NvUDA4UG9JUjRLek1lbWUzbTh6OGV4eTNfM2NWNFFJUzB2aVY2QXBBdTJkZGUtaXpSeU0yVnNVaVJudmdyZjNUbGZyQTFydnNndFZEaUZUdlhhRkl4cV9tVjdkaUJTM19UWEVzeUlDN05iYjV1ZlBjLWtKd3htMHNoaktTSzE?oc=5",
@@ -209,6 +207,12 @@
    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeDZvSHl6ZDNxbEhZejMyOXRKdzBnZHRvSHhSWW13bWtwRTFZN3lTNDR2ZGhuUlAxU1I1Qm1URzB6M0RhbnhXdmVwNWpCUXh6bEdFNWRZZVBFbDViZDVqaTFzbTJlYzJmUkhPSE15eDhfcUtyUnhCTlZnX0ppOXN6Y1BIUVdpTlUyek5JbmpkemRrRER0VHlR?oc=5",
    8,
    "12/18 04:40"
+  ],
+  [
+   "Senators drill in on Lutnick over Nvidia chip smuggling - Roll Call",
+   "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWlZJdjJwTkluQXAyZDA4NmdVNUVRRm1Cb2UzX1ZqRTRlZGZON0t2dlFkdXR1LUZ1Z2dCMFNmNFNmNF9jZVRHVURNLUZ5a3dyTHpYRDc0dEt4WVBmeDJJSUZrdEMtUWFmbmRXLUhJWDdPMGo4TllybllEb1FTUzV5YUV1QUVaay0zTGhvUmNRYmo3dGNj?oc=5",
+   1,
+   "12/18 04:56"
   ]
  ],
  "avg_fh": null,
