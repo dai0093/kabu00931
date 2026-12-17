@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T07:52+09:00",
+ "at": "2026-12-18T07:55+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -47,6 +47,10 @@
   [
    "news",
    "aigrowthmayslowbut2ofdbsfavour"
+  ],
+  [
+   "news",
+   "aiselloffpausesaschipstockslea"
   ],
   [
    "news",
@@ -166,6 +170,10 @@
   ],
   [
    "news",
+   "micronwarnsofdemandpressuresev"
+  ],
+  [
+   "news",
    "commercesecretarylutnickgrille"
   ],
   [
@@ -262,18 +270,6 @@
   ]
  ],
  "night": [
-  [
-   "Lutnick Faces Bipartisan Scrutiny Over AI Chip Export Controls, Enforcement Delays - MeriTalk",
-   "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUU1qLVdRMFVfWFhlVERTRGRxUW1iMUxwU2V1R3E5bmZFUEZxdUZRa284b3dlTGV6S3lZM3dXTlpJUUEyWkk0dndMWmN5MEU4TTZKTzhobTVHcG9HLWVnNHctcDBPcjB0X0ljc1kyUEtqUDk2TFhVNF9GYmFqVFU3dlJoazNJMFczUUZHRF9PbUZGS2lnUjV2NEdFRDlMbnJUQWtOQ0wxbVQ2MW1VNVE4aXJJenNGdzg?oc=5",
-   9,
-   "12/18 06:43"
-  ],
-  [
-   "Micron shares fall despite earnings beat as AI investment ramps up - Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUGpnSV9KUWtmVmhHS0JrR2o5VTVkTXlmTWljWXZJQWxoUGFaa19ERFhFWFdXU2YtSmpPVnQ3ZDNVTVpqS3ltYTFDZmdkczJYV05BaTBlYnJ0WDQ4dXppeUxsc05UaVlCTXFxV1Bib2l2bWdYZno1V09MVDFkZGdOUzIwTWZsNVdJN3lCOWVEa2FHWDlqWFpLNkozYWE?oc=5",
-   25,
-   "12/18 06:49"
-  ],
   [
    "'Smuggling happens': Lutnick defends his department's role in Nvidia scandal - CBC",
    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JejF4Vlh4VU5lSUFxeGZtajVja2VhRHBUS2FQcVVoRnpjQ0tuYmwxQ2JDM2plM0hDWjZobG5BTVFzUGF3Nll6QW5ES3JRYkZjRkVFeUhwSjY?oc=5",
@@ -381,6 +377,18 @@
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ043NnRWUTdDNFFHc1hIQXgxY05sTXEyQzdzNFA3aW1jQVA3cWxHVHhsT1lDNlljeWFMZ3E3UDNvb2xoX3A2cnFKNXdsN0R2VEdCWkN5R21HWVdhelNOS2JwVDROMEkyaExVUXVWalFfUG9SbVQzXzhLTTg2Wi1oWEpVM1hlZDlNaHVIeXVWQXVmTHBFQ3ItUGZSRWdLaHJPUzNTUUM1dmhFT0o3QWc?oc=5",
    3,
    "12/18 07:48"
+  ],
+  [
+   "AI Selloff Pauses as Chip Stocks Lead Rebound; Dow Surges 1,057 Points, Nvidia Jumps Nearly 12% - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE81ZjR0X1lITmQ3UVYxYVo2TDQ3N0ctcWtKQXRNQ0l1UlBVdWFQS25yS2FtMjRzLUJGZ0dQWTczSE9rdzBwUzBzcndSYmZJalVSdEZHTGJtNFJoSVRDNEp2WVNKdlV3SHdPbnlxQ0lOLVVuTHlaWWc?oc=5",
+   25,
+   "12/18 07:55"
+  ],
+  [
+   "Micron warns of demand pressures even as it forecasts revenue above estimates - The Business Times",
+   "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQUluNUs5VngtOExDcTgzOUUwU3pMMHowZXhyYk16YkRRUEdKeEx4QVRVVEQtTUUtOE5MeGFrd1dpX2tDVFNRSnZQblV2ckFVTDEzelBJZS1NT0FWODNTX1BhMXFZeEVqb2dSeV9CNWQxOFMtbThBZHBKUlY1WTNkYlphaGdRLU5XdDFXSkNyNEViYVZhdkpKdDQ1SnpXdlpmeEhFN2hfS0didGxUS1JNZVRHa0lHVWxYNC15TjJkR0txam1vdzdqY2tRaw?oc=5",
+   17,
+   "12/18 07:55"
   ]
  ],
  "avg_fh": null,
