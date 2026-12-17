@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T06:58+09:00",
+ "at": "2026-12-18T07:01+09:00",
  "date": "2026-12-18",
  "alerts": [],
  "stocks": [],
@@ -19,6 +19,10 @@
   [
    "news",
    "chinagothighendustechvanhollen"
+  ],
+  [
+   "news",
+   "micronsharesfell44afterhoursde"
   ],
   [
    "news",
@@ -199,12 +203,6 @@
  ],
  "night": [
   [
-   "An article argues Nvidia’s sell-off may offer a buying opportunity, citing revenue growth, strong margins and AI spending. - Pluang",
-   "https://news.google.com/rss/articles/CBMie0FVX3lxTE1abWlxdTJhZWR2MURUdEJjUjIyX1VMbXRsNzJLM3RYaUlKc3BJcVJkOUJBd1pIc2lLakxiR1lYV2pTV0tpSU5CUUdta29rcHBKZnNScWtPOGExVlVOZVZMMVVobmRBbHVnWFNYN1lNU1M4Nm1sSkI5Y1JqMA?oc=5",
-   1,
-   "12/18 05:15"
-  ],
-  [
    "Pushback and finger-pointing: Inside Lutnick’s hearing on Nvidia chip smuggling - BBC",
    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CNGFUbE1iNXFVb1p2TkJQcmJTMVRGTDFzUmZfd2gwcVZVR3JpQnBqTzRnaWpvdEMxUlIzdFZhaWtQRTRFNzJVUWw5bUNGNzctVVQ3TVNmRG5yYUU?oc=5",
    1,
@@ -317,6 +315,12 @@
    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNclFqaVhRMk1JUVJEeVhQM3FaRGFCeGttS01FcElSNk9oMklwYllRUU9oa3FITUYwWDZrdWwweEk0b2pYOG52cEhNUVBtdnUxQUtfeWNIS3VPTG1BVHd6enA5dmF1UXJZWWdZYWlWeDFIem4tZDYzZmZ3b2RKVHNrTEd3NEIzdTl4QjhGSGplMlc2MWtlaF82VWdaSzB4ZWlHNmxXTWxpc3ZZVVFQSGhIdDZlWmduVUR3eFd1Tkp4dw?oc=5",
    19,
    "12/18 06:55"
+  ],
+  [
+   "Micron shares fell 4.4% after hours despite bea... - Pluang",
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaG1HZjMtbllfalZUVHY4VkUtZGhXTVA3RGlCcUpJeFFQbEZDLWhpbXdnQTJEUHFWX1V6aThERkIxb1FyRUJiY2h3aEVCZldpczc2YzJjbmpUSmEyRi14MmhMcHE2V2dKc2lzcGxKc1JoNlNEbEJ1TW5qdzB1UU1EdlU5NnlFM2lSbjM3c0psd3p1MnkzUjk4X1dfUzNQWHVzQnlJWGh3?oc=5",
+   1,
+   "12/18 07:01"
   ]
  ],
  "avg_fh": null,
