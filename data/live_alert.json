@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T16:03+09:00",
+ "at": "2026-12-18T16:06+09:00",
  "date": "2026-12-18",
  "alerts": [
   {
@@ -534,6 +534,10 @@
   ],
   [
    "news",
+   "japansouthkoreastocksdivergeat"
+  ],
+  [
+   "news",
    "techfuturesfallonmicronafternv"
   ],
   [
@@ -607,6 +611,12 @@
    "https://news.google.com/rss/articles/CBMid0FVX3lxTE94Y0NIOExuejRLdUlSR1JGaWZQN0l1RVlvd0FlWHlDendVcnNwQ21WazhHeDZmNE9palZZblNKVHdIWVpiVGNmUEJoYS1HY1BhMWM3akhoenVOeVZWMzI3ZmJ1SVJtTzRIN3dvT0xta0RXWmlVZWJz?oc=5",
    1,
    "12/18 16:03"
+  ],
+  [
+   "Japan, South Korea Stocks Diverge at Close; Nikkei Closes Up 1.20%, Kospi Down 0.06%; Samsung, SK Hynix Fall - TradingKey",
+   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWmNwQk5fSWVsc0hPRFVvUmp0dkhQcDVWWkVXZzBBbDduUkRlTE9YY2FqNV9BcmxBdmN3NDlOazBhSkJPVHQ2Zlk1NDhlRG1lRXNDLW9uRW8yQ1dJQVZ5eWdJVVZPa2hhd1NNRjVpcXVPeVVXVHJlbDEzY2tfWGhXQmxycjZrZm8yY1dhNVluYWo1cVN5WVd2Q1B3Wk9hOXJnUFJjLUJaa3BXMzhBekNOTmFkeGE3ZldyNGxZWnpLQll6Q3ZrSGJjTFZXUl9paFRCcVRXWU1B?oc=5",
+   1,
+   "12/18 16:06"
   ]
  ],
  "avg_fh": null,
