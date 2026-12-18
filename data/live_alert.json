@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T07:11+09:00",
+ "at": "2026-12-19T07:14+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -110,6 +110,14 @@
   ],
   [
    "news",
+   "stockmarkettodaydec18micronsto"
+  ],
+  [
+   "news",
+   "ultrafastsamsung9100pro2tbpcie"
+  ],
+  [
+   "news",
    "wallstreetcutsmicronpricetarge"
   ],
   [
@@ -146,18 +154,6 @@
   ]
  ],
  "night": [
-  [
-   "SanDisk shares fell 7.6% after Micron warned ex... - Pluang",
-   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNF9fdEZDalZYNEdsc25HdXdzaDJZSFRzQjhNTGxUdktINmxldV9JQTdHSUhzYnB4T25LX1ZPZjY2U1BzYUVVZUVtSHM4SjE4NnYxM0k1c3FrMEpyY0pZZWFSSWFpVlNPSlZmd3V0ZzJ4SDdnd21uVmpRMjk2bmRPMm5NMEtaVGU5LUVN?oc=5",
-   1,
-   "12/19 03:45"
-  ],
-  [
-   "Raskin Launches Inquiry Into Whether DOJ, FBI Protected NVIDIA CEO in Chip-Smuggling Probe - Security Boulevard",
-   "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdGlvSzRjWkg4bnFUVElSTVBSZ0xSLVd1aERydEdwMG5adWJyNndKOXBFSTZhR2xXTWItbEhBR195bkc0cThGTzdkQXU2QkRjY2dfOFdJY1hWTW01ODNJNjRHbVN3bWtCdVE2dHpzTThTMVhnWl9ac1lSRnRWaEZSdnVFRjNLRVI3SFZyXzViMUhGUFBNWjFQMEp4UkxYOG95QVQ2Rk13SkFGUWlSWVNuc1pHZ3l6UVlEUUJjSWhUdXZPRGpZSkt3?oc=5",
-   2,
-   "12/19 03:48"
-  ],
   [
    "DOJ tried to question Commerce official on role in Nvidia chip smuggling probe - Virginia Business",
    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzlZaUZrZDZLOHBFV1p2ZGc0UmkwVVhXanRaanNqdTBQVHN5Tl9GN2ZtTm5NeGxtYVdMX2R5OGMwdzFTUXFMcnFJM29XblVQM28tWlI5WTlyd1BRMV9pSFFzRVp4RXU3V1lRb0RhM1VweFV2LXItejF5Tm80TTI5TExvdk9Za0p1cUR2Z3RCRlRrVmxnTVE?oc=5",
@@ -265,6 +261,18 @@
    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOejRvWUFxNlVRY05qU0YtdndIZDBCNFQtaTlwa2xTd3ZEcmRPRWpGZkJYVVRqc0VHOGtrZFlHWDlzSW1kV3FsbVdyamdESUoxampjajYzbVVuVmRVa1NlLVc2bmp6VVREQ3FjZGlzSnNvY0o2bGE0LVVSNkprRWpzSQ?oc=5",
    5,
    "12/19 07:05"
+  ],
+  [
+   "Ultra fast Samsung 9100 PRO 2TB PCIe 5.0 SSD gets Amazon Christmas deal that shaves a huge 45% off recent peak prices - PC Guide",
+   "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOamh5ZFdzZmhadkowbDhQbEZDQmh6a0o5WkR3elZHOU9kZW45OEtXUXVUM19GUjR0NEhkWHNXcDdpMHVURmJsRU9LYzgzNE5LamR3MV94alAtV09iQWlOa0x3U0N5NmV3ZzJTUkU3LTVLbWZIazlyMkJwXzV6ckdDLVNMNUdPS3pKSUN6SnlIRW1EQkgxXzZja3J4ZGFOaEU0Y2dIeW85ODZlMVhfdWNzVHVvaUcwLXh3QmJzdmRkMEpkMjBGWFVBbUVTcU5MV0pwdUZHSTZBN0R5ck1lQ3VYdg?oc=5",
+   5,
+   "12/19 07:14"
+  ],
+  [
+   "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results - Nasdaq",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNnlWb2VVVHprTm91UVVOZUJnWUxvemJyeFgzb25VU012QlNLa0ZtUmtfX2FGNENPUVR0RVMtRnlIa2M2MUxacXZVYk1zUGZpaWFGZnJ2QjRFYjBlbXF5MDlnVkRHbC1xaXJYamJ3R1hmcGdVX2YyWjZmeDl1VUREY1FvbmRfME1jM01iZUxNSlQydVRERk1FUDExZmhpbmF5OTBtUVJJaGIyVkg4bVQ4eXRseWg4QQ?oc=5",
+   8,
+   "12/19 07:14"
   ]
  ],
  "avg_fh": null,
