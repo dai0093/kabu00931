@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T05:44+09:00",
+ "at": "2026-12-19T05:47+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -19,6 +19,10 @@
   [
    "news",
    "chinacancrushoureconomymorenow"
+  ],
+  [
+   "news",
+   "exclusivedojtriedtoquestioncom"
   ],
   [
    "news",
@@ -110,12 +114,6 @@
   ]
  ],
  "night": [
-  [
-   "Tom Lee Says Wall Street’s Buyer Strike Is ‘Largely Over’ As Chip Stocks Post Best 2-Day Rally In 24 Years — Warns Against Playing Defense - Stocktwits",
-   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ2hWanV4ZHR6NmRfN3ZOVTg2LTR0bGE0QkdZbDRsWF9GY1psX3dEbVdudHJKUzVVWFNsRnF1YW85R2pxc0s1dVJZSjFRWTgySzdMRDBaNzhWbVlmTWdIVnVnU0tKcG1pM1QwU0l6d25VQjh5YndXOUo2dVN6d2tvTkQxSk5ONzB6WjR3Y0pfdTZRYnZUMVU5R2J1bkZXM0NWUkpqZGxaN0xYb0c4QzdtQUhYRnhvNWkxNTh6NU40dDdyVjAyd0xVVnNSLWtUQTU1d3lv?oc=5",
-   22,
-   "12/19 03:01"
-  ],
   [
    "Micron’s $800 Billion Fantasy: Apple Deal And Q1 Earnings Won't Stop The Plunge (MU) - Seeking Alpha",
    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMGdXdWMtNlFCMl9sNk5LNmRmMnMxT1NVRTd0UDMzeWhFX1hndURud01FMndpS01QR2xSZHBxOWVrSldIWE94bmx4OE9TOEZFcXd0YU1CM3hsWVp3bDhIVGFrTXNPdTJ5OXZIVnhSX29rbnVwRng1cklGQ3VXenRWUnQ3R3hBcDhtOGxnZFItX1l6Wjk3OHJJRVM2ZXh2U05tZzNlbTRCQVZTVVRpUU5Pbg?oc=5",
@@ -229,6 +227,12 @@
    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OaC1sWXVpS3JFZWFsZ1QwN0NkakRMSVEyYlFBMDBQUDVvc2tMMF9YSTZ5dWhIMTRYbHlRaU5rMkZUekNCemo1SGtVRVpRLXl4Y3dBcm5TSFh1R1NfUXVzbXZQb1Y?oc=5",
    12,
    "12/19 05:25"
+  ],
+  [
+   "Exclusive-DOJ tried to question Commerce official on role in Nvidia chip smuggling probe - Yahoo",
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGVwMEdmYWU1WUhjWHlfR2g5UkFkWUF2Zk1xUFRXbjBSRnFsaDVwakpFUHFYdDhib1dLSTVGbzZuVWduT00yNE1vY2lqT056aW1FNVBhaFUxMTBETVU0Tm85amxwbmMyNkxlVGF6c1RRTGpOMHJBU2hOclhybzBzQ1dIWEVSNzROUkNvcE5OQ1d6bDEyazk0?oc=5",
+   5,
+   "12/19 05:47"
   ]
  ],
  "avg_fh": null,
