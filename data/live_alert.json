@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T08:55+09:00",
+ "at": "2026-12-18T10:53+09:00",
  "date": "2026-12-18",
  "alerts": [
   {
@@ -22,103 +22,70 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Micron (MU) stock falls 8% despite record Q1 2027 earnings: Wall Street’s 2027 forecasts - Beinsure（3分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "10:53",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Opinion | Wars, debt, inflation, the AI bubble. It could all come to a head in 2027 - South China Morning Post（23分前）\n・キオクシア---売り先行、マイクロンが決算発表後に時間外で下落(フィスコ) - Yahoo!ファイナンス（15分前）\n・キオクシア---売り先行、マイクロンが決算発表後に時間外で下落 執筆 Fisco - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース（15分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
- "stocks": [],
+ "stocks": [
+  {
+   "n": "アドバンテスト",
+   "px": 29205.0,
+   "fh": -2.3,
+   "fp": 4.7,
+   "hi_t": "10:10"
+  },
+  {
+   "n": "キオクシア",
+   "px": 9475.0,
+   "fh": -3.3,
+   "fp": -2.9,
+   "hi_t": "10:00"
+  },
+  {
+   "n": "イビデン",
+   "px": 6054.0,
+   "fh": -3.2,
+   "fp": 2.2,
+   "hi_t": "09:30"
+  },
+  {
+   "n": "フジクラ",
+   "px": 2449.5,
+   "fh": -2.6,
+   "fp": 2.2,
+   "hi_t": "09:15"
+  },
+  {
+   "n": "東京エレクトロン",
+   "px": 8656.0,
+   "fh": -2.3,
+   "fp": 0.8,
+   "hi_t": "09:55"
+  },
+  {
+   "n": "ソフトバンクG",
+   "px": 4222.0,
+   "fh": -2.3,
+   "fp": 1.1,
+   "hi_t": "09:55"
+  },
+  {
+   "n": "半導体ETF",
+   "px": 3241.0,
+   "fh": -1.9,
+   "fp": 1.4,
+   "hi_t": "09:40"
+  }
+ ],
  "keys": [
   [
    "news",
-   "alphabetstockreboundsasgeminil"
-  ],
-  [
-   "news",
-   "lutnickuscontrolsmakenvidiachi"
-  ],
-  [
-   "newspush",
-   "2026-12-18",
-   1797548487.1755538
-  ],
-  [
-   "news",
-   "looksmugglinghappenstrumpcomme"
-  ],
-  [
-   "news",
-   "micronfacesstockpressureaswell"
-  ],
-  [
-   "news",
-   "smartphoneshipmentstofallbelow"
-  ],
-  [
-   "news",
-   "howardlutnickgivesheatedsenate"
-  ],
-  [
-   "news",
-   "chinagothighendustechvanhollen"
-  ],
-  [
-   "news",
-   "micronsharesfell44afterhoursde"
-  ],
-  [
-   "news",
-   "lutnickdefendschipexportcontro"
-  ],
-  [
-   "news",
-   "consumerexternalssdpricesplung"
-  ],
-  [
-   "news",
-   "flashmemorypricedroptricklesto"
-  ],
-  [
-   "news",
-   "micronstockmufaceswellsfargodo"
-  ],
-  [
-   "news",
-   "aigrowthmayslowbut2ofdbsfavour"
-  ],
-  [
-   "news",
-   "aiselloffpausesaschipstockslea"
-  ],
-  [
-   "news",
-   "techfuturesfallonmicronafternv"
-  ],
-  [
-   "news",
-   "ddr5spotpricesfalldramcontract"
-  ],
-  [
-   "news",
-   "micronstockfalls5despiterecord"
-  ],
-  [
-   "newspush",
-   "2026-12-18",
-   1797550385.073937
-  ],
-  [
-   "news",
-   "lutnickfacescallstoquitasherej"
-  ],
-  [
-   "news",
-   "sandisksharesgainasmemorystock"
-  ],
-  [
-   "news",
-   "watchlawmakersgrillcommercesec"
-  ],
-  [
-   "news",
-   "lutnicksaystreasurysecretarywa"
+   "howardlutnickshiftsblamefornvi"
   ],
   [
    "news",
@@ -126,119 +93,20 @@
   ],
   [
    "news",
-   "micronstockfallsdespitestronge"
+   "aibondboommayhitpeaknextyearsa"
   ],
   [
    "news",
-   "megaspeedlikelyinvolvedinsmugg"
+   "ubscutsnvidiapricetargetto170a"
+  ],
+  [
+   "newspush",
+   "2026-12-18",
+   1797558813.6079168
   ],
   [
    "news",
-   "raskinprobeswhetherdojfbishiel"
-  ],
-  [
-   "news",
-   "smugglinghappensoklutnickfaces"
-  ],
-  [
-   "news",
-   "nvidiabossjensenhuangadmitshav"
-  ],
-  [
-   "news",
-   "hedgefundshortparticipationins"
-  ],
-  [
-   "news",
-   "senatorsdrillinonlutnickovernv"
-  ],
-  [
-   "news",
-   "analystdowngradesresetvaluatio"
-  ],
-  [
-   "news",
-   "lutnickblamesbessentovernvidia"
-  ],
-  [
-   "news",
-   "smugglingtochinaisalwayshappen"
-  ],
-  [
-   "news",
-   "lutnickpredictsindictmentsinnv"
-  ],
-  [
-   "news",
-   "howardlutnickshiftsblamefornvi"
-  ],
-  [
-   "news",
-   "senatorsseeknvidiaboardtestimo"
-  ],
-  [
-   "news",
-   "lutnickdeflectsresponsibilityf"
-  ],
-  [
-   "news",
-   "anarticlearguesnvidiasselloffm"
-  ],
-  [
-   "news",
-   "lutnickdefendsnvidiachiefamidc"
-  ],
-  [
-   "news",
-   "megaspeedlikelysmugglednvidiac"
-  ],
-  [
-   "news",
-   "micronmustockfalls8despitereco"
-  ],
-  [
-   "news",
-   "sonyceosaysps5isdoingverywelld"
-  ],
-  [
-   "news",
-   "ubscutitsnvidiapricetargetfrom"
-  ],
-  [
-   "news",
-   "whatsmartpeoplearesayingabouth"
-  ],
-  [
-   "news",
-   "nvidiascandalalicehuangtobeind"
-  ],
-  [
-   "news",
-   "寄前板状況注文ランキング買いトップキオクシア売りトップ日経ｄ"
-  ],
-  [
-   "news",
-   "micronsharesfalldespiteearning"
-  ],
-  [
-   "news",
-   "micronwarnsofdemandpressuresev"
-  ],
-  [
-   "news",
-   "commercesecretarylutnickgrille"
-  ],
-  [
-   "news",
-   "commercesecretaryfacessenatequ"
-  ],
-  [
-   "news",
-   "nvidiasboardtoldtotestifypubli"
-  ],
-  [
-   "news",
-   "commercesecretaryhowardlutnick"
+   "wellsfargocutsmicronstockprice"
   ],
   [
    "news",
@@ -246,15 +114,79 @@
   ],
   [
    "news",
-   "micronearningsrecord636bnreven"
+   "looksmugglinghappenstrumpcomme"
   ],
   [
    "news",
-   "pushbackandfingerpointinginsid"
+   "lutnicksayshewillrequiretechto"
   ],
   [
    "news",
-   "sndkstocksandiskrises6despitew"
+   "smugglinghappenslutnickthrowsu"
+  ],
+  [
+   "news",
+   "aiselloffpausesaschipstockslea"
+  ],
+  [
+   "news",
+   "ubscutitsnvidiapricetargetfrom"
+  ],
+  [
+   "news",
+   "micronmustockfalls8despitereco"
+  ],
+  [
+   "news",
+   "commercesecretaryhowardlutnick"
+  ],
+  [
+   "news",
+   "lutnickdefendsnvidiachiefamidc"
+  ],
+  [
+   "news",
+   "lutnickpredictsindictmentsinnv"
+  ],
+  [
+   "news",
+   "lutnickdeflectsresponsibilityf"
+  ],
+  [
+   "news",
+   "ddr5spotpricesfalldramcontract"
+  ],
+  [
+   "news",
+   "hedgefundshortparticipationins"
+  ],
+  [
+   "news",
+   "howardlutnickdeflectsblameinnv"
+  ],
+  [
+   "news",
+   "analystdowngradesresetvaluatio"
+  ],
+  [
+   "news",
+   "lutnickdrawsbipartisanbacklash"
+  ],
+  [
+   "news",
+   "anarticlearguesnvidiasselloffm"
+  ],
+  [
+   "news",
+   "watchlawmakersgrillcommercesec"
+  ],
+  [
+   "news",
+   "megaspeedlikelyinvolvedinsmugg"
+  ],
+  [
+   "news",
+   "megaspeedlikelysmugglednvidiac"
   ],
   [
    "news",
@@ -262,7 +194,11 @@
   ],
   [
    "news",
-   "ronnyjacksonraisesalarmsovernv"
+   "broadcomsoars14inaweekona100gr"
+  ],
+  [
+   "news",
+   "smugglinghappenslutnickdefends"
   ],
   [
    "news",
@@ -274,23 +210,51 @@
   ],
   [
    "news",
-   "mustockdrops5afterhoursmicronp"
+   "lutnickdefendschipexportcontro"
   ],
   [
    "news",
-   "lutnicksayssmugglednvidiachips"
+   "sandisksharesgainasmemorystock"
   ],
   [
    "news",
-   "retailddr5keepsclimbingdespite"
+   "whatsmartpeoplearesayingabouth"
   ],
   [
    "news",
-   "ubscutsnvidiapricetargetto170a"
+   "commercesecretaryfacessenatequ"
   ],
   [
    "news",
-   "smugglinghappenslutnickdefends"
+   "consumerexternalssdpricesplung"
+  ],
+  [
+   "news",
+   "aigrowthmayslowbut2ofdbsfavour"
+  ],
+  [
+   "news",
+   "smugglinghappensoklutnickfaces"
+  ],
+  [
+   "news",
+   "micronstockfallsdespitestronge"
+  ],
+  [
+   "news",
+   "commercesecretarylutnickgrille"
+  ],
+  [
+   "news",
+   "smartphoneshipmentstofallbelow"
+  ],
+  [
+   "news",
+   "lutnicksaystreasurysecretarywa"
+  ],
+  [
+   "news",
+   "nvidiascandalalicehuangtobeind"
   ],
   [
    "news",
@@ -298,7 +262,43 @@
   ],
   [
    "news",
-   "wellsfargocutsmicronstockprice"
+   "キオクシア売り先行マイクロンが決算発表後に時間外で下落執筆f"
+  ],
+  [
+   "news",
+   "lutnickfacescallstoquitasherej"
+  ],
+  [
+   "news",
+   "micronearningsrecord636bnreven"
+  ],
+  [
+   "news",
+   "nvidiabossjensenhuangadmitshav"
+  ],
+  [
+   "news",
+   "micronwarnsofdemandpressuresev"
+  ],
+  [
+   "news",
+   "micronfacesstockpressureaswell"
+  ],
+  [
+   "news",
+   "lutnickuscontrolsmakenvidiachi"
+  ],
+  [
+   "news",
+   "retailddr5keepsclimbingdespite"
+  ],
+  [
+   "news",
+   "lutnickblamesbessentovernvidia"
+  ],
+  [
+   "news",
+   "senatorsseeknvidiaboardtestimo"
   ],
   [
    "news",
@@ -306,19 +306,19 @@
   ],
   [
    "news",
-   "lutnickdrawsbipartisanbacklash"
+   "寄前板状況注文ランキング買いトップキオクシア売りトップ日経ｄ"
   ],
   [
    "news",
-   "aibondboommayhitpeaknextyearsa"
+   "キオクシア売り先行マイクロンが決算発表後に時間外で下落フィス"
   ],
   [
    "news",
-   "smugglinghappenslutnickthrowsu"
+   "micronstockmufaceswellsfargodo"
   ],
   [
    "news",
-   "broadcomsoars14inaweekona100gr"
+   "sndkstocksandiskrises6despitew"
   ],
   [
    "news",
@@ -326,14 +326,88 @@
   ],
   [
    "news",
-   "howardlutnickdeflectsblameinnv"
+   "smugglingtochinaisalwayshappen"
   ],
   [
    "news",
-   "lutnicksayshewillrequiretechto"
+   "sonyceosaysps5isdoingverywelld"
+  ],
+  [
+   "news",
+   "pushbackandfingerpointinginsid"
+  ],
+  [
+   "news",
+   "ronnyjacksonraisesalarmsovernv"
+  ],
+  [
+   "news",
+   "lutnicksayssmugglednvidiachips"
+  ],
+  [
+   "news",
+   "flashmemorypricedroptricklesto"
+  ],
+  [
+   "news",
+   "micronsharesfalldespiteearning"
+  ],
+  [
+   "news",
+   "opinionwarsdebtinflationtheaib"
+  ],
+  [
+   "news",
+   "chinagothighendustechvanhollen"
+  ],
+  [
+   "newspush",
+   "2026-12-18",
+   1797550385.073937
+  ],
+  [
+   "news",
+   "alphabetstockreboundsasgeminil"
+  ],
+  [
+   "news",
+   "micronsharesfell44afterhoursde"
+  ],
+  [
+   "news",
+   "howardlutnickgivesheatedsenate"
+  ],
+  [
+   "news",
+   "raskinprobeswhetherdojfbishiel"
+  ],
+  [
+   "newspush",
+   "2026-12-18",
+   1797548487.1755538
+  ],
+  [
+   "news",
+   "senatorsdrillinonlutnickovernv"
+  ],
+  [
+   "news",
+   "techfuturesfallonmicronafternv"
+  ],
+  [
+   "news",
+   "nvidiasboardtoldtotestifypubli"
+  ],
+  [
+   "news",
+   "mustockdrops5afterhoursmicronp"
+  ],
+  [
+   "news",
+   "micronstockfalls5despiterecord"
   ]
  ],
  "night": [],
- "avg_fh": null,
- "avg_fp": null
+ "avg_fh": -2.6,
+ "avg_fp": 1.4
 }
