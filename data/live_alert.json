@@ -1,20 +1,24 @@
 {
- "at": "2026-12-19T03:14+09:00",
+ "at": "2026-12-19T03:17+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
  "keys": [
   [
    "news",
-   "nvidiareportedlyputsfinishingt"
-  ],
-  [
-   "news",
    "米ナスダック総合指数が038安で始まるメモリー半導体セクター"
   ],
   [
    "news",
-   "lutnickpointsfingersintensifie"
+   "microns800billionfantasyappled"
+  ],
+  [
+   "news",
+   "nvidiareportedlyputsfinishingt"
+  ],
+  [
+   "news",
+   "newchineseandkoreanfabswouldbe"
   ],
   [
    "news",
@@ -26,7 +30,7 @@
   ],
   [
    "news",
-   "nvidiahasreboundednearly17inth"
+   "lutnickpointsfingersintensifie"
   ],
   [
    "news",
@@ -34,7 +38,7 @@
   ],
   [
    "news",
-   "microns800billionfantasyappled"
+   "nvidiahasreboundednearly17inth"
   ],
   [
    "news",
@@ -42,12 +46,6 @@
   ]
  ],
  "night": [
-  [
-   "Micron’s Memory Supply Warning Spoils Investors’ Buoyant Mood - Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0xoY0Q5cXRneDVjYXp4dmhiZ0JvMHdSVlpxQkF5eVNEaUtsQ3VZNXYtN29YdndaZ0hsaEV0aXl6cEt6b2ZEZ2ZvblR4Q2NZR1BCanpyeVdjYzEyb2ZDWkdvZXVOS202ckhsTjhCVWtBNF9QSVRoWEdMeVA5VWVRZ09wRTg3UmZMU2lCZ3Vkdm04Wm1yRlloTDhBaG1ZSUJ1SEhkRGx6Z3VZb0ZnY0lrTnJXU0M?oc=5",
-   2,
-   "12/18 15:34"
-  ],
   [
    "Stock markets: Asia rises on the back of the Nvidia and AI boom. Oil prices fall - Il Sole 24 ORE",
    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM3lkQ3BCOEs0bUJjQkpfUmZlUWFyLVJVbkszSk9IMTlhT2FwMzNVQVZ2VzdXUUFCZmxpSFdoNVJleWFiVU8yTF9fSExiTTBXYTFQekNhdTZQNjlndDB0UjdwamN2VElkUHRDMzR2TjhRS2ZWYmdKT3R4SWdGaElfLUo2U2ExMWVndUJNYXMxM1VpVkhDVUhWQ1hYUEMzX2RBQWgzRE13LWhZcXBMTGMwXzlSWHYzLVRjcHc?oc=5",
@@ -161,6 +159,12 @@
    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcEpxTWVfMTFfUFpmY2tKeDZxcjFNeHRtU08wT0FXSkZaQ3VJVWppdF9oWmJSZEdaSEo0bzBBZjEwUU9raW9wN3Q5blQ5RVZ2a3QxUHZfYnNGbENQRzJET3VtMjRTNmVZRHJIME0xMU5VY1FGMFE3aXhmbmp3SVNqVkZCaVpncFFYdjlxMTJrNy1waWtVX3ltOVpBcG5fX2tl?oc=5",
    1,
    "12/19 03:04"
+  ],
+  [
+   "New Chinese and Korean Fabs Would Be “a Recipe for Price Declines.” Micron’s CEO Sees No Catch-Up. Who’s Right? - TIKR.com",
+   "https://news.google.com/rss/articles/CBMigAJBVV95cUxOMVpSdi1SN0tZVEp6a1ZDUzJLOXRjSm9pR29nakRuLUlQNXB6U3Q3U181WGNTY2RxRWZzOVZYRXRNNTJuT00yUENJYjRTLVM0U1p1VUY4UWc3dmNnWEtzeHptRE5BT2pvdnVKVzhxVHlNbE5HOEFDOXFoTXNzSFR2LTA1UDBnUmE2Z0FLc2gzUDlOS0trcUJoU1JOcGcyWE1mNlVuekJUVkJ5OTVEbWlzWHRmcHNwdDNGT2p3aWZfQ0EzbURhRzdabGhYeHZVREVpeTZZZ2ZFbHktbjhFSDlaWXAwLUQ4Z0U2ZEs1TEZxNHRzY1BWZUFnWTBCNkVtblh2?oc=5",
+   1,
+   "12/19 03:17"
   ]
  ],
  "avg_fh": null,
