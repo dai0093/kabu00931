@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T06:15+09:00",
+ "at": "2026-12-19T06:18+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -114,6 +114,10 @@
   ],
   [
    "news",
+   "anthropicsspendingdatadivergea"
+  ],
+  [
+   "news",
    "nvidiascandalalicehuangtobeind"
   ],
   [
@@ -122,12 +126,6 @@
   ]
  ],
  "night": [
-  [
-   "New Chinese and Korean Fabs Would Be “a Recipe for Price Declines.” Micron’s CEO Sees No Catch-Up. Who’s Right? - TIKR.com",
-   "https://news.google.com/rss/articles/CBMigAJBVV95cUxOMVpSdi1SN0tZVEp6a1ZDUzJLOXRjSm9pR29nakRuLUlQNXB6U3Q3U181WGNTY2RxRWZzOVZYRXRNNTJuT00yUENJYjRTLVM0U1p1VUY4UWc3dmNnWEtzeHptRE5BT2pvdnVKVzhxVHlNbE5HOEFDOXFoTXNzSFR2LTA1UDBnUmE2Z0FLc2gzUDlOS0trcUJoU1JOcGcyWE1mNlVuekJUVkJ5OTVEbWlzWHRmcHNwdDNGT2p3aWZfQ0EzbURhRzdabGhYeHZVREVpeTZZZ2ZFbHktbjhFSDlaWXAwLUQ4Z0U2ZEs1TEZxNHRzY1BWZUFnWTBCNkVtblh2?oc=5",
-   1,
-   "12/19 03:17"
-  ],
   [
    "Lutnick says treasury secretary ‘was wrong’ about chip firm accused of smuggling to China - Heartlander News",
    "https://news.google.com/rss/articles/CBMitwFBVV95cUxONl9vQTk3aHVsN3dMUWp3U0QwbHI2ay1Bb201NDhmRmxoc1FUSFBkdlF4V1FabTh0bUZfLTFDX3N4MWloeTJKSksyWHhmdzRuNUVFQXVVelBaUW1lblgtVE5ON3kwZG9YWmhBVkt6MFZTb2FRMUxmMkpjSE93d1RrdTg1azVEd3RPams1TWtqbDJ5WkV0RlFBZGdJbFo2dEtKRHc0RlFMZzhqVm1hVkF3MlJUS2ZEYUE?oc=5",
@@ -241,6 +239,12 @@
    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc19YWWZRbldaX3hGRzZ0N2hpR2JuZFdXU3RnVWNEUG1JWGZTWmRSUlNmcHZpcmIyQzdYbGc2b0tSTzlvNzBFdENOY0JvWUp1NS1HeWkyMF9fVzF1ZGVHY3pLc2tYaVVnLTdVTmxab0JtSVpvYll6RkdXRzY2S2huek05Wlp6aHBRU015NTRhY2tlMlNZUm5KMENZUVlWZ1dKbVE?oc=5",
    3,
    "12/19 06:15"
+  ],
+  [
+   "Anthropic's Spending Data Diverge as Model Delays Cloud Revenue Outlook - AD HOC NEWS",
+   "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWFhXeWZrQzR0RjBGcUpZVkNUbEg1NGZ1b1dELWZSRGNmRThrVVZVTkk1Z2lFbmVkVlgtcmRjRXk3R1BDN0xIUXE3eGJiWnVvX2U2VXhmdU9IQTFFUV9BdXBJWE5CRUdXbGNoZllJcERhdkVOYUZoeF9WUTVlaUpmUFk3MXNuUU5iQXp0cFdJMnBFWjFqdFFJRDZ3TVRQMDloTVh0SnZSRVJzOHYyQ3R0XzBJSm5fbnFtdVNxZ2Zqd1Etcjh0SnBoeGNpb2VfR05rc0pKekFyMWViTnc?oc=5",
+   5,
+   "12/19 06:18"
   ]
  ],
  "avg_fh": null,
