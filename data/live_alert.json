@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T07:01+09:00",
+ "at": "2026-12-19T07:05+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -59,6 +59,10 @@
   [
    "news",
    "dojtriedtoquestioncommerceoffi"
+  ],
+  [
+   "news",
+   "aispendingisslowingsolukeisloo"
   ],
   [
    "news",
@@ -142,12 +146,6 @@
   ]
  ],
  "night": [
-  [
-   "Wells Fargo Cuts Micron Price Target to $540 on Peak Cycle Fears - GuruFocus",
-   "https://news.google.com/rss/articles/CBMisgJBVV95cUxPend3cWdySTFwSHUxNEo5YURYN1FuUjFqUUJyODR5MFNkY3dfeUxpal9rbXpLX2FvcjNScm9XNnpSNGxKU0lkbE5SUUhiMVgzM2VOd19QdWhIejJZRzFZaTlMcXphT2tPWjdqWlFmV1ZGWS1ZV3FLVW1vSjhCU2dfZFQ4NGQ2UlFBQUVDRm1pc1FLNVVMd3pkenZVUGhyUUFEaEpBcTMxMDhpY3VkY1JJVXVPTUwwME5PWWpIclBPcVQ1T05oSmF3M0JYS2xEbFdndFhEYm1hSkIyQndsSnhkVW9hbXFzbVR2Zk03X1VBRzVuLWgzWGVsRG1fWE1RbnRnQ095VmR1TzEwN1ZJeXM1TW1BVUlxSmcwVDJHcF82RzZtTWduVndlZlJONmJwUlRRd2c?oc=5",
-   0,
-   "12/19 03:42"
-  ],
   [
    "SanDisk shares fell 7.6% after Micron warned ex... - Pluang",
    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNF9fdEZDalZYNEdsc25HdXdzaDJZSFRzQjhNTGxUdktINmxldV9JQTdHSUhzYnB4T25LX1ZPZjY2U1BzYUVVZUVtSHM4SjE4NnYxM0k1c3FrMEpyY0pZZWFSSWFpVlNPSlZmd3V0ZzJ4SDdnd21uVmpRMjk2bmRPMm5NMEtaVGU5LUVN?oc=5",
@@ -261,6 +259,12 @@
    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9mLTlmX09jSjRZNGlIenJZMEVTTWJzY2dKUVNBc05TZm1UUFF2TWNDdXhFQ3R4V1lHd21N?oc=5",
    0,
    "12/19 06:46"
+  ],
+  [
+   "AI Spending Is Slowing, So Luke Is Looking Here - InvestorPlace",
+   "https://news.google.com/rss/articles/CBMigAFBVV95cUxOejRvWUFxNlVRY05qU0YtdndIZDBCNFQtaTlwa2xTd3ZEcmRPRWpGZkJYVVRqc0VHOGtrZFlHWDlzSW1kV3FsbVdyamdESUoxampjajYzbVVuVmRVa1NlLVc2bmp6VVREQ3FjZGlzSnNvY0o2bGE0LVVSNkprRWpzSQ?oc=5",
+   5,
+   "12/19 07:05"
   ]
  ],
  "avg_fh": null,
