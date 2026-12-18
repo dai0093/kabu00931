@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T03:01+09:00",
+ "at": "2026-12-19T03:04+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -11,6 +11,10 @@
   [
    "news",
    "米ナスダック総合指数が038安で始まるメモリー半導体セクター"
+  ],
+  [
+   "news",
+   "lutnickpointsfingersintensifie"
   ],
   [
    "news",
@@ -151,6 +155,12 @@
    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMGdXdWMtNlFCMl9sNk5LNmRmMnMxT1NVRTd0UDMzeWhFX1hndURud01FMndpS01QR2xSZHBxOWVrSldIWE94bmx4OE9TOEZFcXd0YU1CM3hsWVp3bDhIVGFrTXNPdTJ5OXZIVnhSX29rbnVwRng1cklGQ3VXenRWUnQ3R3hBcDhtOGxnZFItX1l6Wjk3OHJJRVM2ZXh2U05tZzNlbTRCQVZTVVRpUU5Pbg?oc=5",
    11,
    "12/19 03:01"
+  ],
+  [
+   "Lutnick Points Fingers, Intensifies Pressure on Nvidia Over Chip Smuggling - Bloomberg",
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcEpxTWVfMTFfUFpmY2tKeDZxcjFNeHRtU08wT0FXSkZaQ3VJVWppdF9oWmJSZEdaSEo0bzBBZjEwUU9raW9wN3Q5blQ5RVZ2a3QxUHZfYnNGbENQRzJET3VtMjRTNmVZRHJIME0xMU5VY1FGMFE3aXhmbmp3SVNqVkZCaVpncFFYdjlxMTJrNy1waWtVX3ltOVpBcG5fX2tl?oc=5",
+   1,
+   "12/19 03:04"
   ]
  ],
  "avg_fh": null,
