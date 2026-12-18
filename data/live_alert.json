@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T06:24+09:00",
+ "at": "2026-12-19T06:27+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -50,6 +50,10 @@
   ],
   [
    "news",
+   "micronssequentialgrowthwent743"
+  ],
+  [
+   "news",
    "dojtriedtoquestioncommerceoffi"
   ],
   [
@@ -63,6 +67,10 @@
   [
    "news",
    "newchineseandkoreanfabswouldbe"
+  ],
+  [
+   "news",
+   "evenafteracutcantorfitzgeralds"
   ],
   [
    "news",
@@ -126,18 +134,6 @@
   ]
  ],
  "night": [
-  [
-   "Lutnick says treasury secretary ‘was wrong’ about chip firm accused of smuggling to China - Heartlander News",
-   "https://news.google.com/rss/articles/CBMitwFBVV95cUxONl9vQTk3aHVsN3dMUWp3U0QwbHI2ay1Bb201NDhmRmxoc1FUSFBkdlF4V1FabTh0bUZfLTFDX3N4MWloeTJKSksyWHhmdzRuNUVFQXVVelBaUW1lblgtVE5ON3kwZG9YWmhBVkt6MFZTb2FRMUxmMkpjSE93d1RrdTg1azVEd3RPams1TWtqbDJ5WkV0RlFBZGdJbFo2dEtKRHc0RlFMZzhqVm1hVkF3MlJUS2ZEYUE?oc=5",
-   4,
-   "12/19 03:29"
-  ],
-  [
-   "Warning for Nvidia Investors: OpenAI’s First Chip Beats Vera Rubin by Up to 17x on Performance per Watt - TIKR.com",
-   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPd21XdWNiRXo5dlRPc29ZZFdIUlNuNlVwWXhHZWpLWkZxZTNtY2VjdUpnTlEwZDZuWW9lUDhCcktJNGIzbHpBbUhjQjZRdFdtMVhMNkJPTENsVi1pY2hLTWNhZG90NFNFQ19CZUEzUldEMXVQREMwXzFXeUxVRVF5NDladnFxcVQzOWlaVGtmMlFsc0d3ZnZ2UFUtM1B3a3BtOTF4aWRiV1l3N3lCeGhpWmVicVVMeUhUcmQzZmEzRWIzSEdCYUQwRGVIOWpYVHFOU0ZrV2ttX1UyeWVxUnpLeFpoZDczcnNSenp4bkRvOXRoNDN6bno1d3MxVWo?oc=5",
-   11,
-   "12/19 03:32"
-  ],
   [
    "Micron’s Memory Supply Warning Spoils Investors’ Buoyant Mood - Bloomberg",
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0xoY0Q5cXRneDVjYXp4dmhiZ0JvMHdSVlpxQkF5eVNEaUtsQ3VZNXYtN29YdndaZ0hsaEV0aXl6cEt6b2ZEZ2ZvblR4Q2NZR1BCanpyeVdjYzEyb2ZDWkdvZXVOS202ckhsTjhCVWtBNF9QSVRoWEdMeVA5VWVRZ09wRTg3UmZMU2lCZ3Vkdm04Wm1yRlloTDhBaG1ZSUJ1SEhkRGx6Z3VZb0ZnY0lrTnJXU0M?oc=5",
@@ -245,6 +241,18 @@
    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWFhXeWZrQzR0RjBGcUpZVkNUbEg1NGZ1b1dELWZSRGNmRThrVVZVTkk1Z2lFbmVkVlgtcmRjRXk3R1BDN0xIUXE3eGJiWnVvX2U2VXhmdU9IQTFFUV9BdXBJWE5CRUdXbGNoZllJcERhdkVOYUZoeF9WUTVlaUpmUFk3MXNuUU5iQXp0cFdJMnBFWjFqdFFJRDZ3TVRQMDloTVh0SnZSRVJzOHYyQ3R0XzBJSm5fbnFtdVNxZ2Zqd1Etcjh0SnBoeGNpb2VfR05rc0pKekFyMWViTnc?oc=5",
    5,
    "12/19 06:18"
+  ],
+  [
+   "Micron’s Sequential Growth Went 74%, 31%, 17%, Then a 7% Guide. The Slowdown, Not Demand, Sank the Stock - TIKR.com",
+   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdFgtZGpFTlFwa3JmdU1KRlFMd0JOQUxQVzR3X3M0ckRPLXV5cW51NXhXOUhpMjk0N1d1OUt4YXREbUMwdnVuQ1Z0cGM0VWtKeE1IcHVvNlNkTW9oNEFXNnJELU5PVHJYbVROVFpkdDllOWFTS2lqTUwwSkVrOGJrdnpjZHdPdU9iY1RxUVFPRzRHZnBzTHcyTFBTbEZLTkU4cG96TW5vb3FzVHRDcDBWX1cyRmg1TmxqY3Zv?oc=5",
+   5,
+   "12/19 06:27"
+  ],
+  [
+   "Even After a Cut, Cantor Fitzgerald’s $170 Target Says Sandisk’s Selloff Went Too Far - TIKR.com",
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdEN5NVd0OGhlUFhXNE4tN3NPSFF6X2szUVpNTW9qNVQ1b1FyUmxpQ3dqUEtMdnlnSENrR0lFNWpQTk41VUZmcmpqZi1pWGRWMEZIZ2FhNDZXUDltOHZNLUdZSGh1bWlabEtuZVBVa0Zsc2M3SE9RUnJsTUVCRjQtb0NDWUN1WnRoSmI4R1ZpNExVeDh5RnJUVnF6dkUtczI1dmNDZVNoM2EzdUE?oc=5",
+   5,
+   "12/19 06:27"
   ]
  ],
  "avg_fh": null,
