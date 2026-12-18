@@ -35,6 +35,13 @@
    "value_def": 7000000,
    "target": 0.0,
    "nikkei": 7267690
+  },
+  {
+   "date": "2026-12-18",
+   "value": 7337222,
+   "value_def": 7000000,
+   "target": 0.0,
+   "nikkei": 7354805
   }
  ],
  "trades": [],
