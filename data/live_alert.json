@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T08:16+09:00",
+ "at": "2026-12-19T08:19+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -7,6 +7,10 @@
   [
    "news",
    "nvidiastockpriceprediction2027"
+  ],
+  [
+   "news",
+   "micronplunges6butnewyorkstocks"
   ],
   [
    "news",
@@ -63,6 +67,10 @@
   [
    "news",
    "usadds47entitiestoexportblackl"
+  ],
+  [
+   "news",
+   "micronが6急落もニューヨーク株式市場は3日続伸ナスダク"
   ],
   [
    "news",
@@ -171,18 +179,6 @@
  ],
  "night": [
   [
-   "Wall Street cuts Micron price targets by up to 39% despite record earnings - CEO Magazyn",
-   "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU1J5WmctdEJjcC1Pa1RZMnBta2lib2xnZGNyaUxlM19Sd0IwamlrRE5TUGtuaGlRQ0VnZ2VrUktCZDlWQW0wbFdXOFJDOWlvVmtuQ0NPbVVSMnJoV1ZZS0VKdTlOVDBzWU5rVm04R2hSTDBTR2ltMHBFdHJwUlVNRFJVTQ?oc=5",
-   24,
-   "12/19 04:04"
-  ],
-  [
-   "U.S. Adds 47 Entities to Export Blacklist Over Suspected Semiconductor Smuggling to China; Megaspeed's Indonesia Unit Also Targeted - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1faWdLZXdiVkxDWFdBbDkybWZwOWI1OWZLcFBCRU9UcTJVSDU3NXhTVFdjWkdDenVjZHBpSjZic0k0TDl4dDR1WklxN1g1ZWtTMFJVQlU3cmFBRHhzRktkYVdvNHhNMWtHbWQxX0lrSVZ6MlQxWlE?oc=5",
-   17,
-   "12/19 04:22"
-  ],
-  [
    "Storage maker slashes prices of 30 portable SSD models as flash memory costs start to fall - Gizmochina",
    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUhuOE9ZSTd4QUVmVlQwMDFqSkhIS1FiVVZmeG1pdmhiakZYSDJVbGdPZi1PTTFqYmZOOWxUM1dEa0tuaVFUWmNBNTZ5dFhRc3RHcUJXb25qVGlVMHUyTU56eVJFZXQyWS1PR3phRTd2ZjhPaU9nSzVSR2VpWU1rbVFUbTdzNUpWVTdXSzllbEF1N2Y0WVcyVmxsdU9tZWllTW5la2YtU2pNUVJ0ZERRZVZoY09ZNWdXUm9vX0t0M3paREhnd0ZIWQ?oc=5",
    3,
@@ -289,6 +285,18 @@
    "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbGpYUEUyWGMwMEpGNGplTENDbzVlNDY5VThndFlZaG4yVVN2WVhsSVIwVGtKa3gyRFFOS0hlcms0YWI2bER0SGNmMDd6ZmtNVUFFREZJa2NpbXhlSWxIQ0NodUt0S0J2NkpfOF96N1YzSWVJaXhJYXZwRHNoYU5uRHN5OUh6T05KSGF4UEdOb0FlYUplTmpIVzAwaG9tUThQZ0NSeGJGVGxNeDA0UUxqRnNqSF9tMUlCWFFWR19hcmxCRFRHX3dZU05jNzRjN3Fpc0pWc3R2RVlQUU05alFUakNiTkdvclpQSE9tNFpuWERMejhIanFubzNvWQ?oc=5",
    3,
    "12/19 08:01"
+  ],
+  [
+   "Micronが6%急落もニューヨーク株式市場は3日続伸…ナスダクス総合指数は週間5.5%上昇 - BigGo ファイナンス",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IMHBOZkc3eGNrMzg3TjVEaFBmWWRXVmtoVHRzM0d3S0VaSFkwUldQVEZOZGxUbTRUem1PSkpRNksyT3RlcG1DS0ZaRmF5MnZoZE5KNnIyRkRxNEgtQ29lT2QzRElJZUp2M1h5TVNqQkplRjhZ?oc=5",
+   14,
+   "12/19 08:19"
+  ],
+  [
+   "Micron Plunges 6% but New York Stocks Rally for Third Day; Nasdaq Gains 5.5% for the Week - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xOVA2bGJWN0IwVmhPdWF1RmlINlIxSWtVTl9zTDFRdXZiQ2EzeDgtLWE5eVYwRTFhU2dPdDVzQ01RZ1liQzM3d2VtcFdZRm9XaTZueDJwYndUOU1VS1lSQU10c1hxeU9hZUVMWUVhXzljN3MyYVE?oc=5",
+   14,
+   "12/19 08:19"
   ]
  ],
  "avg_fh": null,
