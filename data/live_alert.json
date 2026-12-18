@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T15:57+09:00",
+ "at": "2026-12-18T16:00+09:00",
  "date": "2026-12-18",
  "alerts": [
   {
@@ -124,6 +124,10 @@
   [
    "news",
    "micronsharesfallmorethan6after"
+  ],
+  [
+   "news",
+   "usstockfuturesfallwithnasdaqdo"
   ],
   [
    "news",
@@ -505,6 +509,10 @@
   ],
   [
    "news",
+   "serverdramspotpricesfall38from"
+  ],
+  [
+   "news",
    "howardlutnickgivesheatedsenate"
   ],
   [
@@ -577,6 +585,18 @@
    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUVpXQWZRTlpxNlJKZlgtdmdlS1RqbUpFLWpCc08zQXh1OERSY0VPWGs5LW5BQVhFSXlfMFFLbzBjTk40b1hGWXhlS2Fna0dqWFVFT0dVNmtXLUxSYnhmRmlQaVZBWWdRTWNpYXozcng4V0JVSWxtWnh2LXBZbkpZbVJzdkJFV0xXSlE?oc=5",
    18,
    "12/18 15:57"
+  ],
+  [
+   "U.S. stock futures fall with Nasdaq down 1% as Micron slides past upbeat earnings - Investing.com",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbnk5SmdxRUdlakVMYVBtN3U5akEwTGxPLW1nOXNLZUMtTGFhVDZTZXgwdWk0VWktY2gwRGNLdTU1YnplYVNTaHVQUV85Y0g3VHVGNnh1QjZaZ0pvMjM2UWVzVlVmR1U3bDFFTW56WVVUak9vUWtVMGsycDYzZk5odGcwWDV5WkQtMUh4SUdjOUR1RXNVam4xcUlqUW41dElnV2VaNHcwNzA1S2EtdEVMVWdWaw?oc=5",
+   24,
+   "12/18 16:00"
+  ],
+  [
+   "Server DRAM spot prices fall 38% from peak as contract prices rise - Chosunbiz",
+   "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wNUt1RU1oeE5QMmJHdGdlR19jXzNQcTVIaG9CV0xBVFZpR1RqLU9zV0RpcVp6U2VLU1Y1bVAtdFJLOHNqMDY5bUY1RkxWTmp3Rmk4UE9SMkRjT2tlMmlpMllqTl9vajVHemlPSkVKWER5OEx2UlU5Mjh30gGOAUFVX3lxTE9PYThDSVZmOGtpOHlBOENFdEtxSE1oZEtUdFc0d1F1UFc4OWtVS1BSN2tFZzhLdFRpVGZWRncxSDFEd2dfa1VfWVFOeTYxUkhlak8wYUZrY1NoWFRlLXVJbkkxZnFLWExWNXFHbWFEU3JNUkZkTlhwS21LZ2xnR1NoczVSeFRHRU4yZGJ2Z1E?oc=5",
+   7,
+   "12/18 16:00"
   ]
  ],
  "avg_fh": null,
