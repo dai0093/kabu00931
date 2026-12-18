@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T04:38+09:00",
+ "at": "2026-12-19T04:41+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -66,6 +66,10 @@
   ],
   [
    "news",
+   "storagemakerslashespricesof30p"
+  ],
+  [
+   "news",
    "wallstreetcutsmicronpricetarge"
   ],
   [
@@ -98,12 +102,6 @@
   ]
  ],
  "night": [
-  [
-   "米ナスダック総合指数が0.38%安で始まる、メモリー半導体セクターが下落を主導、Micron Technologyが8%急落 - BigGo ファイナンス",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE52c0czUXR5UFpsT2V3blNsaXdoLTZNdmZlMlZ4RmZ4QzZJVTgwR2J3N3ZUU2lqTTdHcG9xdEMxUWJPSlhEckVCM1ZQV1Y4U01ZNlZkUHNmbmZselRhcXpadHl2cU1BMHg1RUdlRGNWWXpnYlhR?oc=5",
-   23,
-   "12/19 02:58"
-  ],
   [
    "Sandisk (NASDAQ:SNDK) Shares Fall 9% as Micron's Cautious Outlook Drags on Memory Names - kalkine.ca",
    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYVRNSDhLNWlfempaYXI4R1kzcS1Damo2QXBPaWRxUmMtNWNDMG51X0tOamwwUFVUVVNZUFhzYTlfbGR1V0RRVjRqSFROd2h5V1dzUE51NWdQZnpzSmVRQnBoR0NadzZsYlAxRDlKVU94eWF1amlwbUJpd1NCUndrNENvaU52TWVyaThlcWhCTGRNSVhwQlNtQTBrdWVCYy1kOFJDeGV0TWpDYk1mUFRTaWlnWGJwUUFM?oc=5",
@@ -217,6 +215,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1faWdLZXdiVkxDWFdBbDkybWZwOWI1OWZLcFBCRU9UcTJVSDU3NXhTVFdjWkdDenVjZHBpSjZic0k0TDl4dDR1WklxN1g1ZWtTMFJVQlU3cmFBRHhzRktkYVdvNHhNMWtHbWQxX0lrSVZ6MlQxWlE?oc=5",
    17,
    "12/19 04:22"
+  ],
+  [
+   "Storage maker slashes prices of 30 portable SSD models as flash memory costs start to fall - Gizmochina",
+   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUhuOE9ZSTd4QUVmVlQwMDFqSkhIS1FiVVZmeG1pdmhiakZYSDJVbGdPZi1PTTFqYmZOOWxUM1dEa0tuaVFUWmNBNTZ5dFhRc3RHcUJXb25qVGlVMHUyTU56eVJFZXQyWS1PR3phRTd2ZjhPaU9nSzVSR2VpWU1rbVFUbTdzNUpWVTdXSzllbEF1N2Y0WVcyVmxsdU9tZWllTW5la2YtU2pNUVJ0ZERRZVZoY09ZNWdXUm9vX0t0M3paREhnd0ZIWQ?oc=5",
+   3,
+   "12/19 04:41"
   ]
  ],
  "avg_fh": null,
