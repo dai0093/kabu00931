@@ -1,9 +1,13 @@
 {
- "at": "2026-12-19T03:32+09:00",
+ "at": "2026-12-19T03:36+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "micronsmemorysupplywarningspoi"
+  ],
   [
    "news",
    "米ナスダック総合指数が038安で始まるメモリー半導体セクター"
@@ -54,12 +58,6 @@
   ]
  ],
  "night": [
-  [
-   "Micron Stock Slumps Overnight Even As Sanjay Mehrotra Talks About ‘Most Exciting’ Physical AI Opportuniti - Benzinga",
-   "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUVpXQWZRTlpxNlJKZlgtdmdlS1RqbUpFLWpCc08zQXh1OERSY0VPWGs5LW5BQVhFSXlfMFFLbzBjTk40b1hGWXhlS2Fna0dqWFVFT0dVNmtXLUxSYnhmRmlQaVZBWWdRTWNpYXozcng4V0JVSWxtWnh2LXBZbkpZbVJzdkJFV0xXSlE?oc=5",
-   18,
-   "12/18 15:57"
-  ],
   [
    "U.S. stock futures fall with Nasdaq down 1% as Micron slides past upbeat earnings - Investing.com",
    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbnk5SmdxRUdlakVMYVBtN3U5akEwTGxPLW1nOXNLZUMtTGFhVDZTZXgwdWk0VWktY2gwRGNLdTU1YnplYVNTaHVQUV85Y0g3VHVGNnh1QjZaZ0pvMjM2UWVzVlVmR1U3bDFFTW56WVVUak9vUWtVMGsycDYzZk5odGcwWDV5WkQtMUh4SUdjOUR1RXNVam4xcUlqUW41dElnV2VaNHcwNzA1S2EtdEVMVWdWaw?oc=5",
@@ -173,6 +171,12 @@
    "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPd21XdWNiRXo5dlRPc29ZZFdIUlNuNlVwWXhHZWpLWkZxZTNtY2VjdUpnTlEwZDZuWW9lUDhCcktJNGIzbHpBbUhjQjZRdFdtMVhMNkJPTENsVi1pY2hLTWNhZG90NFNFQ19CZUEzUldEMXVQREMwXzFXeUxVRVF5NDladnFxcVQzOWlaVGtmMlFsc0d3ZnZ2UFUtM1B3a3BtOTF4aWRiV1l3N3lCeGhpWmVicVVMeUhUcmQzZmEzRWIzSEdCYUQwRGVIOWpYVHFOU0ZrV2ttX1UyeWVxUnpLeFpoZDczcnNSenp4bkRvOXRoNDN6bno1d3MxVWo?oc=5",
    11,
    "12/19 03:32"
+  ],
+  [
+   "Micron’s Memory Supply Warning Spoils Investors’ Buoyant Mood - Bloomberg",
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0xoY0Q5cXRneDVjYXp4dmhiZ0JvMHdSVlpxQkF5eVNEaUtsQ3VZNXYtN29YdndaZ0hsaEV0aXl6cEt6b2ZEZ2ZvblR4Q2NZR1BCanpyeVdjYzEyb2ZDWkdvZXVOS202ckhsTjhCVWtBNF9QSVRoWEdMeVA5VWVRZ09wRTg3UmZMU2lCZ3Vkdm04Wm1yRlloTDhBaG1ZSUJ1SEhkRGx6Z3VZb0ZnY0lrTnJXU0M?oc=5",
+   2,
+   "12/19 03:36"
   ]
  ],
  "avg_fh": null,
