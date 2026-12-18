@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T16:16+09:00",
+ "at": "2026-12-18T16:19+09:00",
  "date": "2026-12-18",
  "alerts": [
   {
@@ -148,6 +148,10 @@
   [
    "news",
    "usmarketstodaymicronsharestumb"
+  ],
+  [
+   "news",
+   "nvidiahaltssomeaichipshipments"
   ],
   [
    "news",
@@ -627,6 +631,12 @@
    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcFN1YzloQnBwallKMTJfcmVncEI1UWN2V1lGVVMzcy1jaXRRVkRPa2tZbUZHUDNCSXlEY2tWVktMcHVtYlhEcTZjMDBlaTJlZE1pcHdDN1A4MXphSFlERnZEYjJKOExfZmJTbXN1SmhOUExXd3pJUjZjbGt2Q29qdG5GRFF4U2w0WkxJNmotWUd5d1N6aVFJcHUwY3Y1aHkxMzFVZElEYmpyOEhWb2JvcnA3UWFfaHl3RDhVUkc0NlFhUDB3VFNRZy1TZWFrTENhWjdRM0JfdzVzeE9GeVZkdmlxdWZKam9lM3dYVg?oc=5",
    5,
    "12/18 16:13"
+  ],
+  [
+   "Nvidia Halts Some AI Chip Shipments to China as Probes, Senate Testimony Request and Target Cuts Pil - AD HOC NEWS",
+   "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbVFDcUJDY0JhMXVZaS1oWTlURGFwRzd5RjZqMnlVeVl3S0RlTk5pVkZMTDdXT2xqLWhJSVgxZlN5OC01b2VlYVpKa2RSb3lrYXVCZTlaR1VFQTd2V3Z2U2hDWW9VLUUxRU4ybWpCeG90b28yTlB0QUVwQXNRZ19EbVVjZmFWTW45ZFdYVGY2Mnk1LUdYRnZjRFJzU09hRGJsMEFuYVpEdzdjcUExeG1PYkFMdnltcUNSQi1OV3BPM3JxQnF1ak9tTlNXV1pwcUlMai1LT3V6YWxjS05wamZhRGVfa29IVlAxQjY5N2RMczVCSGxpX1JQeEV5MA?oc=5",
+   6,
+   "12/18 16:19"
   ]
  ],
  "avg_fh": null,
