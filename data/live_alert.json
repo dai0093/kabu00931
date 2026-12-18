@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T03:26+09:00",
+ "at": "2026-12-19T03:29+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -38,6 +38,10 @@
   ],
   [
    "news",
+   "lutnicksaystreasurysecretarywa"
+  ],
+  [
+   "news",
    "nvidiahasreboundednearly17inth"
   ],
   [
@@ -46,12 +50,6 @@
   ]
  ],
  "night": [
-  [
-   "Stock markets: Asia rises on the back of the Nvidia and AI boom. Oil prices fall - Il Sole 24 ORE",
-   "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM3lkQ3BCOEs0bUJjQkpfUmZlUWFyLVJVbkszSk9IMTlhT2FwMzNVQVZ2VzdXUUFCZmxpSFdoNVJleWFiVU8yTF9fSExiTTBXYTFQekNhdTZQNjlndDB0UjdwamN2VElkUHRDMzR2TjhRS2ZWYmdKT3R4SWdGaElfLUo2U2ExMWVndUJNYXMxM1VpVkhDVUhWQ1hYUEMzX2RBQWgzRE13LWhZcXBMTGMwXzlSWHYzLVRjcHc?oc=5",
-   14,
-   "12/18 15:47"
-  ],
   [
    "Three Major Chinese AI Players Alibaba, Tencent & ByteDance Shift Strategies: Cut Multi-Year Memory Procurement Contracts to Push Down Prices - 36Kr",
    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9neXN4ZFktaTQtLXZzUFpFTHRVRmQ3OU9YQlVlT3k4TGZfb3dEbjI5aW45QUcyUFdxSUNOY0p6eUY1RzdLaE41WkRMU2hrUEE3d29B?oc=5",
@@ -165,6 +163,12 @@
    "https://news.google.com/rss/articles/CBMigAJBVV95cUxOMVpSdi1SN0tZVEp6a1ZDUzJLOXRjSm9pR29nakRuLUlQNXB6U3Q3U181WGNTY2RxRWZzOVZYRXRNNTJuT00yUENJYjRTLVM0U1p1VUY4UWc3dmNnWEtzeHptRE5BT2pvdnVKVzhxVHlNbE5HOEFDOXFoTXNzSFR2LTA1UDBnUmE2Z0FLc2gzUDlOS0trcUJoU1JOcGcyWE1mNlVuekJUVkJ5OTVEbWlzWHRmcHNwdDNGT2p3aWZfQ0EzbURhRzdabGhYeHZVREVpeTZZZ2ZFbHktbjhFSDlaWXAwLUQ4Z0U2ZEs1TEZxNHRzY1BWZUFnWTBCNkVtblh2?oc=5",
    1,
    "12/19 03:17"
+  ],
+  [
+   "Lutnick says treasury secretary ‘was wrong’ about chip firm accused of smuggling to China - Heartlander News",
+   "https://news.google.com/rss/articles/CBMitwFBVV95cUxONl9vQTk3aHVsN3dMUWp3U0QwbHI2ay1Bb201NDhmRmxoc1FUSFBkdlF4V1FabTh0bUZfLTFDX3N4MWloeTJKSksyWHhmdzRuNUVFQXVVelBaUW1lblgtVE5ON3kwZG9YWmhBVkt6MFZTb2FRMUxmMkpjSE93d1RrdTg1azVEd3RPams1TWtqbDJ5WkV0RlFBZGdJbFo2dEtKRHc0RlFMZzhqVm1hVkF3MlJUS2ZEYUE?oc=5",
+   4,
+   "12/19 03:29"
   ]
  ],
  "avg_fh": null,
