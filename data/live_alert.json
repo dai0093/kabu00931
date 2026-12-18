@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T06:08+09:00",
+ "at": "2026-12-19T06:12+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -23,6 +23,10 @@
   [
    "news",
    "exclusivedojtriedtoquestioncom"
+  ],
+  [
+   "news",
+   "tslombardsaysaiselloffisoverdo"
   ],
   [
    "news",
@@ -114,12 +118,6 @@
   ]
  ],
  "night": [
-  [
-   "Micron’s $800 Billion Fantasy: Apple Deal And Q1 Earnings Won't Stop The Plunge (MU) - Seeking Alpha",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMGdXdWMtNlFCMl9sNk5LNmRmMnMxT1NVRTd0UDMzeWhFX1hndURud01FMndpS01QR2xSZHBxOWVrSldIWE94bmx4OE9TOEZFcXd0YU1CM3hsWVp3bDhIVGFrTXNPdTJ5OXZIVnhSX29rbnVwRng1cklGQ3VXenRWUnQ3R3hBcDhtOGxnZFItX1l6Wjk3OHJJRVM2ZXh2U05tZzNlbTRCQVZTVVRpUU5Pbg?oc=5",
-   11,
-   "12/19 03:01"
-  ],
   [
    "Lutnick Points Fingers, Intensifies Pressure on Nvidia Over Chip Smuggling - Bloomberg",
    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcEpxTWVfMTFfUFpmY2tKeDZxcjFNeHRtU08wT0FXSkZaQ3VJVWppdF9oWmJSZEdaSEo0bzBBZjEwUU9raW9wN3Q5blQ5RVZ2a3QxUHZfYnNGbENQRzJET3VtMjRTNmVZRHJIME0xMU5VY1FGMFE3aXhmbmp3SVNqVkZCaVpncFFYdjlxMTJrNy1waWtVX3ltOVpBcG5fX2tl?oc=5",
@@ -233,6 +231,12 @@
    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGVwMEdmYWU1WUhjWHlfR2g5UkFkWUF2Zk1xUFRXbjBSRnFsaDVwakpFUHFYdDhib1dLSTVGbzZuVWduT00yNE1vY2lqT056aW1FNVBhaFUxMTBETVU0Tm85amxwbmMyNkxlVGF6c1RRTGpOMHJBU2hOclhybzBzQ1dIWEVSNzROUkNvcE5OQ1d6bDEyazk0?oc=5",
    5,
    "12/19 05:47"
+  ],
+  [
+   "TS Lombard Says AI Sell-Off Is Overdone, Turns Overweight U.S. Stocks - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPcWl1blJZbDBYLXlQZTFTS3NWS0xkSm1lNTdYbERLTkZSbTBTUTdEakFIQndROC1TQlhvdFMyVGFLYnV1WDc5R1dQTGFyTjVjUlo5Y1c4VjlVQ3ZROTJUQ2JMZG9fWGxZdXg1dWs1Q1BDTTdOR0E?oc=5",
+   7,
+   "12/19 06:12"
   ]
  ],
  "avg_fh": null,
