@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T15:44+09:00",
+ "at": "2026-12-18T15:47+09:00",
  "date": "2026-12-18",
  "alerts": [
   {
@@ -211,6 +211,10 @@
   ],
   [
    "news",
+   "threemajorchineseaiplayersalib"
+  ],
+  [
+   "news",
    "ackmancallsstocksabsurdlycheap"
   ],
   [
@@ -245,6 +249,10 @@
    "newspush",
    "2026-12-18",
    1797560756.467861
+  ],
+  [
+   "news",
+   "stockmarketsasiarisesontheback"
   ],
   [
    "news",
@@ -547,6 +555,18 @@
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0xoY0Q5cXRneDVjYXp4dmhiZ0JvMHdSVlpxQkF5eVNEaUtsQ3VZNXYtN29YdndaZ0hsaEV0aXl6cEt6b2ZEZ2ZvblR4Q2NZR1BCanpyeVdjYzEyb2ZDWkdvZXVOS202ckhsTjhCVWtBNF9QSVRoWEdMeVA5VWVRZ09wRTg3UmZMU2lCZ3Vkdm04Wm1yRlloTDhBaG1ZSUJ1SEhkRGx6Z3VZb0ZnY0lrTnJXU0M?oc=5",
    2,
    "12/18 15:34"
+  ],
+  [
+   "Stock markets: Asia rises on the back of the Nvidia and AI boom. Oil prices fall - Il Sole 24 ORE",
+   "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM3lkQ3BCOEs0bUJjQkpfUmZlUWFyLVJVbkszSk9IMTlhT2FwMzNVQVZ2VzdXUUFCZmxpSFdoNVJleWFiVU8yTF9fSExiTTBXYTFQekNhdTZQNjlndDB0UjdwamN2VElkUHRDMzR2TjhRS2ZWYmdKT3R4SWdGaElfLUo2U2ExMWVndUJNYXMxM1VpVkhDVUhWQ1hYUEMzX2RBQWgzRE13LWhZcXBMTGMwXzlSWHYzLVRjcHc?oc=5",
+   14,
+   "12/18 15:47"
+  ],
+  [
+   "Three Major Chinese AI Players Alibaba, Tencent & ByteDance Shift Strategies: Cut Multi-Year Memory Procurement Contracts to Push Down Prices - 36Kr",
+   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9neXN4ZFktaTQtLXZzUFpFTHRVRmQ3OU9YQlVlT3k4TGZfb3dEbjI5aW45QUcyUFdxSUNOY0p6eUY1RzdLaE41WkRMU2hrUEE3d29B?oc=5",
+   2,
+   "12/18 15:47"
   ]
  ],
  "avg_fh": null,
