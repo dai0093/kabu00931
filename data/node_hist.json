@@ -48,6 +48,12 @@
    "lit_since": null,
    "before_start": false,
    "st": "near"
+  },
+  "NFCI": {
+   "since": "2026-12-18",
+   "lit_since": "2026-12-18",
+   "before_start": false,
+   "st": "lit"
   }
  }
 }
