@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T03:45+09:00",
+ "at": "2026-12-19T03:48+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -27,6 +27,14 @@
   [
    "news",
    "nvidiareportedlyputsfinishingt"
+  ],
+  [
+   "news",
+   "dojtriedtoquestioncommerceoffi"
+  ],
+  [
+   "news",
+   "raskinlaunchesinquiryintowheth"
   ],
   [
    "news",
@@ -70,18 +78,6 @@
   ]
  ],
  "night": [
-  [
-   "Japan, South Korea Stocks Diverge at Close; Nikkei Closes Up 1.20%, Kospi Down 0.06%; Samsung, SK Hynix Fall - TradingKey",
-   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWmNwQk5fSWVsc0hPRFVvUmp0dkhQcDVWWkVXZzBBbDduUkRlTE9YY2FqNV9BcmxBdmN3NDlOazBhSkJPVHQ2Zlk1NDhlRG1lRXNDLW9uRW8yQ1dJQVZ5eWdJVVZPa2hhd1NNRjVpcXVPeVVXVHJlbDEzY2tfWGhXQmxycjZrZm8yY1dhNVluYWo1cVN5WVd2Q1B3Wk9hOXJnUFJjLUJaa3BXMzhBekNOTmFkeGE3ZldyNGxZWnpLQll6Q3ZrSGJjTFZXUl9paFRCcVRXWU1B?oc=5",
-   1,
-   "12/18 16:06"
-  ],
-  [
-   "CoreWeave CDS spread plunges 105 bps as AI debt concerns ease; Oracle, Nvidia spreads decline - Moneycontrol.com",
-   "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcFN1YzloQnBwallKMTJfcmVncEI1UWN2V1lGVVMzcy1jaXRRVkRPa2tZbUZHUDNCSXlEY2tWVktMcHVtYlhEcTZjMDBlaTJlZE1pcHdDN1A4MXphSFlERnZEYjJKOExfZmJTbXN1SmhOUExXd3pJUjZjbGt2Q29qdG5GRFF4U2w0WkxJNmotWUd5d1N6aVFJcHUwY3Y1aHkxMzFVZElEYmpyOEhWb2JvcnA3UWFfaHl3RDhVUkc0NlFhUDB3VFNRZy1TZWFrTENhWjdRM0JfdzVzeE9GeVZkdmlxdWZKam9lM3dYVg?oc=5",
-   5,
-   "12/18 16:13"
-  ],
   [
    "Nvidia Halts Some AI Chip Shipments to China as Probes, Senate Testimony Request and Target Cuts Pil - AD HOC NEWS",
    "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbVFDcUJDY0JhMXVZaS1oWTlURGFwRzd5RjZqMnlVeVl3S0RlTk5pVkZMTDdXT2xqLWhJSVgxZlN5OC01b2VlYVpKa2RSb3lrYXVCZTlaR1VFQTd2V3Z2U2hDWW9VLUUxRU4ybWpCeG90b28yTlB0QUVwQXNRZ19EbVVjZmFWTW45ZFdYVGY2Mnk1LUdYRnZjRFJzU09hRGJsMEFuYVpEdzdjcUExeG1PYkFMdnltcUNSQi1OV3BPM3JxQnF1ak9tTlNXV1pwcUlMai1LT3V6YWxjS05wamZhRGVfa29IVlAxQjY5N2RMczVCSGxpX1JQeEV5MA?oc=5",
@@ -189,6 +185,18 @@
    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNF9fdEZDalZYNEdsc25HdXdzaDJZSFRzQjhNTGxUdktINmxldV9JQTdHSUhzYnB4T25LX1ZPZjY2U1BzYUVVZUVtSHM4SjE4NnYxM0k1c3FrMEpyY0pZZWFSSWFpVlNPSlZmd3V0ZzJ4SDdnd21uVmpRMjk2bmRPMm5NMEtaVGU5LUVN?oc=5",
    1,
    "12/19 03:45"
+  ],
+  [
+   "Raskin Launches Inquiry Into Whether DOJ, FBI Protected NVIDIA CEO in Chip-Smuggling Probe - Security Boulevard",
+   "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdGlvSzRjWkg4bnFUVElSTVBSZ0xSLVd1aERydEdwMG5adWJyNndKOXBFSTZhR2xXTWItbEhBR195bkc0cThGTzdkQXU2QkRjY2dfOFdJY1hWTW01ODNJNjRHbVN3bWtCdVE2dHpzTThTMVhnWl9ac1lSRnRWaEZSdnVFRjNLRVI3SFZyXzViMUhGUFBNWjFQMEp4UkxYOG95QVQ2Rk13SkFGUWlSWVNuc1pHZ3l6UVlEUUJjSWhUdXZPRGpZSkt3?oc=5",
+   2,
+   "12/19 03:48"
+  ],
+  [
+   "DOJ tried to question Commerce official on role in Nvidia chip smuggling probe - Virginia Business",
+   "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzlZaUZrZDZLOHBFV1p2ZGc0UmkwVVhXanRaanNqdTBQVHN5Tl9GN2ZtTm5NeGxtYVdMX2R5OGMwdzFTUXFMcnFJM29XblVQM28tWlI5WTlyd1BRMV9pSFFzRVp4RXU3V1lRb0RhM1VweFV2LXItejF5Tm80TTI5TExvdk9Za0p1cUR2Z3RCRlRrVmxnTVE?oc=5",
+   1,
+   "12/19 03:48"
   ]
  ],
  "avg_fh": null,
