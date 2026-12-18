@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T04:57+09:00",
+ "at": "2026-12-19T05:00+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -15,6 +15,10 @@
   [
    "news",
    "sandisksharesfell76aftermicron"
+  ],
+  [
+   "news",
+   "chinacancrushoureconomymorenow"
   ],
   [
    "news",
@@ -102,12 +106,6 @@
   ]
  ],
  "night": [
-  [
-   "Sandisk (NASDAQ:SNDK) Shares Fall 9% as Micron's Cautious Outlook Drags on Memory Names - kalkine.ca",
-   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYVRNSDhLNWlfempaYXI4R1kzcS1Damo2QXBPaWRxUmMtNWNDMG51X0tOamwwUFVUVVNZUFhzYTlfbGR1V0RRVjRqSFROd2h5V1dzUE51NWdQZnpzSmVRQnBoR0NadzZsYlAxRDlKVU94eWF1amlwbUJpd1NCUndrNENvaU52TWVyaThlcWhCTGRNSVhwQlNtQTBrdWVCYy1kOFJDeGV0TWpDYk1mUFRTaWlnWGJwUUFM?oc=5",
-   25,
-   "12/19 02:58"
-  ],
   [
    "Bipartisan lawmakers take aim at Lutnick in combative hearing on Nvidia and China chip smuggling - Yahoo",
    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOTFHLUR5V1F2bGlRY1hMVjhrbDVjbjdkZ2FQUHE2MUYwQnhIajQwY3M4dTVSRi0yd3BxaUhldHZ4bkpKWnNfZlZTLUQ2Q1dxdHRDZEFRdXc0bTU5QXFCd2U2TnZwdmtFb2Zvc2tMd0hfSnVCLWlJWFZsMUNEbVhtMENRemp3cEFveXlYM0JzLVc5LVo1MUE?oc=5",
@@ -221,6 +219,12 @@
    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUhuOE9ZSTd4QUVmVlQwMDFqSkhIS1FiVVZmeG1pdmhiakZYSDJVbGdPZi1PTTFqYmZOOWxUM1dEa0tuaVFUWmNBNTZ5dFhRc3RHcUJXb25qVGlVMHUyTU56eVJFZXQyWS1PR3phRTd2ZjhPaU9nSzVSR2VpWU1rbVFUbTdzNUpWVTdXSzllbEF1N2Y0WVcyVmxsdU9tZWllTW5la2YtU2pNUVJ0ZERRZVZoY09ZNWdXUm9vX0t0M3paREhnd0ZIWQ?oc=5",
    3,
    "12/19 04:41"
+  ],
+  [
+   "'China can crush our economy!’: Moreno warns as Lutnick faces Nvidia chip smuggling questions - The Economic Times",
+   "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVXJHUjBxWm8ydFVDd0RKc0RjVHQ0Z2g0LWt2cjY0bjFkcjlmVnFYbkNaM1JhdEtaaUY2STRQQ0R0S3BXaWh6YV9xekNCZ3ZKaW9jbFJWOXQ1cUV1dTlmYjRtNkdZLTFyQVI5SGp3bTNRNC1xY2tsemRwNkJiMHpOUGVYRU5hVE9CLThyVE94d0FsTTlFNlJPd05EbWpJVnJYSXQ0cFlpSEhpZmotUHNVc1E1YVNVblFaVjBFT2ZtVXlWemN4THVhTDdnZmJpOHhSeDJvWUlKZUI0ZXhyTGxCVFY4Qzh6M2ZyN3BYRzY4cXNGaWh3VnhaSHFqSk4xdXlz0gGGAkFVX3lxTFBYeDBKcklpSkdYYnRuTmdkMjk2aGtwLUNncTQ5NXFWbDhWTmJxMXBpcGhNbHV1ZzRTQzltWUUya3pwVHotM3AzaFg5TWk3YkNVQ1ZvVURSVFJZNlkxdF8wcTVnWUdRR2k4bHZmVUdUcW5NSXI4NUZldTlQSVAwWHFOT3ZLcGdjaHlVemxXOUhydlJibVRVeFhpYnZSN0tyNVl2VVFrZVE1dVJ5ZG1tWjJ4M05iV1VkUmZoSzhCUHhzcHlPc19nV1N0X0RvM29PSndRcnVucFRZYnJQUUpVYVh6Z1l6ZTgxdmtMcDRYNUM3TmlBSUx2dmREQnlfcldFUE80b0Z5RkE?oc=5",
+   4,
+   "12/19 05:00"
   ]
  ],
  "avg_fh": null,
