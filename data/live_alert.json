@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T08:38+09:00",
+ "at": "2026-12-19T08:41+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -7,6 +7,10 @@
   [
    "news",
    "nvidiastockpriceprediction2027"
+  ],
+  [
+   "news",
+   "micronmustocksinksasq1earnings"
   ],
   [
    "news",
@@ -179,12 +183,6 @@
  ],
  "night": [
   [
-   "Storage maker slashes prices of 30 portable SSD models as flash memory costs start to fall - Gizmochina",
-   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUhuOE9ZSTd4QUVmVlQwMDFqSkhIS1FiVVZmeG1pdmhiakZYSDJVbGdPZi1PTTFqYmZOOWxUM1dEa0tuaVFUWmNBNTZ5dFhRc3RHcUJXb25qVGlVMHUyTU56eVJFZXQyWS1PR3phRTd2ZjhPaU9nSzVSR2VpWU1rbVFUbTdzNUpWVTdXSzllbEF1N2Y0WVcyVmxsdU9tZWllTW5la2YtU2pNUVJ0ZERRZVZoY09ZNWdXUm9vX0t0M3paREhnd0ZIWQ?oc=5",
-   3,
-   "12/19 04:41"
-  ],
-  [
    "'China can crush our economy!’: Moreno warns as Lutnick faces Nvidia chip smuggling questions - The Economic Times",
    "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVXJHUjBxWm8ydFVDd0RKc0RjVHQ0Z2g0LWt2cjY0bjFkcjlmVnFYbkNaM1JhdEtaaUY2STRQQ0R0S3BXaWh6YV9xekNCZ3ZKaW9jbFJWOXQ1cUV1dTlmYjRtNkdZLTFyQVI5SGp3bTNRNC1xY2tsemRwNkJiMHpOUGVYRU5hVE9CLThyVE94d0FsTTlFNlJPd05EbWpJVnJYSXQ0cFlpSEhpZmotUHNVc1E1YVNVblFaVjBFT2ZtVXlWemN4THVhTDdnZmJpOHhSeDJvWUlKZUI0ZXhyTGxCVFY4Qzh6M2ZyN3BYRzY4cXNGaWh3VnhaSHFqSk4xdXlz0gGGAkFVX3lxTFBYeDBKcklpSkdYYnRuTmdkMjk2aGtwLUNncTQ5NXFWbDhWTmJxMXBpcGhNbHV1ZzRTQzltWUUya3pwVHotM3AzaFg5TWk3YkNVQ1ZvVURSVFJZNlkxdF8wcTVnWUdRR2k4bHZmVUdUcW5NSXI4NUZldTlQSVAwWHFOT3ZLcGdjaHlVemxXOUhydlJibVRVeFhpYnZSN0tyNVl2VVFrZVE1dVJ5ZG1tWjJ4M05iV1VkUmZoSzhCUHhzcHlPc19nV1N0X0RvM29PSndRcnVucFRZYnJQUUpVYVh6Z1l6ZTgxdmtMcDRYNUM3TmlBSUx2dmREQnlfcldFUE80b0Z5RkE?oc=5",
    4,
@@ -297,6 +295,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xOVA2bGJWN0IwVmhPdWF1RmlINlIxSWtVTl9zTDFRdXZiQ2EzeDgtLWE5eVYwRTFhU2dPdDVzQ01RZ1liQzM3d2VtcFdZRm9XaTZueDJwYndUOU1VS1lSQU10c1hxeU9hZUVMWUVhXzljN3MyYVE?oc=5",
    14,
    "12/19 08:19"
+  ],
+  [
+   "Micron (MU) Stock Sinks As Q1 Earnings Meet Cycle Peak Fears - Yahoo Finance Singapore",
+   "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BVUZlYkQxWGVablRmS1dPWnFvTmVpT1pKWU9Mb3dNb3R3ek8yWDcwUVJONVlrTzZjaVZSbHZQYXlmdEZZdlRGc000X0g1RzhENzQybHl0Z1gtam84aGlMYUM0eGw5RHBNZHhTdS1EVklYM3FKNlBvckdWSzlZUQ?oc=5",
+   27,
+   "12/19 08:41"
   ]
  ],
  "avg_fh": null,
