@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T16:10+09:00",
+ "at": "2026-12-18T16:13+09:00",
  "date": "2026-12-18",
  "alerts": [
   {
@@ -524,6 +524,10 @@
    "韓国kospi取引中に5200台を回復米ai相場高もmicr"
   ],
   [
+   "news",
+   "coreweavecdsspreadplunges105bp"
+  ],
+  [
    "newspush",
    "2026-12-18",
    1797548487.1755538
@@ -617,6 +621,12 @@
    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWmNwQk5fSWVsc0hPRFVvUmp0dkhQcDVWWkVXZzBBbDduUkRlTE9YY2FqNV9BcmxBdmN3NDlOazBhSkJPVHQ2Zlk1NDhlRG1lRXNDLW9uRW8yQ1dJQVZ5eWdJVVZPa2hhd1NNRjVpcXVPeVVXVHJlbDEzY2tfWGhXQmxycjZrZm8yY1dhNVluYWo1cVN5WVd2Q1B3Wk9hOXJnUFJjLUJaa3BXMzhBekNOTmFkeGE3ZldyNGxZWnpLQll6Q3ZrSGJjTFZXUl9paFRCcVRXWU1B?oc=5",
    1,
    "12/18 16:06"
+  ],
+  [
+   "CoreWeave CDS spread plunges 105 bps as AI debt concerns ease; Oracle, Nvidia spreads decline - Moneycontrol.com",
+   "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcFN1YzloQnBwallKMTJfcmVncEI1UWN2V1lGVVMzcy1jaXRRVkRPa2tZbUZHUDNCSXlEY2tWVktMcHVtYlhEcTZjMDBlaTJlZE1pcHdDN1A4MXphSFlERnZEYjJKOExfZmJTbXN1SmhOUExXd3pJUjZjbGt2Q29qdG5GRFF4U2w0WkxJNmotWUd5d1N6aVFJcHUwY3Y1aHkxMzFVZElEYmpyOEhWb2JvcnA3UWFfaHl3RDhVUkc0NlFhUDB3VFNRZy1TZWFrTENhWjdRM0JfdzVzeE9GeVZkdmlxdWZKam9lM3dYVg?oc=5",
+   5,
+   "12/18 16:13"
   ]
  ],
  "avg_fh": null,
