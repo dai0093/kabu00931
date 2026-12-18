@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T03:42+09:00",
+ "at": "2026-12-19T03:45+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -11,6 +11,10 @@
   [
    "news",
    "nvidiastockpriceprediction2027"
+  ],
+  [
+   "news",
+   "sandisksharesfell76aftermicron"
   ],
   [
    "news",
@@ -66,12 +70,6 @@
   ]
  ],
  "night": [
-  [
-   "In Testimony, Lutnick Denies Responsibility For Chip Smuggling - Silicon UK",
-   "https://news.google.com/rss/articles/CBMid0FVX3lxTE94Y0NIOExuejRLdUlSR1JGaWZQN0l1RVlvd0FlWHlDendVcnNwQ21WazhHeDZmNE9palZZblNKVHdIWVpiVGNmUEJoYS1HY1BhMWM3akhoenVOeVZWMzI3ZmJ1SVJtTzRIN3dvT0xta0RXWmlVZWJz?oc=5",
-   1,
-   "12/18 16:03"
-  ],
   [
    "Japan, South Korea Stocks Diverge at Close; Nikkei Closes Up 1.20%, Kospi Down 0.06%; Samsung, SK Hynix Fall - TradingKey",
    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWmNwQk5fSWVsc0hPRFVvUmp0dkhQcDVWWkVXZzBBbDduUkRlTE9YY2FqNV9BcmxBdmN3NDlOazBhSkJPVHQ2Zlk1NDhlRG1lRXNDLW9uRW8yQ1dJQVZ5eWdJVVZPa2hhd1NNRjVpcXVPeVVXVHJlbDEzY2tfWGhXQmxycjZrZm8yY1dhNVluYWo1cVN5WVd2Q1B3Wk9hOXJnUFJjLUJaa3BXMzhBekNOTmFkeGE3ZldyNGxZWnpLQll6Q3ZrSGJjTFZXUl9paFRCcVRXWU1B?oc=5",
@@ -185,6 +183,12 @@
    "https://news.google.com/rss/articles/CBMisgJBVV95cUxPend3cWdySTFwSHUxNEo5YURYN1FuUjFqUUJyODR5MFNkY3dfeUxpal9rbXpLX2FvcjNScm9XNnpSNGxKU0lkbE5SUUhiMVgzM2VOd19QdWhIejJZRzFZaTlMcXphT2tPWjdqWlFmV1ZGWS1ZV3FLVW1vSjhCU2dfZFQ4NGQ2UlFBQUVDRm1pc1FLNVVMd3pkenZVUGhyUUFEaEpBcTMxMDhpY3VkY1JJVXVPTUwwME5PWWpIclBPcVQ1T05oSmF3M0JYS2xEbFdndFhEYm1hSkIyQndsSnhkVW9hbXFzbVR2Zk03X1VBRzVuLWgzWGVsRG1fWE1RbnRnQ095VmR1TzEwN1ZJeXM1TW1BVUlxSmcwVDJHcF82RzZtTWduVndlZlJONmJwUlRRd2c?oc=5",
    0,
    "12/19 03:42"
+  ],
+  [
+   "SanDisk shares fell 7.6% after Micron warned ex... - Pluang",
+   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNF9fdEZDalZYNEdsc25HdXdzaDJZSFRzQjhNTGxUdktINmxldV9JQTdHSUhzYnB4T25LX1ZPZjY2U1BzYUVVZUVtSHM4SjE4NnYxM0k1c3FrMEpyY0pZZWFSSWFpVlNPSlZmd3V0ZzJ4SDdnd21uVmpRMjk2bmRPMm5NMEtaVGU5LUVN?oc=5",
+   1,
+   "12/19 03:45"
   ]
  ],
  "avg_fh": null,
