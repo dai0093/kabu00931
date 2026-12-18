@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T06:12+09:00",
+ "at": "2026-12-19T06:15+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -31,6 +31,10 @@
   [
    "news",
    "米ナスダック総合指数が038安で始まるメモリー半導体セクター"
+  ],
+  [
+   "news",
+   "40upsideformicronafteratargetc"
   ],
   [
    "news",
@@ -118,12 +122,6 @@
   ]
  ],
  "night": [
-  [
-   "Lutnick Points Fingers, Intensifies Pressure on Nvidia Over Chip Smuggling - Bloomberg",
-   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcEpxTWVfMTFfUFpmY2tKeDZxcjFNeHRtU08wT0FXSkZaQ3VJVWppdF9oWmJSZEdaSEo0bzBBZjEwUU9raW9wN3Q5blQ5RVZ2a3QxUHZfYnNGbENQRzJET3VtMjRTNmVZRHJIME0xMU5VY1FGMFE3aXhmbmp3SVNqVkZCaVpncFFYdjlxMTJrNy1waWtVX3ltOVpBcG5fX2tl?oc=5",
-   1,
-   "12/19 03:04"
-  ],
   [
    "New Chinese and Korean Fabs Would Be “a Recipe for Price Declines.” Micron’s CEO Sees No Catch-Up. Who’s Right? - TIKR.com",
    "https://news.google.com/rss/articles/CBMigAJBVV95cUxOMVpSdi1SN0tZVEp6a1ZDUzJLOXRjSm9pR29nakRuLUlQNXB6U3Q3U181WGNTY2RxRWZzOVZYRXRNNTJuT00yUENJYjRTLVM0U1p1VUY4UWc3dmNnWEtzeHptRE5BT2pvdnVKVzhxVHlNbE5HOEFDOXFoTXNzSFR2LTA1UDBnUmE2Z0FLc2gzUDlOS0trcUJoU1JOcGcyWE1mNlVuekJUVkJ5OTVEbWlzWHRmcHNwdDNGT2p3aWZfQ0EzbURhRzdabGhYeHZVREVpeTZZZ2ZFbHktbjhFSDlaWXAwLUQ4Z0U2ZEs1TEZxNHRzY1BWZUFnWTBCNkVtblh2?oc=5",
@@ -237,6 +235,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPcWl1blJZbDBYLXlQZTFTS3NWS0xkSm1lNTdYbERLTkZSbTBTUTdEakFIQndROC1TQlhvdFMyVGFLYnV1WDc5R1dQTGFyTjVjUlo5Y1c4VjlVQ3ZROTJUQ2JMZG9fWGxZdXg1dWs1Q1BDTTdOR0E?oc=5",
    7,
    "12/19 06:12"
+  ],
+  [
+   "40% Upside for Micron After a Target Cut? Wedbush Thinks So, and Here’s How - TIKR.com",
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc19YWWZRbldaX3hGRzZ0N2hpR2JuZFdXU3RnVWNEUG1JWGZTWmRSUlNmcHZpcmIyQzdYbGc2b0tSTzlvNzBFdENOY0JvWUp1NS1HeWkyMF9fVzF1ZGVHY3pLc2tYaVVnLTdVTmxab0JtSVpvYll6RkdXRzY2S2huek05Wlp6aHBRU015NTRhY2tlMlNZUm5KMENZUVlWZ1dKbVE?oc=5",
+   3,
+   "12/19 06:15"
   ]
  ],
  "avg_fh": null,
