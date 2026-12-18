@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T07:20+09:00",
+ "at": "2026-12-19T07:23+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -19,6 +19,10 @@
   [
    "news",
    "chinacancrushoureconomymorenow"
+  ],
+  [
+   "news",
+   "jimcrameraisuppliersfromchipst"
   ],
   [
    "news",
@@ -155,12 +159,6 @@
  ],
  "night": [
   [
-   "DOJ tried to question Commerce official on role in Nvidia chip smuggling probe - Virginia Business",
-   "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzlZaUZrZDZLOHBFV1p2ZGc0UmkwVVhXanRaanNqdTBQVHN5Tl9GN2ZtTm5NeGxtYVdMX2R5OGMwdzFTUXFMcnFJM29XblVQM28tWlI5WTlyd1BRMV9pSFFzRVp4RXU3V1lRb0RhM1VweFV2LXItejF5Tm80TTI5TExvdk9Za0p1cUR2Z3RCRlRrVmxnTVE?oc=5",
-   1,
-   "12/19 03:48"
-  ],
-  [
    "Stocks Bounced Higher After Lutnick’s Nvidia Hearing. Don’t Be Fooled That the Bulls Are Still in Charge. - Barchart.com",
    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMFRmNWZFSFVQakk3dFlIaTZaaGpxLXNaREZ5NmlobGo3UENiaU9WemZmd1oxR0x2NndBQzB0cHhrSzVNT1ZtWTBrSVcwMEhNTWlZc2xKVnNHVUtqS1pvcEtHdWVTSW50d3p1MEVZdGJBLU1aM0gyZXhDTXB0eks1RHZVaHNiZmZNZWJJdTFxUENPZ1ROZFFPUXozV21DOWpzMlpTSTM0OVFXSmcxOFl0UjRDb21JY0w5UXZ3MUFDTjNLZlFjSzYyM1dyd1RsUllxQlNfWTNZVjdHdGJxN2c?oc=5",
    12,
@@ -273,6 +271,12 @@
    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNnlWb2VVVHprTm91UVVOZUJnWUxvemJyeFgzb25VU012QlNLa0ZtUmtfX2FGNENPUVR0RVMtRnlIa2M2MUxacXZVYk1zUGZpaWFGZnJ2QjRFYjBlbXF5MDlnVkRHbC1xaXJYamJ3R1hmcGdVX2YyWjZmeDl1VUREY1FvbmRfME1jM01iZUxNSlQydVRERk1FUDExZmhpbmF5OTBtUVJJaGIyVkg4bVQ4eXRseWg4QQ?oc=5",
    8,
    "12/19 07:14"
+  ],
+  [
+   "Jim Cramer: AI Suppliers From Chips to Gas Turbines “More Than Quadrupled Their Earnings.” The Selloff Ignores That - TIKR.com",
+   "https://news.google.com/rss/articles/CBMiigJBVV95cUxQeFZyQ3Z6alNpOXEzY0lkOWtGS2hjUWdlTDg3Q1NsQXROdEdYWWdIcUUtTTVHUmhqbGFxTEoyeGszbFo3SGtvTmU0OGx3d1ZYU0ozQldNc3ZpcEFZc0RzeXEyUDJjZ3dHMzVxSHVlT1dlXzFZYW5IWXVJN2NOSHVHSGlqNkE4V2FzdXlRMlRSdHZTTng3X3RPZnhrLTdxZkViOTZRdk1tX1hjZHcwS291S213YkFrQXZvaFk1eTcxZUJUZGhkZl9US19UMWw4Y3BjWC1rWU5HdEZfU3M3aTZDRjJBMFhaSnRYV1JZUThYSDU2YzJDd1hVdEpabTdyTW5MOGNQa3pfUEdndw?oc=5",
+   1,
+   "12/19 07:23"
   ]
  ],
  "avg_fh": null,
