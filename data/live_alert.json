@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T15:54+09:00",
+ "at": "2026-12-18T15:57+09:00",
  "date": "2026-12-18",
  "alerts": [
   {
@@ -277,6 +277,10 @@
   [
    "news",
    "southkoreaemergesasnewroutefor"
+  ],
+  [
+   "news",
+   "micronstockslumpsovernighteven"
   ],
   [
    "news",
@@ -567,6 +571,12 @@
    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9neXN4ZFktaTQtLXZzUFpFTHRVRmQ3OU9YQlVlT3k4TGZfb3dEbjI5aW45QUcyUFdxSUNOY0p6eUY1RzdLaE41WkRMU2hrUEE3d29B?oc=5",
    2,
    "12/18 15:47"
+  ],
+  [
+   "Micron Stock Slumps Overnight Even As Sanjay Mehrotra Talks About ‘Most Exciting’ Physical AI Opportuniti - Benzinga",
+   "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUVpXQWZRTlpxNlJKZlgtdmdlS1RqbUpFLWpCc08zQXh1OERSY0VPWGs5LW5BQVhFSXlfMFFLbzBjTk40b1hGWXhlS2Fna0dqWFVFT0dVNmtXLUxSYnhmRmlQaVZBWWdRTWNpYXozcng4V0JVSWxtWnh2LXBZbkpZbVJzdkJFV0xXSlE?oc=5",
+   18,
+   "12/18 15:57"
   ]
  ],
  "avg_fh": null,
