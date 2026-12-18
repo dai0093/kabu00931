@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T04:01+09:00",
+ "at": "2026-12-19T04:04+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -54,6 +54,18 @@
   ],
   [
    "news",
+   "microsoftmovesquantumsafeencry"
+  ],
+  [
+   "news",
+   "strategistssaytheaiselloffhasg"
+  ],
+  [
+   "news",
+   "wallstreetcutsmicronpricetarge"
+  ],
+  [
+   "news",
    "lutnickpointsfingersintensifie"
   ],
   [
@@ -82,24 +94,6 @@
   ]
  ],
  "night": [
-  [
-   "Howard Lutnick Says Nvidia CEO Jensen Huang Should Not Be Indicted Over China Chip Smuggling Scandal - Business Today",
-   "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZWptdkxhVDNPX3pDeEE1MnJrODlyVzNGQzE1eEt4aVJsQVdBNzI3b1ZBNHJRdUFJcHl1UXJEd2NpUjRheWJZeHo1Y1JDY3VOVWhRczVHX1h5dVpwMmIta2Nfam5tVUQ5bEcwb2d1WGVGSThxSTBSWVVBTGpXWW9CX3ZtXzJkVGFjMFJ4TThuLThwWmwtcHpQX1B2a1VXTW9PVXZoRXhWQTVfQ1hYSlVlblg0dm9VOE51M2FpQ2Z6Yms5STFRZFp2Yk16aTRWSHczQXBHSmlJVEdGcV9rRXIyR1VGVmszYXhWRVVKODZKS29aVlV2QnQ5Szg5Nlh6Z9IBgwJBVV95cUxNQlU5ZkY3LVh5ajlKa2tlbjNPd2dJTHBVOGFTaGp5NG9zVGtOQlZLQndCZEF4OGJ0NVF1cXpfdXp2Z3huNy03YXJuZlNWbzRuTGM5V18wcmhuRk90UGF5V0pzdFd4RDhsNnd3NFhiQ19mVUZJajVqUUtldlEwVGZ2MUc5bEpyQmdsOE9tNVhXcUlLWmlVUVoyMjlVNldaZnY3MnJudk45NGpNaWwxS2FhRUpyTk9kVmNtYzZEQXc1QlhRYjZBa0VOVG11WEFBTFNqTTl1ZE5YVTU0bzNwN0ZreUVVYXFOcElfeWl6WDF4Q21MVTMySmdvN1RucThPS19TMGpR?oc=5",
-   9,
-   "12/18 16:35"
-  ],
-  [
-   "Nvidia Reportedly Puts Finishing Touches On Chip Rental Plan — NVDA Stock Falls After Secretary Lutnick Testimony, Micron Results - Stocktwits",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWRxY25wRk9OQ2RsMjgydTlvXzRNMFItVWs3dUhUd0VzdGtQa2hvM1hYcWFoWUhkaHc4ZFB6Znh4dXE0a2hwdXM1blRpa2RldHBkRzVrR0NpT1hhRENXV2s1SFlmUnNMS1dITmx0STlPbUVEV1BjM2ctV0tlZjAyNE10U2lNSHo2YXlrZmtDNkE3RXcxZXFvNUsyTVlrT19GOE9UMHczUWZDZkQ2OEVWMVpENA?oc=5",
-   18,
-   "12/19 02:58"
-  ],
-  [
-   "Nvidia Has Rebounded Nearly 17% in Three Days, but the Stock Is Still Far Below Its Record: What Comes Next - International Business Times Australia",
-   "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUm1sQlF3eHJrdWVVWWxfb2hJaUFRRWJiYlJ5RkJFekNvbUFvM3FjZDFSbkZIbm50bVMydnZzTE5jYVZpNHVsMUk2WlRLSDJIUWFrZHM1cHpZbE02SUxZZk5vQlFnQ3VMRXRQOHNtOEZtbGlHVzQzeklCSWhNSTBCNlFn?oc=5",
-   23,
-   "12/19 02:58"
-  ],
   [
    "Nvidia scandal: Alice Huang to be indicted, US Commerce Sec says - 1News",
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLXlwQ2VrRUhmQlcwME9yMmNJTVJiZWNhY0J5WGR4VE1FNGU4Z3dNQXRqOEpOdGZjbVk3ckpEcVpPZF91THNHMW9NZTNFQTNaeUFkV0pJTDdsNkJKT0lrckw0b3hiZ29uYnFveHI2RjkwRFh1b1RBTktBS0RYaHp6NUJnblRPeGRFRF9xaVIzVmhrcjcyOW1zTm9MRVRtWWc?oc=5",
@@ -201,6 +195,24 @@
    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMFRmNWZFSFVQakk3dFlIaTZaaGpxLXNaREZ5NmlobGo3UENiaU9WemZmd1oxR0x2NndBQzB0cHhrSzVNT1ZtWTBrSVcwMEhNTWlZc2xKVnNHVUtqS1pvcEtHdWVTSW50d3p1MEVZdGJBLU1aM0gyZXhDTXB0eks1RHZVaHNiZmZNZWJJdTFxUENPZ1ROZFFPUXozV21DOWpzMlpTSTM0OVFXSmcxOFl0UjRDb21JY0w5UXZ3MUFDTjNLZlFjSzYyM1dyd1RsUllxQlNfWTNZVjdHdGJxN2c?oc=5",
    12,
    "12/19 03:57"
+  ],
+  [
+   "Strategists Say the AI Sell-Off Has Gone Too Far. These Are the Stocks They Favor Now - AOL.com",
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqV0ppalJiVVNfbUNWRHp5VWd0bmtnSldCTXFPX3VpTXpyU0dQWDJqc3BmdEtiVVA3VkRlTjlGenZwY01zYTY1NTZXUjJ4bGJDcFNIWGRzWWZMakl5ZnBCVEU4ZHZPZTNuVEx3MFlOWTNTUjJzZmc2bTA0TW4?oc=5",
+   8,
+   "12/19 04:04"
+  ],
+  [
+   "Microsoft Moves Quantum-Safe Encryption Target By Two Years – Azure CTO Warns AI Is Accelerating Cyber Threats - TradingView",
+   "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPLW4zVGxaVzRnSnY5dEtBdWtqZ1drZjVaMzlRVlFDQWV2T3NOYlFSUkQ4eDZUSGxZM3JxTWtlNGJjdjZjN0VnbEJVaTFXdVhwM2NtS2VieUZfR2VIZzkwMlI2bEx4ekdVRXFLN2g1TThwMUZwbkZWR1VwWU9QMFZOOW0zRFlESF9vRlBsbndhdDZza0FGLWNZSUR5V3pnWU5PU3lyMHZmcXpxdVhYR3lXTE85WURlalh3MHRoWkJVc3czNEFPdDh6ZUFPNmFmWkVKUFNTWDFDdldXdXBaNXJWVHZxMXRHWHpsQnB6T21rZGZpQWNNcGNqMFJHQWNCdw?oc=5",
+   17,
+   "12/19 04:04"
+  ],
+  [
+   "Wall Street cuts Micron price targets by up to 39% despite record earnings - CEO Magazyn",
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU1J5WmctdEJjcC1Pa1RZMnBta2lib2xnZGNyaUxlM19Sd0IwamlrRE5TUGtuaGlRQ0VnZ2VrUktCZDlWQW0wbFdXOFJDOWlvVmtuQ0NPbVVSMnJoV1ZZS0VKdTlOVDBzWU5rVm04R2hSTDBTR2ltMHBFdHJwUlVNRFJVTQ?oc=5",
+   24,
+   "12/19 04:04"
   ]
  ],
  "avg_fh": null,
