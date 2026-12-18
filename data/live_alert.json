@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T03:54+09:00",
+ "at": "2026-12-19T03:57+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -75,15 +75,13 @@
   [
    "news",
    "nvidiascandalalicehuangtobeind"
+  ],
+  [
+   "news",
+   "stocksbouncedhigherafterlutnic"
   ]
  ],
  "night": [
-  [
-   "Nvidia Halts Some AI Chip Shipments to China as Probes, Senate Testimony Request and Target Cuts Pil - AD HOC NEWS",
-   "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbVFDcUJDY0JhMXVZaS1oWTlURGFwRzd5RjZqMnlVeVl3S0RlTk5pVkZMTDdXT2xqLWhJSVgxZlN5OC01b2VlYVpKa2RSb3lrYXVCZTlaR1VFQTd2V3Z2U2hDWW9VLUUxRU4ybWpCeG90b28yTlB0QUVwQXNRZ19EbVVjZmFWTW45ZFdYVGY2Mnk1LUdYRnZjRFJzU09hRGJsMEFuYVpEdzdjcUExeG1PYkFMdnltcUNSQi1OV3BPM3JxQnF1ak9tTlNXV1pwcUlMai1LT3V6YWxjS05wamZhRGVfa29IVlAxQjY5N2RMczVCSGxpX1JQeEV5MA?oc=5",
-   6,
-   "12/18 16:19"
-  ],
   [
    "Howard Lutnick Says Nvidia CEO Jensen Huang Should Not Be Indicted Over China Chip Smuggling Scandal - Business Today",
    "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZWptdkxhVDNPX3pDeEE1MnJrODlyVzNGQzE1eEt4aVJsQVdBNzI3b1ZBNHJRdUFJcHl1UXJEd2NpUjRheWJZeHo1Y1JDY3VOVWhRczVHX1h5dVpwMmIta2Nfam5tVUQ5bEcwb2d1WGVGSThxSTBSWVVBTGpXWW9CX3ZtXzJkVGFjMFJ4TThuLThwWmwtcHpQX1B2a1VXTW9PVXZoRXhWQTVfQ1hYSlVlblg0dm9VOE51M2FpQ2Z6Yms5STFRZFp2Yk16aTRWSHczQXBHSmlJVEdGcV9rRXIyR1VGVmszYXhWRVVKODZKS29aVlV2QnQ5Szg5Nlh6Z9IBgwJBVV95cUxNQlU5ZkY3LVh5ajlKa2tlbjNPd2dJTHBVOGFTaGp5NG9zVGtOQlZLQndCZEF4OGJ0NVF1cXpfdXp2Z3huNy03YXJuZlNWbzRuTGM5V18wcmhuRk90UGF5V0pzdFd4RDhsNnd3NFhiQ19mVUZJajVqUUtldlEwVGZ2MUc5bEpyQmdsOE9tNVhXcUlLWmlVUVoyMjlVNldaZnY3MnJudk45NGpNaWwxS2FhRUpyTk9kVmNtYzZEQXc1QlhRYjZBa0VOVG11WEFBTFNqTTl1ZE5YVTU0bzNwN0ZreUVVYXFOcElfeWl6WDF4Q21MVTMySmdvN1RucThPS19TMGpR?oc=5",
@@ -197,6 +195,12 @@
    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzlZaUZrZDZLOHBFV1p2ZGc0UmkwVVhXanRaanNqdTBQVHN5Tl9GN2ZtTm5NeGxtYVdMX2R5OGMwdzFTUXFMcnFJM29XblVQM28tWlI5WTlyd1BRMV9pSFFzRVp4RXU3V1lRb0RhM1VweFV2LXItejF5Tm80TTI5TExvdk9Za0p1cUR2Z3RCRlRrVmxnTVE?oc=5",
    1,
    "12/19 03:48"
+  ],
+  [
+   "Stocks Bounced Higher After Lutnick’s Nvidia Hearing. Don’t Be Fooled That the Bulls Are Still in Charge. - Barchart.com",
+   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMFRmNWZFSFVQakk3dFlIaTZaaGpxLXNaREZ5NmlobGo3UENiaU9WemZmd1oxR0x2NndBQzB0cHhrSzVNT1ZtWTBrSVcwMEhNTWlZc2xKVnNHVUtqS1pvcEtHdWVTSW50d3p1MEVZdGJBLU1aM0gyZXhDTXB0eks1RHZVaHNiZmZNZWJJdTFxUENPZ1ROZFFPUXozV21DOWpzMlpTSTM0OVFXSmcxOFl0UjRDb21JY0w5UXZ3MUFDTjNLZlFjSzYyM1dyd1RsUllxQlNfWTNZVjdHdGJxN2c?oc=5",
+   12,
+   "12/19 03:57"
   ]
  ],
  "avg_fh": null,
