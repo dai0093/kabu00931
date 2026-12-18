@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T03:29+09:00",
+ "at": "2026-12-19T03:32+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -15,6 +15,10 @@
   [
    "news",
    "nvidiareportedlyputsfinishingt"
+  ],
+  [
+   "news",
+   "warningfornvidiainvestorsopena"
   ],
   [
    "news",
@@ -50,12 +54,6 @@
   ]
  ],
  "night": [
-  [
-   "Three Major Chinese AI Players Alibaba, Tencent & ByteDance Shift Strategies: Cut Multi-Year Memory Procurement Contracts to Push Down Prices - 36Kr",
-   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9neXN4ZFktaTQtLXZzUFpFTHRVRmQ3OU9YQlVlT3k4TGZfb3dEbjI5aW45QUcyUFdxSUNOY0p6eUY1RzdLaE41WkRMU2hrUEE3d29B?oc=5",
-   2,
-   "12/18 15:47"
-  ],
   [
    "Micron Stock Slumps Overnight Even As Sanjay Mehrotra Talks About ‘Most Exciting’ Physical AI Opportuniti - Benzinga",
    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUVpXQWZRTlpxNlJKZlgtdmdlS1RqbUpFLWpCc08zQXh1OERSY0VPWGs5LW5BQVhFSXlfMFFLbzBjTk40b1hGWXhlS2Fna0dqWFVFT0dVNmtXLUxSYnhmRmlQaVZBWWdRTWNpYXozcng4V0JVSWxtWnh2LXBZbkpZbVJzdkJFV0xXSlE?oc=5",
@@ -169,6 +167,12 @@
    "https://news.google.com/rss/articles/CBMitwFBVV95cUxONl9vQTk3aHVsN3dMUWp3U0QwbHI2ay1Bb201NDhmRmxoc1FUSFBkdlF4V1FabTh0bUZfLTFDX3N4MWloeTJKSksyWHhmdzRuNUVFQXVVelBaUW1lblgtVE5ON3kwZG9YWmhBVkt6MFZTb2FRMUxmMkpjSE93d1RrdTg1azVEd3RPams1TWtqbDJ5WkV0RlFBZGdJbFo2dEtKRHc0RlFMZzhqVm1hVkF3MlJUS2ZEYUE?oc=5",
    4,
    "12/19 03:29"
+  ],
+  [
+   "Warning for Nvidia Investors: OpenAI’s First Chip Beats Vera Rubin by Up to 17x on Performance per Watt - TIKR.com",
+   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPd21XdWNiRXo5dlRPc29ZZFdIUlNuNlVwWXhHZWpLWkZxZTNtY2VjdUpnTlEwZDZuWW9lUDhCcktJNGIzbHpBbUhjQjZRdFdtMVhMNkJPTENsVi1pY2hLTWNhZG90NFNFQ19CZUEzUldEMXVQREMwXzFXeUxVRVF5NDladnFxcVQzOWlaVGtmMlFsc0d3ZnZ2UFUtM1B3a3BtOTF4aWRiV1l3N3lCeGhpWmVicVVMeUhUcmQzZmEzRWIzSEdCYUQwRGVIOWpYVHFOU0ZrV2ttX1UyeWVxUnpLeFpoZDczcnNSenp4bkRvOXRoNDN6bno1d3MxVWo?oc=5",
+   11,
+   "12/19 03:32"
   ]
  ],
  "avg_fh": null,
