@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T05:22+09:00",
+ "at": "2026-12-19T05:25+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
@@ -23,6 +23,10 @@
   [
    "news",
    "米ナスダック総合指数が038安で始まるメモリー半導体セクター"
+  ],
+  [
+   "news",
+   "softwarefirmsfacerisingcreditr"
   ],
   [
    "news",
@@ -106,12 +110,6 @@
   ]
  ],
  "night": [
-  [
-   "Bipartisan lawmakers take aim at Lutnick in combative hearing on Nvidia and China chip smuggling - Yahoo",
-   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOTFHLUR5V1F2bGlRY1hMVjhrbDVjbjdkZ2FQUHE2MUYwQnhIajQwY3M4dTVSRi0yd3BxaUhldHZ4bkpKWnNfZlZTLUQ2Q1dxdHRDZEFRdXc0bTU5QXFCd2U2TnZwdmtFb2Zvc2tMd0hfSnVCLWlJWFZsMUNEbVhtMENRemp3cEFveXlYM0JzLVc5LVo1MUE?oc=5",
-   24,
-   "12/19 03:01"
-  ],
   [
    "Tom Lee Says Wall Street’s Buyer Strike Is ‘Largely Over’ As Chip Stocks Post Best 2-Day Rally In 24 Years — Warns Against Playing Defense - Stocktwits",
    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ2hWanV4ZHR6NmRfN3ZOVTg2LTR0bGE0QkdZbDRsWF9GY1psX3dEbVdudHJKUzVVWFNsRnF1YW85R2pxc0s1dVJZSjFRWTgySzdMRDBaNzhWbVlmTWdIVnVnU0tKcG1pM1QwU0l6d25VQjh5YndXOUo2dVN6d2tvTkQxSk5ONzB6WjR3Y0pfdTZRYnZUMVU5R2J1bkZXM0NWUkpqZGxaN0xYb0c4QzdtQUhYRnhvNWkxNTh6NU40dDdyVjAyd0xVVnNSLWtUQTU1d3lv?oc=5",
@@ -225,6 +223,12 @@
    "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVXJHUjBxWm8ydFVDd0RKc0RjVHQ0Z2g0LWt2cjY0bjFkcjlmVnFYbkNaM1JhdEtaaUY2STRQQ0R0S3BXaWh6YV9xekNCZ3ZKaW9jbFJWOXQ1cUV1dTlmYjRtNkdZLTFyQVI5SGp3bTNRNC1xY2tsemRwNkJiMHpOUGVYRU5hVE9CLThyVE94d0FsTTlFNlJPd05EbWpJVnJYSXQ0cFlpSEhpZmotUHNVc1E1YVNVblFaVjBFT2ZtVXlWemN4THVhTDdnZmJpOHhSeDJvWUlKZUI0ZXhyTGxCVFY4Qzh6M2ZyN3BYRzY4cXNGaWh3VnhaSHFqSk4xdXlz0gGGAkFVX3lxTFBYeDBKcklpSkdYYnRuTmdkMjk2aGtwLUNncTQ5NXFWbDhWTmJxMXBpcGhNbHV1ZzRTQzltWUUya3pwVHotM3AzaFg5TWk3YkNVQ1ZvVURSVFJZNlkxdF8wcTVnWUdRR2k4bHZmVUdUcW5NSXI4NUZldTlQSVAwWHFOT3ZLcGdjaHlVemxXOUhydlJibVRVeFhpYnZSN0tyNVl2VVFrZVE1dVJ5ZG1tWjJ4M05iV1VkUmZoSzhCUHhzcHlPc19nV1N0X0RvM29PSndRcnVucFRZYnJQUUpVYVh6Z1l6ZTgxdmtMcDRYNUM3TmlBSUx2dmREQnlfcldFUE80b0Z5RkE?oc=5",
    4,
    "12/19 05:00"
+  ],
+  [
+   "Software Firms Face Rising Credit Risks as AI Spending Slows - Peradaban.id",
+   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OaC1sWXVpS3JFZWFsZ1QwN0NkakRMSVEyYlFBMDBQUDVvc2tMMF9YSTZ5dWhIMTRYbHlRaU5rMkZUekNCemo1SGtVRVpRLXl4Y3dBcm5TSFh1R1NfUXVzbXZQb1Y?oc=5",
+   12,
+   "12/19 05:25"
   ]
  ],
  "avg_fh": null,
