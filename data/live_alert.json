@@ -1,32 +1,12 @@
 {
- "at": "2026-12-19T07:39+09:00",
+ "at": "2026-12-19T07:42+09:00",
  "date": "2026-12-19",
  "alerts": [],
  "stocks": [],
  "keys": [
   [
    "news",
-   "micronsmemorysupplywarningspoi"
-  ],
-  [
-   "news",
    "nvidiastockpriceprediction2027"
-  ],
-  [
-   "news",
-   "sandisksharesfell76aftermicron"
-  ],
-  [
-   "news",
-   "chinacancrushoureconomymorenow"
-  ],
-  [
-   "news",
-   "jimcrameraisuppliersfromchipst"
-  ],
-  [
-   "news",
-   "exclusivedojtriedtoquestioncom"
   ],
   [
    "news",
@@ -38,47 +18,11 @@
   ],
   [
    "news",
-   "40upsideformicronafteratargetc"
-  ],
-  [
-   "news",
    "softwarefirmsfacerisingcreditr"
   ],
   [
    "news",
-   "cottonsaysnvidiachipsstillreac"
-  ],
-  [
-   "news",
    "microns800billionfantasyappled"
-  ],
-  [
-   "news",
-   "nvidiareportedlyputsfinishingt"
-  ],
-  [
-   "news",
-   "micronssequentialgrowthwent743"
-  ],
-  [
-   "news",
-   "dojtriedtoquestioncommerceoffi"
-  ],
-  [
-   "news",
-   "aispendingisslowingsolukeisloo"
-  ],
-  [
-   "news",
-   "raskinlaunchesinquiryintowheth"
-  ],
-  [
-   "news",
-   "warningfornvidiainvestorsopena"
-  ],
-  [
-   "news",
-   "newchineseandkoreanfabswouldbe"
   ],
   [
    "news",
@@ -90,23 +34,7 @@
   ],
   [
    "news",
-   "bipartisanlawmakerstakeaimatlu"
-  ],
-  [
-   "news",
-   "sandisknasdaqsndksharesfall9as"
-  ],
-  [
-   "news",
    "microsoftmovesquantumsafeencry"
-  ],
-  [
-   "news",
-   "usadds47entitiestoexportblackl"
-  ],
-  [
-   "news",
-   "strategistssaytheaiselloffhasg"
   ],
   [
    "news",
@@ -114,23 +42,35 @@
   ],
   [
    "news",
+   "nvidiascandalalicehuangtobeind"
+  ],
+  [
+   "news",
+   "anthropicsspendingdatadivergea"
+  ],
+  [
+   "news",
+   "jimcrameraisuppliersfromchipst"
+  ],
+  [
+   "news",
+   "exclusivedojtriedtoquestioncom"
+  ],
+  [
+   "news",
+   "bipartisanlawmakerstakeaimatlu"
+  ],
+  [
+   "news",
+   "usadds47entitiestoexportblackl"
+  ],
+  [
+   "news",
    "stockmarkettodaydec18micronsto"
   ],
   [
    "news",
-   "ultrafastsamsung9100pro2tbpcie"
-  ],
-  [
-   "news",
    "wallstreetcutsmicronpricetarge"
-  ],
-  [
-   "news",
-   "lutnickpointsfingersintensifie"
-  ],
-  [
-   "news",
-   "tomleesayswallstreetsbuyerstri"
   ],
   [
    "news",
@@ -146,11 +86,75 @@
   ],
   [
    "news",
-   "anthropicsspendingdatadivergea"
+   "markettodaymicronslidesnvidiaj"
   ],
   [
    "news",
-   "nvidiascandalalicehuangtobeind"
+   "dojtriedtoquestioncommerceoffi"
+  ],
+  [
+   "news",
+   "newchineseandkoreanfabswouldbe"
+  ],
+  [
+   "news",
+   "sandisknasdaqsndksharesfall9as"
+  ],
+  [
+   "news",
+   "strategistssaytheaiselloffhasg"
+  ],
+  [
+   "news",
+   "ultrafastsamsung9100pro2tbpcie"
+  ],
+  [
+   "news",
+   "tomleesayswallstreetsbuyerstri"
+  ],
+  [
+   "news",
+   "micronssequentialgrowthwent743"
+  ],
+  [
+   "news",
+   "micronsmemorysupplywarningspoi"
+  ],
+  [
+   "news",
+   "sandisksharesfell76aftermicron"
+  ],
+  [
+   "news",
+   "chinacancrushoureconomymorenow"
+  ],
+  [
+   "news",
+   "40upsideformicronafteratargetc"
+  ],
+  [
+   "news",
+   "cottonsaysnvidiachipsstillreac"
+  ],
+  [
+   "news",
+   "nvidiareportedlyputsfinishingt"
+  ],
+  [
+   "news",
+   "aispendingisslowingsolukeisloo"
+  ],
+  [
+   "news",
+   "raskinlaunchesinquiryintowheth"
+  ],
+  [
+   "news",
+   "warningfornvidiainvestorsopena"
+  ],
+  [
+   "news",
+   "lutnickpointsfingersintensifie"
   ],
   [
    "news",
@@ -158,12 +162,6 @@
   ]
  ],
  "night": [
-  [
-   "Stocks Bounced Higher After Lutnick’s Nvidia Hearing. Don’t Be Fooled That the Bulls Are Still in Charge. - Barchart.com",
-   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMFRmNWZFSFVQakk3dFlIaTZaaGpxLXNaREZ5NmlobGo3UENiaU9WemZmd1oxR0x2NndBQzB0cHhrSzVNT1ZtWTBrSVcwMEhNTWlZc2xKVnNHVUtqS1pvcEtHdWVTSW50d3p1MEVZdGJBLU1aM0gyZXhDTXB0eks1RHZVaHNiZmZNZWJJdTFxUENPZ1ROZFFPUXozV21DOWpzMlpTSTM0OVFXSmcxOFl0UjRDb21JY0w5UXZ3MUFDTjNLZlFjSzYyM1dyd1RsUllxQlNfWTNZVjdHdGJxN2c?oc=5",
-   12,
-   "12/19 03:57"
-  ],
   [
    "Strategists Say the AI Sell-Off Has Gone Too Far. These Are the Stocks They Favor Now - AOL.com",
    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqV0ppalJiVVNfbUNWRHp5VWd0bmtnSldCTXFPX3VpTXpyU0dQWDJqc3BmdEtiVVA3VkRlTjlGenZwY01zYTY1NTZXUjJ4bGJDcFNIWGRzWWZMakl5ZnBCVEU4ZHZPZTNuVEx3MFlOWTNTUjJzZmc2bTA0TW4?oc=5",
@@ -277,6 +275,12 @@
    "https://news.google.com/rss/articles/CBMiigJBVV95cUxQeFZyQ3Z6alNpOXEzY0lkOWtGS2hjUWdlTDg3Q1NsQXROdEdYWWdIcUUtTTVHUmhqbGFxTEoyeGszbFo3SGtvTmU0OGx3d1ZYU0ozQldNc3ZpcEFZc0RzeXEyUDJjZ3dHMzVxSHVlT1dlXzFZYW5IWXVJN2NOSHVHSGlqNkE4V2FzdXlRMlRSdHZTTng3X3RPZnhrLTdxZkViOTZRdk1tX1hjZHcwS291S213YkFrQXZvaFk1eTcxZUJUZGhkZl9US19UMWw4Y3BjWC1rWU5HdEZfU3M3aTZDRjJBMFhaSnRYV1JZUThYSDU2YzJDd1hVdEpabTdyTW5MOGNQa3pfUEdndw?oc=5",
    1,
    "12/19 07:23"
+  ],
+  [
+   "Market Today: Micron Slides, Nvidia Jumps, Nike Misses - GuruFocus",
+   "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUXFsbzZYeG05YW8xRDh5RU1mRFRaTXJtZzlaU0pLN2RtYld2S1hCVThkQVkxLTYxd1Z4UzR2Ni1qcmVMS1dZbEN3djUxMkNHZENpNEdtR2R6N3F4MzR4YkQwUzUzQ29GQ1otTFE4Q0N2NnJ0NElBTURlN2dJYVFiVlNZUmpqOG5BWlRjQjhMa2RKMGJm?oc=5",
+   1,
+   "12/19 07:42"
   ]
  ],
  "avg_fh": null,
