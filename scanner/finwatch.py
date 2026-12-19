@@ -266,6 +266,7 @@ try:
             if _d not in _ohlc.index or pd.isna(_ohlc.loc[_d, "Close"]):  # 行が無い・値が空(NaN)のどちらも補う
                 _ohlc.loc[_d, ["Open", "High", "Low", "Close"]] = float(_v)
         _ohlc = _ohlc.sort_index()
+        _ohlc = _ohlc[_ohlc.index <= nk_s.index[-1]]  # 2026-12-19修正：判定日(asOf)より後の未確定の場中値を週足に混ぜない（12/15昼に底打ち欄が場中値58,116円になっていた）
         _wk = _ohlc.resample("W-FRI").agg({"High": "max", "Low": "min", "Close": "last"}).dropna()
         _H, _L, _C = _wk.High.values, _wk.Low.values, _wk.Close.values; _pk = _peak = None
         _peak, _pki, _m = _H[0], 0, None

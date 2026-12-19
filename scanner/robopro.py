@@ -13,7 +13,7 @@ def main():
     J = json.load(open(P, encoding="utf-8"))
     th = J["rule"]["threshold"]
     tick = sorted({t for g in ETF for t in g}) + ["JPY=X"]
-    raw = yf.download(tick, start="2026-10-01", auto_adjust=True, progress=False)["Close"].ffill().dropna()
+    raw = yf.download(tick, start="2026-10-01", auto_adjust=True, progress=False, threads=False)["Close"].ffill().dropna()  # 2026-12-19：database is locked 対策
     yen = raw[[t for t in tick if t != "JPY=X"]].mul(raw["JPY=X"], axis=0)
     me = yen.groupby(yen.index.to_period("M")).last()  # 月末値
     now = dt.datetime.now(JST)

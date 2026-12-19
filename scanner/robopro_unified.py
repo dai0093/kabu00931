@@ -8,7 +8,7 @@ J = json.load(open(os.path.join(P, "robopro.json"), encoding="utf-8"))
 DEF = json.load(open(os.path.join(P, "defense.json"), encoding="utf-8"))
 T = ["VTI", "VEA", "VWO", "IEF", "HYG", "EMB", "VNQ", "GLD"]
 X = ["JPY=X", "^N225", "^SOX", "1615.T", "KBE", "CL=F"]
-raw = yf.download(T + X, start="2025-06-01", auto_adjust=True, progress=False)["Close"].ffill()
+raw = yf.download(T + X, start="2025-06-01", auto_adjust=True, progress=False, threads=False)["Close"].ffill()  # 2026-12-19：並列取得でyfinanceの一時DBが「database is locked」になり失敗していた
 Y = raw[T].mul(raw["JPY=X"], axis=0).dropna(); r = Y.pct_change().fillna(0)
 nk = raw["^N225"].reindex(Y.index).ffill()
 fc, S = pc_frac(nk, raw["^SOX"], raw["1615.T"], raw["KBE"], raw["HYG"], raw["IEF"])
