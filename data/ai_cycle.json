@@ -1,31 +1,150 @@
 {
- "updatedAt": "2026-12-14T07:40+09:00",
+ "updatedAt": "2026-12-21T07:40+09:00",
  "note": "毎週月曜朝に予約作業が更新。数字は出典つき。ここの項目は判定（持ち高）には使わない（記録が短く未検証）。",
  "groups": [
-  {"name": "① 実需（AIの需要そのもの）", "items": [
-    {"k": "エヌビディア売上（直近四半期）", "v": "1,158億ドル（前年比+103%）", "prev": "", "state": "ok", "date": "2026-11-17", "src": "https://www.streetinsider.com/dr/news.php?gfv=1&id=27363954"},
-    {"k": "エヌビディア次の四半期の見通し", "v": "1,300億ドル（中国のデータセンター売上ゼロの前提）", "prev": "", "state": "ok", "date": "2026-11-17", "src": "https://247wallst.com/cards/nvidia-q3-2027-earnings-nvda-01m7nph36m2fmpwcfatxg16f2z"},
-    {"k": "TSMC月次売上", "v": "11月 5,619.1億台湾ドル（前年比+63.5%、前月比-4.3%）", "prev": "10月 5,868.9億台湾ドル（前年比+59.7%、過去最高）", "state": "ok", "date": "2026-12-10", "src": "https://pr.tsmc.com/english/news/3361"},
-    {"k": "GPU貸出価格 H100", "v": "3.02ドル/時（Ornn指数、12月12日。12月平均2.92ドルは11月平均3.15ドルを下回る。1か月で-10.9%）", "prev": "2.84ドル/時（Ornn指数、11月末3.13ドルから-9.3%。12月5日時点）", "state": "lit", "date": "2026-12-12", "src": "https://data.ornn.com/markets/h100-sxm"},
-    {"k": "GPU貸出価格 B200", "v": "8.57ドル/時（Ornn指数、1か月で-12.4%。12月13日閲覧時点）", "prev": "8.63ドル/時（Ornn指数、1か月で-8.8%）", "state": "lit", "date": "2026-12-13", "src": "https://data.ornn.com/markets"},
-    {"k": "メモリ価格", "v": "スポット価格が下落：NAND（512Gb TLCウエハー）が1週間で-20.5%（10.07ドル、12/7）、DRAM（DDR4）は-1.9%（40.80ドル、12/8）。契約価格の新しい数字はまだなし", "prev": "NAND契約価格が11月に-8.0%（28.20ドル）で23か月ぶりの下落。DRAM（DDR4 8Gb）は+1.8%で過去最高28ドルだが上昇幅は縮小（10月+5.8%）", "state": "near", "date": "2026-12-09", "src": "https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs/"}
-  ]},
-  {"name": "② 来年の投資計画（巨大IT企業）", "items": [
-    {"k": "2027年の設備投資（市場予想、5社）", "v": "5社（オラクル含む）で1.27兆ドル、前年比+58%（JPモルガン予想）", "prev": "5社（オラクル含む）で1兆ドル超（2026年7,720億ドル）。フィッチ集計の市場予想", "state": "ok", "date": "2026-11-29", "src": "https://fourweekmba.com/ai-jpmorgan-sees-big-tech-capex-up-58-to-1-27t-in-2027/"},
-    {"k": "会社の公式の2027年計画", "v": "まだ数字なし（メタ・アルファベットは未提示、アマゾンは言葉だけ）。1月下旬〜2月の決算で判明", "prev": "", "state": "near", "date": "2026-11", "src": "https://alcapitaladvisory.com/research/intelligence/ai-infrastructure.html"}
-  ]},
-  {"name": "③ お金の調達（借金で支える仕組み）", "items": [
-    {"k": "巨大IT企業の社債発行", "v": "2026年は5社で約3,000億ドル。12/1アマゾンが130億ドルの転換社債を計画。2027年はゴールドマン4,400億ドル予想、シティはドル建て10%超減と予想。今年の社債の約6割が値下がり", "prev": "2026年 2,960億ドル、2027年 4,400億ドルの見込み（ゴールドマン）", "state": "near", "date": "2026-12-05", "src": "https://wisevoter.com/world/us/2026/12/06/hyperscalers-expected-borrow-less-us-bonds-2027"},
-    {"k": "帳簿外の負担", "v": "リース・購入約束・保証で約3兆ドル（UBP試算）。ムーディーズが信用力の低下を警告", "prev": "", "state": "near", "date": "2026-10", "src": "https://www.useluminix.com/reports/industry-analysis/who-is-financing-the-ai-buildout/source/0"},
-    {"k": "CCC格社債の上乗せ金利", "v": "13.50%（ICE BofA CCC以下の指数、11/27の14.09%から縮小）", "prev": "14.17%（ICE BofA CCC以下の指数、今年最大級の拡大）", "state": "lit", "date": "2026-12-03", "src": "https://fred.stlouisfed.org/series/BAMLH0A3HYC"},
-    {"k": "CoreWeave社債", "v": "無担保債の利回り約17.5%。2027年に約110億ドルの元本返済。12/5アナリストが中立に格下げ（格付け会社の行動ではない）", "prev": "2031年債が過去最低に下落、利回り約18%。保証料（CDS）13.14%で過去最大の上昇", "state": "lit", "date": "2026-12-05", "src": "https://www.newsminimalist.com/articles/coreweave-faces-financing-strain-as-bond-yields-near-175percent-6084ab86"},
-    {"k": "オラクル社債の保証料（CDS5年）", "v": "4.20%で過去最高（1年前は0.80%）。格付けは投資適格のまま。12/14（日本時間15日朝）に決算", "prev": "3.77%で過去最高（3か月で+73%）。格付けは投資適格を維持", "state": "near", "date": "2026-12-11", "src": "https://poc123.substack.com/p/multi-asset-charts-and-snippets-11"},
-    {"k": "私募信用のゲート（解約制限）", "v": "ブラックストーンの私募信用基金BCRED（750億ドル）が3四半期連続で解約を5%に制限（請求は約9%・37億ドル、前期は約10%）。クリフウォーターも4四半期連続で5%制限", "prev": "クリフウォーター300億ドル基金が4四半期連続で解約を5%に制限（請求は約15%）。S&Pが同基金をA-に1段階格下げ", "state": "near", "date": "2026-12-04", "src": "https://jamaica-gleaner.com/article/business/20261206/blackstones-75-billion-private-credit-fund-sees-redemption-requests-dip"}
-  ]}
+  {
+   "name": "① 実需（AIの需要そのもの）",
+   "items": [
+    {
+     "k": "エヌビディア売上（直近四半期）",
+     "v": "1,158億ドル（前年比+103%）",
+     "prev": "",
+     "state": "ok",
+     "date": "2026-11-17",
+     "src": "https://www.streetinsider.com/dr/news.php?gfv=1&id=27363954"
+    },
+    {
+     "k": "エヌビディア次の四半期の見通し",
+     "v": "1,300億ドル（中国のデータセンター売上ゼロの前提）",
+     "prev": "",
+     "state": "ok",
+     "date": "2026-11-17",
+     "src": "https://247wallst.com/cards/nvidia-q3-2027-earnings-nvda-01m7nph36m2fmpwcfatxg16f2z"
+    },
+    {
+     "k": "TSMC月次売上",
+     "v": "11月 5,619.1億台湾ドル（前年比+63.5%、前月比-4.3%）",
+     "prev": "10月 5,868.9億台湾ドル（前年比+59.7%、過去最高）",
+     "state": "ok",
+     "date": "2026-12-10",
+     "src": "https://pr.tsmc.com/english/news/3361"
+    },
+    {
+     "k": "GPU貸出価格 H100",
+     "v": "2.62ドル/時（Ornn指数、12月19日。12月平均2.82ドルは11月平均3.15ドルを下回る。1か月で-5.8%、11月末3.13ドルから-16.3%）",
+     "prev": "3.02ドル/時（Ornn指数、12月12日。12月平均2.92ドルは11月平均3.15ドルを下回る。1か月で-10.9%）",
+     "state": "lit",
+     "date": "2026-12-19",
+     "src": "https://data.ornn.com/markets/h100-sxm"
+    },
+    {
+     "k": "GPU貸出価格 B200",
+     "v": "7.98ドル/時（Ornn指数、1か月で-13.0%。12月20日閲覧時点）",
+     "prev": "8.57ドル/時（Ornn指数、1か月で-12.4%。12月13日閲覧時点）",
+     "state": "lit",
+     "date": "2026-12-20",
+     "src": "https://data.ornn.com/markets"
+    },
+    {
+     "k": "メモリ価格",
+     "v": "スポット価格の下落が続く：DRAM（DDR4 8Gb）39.00ドル（12/18、12/8の40.80ドルから低下）、DDR5 16Gbは51.33ドル（-1.3%）。NANDウエハーは12/7の-20.5%以降の更新なし。契約価格の新しい数字はまだなし",
+     "prev": "スポット価格が下落：NAND（512Gb TLCウエハー）が1週間で-20.5%（10.07ドル、12/7）、DRAM（DDR4）は-1.9%（40.80ドル、12/8）。契約価格の新しい数字はまだなし",
+     "state": "near",
+     "date": "2026-12-18",
+     "src": "https://www.trendforce.com/price/dram/dram_spot"
+    }
+   ]
+  },
+  {
+   "name": "② 来年の投資計画（巨大IT企業）",
+   "items": [
+    {
+     "k": "2027年の設備投資（市場予想、5社）",
+     "v": "5社（オラクル含む）で1.27兆ドル、前年比+58%（JPモルガン予想）",
+     "prev": "5社（オラクル含む）で1兆ドル超（2026年7,720億ドル）。フィッチ集計の市場予想",
+     "state": "ok",
+     "date": "2026-11-29",
+     "src": "https://fourweekmba.com/ai-jpmorgan-sees-big-tech-capex-up-58-to-1-27t-in-2027/"
+    },
+    {
+     "k": "会社の公式の2027年計画",
+     "v": "オラクルは2027年度（2027年5月まで）の設備投資900〜950億ドルを据え置き（12/14決算）。他4社は2027年の数字なし。1月下旬〜2月の決算で判明",
+     "prev": "まだ数字なし（メタ・アルファベットは未提示、アマゾンは言葉だけ）。1月下旬〜2月の決算で判明",
+     "state": "near",
+     "date": "2026-12-14",
+     "src": "https://vestedfinance.com/blog/us-stocks/oracle-q2-fy2027-results-cloud-revenue-jumps-80-free-cash-flow-falls/"
+    }
+   ]
+  },
+  {
+   "name": "③ お金の調達（借金で支える仕組み）",
+   "items": [
+    {
+     "k": "巨大IT企業の社債発行",
+     "v": "5社（オラクル含む）で12月上旬までに約2,790億ドル（2025年通年1,090億ドルの2.5倍超）。借入コスト上昇で発行が鈍化、2027年は10〜20%減の見方。今年の社債の約6割が値下がり",
+     "prev": "2026年は5社で約3,000億ドル。12/1アマゾンが130億ドルの転換社債を計画。2027年はゴールドマン4,400億ドル予想、シティはドル建て10%超減と予想。今年の社債の約6割が値下がり",
+     "state": "near",
+     "date": "2026-12-12",
+     "src": "https://cryptobriefing.com/hyperscaler-ai-bond-issuance-stalls/"
+    },
+    {
+     "k": "帳簿外の負担",
+     "v": "リース・購入約束・保証で約3兆ドル（UBP試算）。ムーディーズが信用力の低下を警告",
+     "prev": "",
+     "state": "near",
+     "date": "2026-10",
+     "src": "https://www.useluminix.com/reports/industry-analysis/who-is-financing-the-ai-buildout/source/0"
+    },
+    {
+     "k": "CCC格社債の上乗せ金利",
+     "v": "13.50%（ICE BofA CCC以下の指数、11/27の14.09%から縮小）",
+     "prev": "14.17%（ICE BofA CCC以下の指数、今年最大級の拡大）",
+     "state": "lit",
+     "date": "2026-12-03",
+     "src": "https://fred.stlouisfed.org/series/BAMLH0A3HYC"
+    },
+    {
+     "k": "CoreWeave社債",
+     "v": "12/14に43億ドルの投資適格ローン（子会社経由・GPU担保型、SOFR+3%、格付けBaa1〜A-）を調達。会社本体は投資適格ではなく、無担保債の利回りは11月下旬に約18%（12月の最新値は未確認）。12/21にナスダック100から除外",
+     "prev": "無担保債の利回り約17.5%。2027年に約110億ドルの元本返済。12/5アナリストが中立に格下げ（格付け会社の行動ではない）",
+     "state": "lit",
+     "date": "2026-12-15",
+     "src": "https://247wallst.com/investing/2026/12/15/coreweave-just-borrowed-4-3-billion-at-half-its-junk-bond-rate/"
+    },
+    {
+     "k": "オラクル社債の保証料（CDS5年）",
+     "v": "決算前12/14に約3.84%、決算後に最大0.20%下がり3.76%（12/3以来の低さ、ブルームバーグ）。格付けはBBBのまま。四半期のフリーCFは-244億ドル、借入は約1,350億ドル",
+     "prev": "4.20%で過去最高（1年前は0.80%）。格付けは投資適格のまま。12/14（日本時間15日朝）に決算",
+     "state": "near",
+     "date": "2026-12-16",
+     "src": "https://www.tipranks.com/news/article/oracles-orcl-ai-gamble-no-longer-needs-a-home-run-as-q2-eases-funding-fears"
+    },
+    {
+     "k": "私募信用のゲート（解約制限）",
+     "v": "ブラックストーンの私募信用基金BCRED（750億ドル）が3四半期連続で解約を5%に制限（請求は約9%・37億ドル、前期は約10%）。クリフウォーターも4四半期連続で5%制限",
+     "prev": "クリフウォーター300億ドル基金が4四半期連続で解約を5%に制限（請求は約15%）。S&Pが同基金をA-に1段階格下げ",
+     "state": "near",
+     "date": "2026-12-04",
+     "src": "https://jamaica-gleaner.com/article/business/20261206/blackstones-75-billion-private-credit-fund-sees-redemption-requests-dip"
+    }
+   ]
+  }
  ],
  "turn": [
-  {"k": "GPUの貸出価格が下がり始める（需要の天井）", "state": "lit", "now": "下落が続く：H100 12月平均2.92ドル（11月平均3.15ドル）、12/12は3.02ドルで1か月-10.9%。B200 1か月-12.4%。12月の月末で確定"},
-  {"k": "巨大IT企業が2027年の投資を減らす計画を出す", "state": "ok", "now": "未発表（1〜2月）"},
-  {"k": "オラクル・CoreWeaveなど借金の多い会社の社債が崩れる", "state": "lit", "now": "CoreWeave無担保債の利回りは10%台後半のまま。オラクルCDSは4.20%で過去最高を更新（格付けは投資適格）。12/14にオラクル決算"}
+  {
+   "k": "GPUの貸出価格が下がり始める（需要の天井）",
+   "state": "lit",
+   "now": "下落が続く：H100 12月平均2.82ドル（11月平均3.15ドル）、12/19は2.62ドルで11月末から-16.3%。B200 1か月-13.0%。12月の月末で確定"
+  },
+  {
+   "k": "巨大IT企業が2027年の投資を減らす計画を出す",
+   "state": "ok",
+   "now": "減額の発表なし。オラクルは2027年度900〜950億ドルを据え置き。他4社は1〜2月"
+  },
+  {
+   "k": "オラクル・CoreWeaveなど借金の多い会社の社債が崩れる",
+   "state": "lit",
+   "now": "オラクルCDSは決算後に3.76%へやや低下（格付けBBB維持）。CoreWeaveは無担保債利回り11月下旬約18%のまま、12/14に担保付きで43億ドル調達"
+  }
  ]
 }
