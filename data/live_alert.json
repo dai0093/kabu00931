@@ -1,7 +1,15 @@
 {
- "at": "2026-12-22T07:57+09:00",
+ "at": "2026-12-22T08:00+09:00",
  "date": "2026-12-22",
- "alerts": [],
+ "alerts": [
+  {
+   "d": "2026-12-22",
+   "t": "08:00",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/21 15:33 Japanese chip equipment stocks fall after US Senate export curbs - NewsBytes\n・12/21 15:39 Nadella Warns AI Could Turn Security Spending Into a Permanent Tax - www.tokenpost.com\n・12/21 15:55 Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazo",
+   "prio": "5"
+  }
+ ],
  "stocks": [],
  "keys": [
   [
@@ -29,104 +37,7 @@
    "housesendscrackdownonaichipsmu"
   ]
  ],
- "night": [
-  [
-   "Japanese chip equipment stocks fall after US Senate export curbs - NewsBytes",
-   "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMWVUdHpGUmhiZFEyejZjeGNKdTY2QnE0Rm1GNTFidDN3MnNiUVE2U3A4eWtEZzJIbzRGM1lNWXZJZEt4dHI3OWRxS1BzLVBnb0l4b3Bvc1pETkJwcDAwaUtFMGFqbHBHUk4zam8yam5qUnlxbFRfOHdLMS1scUVJamNGdjd1RUxWVFA1ZnZXcWEzeUtMYUhhd1FtdV81T2pOb1pjbjJ4LXp6b2IwMmtBQkt3?oc=5",
-   2,
-   "12/21 15:33"
-  ],
-  [
-   "Nadella Warns AI Could Turn Security Spending Into a Permanent Tax - www.tokenpost.com",
-   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yZnlPZEtFQi1zU2x4UzhWYTNfZWpWWXB1QmxmanZYX05oZGcxQWRDNFNxc2hodm5HdzY4Njk5VThMVEw1Q0NFX3cwbENrU0xBa0N1Q1VrdjhNeTA?oc=5",
-   22,
-   "12/21 15:39"
-  ],
-  [
-   "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks - Stocktwits",
-   "https://news.google.com/rss/articles/CBMingJBVV95cUxPM2NmOWFSbmNrdFVYYzl2aTJxdFRyWVNSLW9ZTWQ4b2xCTzBmbDlWZ1YyR2I4MjQyODRQS0NXLVRlMW5tSVdMc0VUR0N2YzhtQ091eUVuSkhodU1iMnk4aHptQjVsUS12MU5iT2pnRkQ2SkpQc0pQc1lzWnVVZDJBTWZXaWUwbVJjY2xETWwzZjZBS3FUWXQtcUNHbWppNWZ5LTB5LWNsTFVyMG9uSmV2LW9LaV9LOUJYa0ZlTlFneHNWUmV0bWg0eGRDYmF5SkhrNHlfR2VTUXdlRkRYQ3VHalhDcXl1WmdTLWwyWHV3c09aZTY2ak1OSzBGbXdwY0dXcjFwdFRyTm12UFBvODJvV1lMWGJNT2l0VGktaWNR?oc=5",
-   4,
-   "12/21 15:55"
-  ],
-  [
-   "CoreWeave CDS spread tightens 124 bps; Oracle, Nvidia debt costs also fall - FlipItMoney",
-   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd2c0cHAxOUJyWmprc2pVSmZfT2JZbDZTTXJ3TTRod21pOVdUejRYSnM0Ri1xTnNSdS0yekVhNkhmUV8zeHBXVUVqdVR0MmVkQ3BLV3B2R1ljYkJHbk9vVkJsY2NHVEtOd2l5Y3hmN1ZtNy02MUUxWmN4ZExsVVVCZ00wdUNtSkFZTEVyLW9sdjIxOVJCeHp3VktKNjF4TTB0?oc=5",
-   1,
-   "12/21 15:58"
-  ],
-  [
-   "Asset managers turn to deals as AI sell-off threatens market gains - Traders Union",
-   "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTC1BdjR5eUNxb2JzR2daenJtRmRLUFFCcEgxbHVoUVF2U1A1N0tQZER6RU1VMUpiWkRjZUxPMlRXU1BDVUhwS1pjTkpCckV6MjVTZzZQY3ltYmdKWXlzWmROTnBsbmpyb2RQSVdaODFoZWhEZ0lJVkhaUjhvX3hTZEpWQkVmSDMzSEdkWEZkbXRtYXRocG93T3JnSUZHUk9YSVctR2RaSQ?oc=5",
-   6,
-   "12/21 16:01"
-  ],
-  [
-   "Singapore’s chip-smuggling probe: What to know about Megaspeed, Monster Investment, Aurica and Luxuriate Your Life - AsiaOne.com",
-   "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcGpOUER4WVVEMWsxMTVySWVzbjFCUkJzRGZIelAzY3VlUm5mOFNpVi04eHZvUkM2TUIwSzd4MzVidkowUXVPcU5seGJqYVZCcE0yY282MjhVODJxdDVVOEE0OEM2bmNqSDZqSDZjLVpmYUhQOWsxMjYtWFdoTjZfOFNPcERTaXlfLThqcTVMNDJGTHBQV283YnVKamYwT1c3cmV5dW5iX1dlM28waUpiS1h2Wlhjc2M0dDRJblFB?oc=5",
-   2,
-   "12/21 16:01"
-  ],
-  [
-   "S'pore 'never tolerated' chip smuggling, among 1st countries to investigate Megaspeed: Shanmugam on 60 Minutes - Mothership",
-   "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wYUNmd1M3ZVR1aUNaLU9USVpPdUFRdUp1TFFBN3pZLV9DR21oM2pNenpKVUhtUjFndFR6Z0t2M1lzMFBFN05MRGg3MGdpczBMR2hHeUpzUHptcDFjN09Ea2g1WDBXS24yaDVnZ2hzSnJIUkZJTF8ycmMxeHZCUQ?oc=5",
-   6,
-   "12/21 16:07"
-  ],
-  [
-   "韓国株安定基金が発動、半導体偏重で指数急落 当局はレバレッジETF退市も検討 - BigGo ファイナンス",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sOHpWVDY1emtObDFLRDR2LWtSV2t4ZEZwZ1p5bVRTNW5XbkJGM1RaaEMxbWh3aUtqR1VQb05XRzZRaHhYVHh3ZWszcFBHaTNrMEs0bVk5d3pDVnlzMHJ5ZW9GN0h2R0VYS05lUTAzaGNtaGRL?oc=5",
-   9,
-   "12/21 16:14"
-  ],
-  [
-   "Storage maker slashes prices of 30 portable SSD models as flash memory costs start to fall - Gizmochina",
-   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUhuOE9ZSTd4QUVmVlQwMDFqSkhIS1FiVVZmeG1pdmhiakZYSDJVbGdPZi1PTTFqYmZOOWxUM1dEa0tuaVFUWmNBNTZ5dFhRc3RHcUJXb25qVGlVMHUyTU56eVJFZXQyWS1PR3phRTd2ZjhPaU9nSzVSR2VpWU1rbVFUbTdzNUpWVTdXSzllbEF1N2Y0WVcyVmxsdU9tZWllTW5la2YtU2pNUVJ0ZERRZVZoY09ZNWdXUm9vX0t0M3paREhnd0ZIWQ?oc=5",
-   1,
-   "12/21 16:23"
-  ],
-  [
-   "Singapore to reopen probe into Megaspeed over alleged Nvidia chip smuggling - Chosunbiz",
-   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNak1sOThZR0ZRZFdaM2hDQmJNT3hWODFkS3pIeEllNjhWNGg1V0h0N2wxVVVGQnJaNjBrMHlubTB6Nzdab1lqTjdXZ3JfcXp4QlVUQ0R6anNHai1YdEdCNHpjdWQ1QXpURjNDU1hOZHZ5VVk3QU4wYVNtQjJtMGVFY2FmNmJiX1la0gGcAUFVX3lxTE5GMXdQX2pDZHBWb3BOSzhqc2lKUVJCUkpuaFN3QVFVZjA3OHVzME5zcURzODMyQlp4aVAxNmRQa1oyOUVIdktuVHpHb1dMWWQ4N1ZRLVpNUVpTSEZmU0o0TkFWeUhYX2YtaFJFcnl6b0oxbkk5aDA5Slc2RDNtX0ZsbWlTbFg5VFp1S0xyS2JoeUdQOGFOblloVGhkTA?oc=5",
-   24,
-   "12/21 16:26"
-  ],
-  [
-   "House approves bill to crack down on chip smuggling amid Nvidia probe - CNN",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZaEZnLUhJcEl3N1pNREJURXlyeUVxZWk0eENjUzBpeTY5YUxpNHR0a1hJWWU4MHVQcnhXUC01YkpTQWtvYnhDdmwxT1pkX3FLdVBuR21XX095dlZ5VUFrbnFpcmoySUY1NHFZOS1fai1lUFVf?oc=5",
-   5,
-   "12/22 06:41"
-  ],
-  [
-   "House sends crackdown on AI chip smuggling to Trump’s desk - Washington Examiner",
-   "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMDZvc1AybWJjTEpvalJjdnhOdjZZOG5LRERjTXQ4d0NNZzhvTVFBMnJ1YkNYTk1GLUVlclVSTjZQQTgzZk1PU3R4V3FtV2h3Sm9aNm92ZURWODBFOU5UakdZc3dSOVBOXzNadkRLNGpvWGNCYXYydWhqYjVPaUpZOFhJOU1WUm9sREx6T3E2U1ZGRHhIbEtvOXl3?oc=5",
-   4,
-   "12/22 06:54"
-  ],
-  [
-   "Congress nears final vote on AI chip export controls as China warns of countermeasures - Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeEFWZDl4Z04zdGZXMVh2djNVeGdDd2pqeTc0SmIteUo4OVQ1bmFJNy1WUnExbmZ6WXFyR28tQjdaYW1yVkYzb2F6WURkd0RTa0xGUEZ0TnBWekwydXhXbV9YQmtmbml1QmRYQ0hqQkRXbFpManRNdTBoLUN0MU9lWTFzUXpJTjVlMUE?oc=5",
-   8,
-   "12/22 07:00"
-  ],
-  [
-   "US Senate Backs AI Chip Tracking Rules as Congress Moves To Curb Smuggling Into China - International Business Times UK",
-   "https://news.google.com/rss/articles/CBMie0FVX3lxTE82VU5ZMWtqOHFBcUoxNldPTmFxNHZTdEN0RXZvRWlsbGVXcmw5eWRQWkV2ZVJITVNwUFN6c0x2VHBhQmxEYjh3Nnc0NXU4NWY4N3dMc2FiSkwtWmt4Z1VBa2ZnSjF6b0RMMnA3MEVKUEw5aHBsdWpfU0Q1aw?oc=5",
-   2,
-   "12/22 07:19"
-  ],
-  [
-   "Nvidia wants to rent out AI GPUs for $5 per hour to curb chip smuggling to China - Adafruit",
-   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeFV1aFpwMFN3WWliNEt3TV9LbGRGd2dYeXNZSmhaUFRLcTI5R2JuT1hmOG5xbWhRUFJTSFlaNFRKcDB1aFphbk9jSzRhMjMxRWFKX0RfNWRmQ1h4ZERvRXhYRS1HajhGMmNTYjdtSjJVWWx1b3l6VGg4bUJJZ1I4dGJoM3dyV2FpM0w2WElGZ2dYZ1Q0NnlvZkI4N2Z1QVQtN3pIS0llb0ZtS29nOEVFcVF3YWs3QnVU?oc=5",
-   1,
-   "12/22 07:29"
-  ],
-  [
-   "House passes bill to curb AI chip smuggling amid Nvidia probe - NBC News",
-   "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTktnRWZYRlVaNmsxV1g0TVpOODVTb29tXzVOelVzRmZoYUZhMjhRZWN0T2FTWnRyS2QybHZpZHdCTnVUZzdBTldJMmY3MVZtdnBLOFNYeWptb3V6UmJ2OGlSVzlLVzk0ZEFSdHFPbkg3c0RILVoxU0hfQ19zaGdySjJoTDVxS2FsbnB4LWhadUZMZy15QmNxdFkzQi0zSHhWcjdSeHdyOA?oc=5",
-   2,
-   "12/22 07:41"
-  ]
- ],
+ "night": [],
  "avg_fh": null,
  "avg_fp": null
 }
