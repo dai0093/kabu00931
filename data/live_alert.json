@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T15:55+09:00",
+ "at": "2026-12-21T15:58+09:00",
  "date": "2026-12-21",
  "alerts": [
   {
@@ -76,6 +76,10 @@
   [
    "news",
    "キオクシアｈｄ大幅続落マイクロンの株価が6超下落122月の見"
+  ],
+  [
+   "news",
+   "coreweavecdsspreadtightens124b"
   ],
   [
    "news",
@@ -171,6 +175,12 @@
    "https://news.google.com/rss/articles/CBMingJBVV95cUxPM2NmOWFSbmNrdFVYYzl2aTJxdFRyWVNSLW9ZTWQ4b2xCTzBmbDlWZ1YyR2I4MjQyODRQS0NXLVRlMW5tSVdMc0VUR0N2YzhtQ091eUVuSkhodU1iMnk4aHptQjVsUS12MU5iT2pnRkQ2SkpQc0pQc1lzWnVVZDJBTWZXaWUwbVJjY2xETWwzZjZBS3FUWXQtcUNHbWppNWZ5LTB5LWNsTFVyMG9uSmV2LW9LaV9LOUJYa0ZlTlFneHNWUmV0bWg0eGRDYmF5SkhrNHlfR2VTUXdlRkRYQ3VHalhDcXl1WmdTLWwyWHV3c09aZTY2ak1OSzBGbXdwY0dXcjFwdFRyTm12UFBvODJvV1lMWGJNT2l0VGktaWNR?oc=5",
    4,
    "12/21 15:55"
+  ],
+  [
+   "CoreWeave CDS spread tightens 124 bps; Oracle, Nvidia debt costs also fall - FlipItMoney",
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd2c0cHAxOUJyWmprc2pVSmZfT2JZbDZTTXJ3TTRod21pOVdUejRYSnM0Ri1xTnNSdS0yekVhNkhmUV8zeHBXVUVqdVR0MmVkQ3BLV3B2R1ljYkJHbk9vVkJsY2NHVEtOd2l5Y3hmN1ZtNy02MUUxWmN4ZExsVVVCZ00wdUNtSkFZTEVyLW9sdjIxOVJCeHp3VktKNjF4TTB0?oc=5",
+   1,
+   "12/21 15:58"
   ]
  ],
  "avg_fh": null,
