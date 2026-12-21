@@ -1,12 +1,12 @@
 {
  "updatedAt": "2026-12-21T12:25:00+09:00",
- "builtAt": "2026-12-22T02:17+09:00",
+ "builtAt": "2026-12-22T06:59+09:00",
  "phase": 3,
  "phaseName": "通り道が開通",
- "phaseDesc": "信用層に2つ以上点灯。　※期限切れで判定不能：原油、逆イールド、VIX、日経先物（未点灯と扱わない）　※期限切れのまま点灯・接近を保持：日米金利、私募信用、HY OAS、SOX下落",
+ "phaseDesc": "信用層に2つ以上点灯。　※期限切れで判定不能：原油（未点灯と扱わない）　※期限切れのまま点灯・接近を保持：私募信用、HY OAS",
  "counts": {
   "origin": [
-   3,
+   4,
    5
   ],
   "trans": [
@@ -34,7 +34,7 @@
    ],
    [
     "日米金利",
-    "near"
+    "lit"
    ],
    [
     "AI債務",
@@ -61,19 +61,19 @@
    ],
    [
     "逆イールド",
-    "stale"
+    "ok"
    ],
    [
     "金融機関株価",
     "ok",
-    "未更新の群あり（日本、日本その他：前日までの値で判定） 代替で補った9銘柄（最新値・ADR）"
+    " 代替で補った1銘柄（最新値・ADR）"
    ]
   ],
   "fund": [
    [
     "NFCI",
     "ok",
-    "代替：金融ストレス合成 0.38（≥1.5点灯・≥1.0接近、検証46で予測出来た）"
+    "代替：金融ストレス合成 -0.2（≥1.5点灯・≥1.0接近、検証46で予測出来た）"
    ],
    [
     "生保",
@@ -83,11 +83,11 @@
   "market": [
    [
     "VIX",
-    "stale"
+    "ok"
    ],
    [
     "日経先物",
-    "stale"
+    "ok"
    ],
    [
     "SOX下落",
@@ -96,16 +96,11 @@
   ]
  },
  "unjudged": [
-  "原油",
-  "逆イールド",
-  "VIX",
-  "日経先物"
+  "原油"
  ],
  "held": [
-  "日米金利",
   "私募信用",
-  "HY OAS",
-  "SOX下落"
+  "HY OAS"
  ],
  "assets": [
   {
@@ -131,17 +126,17 @@
  ],
  "values": {
   "vix": {
-   "value": 17.39,
+   "value": 17.0,
    "unit": "",
-   "observedAt": "2026-12-18",
-   "change": "前日比 -2.99（Yahoo確定終値）",
+   "observedAt": "2026-12-21",
+   "change": "前日比 -0.39（Yahoo確定終値）",
    "source": "https://finance.yahoo.com/quote/%5EVIX/"
   },
   "us10": {
-   "value": 4.979,
+   "value": 5.01,
    "unit": "%",
-   "observedAt": "2026-12-18",
-   "change": "前日比 +0.008（Yahoo確定終値）",
+   "observedAt": "2026-12-21",
+   "change": "前日比 +0.031（Yahoo確定終値）",
    "source": "https://finance.yahoo.com/quote/%5ETNX/"
   },
   "jgb10": {
@@ -173,9 +168,9 @@
    "source": "https://fred.stlouisfed.org/data/BAMLC0A0CM"
   },
   "t10y2y": {
-   "value": 0.17,
+   "value": 0.16,
    "unit": "%",
-   "observedAt": "2026-12-18",
+   "observedAt": "2026-12-21",
    "change": "財務省の利回り曲線（10年−2年）",
    "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
   },
@@ -206,42 +201,7 @@
    "freq": "日次"
   },
   {
-   "name": "VIX",
-   "observedAt": "2026-12-18",
-   "freq": "日次"
-  },
-  {
-   "name": "日経225先物 夜間（前日比）",
-   "observedAt": "2026-12-18",
-   "freq": "日次"
-  },
-  {
-   "name": "SOX指数",
-   "observedAt": "2026-12-18",
-   "freq": "日次"
-  },
-  {
-   "name": "SOX 52週高値からの下落率",
-   "observedAt": "2026-12-18",
-   "freq": "日次"
-  },
-  {
-   "name": "VIX25超の連続日数",
-   "observedAt": "2026-12-18",
-   "freq": "日次"
-  },
-  {
-   "name": "米10年金利",
-   "observedAt": "2026-12-18",
-   "freq": "日次"
-  },
-  {
    "name": "日本10年金利",
-   "observedAt": "2026-12-18",
-   "freq": "日次"
-  },
-  {
-   "name": "米10年−2年",
    "observedAt": "2026-12-18",
    "freq": "日次"
   },
@@ -428,7 +388,7 @@
   "日経平均": {
    "phase": 3,
    "lit": {
-    "起点": 3,
+    "起点": 4,
     "信用": 2,
     "資金": 0,
     "市場": 1
@@ -438,7 +398,7 @@
   "200A（半導体）": {
    "phase": 2,
    "lit": {
-    "起点": 2,
+    "起点": 3,
     "信用": 1,
     "資金": 0,
     "市場": 1
@@ -448,7 +408,7 @@
   "SOXL": {
    "phase": 2,
    "lit": {
-    "起点": 1,
+    "起点": 2,
     "信用": 1,
     "資金": 0,
     "市場": 1

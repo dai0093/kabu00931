@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T17:17Z",
+ "updatedAt": "2026-12-21T21:59Z",
  "items": [
   {
    "name": "J-REIT",
@@ -19,16 +19,16 @@
    "ok": true,
    "me_date": "2026-11-30",
    "me": 99.87248229980469,
-   "m10": 98.75987014770507,
+   "m10": 98.75986938476562,
    "gap": 1.13,
-   "now_gap": 1.86
+   "now_gap": 2.14
   },
   {
    "name": "米国債",
    "ticker": "IEF",
    "rule": "1年モメンタム",
    "ok": false,
-   "r252": -2.05
+   "r252": -2.08
   },
   {
    "name": "日本国債",
@@ -99,9 +99,11 @@
  "housing": {
   "itb_dd": -25.6,
   "xhb_dd": -21.0,
-  "jp3_dd": -25.4,
-  "jp3_rel60": 16.9,
+  "jp3_dd": -25.7,
+  "jp3_rel60": 20.2,
   "jreit_dd": -14.0,
-  "dq_err": "Unknown datetime string format, unable to parse: <TITLE>Access Denied</TITLE>"
+  "dq": 1.81,
+  "dq_yoy": 0.02,
+  "dq_date": "2026-07-01"
  }
 }
