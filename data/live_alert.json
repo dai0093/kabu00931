@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T15:36+09:00",
+ "at": "2026-12-21T15:39+09:00",
  "date": "2026-12-21",
  "alerts": [
   {
@@ -44,6 +44,10 @@
    "newspush",
    "2026-12-21",
    1797817551.3708222
+  ],
+  [
+   "news",
+   "nadellawarnsaicouldturnsecurit"
   ],
   [
    "news",
@@ -151,6 +155,12 @@
    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMWVUdHpGUmhiZFEyejZjeGNKdTY2QnE0Rm1GNTFidDN3MnNiUVE2U3A4eWtEZzJIbzRGM1lNWXZJZEt4dHI3OWRxS1BzLVBnb0l4b3Bvc1pETkJwcDAwaUtFMGFqbHBHUk4zam8yam5qUnlxbFRfOHdLMS1scUVJamNGdjd1RUxWVFA1ZnZXcWEzeUtMYUhhd1FtdV81T2pOb1pjbjJ4LXp6b2IwMmtBQkt3?oc=5",
    2,
    "12/21 15:33"
+  ],
+  [
+   "Nadella Warns AI Could Turn Security Spending Into a Permanent Tax - www.tokenpost.com",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yZnlPZEtFQi1zU2x4UzhWYTNfZWpWWXB1QmxmanZYX05oZGcxQWRDNFNxc2hodm5HdzY4Njk5VThMVEw1Q0NFX3cwbENrU0xBa0N1Q1VrdjhNeTA?oc=5",
+   22,
+   "12/21 15:39"
   ]
  ],
  "avg_fh": null,
