@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T08:29+09:00",
+ "at": "2026-12-22T08:32+09:00",
  "date": "2026-12-22",
  "alerts": [
   {
@@ -25,18 +25,6 @@
   ],
   [
    "news",
-   "ussenatebacksaichiptrackingrul"
-  ],
-  [
-   "news",
-   "congressnearsfinalvoteonaichip"
-  ],
-  [
-   "news",
-   "houseapprovesbilltocrackdownon"
-  ],
-  [
-   "news",
    "アンソロピック株がナスダック100採用初日に7超急落データセ"
   ],
   [
@@ -46,7 +34,7 @@
   ],
   [
    "news",
-   "nvidiawantstorentoutaigpusfor5"
+   "congressnearsfinalvoteonaichip"
   ],
   [
    "news",
@@ -55,6 +43,22 @@
   [
    "news",
    "housesendscrackdownonaichipsmu"
+  ],
+  [
+   "news",
+   "houseapprovesbilltocrackdownon"
+  ],
+  [
+   "news",
+   "ussenatebacksaichiptrackingrul"
+  ],
+  [
+   "news",
+   "nvidiawantstorentoutaigpusfor5"
+  ],
+  [
+   "news",
+   "asiantechstocksmaydeclineasair"
   ]
  ],
  "night": [],
