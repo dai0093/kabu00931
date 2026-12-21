@@ -1,9 +1,13 @@
 {
- "at": "2026-12-22T06:57+09:00",
+ "at": "2026-12-22T07:00+09:00",
  "date": "2026-12-22",
  "alerts": [],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "congressnearsfinalvoteonaichip"
+  ],
   [
    "news",
    "houseapprovesbilltocrackdownon"
@@ -85,6 +89,12 @@
    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMDZvc1AybWJjTEpvalJjdnhOdjZZOG5LRERjTXQ4d0NNZzhvTVFBMnJ1YkNYTk1GLUVlclVSTjZQQTgzZk1PU3R4V3FtV2h3Sm9aNm92ZURWODBFOU5UakdZc3dSOVBOXzNadkRLNGpvWGNCYXYydWhqYjVPaUpZOFhJOU1WUm9sREx6T3E2U1ZGRHhIbEtvOXl3?oc=5",
    4,
    "12/22 06:54"
+  ],
+  [
+   "Congress nears final vote on AI chip export controls as China warns of countermeasures - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeEFWZDl4Z04zdGZXMVh2djNVeGdDd2pqeTc0SmIteUo4OVQ1bmFJNy1WUnExbmZ6WXFyR28tQjdaYW1yVkYzb2F6WURkd0RTa0xGUEZ0TnBWekwydXhXbV9YQmtmbml1QmRYQ0hqQkRXbFpManRNdTBoLUN0MU9lWTFzUXpJTjVlMUE?oc=5",
+   8,
+   "12/22 07:00"
   ]
  ],
  "avg_fh": null,
