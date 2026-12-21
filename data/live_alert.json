@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T08:00+09:00",
+ "at": "2026-12-22T08:03+09:00",
  "date": "2026-12-22",
  "alerts": [
   {
@@ -7,6 +7,13 @@
    "t": "08:00",
    "title": "【夜間のAIニュース】寝ている間の悪い見出し",
    "body": "・12/21 15:33 Japanese chip equipment stocks fall after US Senate export curbs - NewsBytes\n・12/21 15:39 Nadella Warns AI Could Turn Security Spending Into a Permanent Tax - www.tokenpost.com\n・12/21 15:55 Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazo",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-22",
+   "t": "08:03",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・US Congress Votes 331-0 to Track AI Chips After Nvidia Smuggling Row - NewsGhana（8分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
@@ -29,8 +36,17 @@
    "houseapprovesbilltocrackdownon"
   ],
   [
+   "newspush",
+   "2026-12-22",
+   1797894234.3818202
+  ],
+  [
    "news",
    "nvidiawantstorentoutaigpusfor5"
+  ],
+  [
+   "news",
+   "uscongressvotes3310totrackaich"
   ],
   [
    "news",
