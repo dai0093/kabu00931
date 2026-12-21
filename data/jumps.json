@@ -1,5 +1,22 @@
 {
- "at": "2026-12-21T15:03+09:00",
+ "at": "2026-12-21T15:46+09:00",
  "th": -3.0,
- "hits": []
+ "hits": [
+  {
+   "code": "2413",
+   "name": "エムスリー",
+   "r": -7.5,
+   "price": 1619,
+   "prev": 1750,
+   "z": -3.0,
+   "note": "-7.5%（日経+1.5%×β0.07で説明できない分 -7.6%＝ふだんの揺れ2.5%の3.0倍）",
+   "news": [
+    {
+     "title": "エムスリー株が大幅続落、4カ月ぶり安値 子会社で情報漏洩 - 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PdWRwYXY4b2FTWHd1aXFjT0d2a2JYRGlkZFZDWkR3NlRrMW1RWFAwZEdaT1RaT1FxaGxvMHlZcDJfdVVyb1ZQTGYzS1ItQTJLYkFOa1dVLURjcEptUmg1V0FuaXNEUGhfSnpBTw?oc=5",
+     "date": "Mon, 21 Dec 2026 04:43:46 GMT"
+    }
+   ]
+  }
+ ]
 }
