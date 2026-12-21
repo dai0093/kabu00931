@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T15:58+09:00",
+ "at": "2026-12-21T16:01+09:00",
  "date": "2026-12-21",
  "alerts": [
   {
@@ -52,6 +52,10 @@
   [
    "news",
    "uscongresstightensaiexportcont"
+  ],
+  [
+   "news",
+   "singaporeschipsmugglingprobewh"
   ],
   [
    "news",
@@ -114,6 +118,10 @@
    "newspush",
    "2026-12-21",
    1797822286.2718515
+  ],
+  [
+   "news",
+   "assetmanagersturntodealsasaise"
   ],
   [
    "news",
@@ -181,6 +189,18 @@
    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd2c0cHAxOUJyWmprc2pVSmZfT2JZbDZTTXJ3TTRod21pOVdUejRYSnM0Ri1xTnNSdS0yekVhNkhmUV8zeHBXVUVqdVR0MmVkQ3BLV3B2R1ljYkJHbk9vVkJsY2NHVEtOd2l5Y3hmN1ZtNy02MUUxWmN4ZExsVVVCZ00wdUNtSkFZTEVyLW9sdjIxOVJCeHp3VktKNjF4TTB0?oc=5",
    1,
    "12/21 15:58"
+  ],
+  [
+   "Asset managers turn to deals as AI sell-off threatens market gains - Traders Union",
+   "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTC1BdjR5eUNxb2JzR2daenJtRmRLUFFCcEgxbHVoUVF2U1A1N0tQZER6RU1VMUpiWkRjZUxPMlRXU1BDVUhwS1pjTkpCckV6MjVTZzZQY3ltYmdKWXlzWmROTnBsbmpyb2RQSVdaODFoZWhEZ0lJVkhaUjhvX3hTZEpWQkVmSDMzSEdkWEZkbXRtYXRocG93T3JnSUZHUk9YSVctR2RaSQ?oc=5",
+   6,
+   "12/21 16:01"
+  ],
+  [
+   "Singapore’s chip-smuggling probe: What to know about Megaspeed, Monster Investment, Aurica and Luxuriate Your Life - AsiaOne.com",
+   "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcGpOUER4WVVEMWsxMTVySWVzbjFCUkJzRGZIelAzY3VlUm5mOFNpVi04eHZvUkM2TUIwSzd4MzVidkowUXVPcU5seGJqYVZCcE0yY282MjhVODJxdDVVOEE0OEM2bmNqSDZqSDZjLVpmYUhQOWsxMjYtWFdoTjZfOFNPcERTaXlfLThqcTVMNDJGTHBQV283YnVKamYwT1c3cmV5dW5iX1dlM28waUpiS1h2Wlhjc2M0dDRJblFB?oc=5",
+   2,
+   "12/21 16:01"
   ]
  ],
  "avg_fh": null,
