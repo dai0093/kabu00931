@@ -1,20 +1,20 @@
 {
- "at": "2026-12-21T12:46+09:00",
+ "at": "2026-12-21T13:06+09:00",
  "th": -3.0,
  "hits": [
   {
    "code": "6723",
    "name": "ルネサス",
-   "r": -7.4,
-   "price": 2462,
+   "r": -7.5,
+   "price": 2459,
    "prev": 2660,
    "z": -3.1,
-   "note": "-7.4%（日経+1.4%×β1.58で説明できない分 -9.6%＝ふだんの揺れ3.1%の3.1倍）",
+   "note": "-7.5%（日経+1.3%×β1.58で説明できない分 -9.6%＝ふだんの揺れ3.1%の3.1倍）",
    "news": [
     {
-     "title": "半導体関連に逆風、ランキングで下落目立つ【今日の市場はどう動いた？】 - Yahoo!ファイナンス",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EdGZ1T3o0aTFOYklmb2dzSnlrcUxqYVZoZkZ0VHRnaHZYV0lBXzhjVkNyNGpVNTM1SmJoeWhuczkzQzJRaHJsM3FjSUhzbGpuRDRlc2pDLTFHeU9nRk9iZ0J6WXI?oc=5",
-     "date": "Mon, 21 Dec 2026 02:58:21 GMT"
+     "title": "ルネサスエレクトロニクス株が大幅続落 米ソフト会社買収を引き続き嫌気 - 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pT1pCVlF4VkhNV2dyMGpJbm1yUnVGQ0JTejktT0FSeVk0Z0pPOEM3czd2QXlmdmRlY2hkUk9CZXBfM1UtemhQbUY5TmFrUlktRC1Uc2hUYU9ycU1wNFVvb0g5T0FQNWlRbktvZw?oc=5",
+     "date": "Mon, 21 Dec 2026 03:51:57 GMT"
     }
    ]
   }
