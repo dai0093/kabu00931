@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T16:11+09:00",
+ "at": "2026-12-21T16:14+09:00",
  "date": "2026-12-21",
  "alerts": [
   {
@@ -68,6 +68,10 @@
   [
    "news",
    "japanesechipequipmentstocksfal"
+  ],
+  [
+   "news",
+   "韓国株安定基金が発動半導体偏重で指数急落当局はレバレッジet"
   ],
   [
    "news",
@@ -211,6 +215,12 @@
    "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wYUNmd1M3ZVR1aUNaLU9USVpPdUFRdUp1TFFBN3pZLV9DR21oM2pNenpKVUhtUjFndFR6Z0t2M1lzMFBFN05MRGg3MGdpczBMR2hHeUpzUHptcDFjN09Ea2g1WDBXS24yaDVnZ2hzSnJIUkZJTF8ycmMxeHZCUQ?oc=5",
    6,
    "12/21 16:07"
+  ],
+  [
+   "韓国株安定基金が発動、半導体偏重で指数急落 当局はレバレッジETF退市も検討 - BigGo ファイナンス",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sOHpWVDY1emtObDFLRDR2LWtSV2t4ZEZwZ1p5bVRTNW5XbkJGM1RaaEMxbWh3aUtqR1VQb05XRzZRaHhYVHh3ZWszcFBHaTNrMEs0bVk5d3pDVnlzMHJ5ZW9GN0h2R0VYS05lUTAzaGNtaGRL?oc=5",
+   9,
+   "12/21 16:14"
   ]
  ],
  "avg_fh": null,
