@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T15:52+09:00",
+ "at": "2026-12-21T15:55+09:00",
  "date": "2026-12-21",
  "alerts": [
   {
@@ -87,6 +87,10 @@
   ],
   [
    "news",
+   "paulisaacwarnsofaivaluationexc"
+  ],
+  [
+   "news",
    "ussenateapprovesbipartisanaiex"
   ],
   [
@@ -161,6 +165,12 @@
    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yZnlPZEtFQi1zU2x4UzhWYTNfZWpWWXB1QmxmanZYX05oZGcxQWRDNFNxc2hodm5HdzY4Njk5VThMVEw1Q0NFX3cwbENrU0xBa0N1Q1VrdjhNeTA?oc=5",
    22,
    "12/21 15:39"
+  ],
+  [
+   "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks - Stocktwits",
+   "https://news.google.com/rss/articles/CBMingJBVV95cUxPM2NmOWFSbmNrdFVYYzl2aTJxdFRyWVNSLW9ZTWQ4b2xCTzBmbDlWZ1YyR2I4MjQyODRQS0NXLVRlMW5tSVdMc0VUR0N2YzhtQ091eUVuSkhodU1iMnk4aHptQjVsUS12MU5iT2pnRkQ2SkpQc0pQc1lzWnVVZDJBTWZXaWUwbVJjY2xETWwzZjZBS3FUWXQtcUNHbWppNWZ5LTB5LWNsTFVyMG9uSmV2LW9LaV9LOUJYa0ZlTlFneHNWUmV0bWg0eGRDYmF5SkhrNHlfR2VTUXdlRkRYQ3VHalhDcXl1WmdTLWwyWHV3c09aZTY2ak1OSzBGbXdwY0dXcjFwdFRyTm12UFBvODJvV1lMWGJNT2l0VGktaWNR?oc=5",
+   4,
+   "12/21 15:55"
   ]
  ],
  "avg_fh": null,
