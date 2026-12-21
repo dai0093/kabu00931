@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T07:26+09:00",
+ "at": "2026-12-22T07:29+09:00",
  "date": "2026-12-22",
  "alerts": [],
  "stocks": [],
@@ -15,6 +15,10 @@
   [
    "news",
    "houseapprovesbilltocrackdownon"
+  ],
+  [
+   "news",
+   "nvidiawantstorentoutaigpusfor5"
   ],
   [
    "news",
@@ -105,6 +109,12 @@
    "https://news.google.com/rss/articles/CBMie0FVX3lxTE82VU5ZMWtqOHFBcUoxNldPTmFxNHZTdEN0RXZvRWlsbGVXcmw5eWRQWkV2ZVJITVNwUFN6c0x2VHBhQmxEYjh3Nnc0NXU4NWY4N3dMc2FiSkwtWmt4Z1VBa2ZnSjF6b0RMMnA3MEVKUEw5aHBsdWpfU0Q1aw?oc=5",
    2,
    "12/22 07:19"
+  ],
+  [
+   "Nvidia wants to rent out AI GPUs for $5 per hour to curb chip smuggling to China - Adafruit",
+   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeFV1aFpwMFN3WWliNEt3TV9LbGRGd2dYeXNZSmhaUFRLcTI5R2JuT1hmOG5xbWhRUFJTSFlaNFRKcDB1aFphbk9jSzRhMjMxRWFKX0RfNWRmQ1h4ZERvRXhYRS1HajhGMmNTYjdtSjJVWWx1b3l6VGg4bUJJZ1I4dGJoM3dyV2FpM0w2WElGZ2dYZ1Q0NnlvZkI4N2Z1QVQtN3pIS0llb0ZtS29nOEVFcVF3YWs3QnVU?oc=5",
+   1,
+   "12/22 07:29"
   ]
  ],
  "avg_fh": null,
