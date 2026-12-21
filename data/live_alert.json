@@ -1,308 +1,89 @@
 {
- "at": "2026-12-19T08:41+09:00",
- "date": "2026-12-19",
- "alerts": [],
- "stocks": [],
+ "at": "2026-12-21T10:45+09:00",
+ "date": "2026-12-21",
+ "alerts": [
+  {
+   "d": "2026-12-21",
+   "t": "10:45",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/19 05:00 'China can crush our economy!’: Moreno warns as Lutnick faces Nvidia chip smuggling questions - The Economic Times\n・12/19 05:25 Software Firms Face Rising Credit Risks as AI Spending Slows - Peradaban.id\n・12/19 05:47 Exclusive-DOJ tried to question Commerce official on role in Nvidia ch",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "10:45",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・US Congress tightens AI export controls after Nvidia probe - Mathrubhumi English（19分前）\n・キオクシア、好決算なのに株価急落「私も衝撃を受けました」と元研究者 (2026年12月21日掲載) - ライブドアニュース（26分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  }
+ ],
+ "stocks": [
+  {
+   "n": "アドバンテスト",
+   "px": 29265.0,
+   "fh": -3.7,
+   "fp": 0.5,
+   "hi_t": "09:00"
+  },
+  {
+   "n": "キオクシア",
+   "px": 9423.0,
+   "fh": -4.2,
+   "fp": -1.4,
+   "hi_t": "09:05"
+  },
+  {
+   "n": "イビデン",
+   "px": 5905.0,
+   "fh": -4.7,
+   "fp": -1.5,
+   "hi_t": "09:00"
+  },
+  {
+   "n": "フジクラ",
+   "px": 2420.0,
+   "fh": -5.3,
+   "fp": -0.3,
+   "hi_t": "09:05"
+  },
+  {
+   "n": "東京エレクトロン",
+   "px": 8458.0,
+   "fh": -2.9,
+   "fp": -1.5,
+   "hi_t": "09:00"
+  },
+  {
+   "n": "ソフトバンクG",
+   "px": 4565.0,
+   "fh": -0.9,
+   "fp": 7.8,
+   "hi_t": "10:10"
+  },
+  {
+   "n": "半導体ETF",
+   "px": 3173.0,
+   "fh": -2.8,
+   "fp": -0.8,
+   "hi_t": "09:00"
+  }
+ ],
  "keys": [
   [
-   "news",
-   "nvidiastockpriceprediction2027"
+   "newspush",
+   "2026-12-21",
+   1797817551.3708222
   ],
   [
    "news",
-   "micronmustocksinksasq1earnings"
+   "uscongresstightensaiexportcont"
   ],
   [
    "news",
-   "micronplunges6butnewyorkstocks"
-  ],
-  [
-   "news",
-   "tslombardsaysaiselloffisoverdo"
-  ],
-  [
-   "news",
-   "米ナスダック総合指数が038安で始まるメモリー半導体セクター"
-  ],
-  [
-   "news",
-   "softwarefirmsfacerisingcreditr"
-  ],
-  [
-   "news",
-   "microns800billionfantasyappled"
-  ],
-  [
-   "news",
-   "evenafteracutcantorfitzgeralds"
-  ],
-  [
-   "news",
-   "マイクロン株6下落増収ペース鈍化を嫌気メモリー株全体に波及日"
-  ],
-  [
-   "news",
-   "microsoftmovesquantumsafeencry"
-  ],
-  [
-   "news",
-   "storagemakerslashespricesof30p"
-  ],
-  [
-   "news",
-   "nvidiascandalalicehuangtobeind"
-  ],
-  [
-   "news",
-   "anthropicsspendingdatadivergea"
-  ],
-  [
-   "news",
-   "jimcrameraisuppliersfromchipst"
-  ],
-  [
-   "news",
-   "exclusivedojtriedtoquestioncom"
-  ],
-  [
-   "news",
-   "bipartisanlawmakerstakeaimatlu"
-  ],
-  [
-   "news",
-   "usadds47entitiestoexportblackl"
-  ],
-  [
-   "news",
-   "micronが6急落もニューヨーク株式市場は3日続伸ナスダク"
-  ],
-  [
-   "news",
-   "stockmarkettodaydec18micronsto"
-  ],
-  [
-   "news",
-   "wallstreetcutsmicronpricetarge"
-  ],
-  [
-   "news",
-   "lutnicksaystreasurysecretarywa"
-  ],
-  [
-   "news",
-   "wellsfargocutsmicronpricetarge"
-  ],
-  [
-   "news",
-   "nvidiahasreboundednearly17inth"
-  ],
-  [
-   "news",
-   "markettodaymicronslidesnvidiaj"
-  ],
-  [
-   "news",
-   "jimcramermicronhastoomuchdeman"
-  ],
-  [
-   "news",
-   "dojtriedtoquestioncommerceoffi"
-  ],
-  [
-   "news",
-   "newchineseandkoreanfabswouldbe"
-  ],
-  [
-   "news",
-   "sandisknasdaqsndksharesfall9as"
-  ],
-  [
-   "news",
-   "strategistssaytheaiselloffhasg"
-  ],
-  [
-   "news",
-   "ultrafastsamsung9100pro2tbpcie"
-  ],
-  [
-   "news",
-   "tomleesayswallstreetsbuyerstri"
-  ],
-  [
-   "news",
-   "micronssequentialgrowthwent743"
-  ],
-  [
-   "news",
-   "micronsmemorysupplywarningspoi"
-  ],
-  [
-   "news",
-   "sandisksharesfell76aftermicron"
-  ],
-  [
-   "news",
-   "chinacancrushoureconomymorenow"
-  ],
-  [
-   "news",
-   "40upsideformicronafteratargetc"
-  ],
-  [
-   "news",
-   "cottonsaysnvidiachipsstillreac"
-  ],
-  [
-   "news",
-   "nvidiareportedlyputsfinishingt"
-  ],
-  [
-   "news",
-   "aispendingisslowingsolukeisloo"
-  ],
-  [
-   "news",
-   "raskinlaunchesinquiryintowheth"
-  ],
-  [
-   "news",
-   "warningfornvidiainvestorsopena"
-  ],
-  [
-   "news",
-   "nvidiaprobetangledinconflictsa"
-  ],
-  [
-   "news",
-   "lutnickpointsfingersintensifie"
-  ],
-  [
-   "news",
-   "stocksbouncedhigherafterlutnic"
+   "キオクシア好決算なのに株価急落私も衝撃を受けましたと元研究者"
   ]
  ],
- "night": [
-  [
-   "'China can crush our economy!’: Moreno warns as Lutnick faces Nvidia chip smuggling questions - The Economic Times",
-   "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVXJHUjBxWm8ydFVDd0RKc0RjVHQ0Z2g0LWt2cjY0bjFkcjlmVnFYbkNaM1JhdEtaaUY2STRQQ0R0S3BXaWh6YV9xekNCZ3ZKaW9jbFJWOXQ1cUV1dTlmYjRtNkdZLTFyQVI5SGp3bTNRNC1xY2tsemRwNkJiMHpOUGVYRU5hVE9CLThyVE94d0FsTTlFNlJPd05EbWpJVnJYSXQ0cFlpSEhpZmotUHNVc1E1YVNVblFaVjBFT2ZtVXlWemN4THVhTDdnZmJpOHhSeDJvWUlKZUI0ZXhyTGxCVFY4Qzh6M2ZyN3BYRzY4cXNGaWh3VnhaSHFqSk4xdXlz0gGGAkFVX3lxTFBYeDBKcklpSkdYYnRuTmdkMjk2aGtwLUNncTQ5NXFWbDhWTmJxMXBpcGhNbHV1ZzRTQzltWUUya3pwVHotM3AzaFg5TWk3YkNVQ1ZvVURSVFJZNlkxdF8wcTVnWUdRR2k4bHZmVUdUcW5NSXI4NUZldTlQSVAwWHFOT3ZLcGdjaHlVemxXOUhydlJibVRVeFhpYnZSN0tyNVl2VVFrZVE1dVJ5ZG1tWjJ4M05iV1VkUmZoSzhCUHhzcHlPc19nV1N0X0RvM29PSndRcnVucFRZYnJQUUpVYVh6Z1l6ZTgxdmtMcDRYNUM3TmlBSUx2dmREQnlfcldFUE80b0Z5RkE?oc=5",
-   4,
-   "12/19 05:00"
-  ],
-  [
-   "Software Firms Face Rising Credit Risks as AI Spending Slows - Peradaban.id",
-   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OaC1sWXVpS3JFZWFsZ1QwN0NkakRMSVEyYlFBMDBQUDVvc2tMMF9YSTZ5dWhIMTRYbHlRaU5rMkZUekNCemo1SGtVRVpRLXl4Y3dBcm5TSFh1R1NfUXVzbXZQb1Y?oc=5",
-   12,
-   "12/19 05:25"
-  ],
-  [
-   "Exclusive-DOJ tried to question Commerce official on role in Nvidia chip smuggling probe - Yahoo",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGVwMEdmYWU1WUhjWHlfR2g5UkFkWUF2Zk1xUFRXbjBSRnFsaDVwakpFUHFYdDhib1dLSTVGbzZuVWduT00yNE1vY2lqT056aW1FNVBhaFUxMTBETVU0Tm85amxwbmMyNkxlVGF6c1RRTGpOMHJBU2hOclhybzBzQ1dIWEVSNzROUkNvcE5OQ1d6bDEyazk0?oc=5",
-   5,
-   "12/19 05:47"
-  ],
-  [
-   "TS Lombard Says AI Sell-Off Is Overdone, Turns Overweight U.S. Stocks - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPcWl1blJZbDBYLXlQZTFTS3NWS0xkSm1lNTdYbERLTkZSbTBTUTdEakFIQndROC1TQlhvdFMyVGFLYnV1WDc5R1dQTGFyTjVjUlo5Y1c4VjlVQ3ZROTJUQ2JMZG9fWGxZdXg1dWs1Q1BDTTdOR0E?oc=5",
-   7,
-   "12/19 06:12"
-  ],
-  [
-   "40% Upside for Micron After a Target Cut? Wedbush Thinks So, and Here’s How - TIKR.com",
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc19YWWZRbldaX3hGRzZ0N2hpR2JuZFdXU3RnVWNEUG1JWGZTWmRSUlNmcHZpcmIyQzdYbGc2b0tSTzlvNzBFdENOY0JvWUp1NS1HeWkyMF9fVzF1ZGVHY3pLc2tYaVVnLTdVTmxab0JtSVpvYll6RkdXRzY2S2huek05Wlp6aHBRU015NTRhY2tlMlNZUm5KMENZUVlWZ1dKbVE?oc=5",
-   3,
-   "12/19 06:15"
-  ],
-  [
-   "Anthropic's Spending Data Diverge as Model Delays Cloud Revenue Outlook - AD HOC NEWS",
-   "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWFhXeWZrQzR0RjBGcUpZVkNUbEg1NGZ1b1dELWZSRGNmRThrVVZVTkk1Z2lFbmVkVlgtcmRjRXk3R1BDN0xIUXE3eGJiWnVvX2U2VXhmdU9IQTFFUV9BdXBJWE5CRUdXbGNoZllJcERhdkVOYUZoeF9WUTVlaUpmUFk3MXNuUU5iQXp0cFdJMnBFWjFqdFFJRDZ3TVRQMDloTVh0SnZSRVJzOHYyQ3R0XzBJSm5fbnFtdVNxZ2Zqd1Etcjh0SnBoeGNpb2VfR05rc0pKekFyMWViTnc?oc=5",
-   5,
-   "12/19 06:18"
-  ],
-  [
-   "Micron’s Sequential Growth Went 74%, 31%, 17%, Then a 7% Guide. The Slowdown, Not Demand, Sank the Stock - TIKR.com",
-   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdFgtZGpFTlFwa3JmdU1KRlFMd0JOQUxQVzR3X3M0ckRPLXV5cW51NXhXOUhpMjk0N1d1OUt4YXREbUMwdnVuQ1Z0cGM0VWtKeE1IcHVvNlNkTW9oNEFXNnJELU5PVHJYbVROVFpkdDllOWFTS2lqTUwwSkVrOGJrdnpjZHdPdU9iY1RxUVFPRzRHZnBzTHcyTFBTbEZLTkU4cG96TW5vb3FzVHRDcDBWX1cyRmg1TmxqY3Zv?oc=5",
-   5,
-   "12/19 06:27"
-  ],
-  [
-   "Even After a Cut, Cantor Fitzgerald’s $170 Target Says Sandisk’s Selloff Went Too Far - TIKR.com",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdEN5NVd0OGhlUFhXNE4tN3NPSFF6X2szUVpNTW9qNVQ1b1FyUmxpQ3dqUEtMdnlnSENrR0lFNWpQTk41VUZmcmpqZi1pWGRWMEZIZ2FhNDZXUDltOHZNLUdZSGh1bWlabEtuZVBVa0Zsc2M3SE9RUnJsTUVCRjQtb0NDWUN1WnRoSmI4R1ZpNExVeDh5RnJUVnF6dkUtczI1dmNDZVNoM2EzdUE?oc=5",
-   5,
-   "12/19 06:27"
-  ],
-  [
-   "マイクロン株6%下落、増収ペース鈍化を嫌気 メモリー株全体に波及 - 日本経済新聞",
-   "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DNFlMYXA2NDNLZXdDTEc3Mk9FM3ljcDdXeEFZMHVOMkZJRjVWTVNiZDVpVW1Ia0ZmUkV4V01SN0JWV1Bya3l3ZVhmdFluQk42X25ITlV2NDBISmY0VEo3TkhXMVBaMWxiX0g4UQ?oc=5",
-   2,
-   "12/19 06:33"
-  ],
-  [
-   "Cotton says NVIDIA chips still reach China, warns export controls may be worse than under Biden - Howl.link",
-   "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9mLTlmX09jSjRZNGlIenJZMEVTTWJzY2dKUVNBc05TZm1UUFF2TWNDdXhFQ3R4V1lHd21N?oc=5",
-   0,
-   "12/19 06:46"
-  ],
-  [
-   "AI Spending Is Slowing, So Luke Is Looking Here - InvestorPlace",
-   "https://news.google.com/rss/articles/CBMigAFBVV95cUxOejRvWUFxNlVRY05qU0YtdndIZDBCNFQtaTlwa2xTd3ZEcmRPRWpGZkJYVVRqc0VHOGtrZFlHWDlzSW1kV3FsbVdyamdESUoxampjajYzbVVuVmRVa1NlLVc2bmp6VVREQ3FjZGlzSnNvY0o2bGE0LVVSNkprRWpzSQ?oc=5",
-   5,
-   "12/19 07:05"
-  ],
-  [
-   "Ultra fast Samsung 9100 PRO 2TB PCIe 5.0 SSD gets Amazon Christmas deal that shaves a huge 45% off recent peak prices - PC Guide",
-   "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOamh5ZFdzZmhadkowbDhQbEZDQmh6a0o5WkR3elZHOU9kZW45OEtXUXVUM19GUjR0NEhkWHNXcDdpMHVURmJsRU9LYzgzNE5LamR3MV94alAtV09iQWlOa0x3U0N5NmV3ZzJTUkU3LTVLbWZIazlyMkJwXzV6ckdDLVNMNUdPS3pKSUN6SnlIRW1EQkgxXzZja3J4ZGFOaEU0Y2dIeW85ODZlMVhfdWNzVHVvaUcwLXh3QmJzdmRkMEpkMjBGWFVBbUVTcU5MV0pwdUZHSTZBN0R5ck1lQ3VYdg?oc=5",
-   5,
-   "12/19 07:14"
-  ],
-  [
-   "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results - Nasdaq",
-   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNnlWb2VVVHprTm91UVVOZUJnWUxvemJyeFgzb25VU012QlNLa0ZtUmtfX2FGNENPUVR0RVMtRnlIa2M2MUxacXZVYk1zUGZpaWFGZnJ2QjRFYjBlbXF5MDlnVkRHbC1xaXJYamJ3R1hmcGdVX2YyWjZmeDl1VUREY1FvbmRfME1jM01iZUxNSlQydVRERk1FUDExZmhpbmF5OTBtUVJJaGIyVkg4bVQ4eXRseWg4QQ?oc=5",
-   8,
-   "12/19 07:14"
-  ],
-  [
-   "Jim Cramer: AI Suppliers From Chips to Gas Turbines “More Than Quadrupled Their Earnings.” The Selloff Ignores That - TIKR.com",
-   "https://news.google.com/rss/articles/CBMiigJBVV95cUxQeFZyQ3Z6alNpOXEzY0lkOWtGS2hjUWdlTDg3Q1NsQXROdEdYWWdIcUUtTTVHUmhqbGFxTEoyeGszbFo3SGtvTmU0OGx3d1ZYU0ozQldNc3ZpcEFZc0RzeXEyUDJjZ3dHMzVxSHVlT1dlXzFZYW5IWXVJN2NOSHVHSGlqNkE4V2FzdXlRMlRSdHZTTng3X3RPZnhrLTdxZkViOTZRdk1tX1hjZHcwS291S213YkFrQXZvaFk1eTcxZUJUZGhkZl9US19UMWw4Y3BjWC1rWU5HdEZfU3M3aTZDRjJBMFhaSnRYV1JZUThYSDU2YzJDd1hVdEpabTdyTW5MOGNQa3pfUEdndw?oc=5",
-   1,
-   "12/19 07:23"
-  ],
-  [
-   "Market Today: Micron Slides, Nvidia Jumps, Nike Misses - GuruFocus",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUXFsbzZYeG05YW8xRDh5RU1mRFRaTXJtZzlaU0pLN2RtYld2S1hCVThkQVkxLTYxd1Z4UzR2Ni1qcmVMS1dZbEN3djUxMkNHZENpNEdtR2R6N3F4MzR4YkQwUzUzQ29GQ1otTFE4Q0N2NnJ0NElBTURlN2dJYVFiVlNZUmpqOG5BWlRjQjhMa2RKMGJm?oc=5",
-   1,
-   "12/19 07:42"
-  ],
-  [
-   "Nvidia Probe Tangled in Conflicts as Lawmakers and Trump Hold Shares - La Voce di New York",
-   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdEs2anVzcS1XcTZIcHllNHhCUGx1QlhJbDhWZkwzSm45LU8xTVVGc2xOWnYzbVhzenlfc1QzdDJEM3JxMEFfUk5yVU96eEJXSlpxTGhrTGdjR3VKanNWczJHdkNobGpSZnZuYjhfWVNHeWMycW42enc4RXNSTXNvMTNYVEU4U3NfOUZ4MGYxVlBOcXNYZ3R4dUpjUWVLTl96Z2JxNlJhekt5TGxoa2JHQlpJNnBRbk0?oc=5",
-   7,
-   "12/19 07:58"
-  ],
-  [
-   "Jim Cramer: Micron Has “Too Much Demand for What They Make.” Omdia’s Price Drop Forecast Says Not by 2028 - TIKR.com",
-   "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbGpYUEUyWGMwMEpGNGplTENDbzVlNDY5VThndFlZaG4yVVN2WVhsSVIwVGtKa3gyRFFOS0hlcms0YWI2bER0SGNmMDd6ZmtNVUFFREZJa2NpbXhlSWxIQ0NodUt0S0J2NkpfOF96N1YzSWVJaXhJYXZwRHNoYU5uRHN5OUh6T05KSGF4UEdOb0FlYUplTmpIVzAwaG9tUThQZ0NSeGJGVGxNeDA0UUxqRnNqSF9tMUlCWFFWR19hcmxCRFRHX3dZU05jNzRjN3Fpc0pWc3R2RVlQUU05alFUakNiTkdvclpQSE9tNFpuWERMejhIanFubzNvWQ?oc=5",
-   3,
-   "12/19 08:01"
-  ],
-  [
-   "Micronが6%急落もニューヨーク株式市場は3日続伸…ナスダクス総合指数は週間5.5%上昇 - BigGo ファイナンス",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IMHBOZkc3eGNrMzg3TjVEaFBmWWRXVmtoVHRzM0d3S0VaSFkwUldQVEZOZGxUbTRUem1PSkpRNksyT3RlcG1DS0ZaRmF5MnZoZE5KNnIyRkRxNEgtQ29lT2QzRElJZUp2M1h5TVNqQkplRjhZ?oc=5",
-   14,
-   "12/19 08:19"
-  ],
-  [
-   "Micron Plunges 6% but New York Stocks Rally for Third Day; Nasdaq Gains 5.5% for the Week - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xOVA2bGJWN0IwVmhPdWF1RmlINlIxSWtVTl9zTDFRdXZiQ2EzeDgtLWE5eVYwRTFhU2dPdDVzQ01RZ1liQzM3d2VtcFdZRm9XaTZueDJwYndUOU1VS1lSQU10c1hxeU9hZUVMWUVhXzljN3MyYVE?oc=5",
-   14,
-   "12/19 08:19"
-  ],
-  [
-   "Micron (MU) Stock Sinks As Q1 Earnings Meet Cycle Peak Fears - Yahoo Finance Singapore",
-   "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BVUZlYkQxWGVablRmS1dPWnFvTmVpT1pKWU9Mb3dNb3R3ek8yWDcwUVJONVlrTzZjaVZSbHZQYXlmdEZZdlRGc000X0g1RzhENzQybHl0Z1gtam84aGlMYUM0eGw5RHBNZHhTdS1EVklYM3FKNlBvckdWSzlZUQ?oc=5",
-   27,
-   "12/19 08:41"
-  ]
- ],
- "avg_fh": null,
- "avg_fp": null
+ "night": [],
+ "avg_fh": -3.5,
+ "avg_fp": 0.4
 }
