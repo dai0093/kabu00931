@@ -1,9 +1,13 @@
 {
- "at": "2026-12-22T07:16+09:00",
+ "at": "2026-12-22T07:19+09:00",
  "date": "2026-12-22",
  "alerts": [],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "ussenatebacksaichiptrackingrul"
+  ],
   [
    "news",
    "congressnearsfinalvoteonaichip"
@@ -95,6 +99,12 @@
    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeEFWZDl4Z04zdGZXMVh2djNVeGdDd2pqeTc0SmIteUo4OVQ1bmFJNy1WUnExbmZ6WXFyR28tQjdaYW1yVkYzb2F6WURkd0RTa0xGUEZ0TnBWekwydXhXbV9YQmtmbml1QmRYQ0hqQkRXbFpManRNdTBoLUN0MU9lWTFzUXpJTjVlMUE?oc=5",
    8,
    "12/22 07:00"
+  ],
+  [
+   "US Senate Backs AI Chip Tracking Rules as Congress Moves To Curb Smuggling Into China - International Business Times UK",
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTE82VU5ZMWtqOHFBcUoxNldPTmFxNHZTdEN0RXZvRWlsbGVXcmw5eWRQWkV2ZVJITVNwUFN6c0x2VHBhQmxEYjh3Nnc0NXU4NWY4N3dMc2FiSkwtWmt4Z1VBa2ZnSjF6b0RMMnA3MEVKUEw5aHBsdWpfU0Q1aw?oc=5",
+   2,
+   "12/22 07:19"
   ]
  ],
  "avg_fh": null,
