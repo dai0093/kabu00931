@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T06:51+09:00",
+ "at": "2026-12-22T06:54+09:00",
  "date": "2026-12-22",
  "alerts": [],
  "stocks": [],
@@ -7,6 +7,10 @@
   [
    "news",
    "houseapprovesbilltocrackdownon"
+  ],
+  [
+   "news",
+   "housesendscrackdownonaichipsmu"
   ]
  ],
  "night": [
@@ -75,6 +79,12 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZaEZnLUhJcEl3N1pNREJURXlyeUVxZWk0eENjUzBpeTY5YUxpNHR0a1hJWWU4MHVQcnhXUC01YkpTQWtvYnhDdmwxT1pkX3FLdVBuR21XX095dlZ5VUFrbnFpcmoySUY1NHFZOS1fai1lUFVf?oc=5",
    5,
    "12/22 06:41"
+  ],
+  [
+   "House sends crackdown on AI chip smuggling to Trump’s desk - Washington Examiner",
+   "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMDZvc1AybWJjTEpvalJjdnhOdjZZOG5LRERjTXQ4d0NNZzhvTVFBMnJ1YkNYTk1GLUVlclVSTjZQQTgzZk1PU3R4V3FtV2h3Sm9aNm92ZURWODBFOU5UakdZc3dSOVBOXzNadkRLNGpvWGNCYXYydWhqYjVPaUpZOFhJOU1WUm9sREx6T3E2U1ZGRHhIbEtvOXl3?oc=5",
+   4,
+   "12/22 06:54"
   ]
  ],
  "avg_fh": null,
