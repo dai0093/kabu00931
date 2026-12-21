@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T12:01+09:00",
+ "at": "2026-12-21T12:04+09:00",
  "date": "2026-12-21",
  "alerts": [
   {
@@ -21,6 +21,13 @@
    "t": "11:20",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・US Senate approves bipartisan AI export controls amid Nvidia investigation - ANI News（6分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "12:04",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Singapore Plans Legal Changes to Block Chip Smuggling as Home Affairs Minister Confirms Renewed Megaspeed Probe - BigGo Finance（29分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
@@ -119,8 +126,17 @@
    "japanchipgearstocksfallonconce"
   ],
   [
+   "newspush",
+   "2026-12-21",
+   1797822286.2718515
+  ],
+  [
    "news",
    "キオクシア好決算なのに株価急落私も衝撃を受けましたと元研究者"
+  ],
+  [
+   "news",
+   "singaporeplanslegalchangestobl"
   ]
  ],
  "night": [],
