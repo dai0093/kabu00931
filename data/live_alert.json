@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T08:32+09:00",
+ "at": "2026-12-22T08:35+09:00",
  "date": "2026-12-22",
  "alerts": [
   {
@@ -15,6 +15,13 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・US Congress Votes 331-0 to Track AI Chips After Nvidia Smuggling Row - NewsGhana（8分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "d": "2026-12-22",
+   "t": "08:35",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・House unanimously passes chip export controls after Nvidia chip-smuggling hearings - Yahoo（17分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [],
@@ -22,6 +29,11 @@
   [
    "news",
    "housepassesbilltocurbaichipsmu"
+  ],
+  [
+   "newspush",
+   "2026-12-22",
+   1797896153.547995
   ],
   [
    "news",
@@ -51,6 +63,10 @@
   [
    "news",
    "ussenatebacksaichiptrackingrul"
+  ],
+  [
+   "news",
+   "houseunanimouslypasseschipexpo"
   ],
   [
    "news",
