@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T07:44+09:00",
+ "at": "2026-12-23T07:47+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -83,6 +83,10 @@
   [
    "news",
    "dowjonesfuturesmarketfallsfrom"
+  ],
+  [
+   "news",
+   "米国の半導体輸出管理法案が可決ナスダックは271ポイント下落"
   ],
   [
    "news",
@@ -270,6 +274,10 @@
   ],
   [
    "news",
+   "stockmarkettodaydec22anthropic"
+  ],
+  [
+   "news",
    "newblowfornvidiacompanyitsshar"
   ],
   [
@@ -302,18 +310,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia chips found in Iranian drones, demonstrating extent of smuggling: report - Seeking Alpha",
-   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdl9VNEZZV0w5OFY0MDZWemJ3WUpFaDZhQ3Z1QThkX0NkMUtZUldCN1EyNXg3YzFjZDJBVFZUWTUza0k2WVdNR0xkb0lmS2pQZXRDTGxlQk9qcmFUN245ZkJONjNScmxvX2JpejBYVjY1TWlCTXFIeE1RTGphb2UwemZOTGo2d1R0OUgwa2wtd2VjVlQyTkY2eG5jOHljRFNjNWU0THlETjJiOUFmaGM4cE5kQlN1QQ?oc=5",
-   3,
-   "12/23 06:57"
-  ],
-  [
-   "Anthropic Stock Falls 11% in Two Days, Worst Since the IPO - FourWeekMBA",
-   "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQnhHMG5TVHN3TV92NjJyX0Q2ckFYV2lhNk5nSURvZml2ZEtQWE91MVJiT2ZhZjVMT05jVVRmbFNyX2YwSlh2UE9OWGp5Ni1iNmJtNEs4SzEtRHh5RlA3RWNjR3RleUhvUG80ejU2MHREOWZSdmQ5aHVLTVJzMUdzWGM2eVpmek9VZ2VFc2hWOA?oc=5",
-   1,
-   "12/23 06:57"
-  ],
   [
    "US Markets Wrap: Tech stocks sell-off as Congress move to restrict China access to chips - Business Post",
    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWS1NdTBIeVdoLWtRTVdncmw5M0tjbjBUN21NdF94NDNyb3ZQOUtRWmpjTElQUEpfbGZiZUFtalAyQ3BaazBHT19EX1ZxTy1tdi1tdGRseGgxbU5xdThTUVZkejRiVjJnVjMwaFJPV1NORzFKNlpjbDZ0RW1UOEpJOWl6bk9uQVdQY3RJOTQ5MEFTRWlQandfRldadmg0ZEYtMjg1OTQtQ0J3WEJpLUQwLVhqNlAwNzVSOE00NDdzNmJ2Zw?oc=5",
@@ -421,6 +417,18 @@
    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVjg0Mzh4VDRNSGZxYm1CdWNHUXVTNTZ2dWllRk9Pcmh3bF9EWkh0cnpGNGJiamN4STdicFhZbWVRNlh3QXB5R2wwYXh6VjNDSEpoRVBDdk83YnZDQVVQN1hQVWliMlZOTHpEMlNJY3lpN2hKMnpjVWl5X3ZhNzlhVVBzUFpFb1NmVlQzLXZWT3dCVXUxTkU4STBhUE5xUk51ZzI2aXdGRE8?oc=5",
    10,
    "12/23 07:44"
+  ],
+  [
+   "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits - Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTWhqV0xNVjBXTXhNazkzVWZwNHZ3aU5FLTVUQmtsaTRDSUIxeDhvSlFOY0ZJMmdHLW54U3BVRFNWWmIwQmg3Ylp1YThfOG1PY2RUeHo5V2p1bXZQRWY5TFUwQmRFVXpNRXdkNTFtSEFCVEluRC1LT2dQUDFPWGljZ2M2RzhuM2JNeVp3N1V4YlJIRzJn?oc=5",
+   19,
+   "12/23 07:47"
+  ],
+  [
+   "米国の半導体輸出管理法案が可決、ナスダックは271ポイント下落、フィラデルフィア半導体指数は4.57%急落 - BigGo ファイナンス",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9idEFSS01ZeHBPRmNtbGYzMEtJUlE0NUJYS0lYdk5OVDFiT0IxU3lOVTlJLWR2djdWN0JUNEk4ajQ2MjIyck1YYkVMMDVNU1AtT09SX21tVWd1R1hVNFpQUURUd2xoMURETndMdGlzcG5WTDU1?oc=5",
+   12,
+   "12/23 07:47"
   ]
  ],
  "avg_fh": null,
