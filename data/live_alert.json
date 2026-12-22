@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T16:05+09:00",
+ "at": "2026-12-22T16:08+09:00",
  "date": "2026-12-22",
  "alerts": [
   {
@@ -83,6 +83,10 @@
   ],
   [
    "news",
+   "japansouthkoreastockscloselowe"
+  ],
+  [
+   "news",
    "microntradesbelow5xdespitea735"
   ],
   [
@@ -125,6 +129,10 @@
   [
    "news",
    "oraclelayoffsandstockrecoveryh"
+  ],
+  [
+   "news",
+   "aiinvestmentnearlydoubledthisy"
   ],
   [
    "news",
@@ -258,6 +266,18 @@
    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMcmNLRVFWM3pPRWFPcm50RWt0NjQzLWJaeDRVYWpVdHBRVGZCcWlYS0tKQlB6STA2LXN0QTNlYUtfTldZT2ZuYktXZFhzVVhhQm1XMXRFek1zajRkMFJXcU1B?oc=5",
    18,
    "12/22 15:56"
+  ],
+  [
+   "AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027 - Morningstar",
+   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNk5KcG1xT2tnc3pOZzRGclRyMm5fb0pKRHZfUm9fc0FidVBCVGlVdHFEb1d5NGNJdndKYUd0amIySmc5YTl0dFdzOUQ1X0xxZjNSemhGWUtndmVfNTBrQV9HZEtra2JCbXNTYV9CTGVtTWw2blB6MXpkM1QtaFR6bjE3SC13Q1R1U1lmUEFLTWluY0dwb2hHYjdKOTk4bmQtUk1fVG1JTDJCY0NhTkJaTDNSMXRZbmZTVXQ0?oc=5",
+   8,
+   "12/22 16:08"
+  ],
+  [
+   "Japan, South Korea Stocks Close Lower as Kospi Falls 2.21%, SK Hynix Drops Over 5% - TradingKey",
+   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPd3ZrTjU0Y1I4UUZ6dlYzVGI0MmtfWExOVzlUclR3SnBUYXNpaVlTR2h4aXF5dFNuclFrU3BhZEhBcW1XVWMwNkhiSVBnZFlHOVMyTkFPUElXRTJPM1piS1prYTh6dVBlUWJFSGhaNWNIaFpWTVFaa0J0RXJhaDR2V2stUVZLT3NCMkg3QTR1aVRmOTRVdWtQY0F2dmZRQ0xJVFdacHdrMXoxMi02bjFaOF8xRXExRVV5VjJ3VzU3QkhZVVgxTkZzVFRIVWZwaGR2dmkyVmtR?oc=5",
+   3,
+   "12/22 16:08"
   ]
  ],
  "avg_fh": null,
