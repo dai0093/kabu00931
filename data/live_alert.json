@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T05:09+09:00",
+ "at": "2026-12-23T05:13+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -11,6 +11,10 @@
   [
    "news",
    "klastockis51belowitsjune30clos"
+  ],
+  [
+   "news",
+   "spacexsharesfallasaispendingco"
   ],
   [
    "news",
@@ -43,27 +47,17 @@
   [
    "news",
    "retailpricesforthegeforcertx50"
+  ],
+  [
+   "news",
+   "spcutsnvidiascreditratingoneno"
+  ],
+  [
+   "news",
+   "nvidiadowngradechiptraderestri"
   ]
  ],
  "night": [
-  [
-   "Nvidia (NVDA) Stock Holds Up as Congress Passes Chip Export Bill and SOX Falls - www.mexc.co",
-   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaEd3YXZDZUpWY3NzWFlFQ28wakprZGgxZHZLUlVSN3FiM1JfbC1zdlV5RUlwT3ZyUDJ4eE5nTHFvSzNsVHpnanFCcWRxdmVZZjBmYm1WZkhtX1ZvT0pQMDAxWjNGcTJnTlZQWUxSN0VzMFU3Z0FxbzNPbHc3ZWNSakVTRjR1cWo1eTdCRUgxb0JNZnZyNDZJd1R0XzliMFZvOHEyNjNVR1NVU251bkxJR0lEa3djYWY3NTNZZHJBa19FQQ?oc=5",
-   1,
-   "12/22 16:55"
-  ],
-  [
-   "Nasdaq 100 Futures Fall 0.8% as AI Chip Stocks Decline - www.tokenpost.com",
-   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1TEhSdWJKcFFkRlVLelpOd1UyRnJvd1ZtNVRJUW1IUFB2c2ptWVhGWEt0cWg1VmtGWVJSUHg0blF6X0d4SGw2ZjB4ZzJXblhVSk85T2pqTFJidw?oc=5",
-   16,
-   "12/22 16:55"
-  ],
-  [
-   "Oracle Slides Below $120 Amid AI Debt Scrutiny, Infrastructure Delays - FXLeaders",
-   "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWjlJb0ZGOTlLdURweUJWdURPLTllQjlZd01xX1B6djBmbUN0Wkk5ZGtoUXdYN0FuNkNoS0MtSEZMNTR0TWdMRHMyeFZtQTJUdjdqS04zYVV1SXpBMFJrRlZ0U1FWc1l1dVo2b2xEX0l2d29Ld0JTU1JrNlNuM1VqdV9xcFN1cEtRWTJvMXZTR3VOQ2VsQWhhWHR0aXQzTkNnTjVvU1ZyeHExcGxXdjVfamNlbjJYbHlQRHF3T1EyNEZKNjFuVUVNRGRn?oc=5",
-   1,
-   "12/22 17:08"
-  ],
   [
    "Anthropic (ANT) Stock Falls 4.2% on Nasdaq-100 Debut as AI Rally Reverses - MEXC",
    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMElXZTlRWEN6cWJkdUZLcXdnSE1ubkR6dlkxMUtER3kzbC1CM0pZWnQ4OXY5MWl4c2NleHhNZE9xZG1FVlVCOThoU2x1dEtBTVI3VUh2MlpDNkVtQWcyTnNXbGNoYjNQZ1ZYeXpoTGZaTHZ5TTRVLXh4SzVfSUFmanhNZ016NmhrNW1oYW9YR1h6UHNzQ1dnLW1VM3VGMXVtOVVockZVRzlxM1ltcXVYb3k1Y2RqWGwwVkQw?oc=5",
@@ -165,6 +159,24 @@
    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVW9ESnQ1bFlmUHJSTFM3WGxfbkViSnMyc1N4ZklIY1l0OElZRzZ2eW4zUW8zNnZySVV1aVV6VEhOQWt6cXhmTHc1YTFoeDV4WHdnSFQzbUU0ZDIyWTBBTnRzbzJQV2hnSlduTXFxZXQ4QTJLZzdfa2czT0QySUdzRVVGdWlxSmtFcTJCbWZBZVFmamVJYnpfWkVpUVNQUTc4MVVWUUZ3MHl1Q3dURlFOWGQ5czc3SmtmV2piSkl5TW1vSHliUkdpQURJRUNRdw?oc=5",
    4,
    "12/23 05:06"
+  ],
+  [
+   "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks - WSJ",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5",
+   27,
+   "12/23 05:12"
+  ],
+  [
+   "S&P Cuts Nvidia's Credit Rating One Notch - Newser",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxQazY3N216czNlLVBOMEF1Znl5QVhqYXJfWmJKaC1aX1VRdWo5d2tsWWs0S0xkMFhEWmdDSG1WZEFTbWtKa3E4MlphWmZCeUN5c2dkR2RPZGZTdWdQU1NGcWdFV05rRmVpX2JFQkxDWEZ0WG9qS3RabWt2WTRGTHMyTVdrRC1RN28?oc=5",
+   3,
+   "12/23 05:12"
+  ],
+  [
+   "SpaceX Shares Fall as AI Spending Concerns Grow - cwibc.co.id",
+   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50UDhPTWlRX3VpLV9QUzYtMVZ1QnBJWnZsNWxuZmlpQ2VtVlh4aDUxdjFGOXY4WXB1UVZqZWowbGFEX2NLTG1SOExnMXlCb2Z2c2tCVVVpWkl3eFhPbE1BS0RKOEpEc0ZL?oc=5",
+   6,
+   "12/23 05:12"
   ]
  ],
  "avg_fh": null,
