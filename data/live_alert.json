@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T07:22+09:00",
+ "at": "2026-12-23T07:25+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -162,6 +162,10 @@
   ],
   [
    "news",
+   "spglobalreportedlydowngradesnv"
+  ],
+  [
+   "news",
    "nvidiascreditratinggetsdowngra"
   ],
   [
@@ -266,12 +270,6 @@
   ]
  ],
  "night": [
-  [
-   "S&P 500 falls 0.4% as chip stocks slide and Anthropic drops 7% - MLQ.ai",
-   "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYzg5VFBFb29vd0pzb0xfdHljUDhHVmN0eUlkSEhxbzN0OFZCdjNPY1JpYmZtLXZVdm9IVVBycWdvdFk0QXF1WXQ5SVRSektkeE5WdWRxalNwaDMtOW94UjhWbVNNYmlpel9meVBtWmJIczZHNHhSMkJnNzltNUdwWUJvdUJldw?oc=5",
-   2,
-   "12/23 06:38"
-  ],
   [
    "Market Falls From Key Levels As Chips Dive; Fed Inflation Data Due - Investor's Business Daily",
    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5",
@@ -385,6 +383,12 @@
    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWYtR2FUSzEyRDVQeFl2cmV0U2RrVTlPTFRaSTZ5RTRLZWtoMl9BbmxPdkNuc1gtTUV2blhVZlFqbms2aG1pSWk4TGdQUzVTbFRqOW00WE42bkpOSTVsMlVYQmN4dEQ0bWxTMVc3bFdFNTBaTU5vMkRlRW1zNHhES21rZ3pJZHBvR2xVdnZWMk9FY19rSHZkWEZiZDRqMW1RRkJCbVZGaw?oc=5",
    0,
    "12/23 07:22"
+  ],
+  [
+   "S&P Global reportedly downgrades Nvidia's credit rating, triggering steep chip stock selloff - CEO Economy",
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRldPRmJEQUdidXhGV2Y1VllkOFBGM2ZSM2hNNTBGdVpqYk5GM0dHampGMkQwSXdyeHBCNnJRUEFmWGVLMFR2TGxBM2VsaWwtZUFJU2FKSVlsVXc4R3R5N3lzTWVXREQ2NTk3RzVOa1VmUzk5cnFwcUpLSjNhR3AxRlBxYzVCek1hZFNGb0ZOc3pvZ0ctZ01wSnpJYjRRTXJ3R0lV?oc=5",
+   19,
+   "12/23 07:25"
   ]
  ],
  "avg_fh": null,
