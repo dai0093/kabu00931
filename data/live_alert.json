@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T16:49+09:00",
+ "at": "2026-12-22T16:52+09:00",
  "date": "2026-12-22",
  "alerts": [
   {
@@ -217,6 +217,10 @@
   ],
   [
    "news",
+   "ウォンドル相場13393ウォンで取引終了米半導体輸出規制でk"
+  ],
+  [
+   "news",
    "kospiretreatsto5100amidussemic"
   ],
   [
@@ -308,6 +312,12 @@
    "https://news.google.com/rss/articles/CBMibEFVX3lxTE80VEplMk1jbkZjdmY4RmtHWG9jRzJmOTB3TVhKYUk0RHBBQXBTSVB2a2x1Um9pTUxHNHhsVlF0MG5fX3RicnhnRWRsLVFIT2FvRURkWWJIQXU1WDVyUGMxZjFRZ0RwZm5PeGFRcw?oc=5",
    0,
    "12/22 16:18"
+  ],
+  [
+   "ウォン・ドル相場1,339.3ウォンで取引終了…米半導体輸出規制でKOSPI 2.21%急落 - BigGo ファイナンス",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mZFNfekl4UW9WNDBrM2VIbk5JWkdYdUVkOVFHczltSXNhYk1YWV9rWFVtUUJyOUdkQk15N1FJZ2t6cEpaV1UxSzNUMjJjVm9JeVNqSjM1SUZuelFCdW1IX2RmaHNMMmZ3UFh3NkloQmNoY0Vy?oc=5",
+   17,
+   "12/22 16:52"
   ]
  ],
  "avg_fh": null,
