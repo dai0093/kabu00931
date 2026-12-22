@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T17:11+09:00",
+ "at": "2026-12-22T17:14+09:00",
  "date": "2026-12-22",
  "alerts": [
   {
@@ -86,6 +86,10 @@
   ],
   [
    "news",
+   "anthropicantstockfalls42onnasd"
+  ],
+  [
+   "news",
    "ushouseapprovesbilltocrackdown"
   ],
   [
@@ -103,6 +107,10 @@
   [
    "news",
    "kospiretreatsto5100amidussemic"
+  ],
+  [
+   "news",
+   "半導体関連株売りと内需ディフェンシブへの買いが交錯クロージン"
   ],
   [
    "news",
@@ -348,6 +356,18 @@
    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWjlJb0ZGOTlLdURweUJWdURPLTllQjlZd01xX1B6djBmbUN0Wkk5ZGtoUXdYN0FuNkNoS0MtSEZMNTR0TWdMRHMyeFZtQTJUdjdqS04zYVV1SXpBMFJrRlZ0U1FWc1l1dVo2b2xEX0l2d29Ld0JTU1JrNlNuM1VqdV9xcFN1cEtRWTJvMXZTR3VOQ2VsQWhhWHR0aXQzTkNnTjVvU1ZyeHExcGxXdjVfamNlbjJYbHlQRHF3T1EyNEZKNjFuVUVNRGRn?oc=5",
    1,
    "12/22 17:08"
+  ],
+  [
+   "Anthropic (ANT) Stock Falls 4.2% on Nasdaq-100 Debut as AI Rally Reverses - MEXC",
+   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMElXZTlRWEN6cWJkdUZLcXdnSE1ubkR6dlkxMUtER3kzbC1CM0pZWnQ4OXY5MWl4c2NleHhNZE9xZG1FVlVCOThoU2x1dEtBTVI3VUh2MlpDNkVtQWcyTnNXbGNoYjNQZ1ZYeXpoTGZaTHZ5TTRVLXh4SzVfSUFmanhNZ016NmhrNW1oYW9YR1h6UHNzQ1dnLW1VM3VGMXVtOVVockZVRzlxM1ltcXVYb3k1Y2RqWGwwVkQw?oc=5",
+   10,
+   "12/22 17:14"
+  ],
+  [
+   "半導体関連株売りと内需ディフェンシブへの買いが交錯【クロージング】 執筆 Fisco - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlNWdtRjFraEZGMi10TjNwTnRSeXo1T2VMM0d3c2VNUEZvWDA2aTlfNWVnbzEyWVZTM1VSSExxZFM4Y0dLVk1LUUh0U0RQdHBSdVhPWEp6NTV1XzlRNjloa1I2YlNtdW8?oc=5",
+   14,
+   "12/22 17:14"
   ]
  ],
  "avg_fh": null,
