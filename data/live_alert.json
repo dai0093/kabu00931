@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T06:00+09:00",
+ "at": "2026-12-23T06:03+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -119,15 +119,13 @@
   [
    "news",
    "spsnvidiadowngradeonemorenaili"
+  ],
+  [
+   "news",
+   "spacexsharesfallasaispendingra"
   ]
  ],
  "night": [
-  [
-   "KLA Stock Is 51% Below Its June 30 Close. Time to Buy Before Trump Decides on the Chip Bill? - 24/7 Wall St.",
-   "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVW9ESnQ1bFlmUHJSTFM3WGxfbkViSnMyc1N4ZklIY1l0OElZRzZ2eW4zUW8zNnZySVV1aVV6VEhOQWt6cXhmTHc1YTFoeDV4WHdnSFQzbUU0ZDIyWTBBTnRzbzJQV2hnSlduTXFxZXQ4QTJLZzdfa2czT0QySUdzRVVGdWlxSmtFcTJCbWZBZVFmamVJYnpfWkVpUVNQUTc4MVVWUUZ3MHl1Q3dURlFOWGQ5czc3SmtmV2piSkl5TW1vSHliUkdpQURJRUNRdw?oc=5",
-   4,
-   "12/23 05:06"
-  ],
   [
    "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks - WSJ",
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5",
@@ -241,6 +239,12 @@
    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43M3R1YnQ5cE5aZFR5eWNwby1jbkNvMkZITXhEWWdiZmVzdm14T1JzYTVKZGhYVmRzZ0tzS2NOOEx0S1B5eDQ3UkxZZ3BIbHM?oc=5",
    7,
    "12/23 05:53"
+  ],
+  [
+   "SpaceX Shares Fall as AI Spending Raises Profit Concerns - Limapagi",
+   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSzRvNzRKMmJ4WUREeGJiVDk2T2x1ZlFsbWtPWGdrakM1d2puYWxBSER3TlZBemxQams1UlMwOUdMeFZiSWJqRkJObGJ6TGVuWHdjYWJhdTFmLVc5ZU8waWt3Sk5mWDUxVTlrLUFn?oc=5",
+   5,
+   "12/23 06:03"
   ]
  ],
  "avg_fh": null,
