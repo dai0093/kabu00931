@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T04:50+09:00",
+ "at": "2026-12-23T04:54+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -27,15 +27,13 @@
   [
    "news",
    "coreweavestockfallsover4asinde"
+  ],
+  [
+   "news",
+   "dropsfornvidiaandotherchipstoc"
   ]
  ],
  "night": [
-  [
-   "日経平均4日ぶり反落、AI・半導体株に売り圧力 米輸出規制法案可決が重荷 - BigGo ファイナンス",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OZk9NQkZSV0hZLXFOc2dJUVo4N3JIVURraDQ0YnZjSS0wb01KZm5sMHhVN1NYRV9LM0l4b0hhY1NjQlRJR1N4OWVOYi1SNGJDMmVGMFViYm9hSTBDdVROZ2Z3YlY1Q1ZUOTVfUXp6MllpZ2hl?oc=5",
-   6,
-   "12/22 16:11"
-  ],
   [
    "記憶體上昇相場の天井示唆か？機関投資家が3つの警告を指摘、NANDは早ければ2027年上半期に軟化へ - BigGo ファイナンス",
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NU3MzX2l1a3N4X1Jocl9iX3FWVXNjQjM0WVpILUVNVURlLWpwampjdWFMN1NPNWFxUTVBVlVnMEtDemNSZGo0eHZVUGJTc1NMZ1Z4TUhLRkppTmR3eVlnQlY0WlJoNGFGS1FsWTNEUmVRMkI4?oc=5",
@@ -149,6 +147,12 @@
    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JQURraTg0eEIzeGpqY1hSYm0wVDhDMEpVcG5iTzcwdmswWlpVVGpwT3QzVW1SVXk0a1NOVjllX0Z1TTZXanh6eUsxNmpTTk9ZM0FjcThSLW1LdlpXNXBFOHh4amxCa21pd3BjNWxILWthWFo1Y3JIRA?oc=5",
    21,
    "12/23 04:47"
+  ],
+  [
+   "Drops for Nvidia and other chip stocks threaten Wall Street's 4-day winning streak - Newser",
+   "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdDhUZWY5SkFkSEd0cThEWkx5RUdtTFh1cWFmTC02VHRkT1p5eUNKQXFKVmxuTXRzU0QyOUkta1B1ZjgxRlRoMnlMVkJxMm80N1FfenBfU21Rd3hkcHJnc180UjFLeHA3ckZneHJKR2FBWmdleVBON0hqVU9abURlcjItWXowUTVYc0x2ZmVBVm9SVVNablQyWTBFRVFGX0tVSjJDTmlEV2VCcW93UEdEbzBQNFJJWHdmaXR0djJmeGpONWhhMEVWS3loWWdyNWZyeC1XNGZnTkxrZlloLUk3dmtMTXQ?oc=5",
+   3,
+   "12/23 04:54"
   ]
  ],
  "avg_fh": null,
