@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T18:17+09:00",
+ "at": "2026-12-22T18:20+09:00",
  "date": "2026-12-22",
  "alerts": [
   {
@@ -139,6 +139,10 @@
   [
    "news",
    "asmlsharesfall296afterhousepas"
+  ],
+  [
+   "news",
+   "chinawarnsofcountermeasuresifu"
   ],
   [
    "news",
@@ -408,6 +412,12 @@
    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYmkzQkJhdGJVWFdPd2lNUnRibldWMDBkQzhLd1hKdWZnRUVnQUdSTG9sVGJfUUxfdmt4QnQxSW15eVEyeEIwSFdoQnItNG1zN1F5cUlGQl9BVGotT3B6M29JLS1aVVN5bjNfNm5kR0QtVF92Xy1QRU13N3lrNGpILUFkRWQ1Ujh6d2MtT3NyaUNRSEx6ZFFLYzZ6SFRWMUF6VkdGN29GQ1BFRUR1dUwtdmtfVkhvQ1E?oc=5",
    1,
    "12/22 18:17"
+  ],
+  [
+   "China warns of countermeasures if US proceeds with AI export controls passed by Congress - Newsday",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdzVETjFPeGxENnF5RUp0OXJrWTNmZzhPNkg0TEp2cVBaWV9ITFZmT2Q4elN3SGhhRURnRzlxallDRnFUcFplY0J6Rzc5Q1lZeUNvVjZBOVZ6ZlkxZkd1ZG96aFJkSi0tT3psMkMyZHczcDVheFNLOTJLMGNjQ0VCT0Z4RXRjNDA?oc=5",
+   2,
+   "12/22 18:20"
   ]
  ],
  "avg_fh": null,
