@@ -12,7 +12,13 @@ class _Skip:
     def __enter__(self): return self
     def __exit__(self,*a): return False
 def _claim(name):
-    try: r=subprocess.run(["git","push","-q","origin",f"HEAD:refs/tags/{name}"],capture_output=True,text=True,timeout=60)
+    # 目印は実行ごとに別の中身（その場で作る空のコミット）を指す。既にある目印へは別の中身を押し込めないので、2本目以降は必ず拒否される
+    # （同じ中身だと git は「変更なし」で成功扱いにする：検証200の4本目）
+    import os,time
+    env={**os.environ,"GIT_AUTHOR_NAME":"ntfy","GIT_AUTHOR_EMAIL":"noreply@example.com","GIT_COMMITTER_NAME":"ntfy","GIT_COMMITTER_EMAIL":"noreply@example.com"}
+    try:
+        sha=subprocess.run(["git","commit-tree","HEAD^{tree}","-m",f"{name} {os.getpid()} {time.time()}"],capture_output=True,text=True,timeout=30,env=env).stdout.strip()
+        r=subprocess.run(["git","push","-q","origin",f"{sha or 'HEAD'}:refs/tags/{name}"],capture_output=True,text=True,timeout=60)
     except Exception as e: print("目印の作成に失敗（送る）",e); return True
     if r.returncode==0: return True
     if "already exists" in r.stderr or "rejected" in r.stderr: return False
