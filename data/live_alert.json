@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T05:44+09:00",
+ "at": "2026-12-23T05:47+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -98,26 +98,22 @@
   ],
   [
    "news",
+   "nvidiaslumpshowsinvestorsstill"
+  ],
+  [
+   "news",
    "nvidiadowngradechiptraderestri"
   ],
   [
    "news",
    "spacexsharesfallonaispendingco"
+  ],
+  [
+   "news",
+   "spsnvidiadowngradeonemorenaili"
   ]
  ],
  "night": [
-  [
-   "ASML shares fall 4.4% as Congress advances chip export controls - Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JQURraTg0eEIzeGpqY1hSYm0wVDhDMEpVcG5iTzcwdmswWlpVVGpwT3QzVW1SVXk0a1NOVjllX0Z1TTZXanh6eUsxNmpTTk9ZM0FjcThSLW1LdlpXNXBFOHh4amxCa21pd3BjNWxILWthWFo1Y3JIRA?oc=5",
-   21,
-   "12/23 04:47"
-  ],
-  [
-   "Drops for Nvidia and other chip stocks threaten Wall Street's 4-day winning streak - Newser",
-   "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdDhUZWY5SkFkSEd0cThEWkx5RUdtTFh1cWFmTC02VHRkT1p5eUNKQXFKVmxuTXRzU0QyOUkta1B1ZjgxRlRoMnlMVkJxMm80N1FfenBfU21Rd3hkcHJnc180UjFLeHA3ckZneHJKR2FBWmdleVBON0hqVU9abURlcjItWXowUTVYc0x2ZmVBVm9SVVNablQyWTBFRVFGX0tVSjJDTmlEV2VCcW93UEdEbzBQNFJJWHdmaXR0djJmeGpONWhhMEVWS3loWWdyNWZyeC1XNGZnTkxrZlloLUk3dmtMTXQ?oc=5",
-   3,
-   "12/23 04:54"
-  ],
   [
    "Jensen Huang Controversy Puts Pressure on Nvidia as Credit Rating Is Downgraded - International Business Times",
    "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZQ0NUaEtvNUNHODE3RVMzNnhCdEpkTEdZUmpBSVl2QzhOcVBYeXNvank0c25BZ09XQUVqVUhTekRfM1d2WmpWU3NnRl9CZjE0akJoa2tFcThpcGdEUGYwTDdNeDhEVzNXWUxBdF9PZkZ4dw?oc=5",
@@ -225,6 +221,18 @@
    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRGowR05mbTNfbDJ6cXVmTV9BN3ZNRHpQcnk0WG41MDhQdUs0UEJuc1RMcW5XNlNFTHc0Ti04V21ob2RDenRQLVlHR1htbWtjT2lPTlV2SjJWUDJoSmYyYTQ5QzU0V0xHOEZHam5IbVRDTGVtWjc3djZjLVNnMUZLSFoyYzQxaWVoX19TaGhMYUtyYkY0SGJLQ21jcXNtNUdlYVRRNm1ZTmlscFNZajNBWTA5cHpsUXluMG9MT2JodGRLNkNLR0ZHeHFR?oc=5",
    28,
    "12/23 05:41"
+  ],
+  [
+   "Nvidia Slump Shows Investors Still Worried About Leadership, Research CEO Says - Business Insider",
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMXM2RUhYSDEyTklYbGJhUmtlRzdlOGNveC1BMjZ1bWJ4cUtiRC1ZYlh6WUhxLVlTT1JFVkd4U1N1RVdtNjdOUldELUFUWDJRYTBSbDJLb0ozM1d1eGlLVmtSQmZLTF9EZzhCbGFOMXF4SU5hX0g2N2RlbDFYeEZiYUowZzVNXzMtMHVQZnJ6bnRidFhCWlpXMkN4VHBiLUFhcUE?oc=5",
+   2,
+   "12/23 05:47"
+  ],
+  [
+   "S&P's Nvidia downgrade 'one more nail in the coffin,' market expert says - Reuters",
+   "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyR093cW9SODVZWjc1YVhYMjR3aVdkZnRaVWMzWkpJTW8wcFRnYkFuVnlKOWJQODRDU3FwYldEenNINjZEbEdab2JhSDZYMXFQU0xFTExTRC1NOExDWFJnSTdYbTR3aDBWcWlnX0FUSjN3QkEzc3BhX19n?oc=5",
+   1,
+   "12/23 05:47"
   ]
  ],
  "avg_fh": null,
