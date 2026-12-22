@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T15:53+09:00",
+ "at": "2026-12-22T15:56+09:00",
  "date": "2026-12-22",
  "alerts": [
   {
@@ -152,6 +152,10 @@
   ],
   [
    "news",
+   "chinaslamsuschipexportcontrolb"
+  ],
+  [
+   "news",
    "micronsphoneandpcunitgrewjust3"
   ],
   [
@@ -248,6 +252,12 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WT21EVnh4X2lkNUhyUkNoOC1LNVNuR3RUWHgzMDNxRUgxWU1vVG1qZTNIRV9EMjIzbVViV0NJOWgzdnEzOTR6akxiSnRqajVwZkhsM2xXd1JRS3J4TTFLR0JuMEZ1ZVZIQmgzd1gzWVpWMVgx?oc=5",
    27,
    "12/22 15:52"
+  ],
+  [
+   "China slams US chip export control bill for recklessly erecting barriers to AI and tech co-op, warns of countermeasures - Global Times",
+   "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMcmNLRVFWM3pPRWFPcm50RWt0NjQzLWJaeDRVYWpVdHBRVGZCcWlYS0tKQlB6STA2LXN0QTNlYUtfTldZT2ZuYktXZFhzVVhhQm1XMXRFek1zajRkMFJXcU1B?oc=5",
+   18,
+   "12/22 15:56"
   ]
  ],
  "avg_fh": null,
