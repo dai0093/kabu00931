@@ -1,9 +1,13 @@
 {
- "at": "2026-12-23T06:53+09:00",
+ "at": "2026-12-23T06:57+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "nvidiachipsfoundiniraniandrone"
+  ],
   [
    "news",
    "sp500falls04aschipstocksslidea"
@@ -67,6 +71,10 @@
   [
    "news",
    "spcutsnvidiascreditratingwarns"
+  ],
+  [
+   "news",
+   "anthropicstockfalls11intwodays"
   ],
   [
    "news",
@@ -223,18 +231,6 @@
  ],
  "night": [
   [
-   "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating - Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXVidVdkY1ZVVE9GWFhOVjRJSEhuSVg5WkdNTG80bnZlX2k5ekdNWmpOanhOQUh0WXo5dFdvcUg0SEt0UzNUMzM3ZHJmR3RDdXNqcTdEeWtZczRxQ3hQNjZPR0drTWxMbXlfcUtibWF6MHh1V2c5WXhTT1Q3RzgwN2t1c3Jla2syRkREdlh5WEpTUTE0NnRyLVp6WkJNdkw5a00zUGZNZUV3TUZJNXJmRm9GT2NRQzhLRzl0X1Nn?oc=5",
-   8,
-   "12/23 06:16"
-  ],
-  [
-   "Inverse Nvidia ETFs Gain in Fourth Quarter as Shares Decline - www.tokenpost.com",
-   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sUkRYVjNjWlUwXy1YeVpxOUY2Ti1MRWJCQWRGVm0tY2ZWTXVMeU1RY0hjMkRaQUZmQkJtOGZqU3V4UnZoMUpYckpwbHhXaXBOdEg4VTBGSzFWQQ?oc=5",
-   18,
-   "12/23 06:19"
-  ],
-  [
    "Michael Burry doubles down on AI stock shorts, says the bubble has already popped - Blockspace Media",
    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV1U2cVhXTXVXNExKeG80aWxseHFRUzZ3ZFAxZVBuVnB0bWEyYmpjdngyOGFzN0M3aEZMcWhYaDJ6aDVxRHNKUXJSQzVWckQzMWg2VEJYblFnbDFqemJzZngyQlpLME0ydUFrekh0UzBBbUl3ekU5c2gycFVkMHhjUHRubzNHaktzMWhKbFU5NUljbEQxTXN0QmJxdHRBXzdZVE5ua0lHbUpnMXJ3VEMzQ3l3?oc=5",
    7,
@@ -341,6 +337,18 @@
    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRV2ZFeGpuRTMzMHdTZVVrVUx1ZFFtMDBnVjZPVTFTOHk1LU12MmVMakljUUotUHRHbExpN1VfSGk0cXRfN3lxZVM4ZW5lTVU1TnV3N1ViTEE?oc=5",
    23,
    "12/23 06:53"
+  ],
+  [
+   "Nvidia chips found in Iranian drones, demonstrating extent of smuggling: report - Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdl9VNEZZV0w5OFY0MDZWemJ3WUpFaDZhQ3Z1QThkX0NkMUtZUldCN1EyNXg3YzFjZDJBVFZUWTUza0k2WVdNR0xkb0lmS2pQZXRDTGxlQk9qcmFUN245ZkJONjNScmxvX2JpejBYVjY1TWlCTXFIeE1RTGphb2UwemZOTGo2d1R0OUgwa2wtd2VjVlQyTkY2eG5jOHljRFNjNWU0THlETjJiOUFmaGM4cE5kQlN1QQ?oc=5",
+   3,
+   "12/23 06:57"
+  ],
+  [
+   "Anthropic Stock Falls 11% in Two Days, Worst Since the IPO - FourWeekMBA",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQnhHMG5TVHN3TV92NjJyX0Q2ckFYV2lhNk5nSURvZml2ZEtQWE91MVJiT2ZhZjVMT05jVVRmbFNyX2YwSlh2UE9OWGp5Ni1iNmJtNEs4SzEtRHh5RlA3RWNjR3RleUhvUG80ejU2MHREOWZSdmQ5aHVLTVJzMUdzWGM2eVpmek9VZ2VFc2hWOA?oc=5",
+   1,
+   "12/23 06:57"
   ]
  ],
  "avg_fh": null,
