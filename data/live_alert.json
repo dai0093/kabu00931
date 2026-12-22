@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T16:15+09:00",
+ "at": "2026-12-22T16:18+09:00",
  "date": "2026-12-22",
  "alerts": [
   {
@@ -217,6 +217,10 @@
   ],
   [
    "news",
+   "kospiretreatsto5100amidussemic"
+  ],
+  [
+   "news",
    "2027centralbankstresstestinfla"
   ],
   [
@@ -298,6 +302,12 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NU3MzX2l1a3N4X1Jocl9iX3FWVXNjQjM0WVpILUVNVURlLWpwampjdWFMN1NPNWFxUTVBVlVnMEtDemNSZGo0eHZVUGJTc1NMZ1Z4TUhLRkppTmR3eVlnQlY0WlJoNGFGS1FsWTNEUmVRMkI4?oc=5",
    20,
    "12/22 16:15"
+  ],
+  [
+   "KOSPI retreats to 5100 amid U.S. semiconductor export controls…Foreigners' 1.1 Trillion 'Sell-off' - 뉴스웍스",
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTE80VEplMk1jbkZjdmY4RmtHWG9jRzJmOTB3TVhKYUk0RHBBQXBTSVB2a2x1Um9pTUxHNHhsVlF0MG5fX3RicnhnRWRsLVFIT2FvRURkWWJIQXU1WDVyUGMxZjFRZ0RwZm5PeGFRcw?oc=5",
+   0,
+   "12/22 16:18"
   ]
  ],
  "avg_fh": null,
