@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T15:49+09:00",
+ "at": "2026-12-22T15:53+09:00",
  "date": "2026-12-22",
  "alerts": [
   {
@@ -128,6 +128,10 @@
   ],
   [
    "news",
+   "ai半導体規制法案が可決台湾株は1日で853ポイント急落3万"
+  ],
+  [
+   "news",
    "uscongresspassesbilltotightena"
   ],
   [
@@ -238,6 +242,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UZlFvdmpsdDZBWXdZWlBKYk1pVlg3RlhHRHQ2cExOcmZqZUZLZ095RFR3dzduS1J4SlpDN3EzbnIzOHJtMmlyMkdnOWEwb2lRSU5iQ241bjJCd09ScG5zOHFTOWVjVzZNY0NvSzBNTENtZi0xMWc?oc=5",
    8,
    "12/22 15:33"
+  ],
+  [
+   "AI半導体規制法案が可決、台湾株は1日で853ポイント急落 3万9,000ポイント台は一時的に消失 - BigGo ファイナンス",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WT21EVnh4X2lkNUhyUkNoOC1LNVNuR3RUWHgzMDNxRUgxWU1vVG1qZTNIRV9EMjIzbVViV0NJOWgzdnEzOTR6akxiSnRqajVwZkhsM2xXd1JRS3J4TTFLR0JuMEZ1ZVZIQmgzd1gzWVpWMVgx?oc=5",
+   27,
+   "12/22 15:52"
   ]
  ],
  "avg_fh": null,
