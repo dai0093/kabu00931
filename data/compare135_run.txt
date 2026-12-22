@@ -1,0 +1,13 @@
+期間 2015-01-27 00:00:00 2026-12-22 00:00:00 行 18047
+Traceback (most recent call last):
+  File "/home/runner/work/kabu00931/kabu00931/scanner/compare135.py", line 24, in <module>
+    x = T[T.c == c]; h = x.d.sort_values().iloc[len(x) // 2]; a, f, l = st(x), st(x[x.d < h]), st(x[x.d >= h]); O[c] = {"ok": ok(f) and ok(l), **a, "first": f, "last": l}
+                         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexing.py", line 1342, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexing.py", line 2432, in _getitem_axis
+    self._validate_integer(key, axis)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexing.py", line 2365, in _validate_integer
+    raise IndexError("single positional indexer is out-of-bounds")
+IndexError: single positional indexer is out-of-bounds
