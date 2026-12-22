@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T17:05+09:00",
+ "at": "2026-12-22T17:08+09:00",
  "date": "2026-12-22",
  "alerts": [
   {
@@ -49,7 +49,156 @@
  "keys": [
   [
    "news",
+   "congressrushestotightenaiexpor"
+  ],
+  [
+   "news",
+   "日経平均が反落半導体関連株に売り先行tradersunion"
+  ],
+  [
+   "B",
+   "2026-12-22"
+  ],
+  [
+   "newspush",
+   "2026-12-22",
+   1797901020.3878477
+  ],
+  [
+   "news",
+   "tomleesayswallstreetsbuyerstri"
+  ],
+  [
+   "news",
+   "ai半導体規制法案が可決台湾株は1日で853ポイント急落3万"
+  ],
+  [
+   "news",
+   "samsungq4operatingprofitforeca"
+  ],
+  [
+   "news",
+   "chinaslamsuschipexportcontrolb"
+  ],
+  [
+   "news",
+   "nvidianvdastockholdsupascongre"
+  ],
+  [
+   "news",
+   "ushouseapprovesbilltocrackdown"
+  ],
+  [
+   "news",
+   "congressnearsfinalvoteonaichip"
+  ],
+  [
+   "news",
+   "nasdaq100futuresfall08asaichip"
+  ],
+  [
+   "news",
+   "ウォンドル相場13393ウォンで取引終了米半導体輸出規制でk"
+  ],
+  [
+   "news",
+   "kospiretreatsto5100amidussemic"
+  ],
+  [
+   "news",
+   "asiantechstocksmaydeclineasair"
+  ],
+  [
+   "news",
+   "japansouthkoreastocksopenlower"
+  ],
+  [
+   "news",
+   "asiantechstocksslumpasuspasses"
+  ],
+  [
+   "news",
+   "uscongressvotes3310totrackaich"
+  ],
+  [
+   "news",
    "top1investorssnapupsamsungelec"
+  ],
+  [
+   "news",
+   "記憶體上昇相場の天井示唆か機関投資家が3つの警告を指摘nan"
+  ],
+  [
+   "news",
+   "houseunanimouslypasseschipexpo"
+  ],
+  [
+   "news",
+   "samsungskhynixsharesfallasusho"
+  ],
+  [
+   "news",
+   "housepassesbilltocurbaichipsmu"
+  ],
+  [
+   "news",
+   "isaiabubblespendingwarningscou"
+  ],
+  [
+   "news",
+   "nvidiawantstorentoutaigpusfor5"
+  ],
+  [
+   "news",
+   "insidetheallegedplottosmugglen"
+  ],
+  [
+   "news",
+   "anthropicfalls4onfirstdayinnas"
+  ],
+  [
+   "news",
+   "micronsbuybackheadroomanda2029"
+  ],
+  [
+   "news",
+   "ussenatebacksaichiptrackingrul"
+  ],
+  [
+   "news",
+   "whatdoestheaichipsmugglingbill"
+  ],
+  [
+   "news",
+   "japansouthkoreastockscloselowe"
+  ],
+  [
+   "news",
+   "aiinvestmentnearlydoubledthisy"
+  ],
+  [
+   "news",
+   "uscongressapprovesbilltocrackd"
+  ],
+  [
+   "news",
+   "commentaryコラム2026年金融市場を振り返る5つの"
+  ],
+  [
+   "news",
+   "usmarketstodaywhydidanthropics"
+  ],
+  [
+   "news",
+   "micronsphoneandpcunitgrewjust3"
+  ],
+  [
+   "news",
+   "usmovestoblockaichipsmugglingt"
+  ],
+  [
+   "news",
+   "寄前成行注文売り越しランキングキオクシアｓｂｇ日経レバ083"
   ],
   [
    "news",
@@ -58,10 +207,6 @@
   [
    "news",
    "houseapprovesbilltocrackdownon"
-  ],
-  [
-   "news",
-   "記憶體上昇相場の天井示唆か機関投資家が3つの警告を指摘nan"
   ],
   [
    "news",
@@ -79,68 +224,11 @@
   ],
   [
    "news",
-   "congressrushestotightenaiexpor"
-  ],
-  [
-   "news",
-   "日経平均が反落半導体関連株に売り先行tradersunion"
-  ],
-  [
-   "news",
-   "japansouthkoreastockscloselowe"
-  ],
-  [
-   "news",
    "microntradesbelow5xdespitea735"
-  ],
-  [
-   "B",
-   "2026-12-22"
-  ],
-  [
-   "news",
-   "houseunanimouslypasseschipexpo"
-  ],
-  [
-   "news",
-   "samsungskhynixsharesfallasusho"
-  ],
-  [
-   "news",
-   "housepassesbilltocurbaichipsmu"
-  ],
-  [
-   "newspush",
-   "2026-12-22",
-   1797901020.3878477
-  ],
-  [
-   "news",
-   "tomleesayswallstreetsbuyerstri"
-  ],
-  [
-   "news",
-   "uscongressapprovesbilltocrackd"
-  ],
-  [
-   "news",
-   "isaiabubblespendingwarningscou"
-  ],
-  [
-   "news",
-   "commentaryコラム2026年金融市場を振り返る5つの"
   ],
   [
    "news",
    "oraclelayoffsandstockrecoveryh"
-  ],
-  [
-   "news",
-   "aiinvestmentnearlydoubledthisy"
-  ],
-  [
-   "news",
-   "ai半導体規制法案が可決台湾株は1日で853ポイント急落3万"
   ],
   [
    "news",
@@ -152,51 +240,11 @@
   ],
   [
    "news",
-   "usmarketstodaywhydidanthropics"
-  ],
-  [
-   "news",
    "chinapushesbackagainstusexport"
   ],
   [
    "news",
-   "samsungq4operatingprofitforeca"
-  ],
-  [
-   "news",
-   "chinaslamsuschipexportcontrolb"
-  ],
-  [
-   "news",
-   "micronsphoneandpcunitgrewjust3"
-  ],
-  [
-   "news",
-   "usmovestoblockaichipsmugglingt"
-  ],
-  [
-   "news",
-   "nvidiawantstorentoutaigpusfor5"
-  ],
-  [
-   "news",
-   "insidetheallegedplottosmugglen"
-  ],
-  [
-   "news",
    "日経平均4日ぶり反落ai半導体株に売り圧力米輸出規制法案可決"
-  ],
-  [
-   "news",
-   "nvidianvdastockholdsupascongre"
-  ],
-  [
-   "news",
-   "ushouseapprovesbilltocrackdown"
-  ],
-  [
-   "news",
-   "congressnearsfinalvoteonaichip"
   ],
   [
    "news",
@@ -209,27 +257,11 @@
   ],
   [
    "news",
-   "anthropicfalls4onfirstdayinnas"
-  ],
-  [
-   "news",
-   "nasdaq100futuresfall08asaichip"
-  ],
-  [
-   "news",
    "asiansharesmostlyfallafterusap"
   ],
   [
    "news",
-   "寄前成行注文売り越しランキングキオクシアｓｂｇ日経レバ083"
-  ],
-  [
-   "news",
-   "ウォンドル相場13393ウォンで取引終了米半導体輸出規制でk"
-  ],
-  [
-   "news",
-   "kospiretreatsto5100amidussemic"
+   "oracleslidesbelow120amidaidebt"
   ],
   [
    "news",
@@ -241,35 +273,7 @@
   ],
   [
    "news",
-   "asiantechstocksmaydeclineasair"
-  ],
-  [
-   "news",
-   "micronsbuybackheadroomanda2029"
-  ],
-  [
-   "news",
-   "japansouthkoreastocksopenlower"
-  ],
-  [
-   "news",
    "anthropichasanewtoprankedclaud"
-  ],
-  [
-   "news",
-   "ussenatebacksaichiptrackingrul"
-  ],
-  [
-   "news",
-   "asiantechstocksslumpasuspasses"
-  ],
-  [
-   "news",
-   "whatdoestheaichipsmugglingbill"
-  ],
-  [
-   "news",
-   "uscongressvotes3310totrackaich"
   ]
  ],
  "night": [
@@ -338,6 +342,12 @@
    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1TEhSdWJKcFFkRlVLelpOd1UyRnJvd1ZtNVRJUW1IUFB2c2ptWVhGWEt0cWg1VmtGWVJSUHg0blF6X0d4SGw2ZjB4ZzJXblhVSk85T2pqTFJidw?oc=5",
    16,
    "12/22 16:55"
+  ],
+  [
+   "Oracle Slides Below $120 Amid AI Debt Scrutiny, Infrastructure Delays - FXLeaders",
+   "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWjlJb0ZGOTlLdURweUJWdURPLTllQjlZd01xX1B6djBmbUN0Wkk5ZGtoUXdYN0FuNkNoS0MtSEZMNTR0TWdMRHMyeFZtQTJUdjdqS04zYVV1SXpBMFJrRlZ0U1FWc1l1dVo2b2xEX0l2d29Ld0JTU1JrNlNuM1VqdV9xcFN1cEtRWTJvMXZTR3VOQ2VsQWhhWHR0aXQzTkNnTjVvU1ZyeHExcGxXdjVfamNlbjJYbHlQRHF3T1EyNEZKNjFuVUVNRGRn?oc=5",
+   1,
+   "12/22 17:08"
   ]
  ],
  "avg_fh": null,
