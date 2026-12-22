@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T08:38+09:00",
+ "at": "2026-12-23T08:41+09:00",
  "date": "2026-12-23",
  "alerts": [
   {
@@ -15,6 +15,13 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・S&P downgrades Nvidia credit rating over Jensen Huang scandal - South China Morning Post（17分前）\n・NY市場概況－ダウ 18.60ドル安 対中輸出規制懸念で半導体株が急落(トレーダーズ・ウェブ) - Yahoo!ファイナンス（3分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "08:41",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Stocks fall on chip curbs as Nvidia rating is cut - The Edge Malaysia（2分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [],
@@ -22,6 +29,10 @@
   [
    "news",
    "nvidiachipsfoundiniraniandrone"
+  ],
+  [
+   "news",
+   "stocksfallonchipcurbsasnvidiar"
   ],
   [
    "newspush",
@@ -43,6 +54,11 @@
   [
    "news",
    "nvidiastocksinks4asspcutschipg"
+  ],
+  [
+   "newspush",
+   "2026-12-23",
+   1797982894.5160737
   ],
   [
    "news",
