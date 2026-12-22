@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T07:25+09:00",
+ "at": "2026-12-23T07:28+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -178,6 +178,10 @@
   ],
   [
    "news",
+   "gpurentalforwardpricesfallincl"
+  ],
+  [
+   "news",
    "usstocksfallaschinachipexportr"
   ],
   [
@@ -270,12 +274,6 @@
   ]
  ],
  "night": [
-  [
-   "Market Falls From Key Levels As Chips Dive; Fed Inflation Data Due - Investor's Business Daily",
-   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5",
-   2,
-   "12/23 06:44"
-  ],
   [
    "Nvidia (NASDAQ:NVDA) Stock Falls Over 4% as S&P Cuts Credit Rating Amid Chip Export Concerns - Stocks Down Under",
    "https://news.google.com/rss/articles/CBMie0FVX3lxTE12cmVlWGdrSzVKQnROZ0hLZjBfdlRuVkxxQS1fUmxlR2loaE1VamdBcUtrUF80dng5c01LMDhpWHA1SGg0WEVkRVd3VTlPbWREWmwteHRzNTJveWFCdnA4TUd5WVMxZUdPTFdMWXdFNFk3ZkQ3R2FRZ3FmYw?oc=5",
@@ -389,6 +387,12 @@
    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRldPRmJEQUdidXhGV2Y1VllkOFBGM2ZSM2hNNTBGdVpqYk5GM0dHampGMkQwSXdyeHBCNnJRUEFmWGVLMFR2TGxBM2VsaWwtZUFJU2FKSVlsVXc4R3R5N3lzTWVXREQ2NTk3RzVOa1VmUzk5cnFwcUpLSjNhR3AxRlBxYzVCek1hZFNGb0ZOc3pvZ0ctZ01wSnpJYjRRTXJ3R0lV?oc=5",
    19,
    "12/23 07:25"
+  ],
+  [
+   "GPU rental forward prices fall, including Nvidia B300s: Jefferies report - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTDdEdTV3NmFGVVNyTkhSWjNJV19FUDFDYUhVaW92d2lLckZnRlJmWkZZMzhEb2tPR2NNMzVWeXUyQ1pDRHdQdHhXalYzc3NXQTJQZmlfZVpFRmk2YlJMdDVVaXdBUmVzNWNXcGI1THdwaUpKMVllSGFDZDZQZGJBQWJjeVNFa2piNm4zS1g0bmdCbXZPX2lSQmFVZEpKODA?oc=5",
+   3,
+   "12/23 07:28"
   ]
  ],
  "avg_fh": null,
