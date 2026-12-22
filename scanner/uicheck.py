@@ -54,6 +54,11 @@ async def main():
     for s in (L("data/openlines.json") or {}).get("stocks",[]):
         for k in ("l50","l80"):
             if s.get(k) and f"{s[k]:,}円" not in olt: P.append(f"下値の線 {s['name']} {s[k]:,}円 が画面に無い")
+    # 5c 大幅安の確率：線と同じ日のデータなら、確率が画面に出ているか
+    BD=L("data/bigdrop.json") or {}
+    if BD.get("date") and BD["date"]==(L("data/openlines.json") or {}).get("date"):
+        for s in BD.get("stocks",[]):
+            if f"{int(s['p']+.5)}%" not in olt: P.append(f"大幅安の確率 {s['name']} {s['p']}% が画面に無い")
     # 6 データの古さ（平日）
     if t.weekday()<5:
         for f,k,hrs in (("data/defense.json","updatedAt",30),("data/sectors.json","updatedAt",30),("data/asset_rules.json","updatedAt",30)):

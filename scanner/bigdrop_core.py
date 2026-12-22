@@ -22,7 +22,7 @@ WARM, STEP, CAL = 500, 20, 250          # 学習開始までの日数・学習�
 def band(p): return np.clip(np.searchsorted(BANDS, p, side="right") - 1, 0, len(BANDS) - 2)
 def walk(A):
     """A：d,c,sox,vol,ret（最後の日は ret が空でもよい）。各日について、その日より前だけで score（点数）・b（帯）・p（確率）・k/n（帯の実績）を付ける"""
-    A = A.dropna(subset=["sox", "vol"]).sort_values("d").reset_index(drop=True).copy(); ds = np.array(sorted(A.d.unique())); A["score"] = np.nan
+    A = A.dropna(subset=["sox", "vol"]).sort_values(["d", "c"]).reset_index(drop=True).copy(); ds = np.array(sorted(A.d.unique())); A["score"] = np.nan
     for i in range(WARM, len(ds), STEP):
         w = fit(A[A.d < ds[i]]); m = (A.d >= ds[i]) & (A.d <= ds[min(i + STEP - 1, len(ds) - 1)])
         if w is not None: A.loc[m, "score"] = 1 / (1 + np.exp(-X(A[m]) @ w))

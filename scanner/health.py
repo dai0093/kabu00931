@@ -41,6 +41,9 @@ OP = ld("data/openlines.json")
 if OP and now.weekday() < 5 and not _hol(now.date()) and (now.hour, now.minute) >= (9, 50) and now.hour < 15:
     if OP.get("date") != now.strftime("%Y-%m-%d"): P.append(f"下値の線が今日の分になっていない（{OP.get('date')}）")
     elif any("open" not in s for s in OP.get("stocks", [])) or len(OP.get("stocks", [])) < 7: P.append("下値の線：始値か線が取れていない銘柄がある")
+BD = ld("data/bigdrop.json")
+if BD and now.weekday() < 5 and not _hol(now.date()) and (now.hour, now.minute) >= (9, 50) and now.hour < 15 and BD.get("date") != now.strftime("%Y-%m-%d"):
+    P.append("大幅安の確率が今日の分になっていない" + ("：" + "／".join(BD.get("errors") or []) if BD.get("errors") else ""))
 H = {"at": now.isoformat(timespec="minutes"), "ok": not P, "problems": P}
 old = ld("data/health.json") or {}
 json.dump(H, open("data/health.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

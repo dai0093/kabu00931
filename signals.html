@@ -905,22 +905,33 @@ window.renderAIC=()=>{try{const el=document.getElementById('aic');if(!el||!AIC){
  if(!byHash()){let k='judge';try{k=localStorage.getItem('tab')||k}catch(e){}if(!document.getElementById('tab-'+k))k='judge';show(k,1)}})();
 </script>
 <script>
-/* 下値の線（検証110）：始値からどこまで下がり得るか。方向は予測しない。data/openlines.json */
+/* 下値の線と大幅安の確率：始値からどこまで下がり得るか（openlines.json）＋今日−5%以上下げる確率（bigdrop.json、検証136） */
 (function(){const el=document.getElementById('olines');if(!el)return;const open={};
  const y=v=>Math.round(v).toLocaleString('ja-JP')+'円',md=d=>(+d.slice(5,7))+'/'+(+d.slice(8,10));
  async function upd(){let J;try{const r=await fetch('data/openlines.json?'+Date.now());if(!r.ok)throw 0;J=await r.json()}catch(e){if(!el.innerHTML)el.innerHTML='<div class="ttl"><span class="nm">下値の線</span></div><div class="note">データ取得待ち</div>';return}
+  let B=null;try{const r=await fetch('data/bigdrop.json?'+Date.now());if(r.ok)B=await r.json()}catch(e){}
+  const same=B&&B.date===J.date,low=B&&B.trust&&B.trust.state==='低',bp=c=>same?(B.stocks||[]).find(x=>x.code===c):null,ng=c=>B?(B.ng||[]).find(x=>x.code===c):null;
+  const big=s=>{const b=bp(s.code),x=ng(s.code);if(x)return `<div class="note">大幅安の確率：${x.why}のため出さない</div>`;if(!b)return '';
+   return `<div class="row" style="border:0"><span>5%以上下げる確率</span><b style="font-size:18px;color:${b.alert?'#ff6b6b':'inherit'}">${b.p.toFixed(0)}%${b.alert?'　警報':''}</b></div><div class="note">似た朝（7銘柄のべ${b.n.toLocaleString('ja-JP')}回）のうち${b.k}回が5%以上の下げ</div>`};
+  const al=same?(B.stocks||[]).filter(x=>x.alert):[];
   const card=s=>{const has=s.open!=null;let st='始値が出ると円で表示',c='var(--sub)';
    if(has){if(s.low<s.l80){st='80%の線も割った（5日に1日ほどの大きな下げ）';c='#ff6b6b'}else if(s.low<s.l50){st='中央の線を割った・80%の線の内側';c='#f0c060'}else{st='中央の線の内側';c='var(--good)'}}
-   return `<div style="border-top:1px solid var(--line);padding:12px 0"><div style="font-size:17px;font-weight:700">${s.name}</div>
+   return `<div style="border-top:1px solid var(--line);padding:12px 0"><div style="font-size:17px;font-weight:700">${s.name}</div>${big(s)}
     <div class="row" style="border:0"><span>中央の線（50%）</span><b style="font-size:18px">${has?y(s.l50):'始値 −'+s.p50.toFixed(2)+'%'}</b></div>
     <div class="row" style="border:0"><span>下限の線（80%）</span><b style="font-size:18px">${has?y(s.l80):'始値 −'+s.p80.toFixed(2)+'%'}</b></div>
     ${has?`<div class="row" style="border:0"><span>今日の安値</span><b>${y(s.low)}</b></div>`:''}<div style="color:${c};font-size:14px;font-weight:700">${st}</div>
     <details data-c="${s.code}" ${open[s.code]?'open':''}><summary class="note" style="cursor:pointer">計算を見る</summary><div class="note">直近10日の「始値→安値」の平均 ${s.base.toFixed(3)}%<br>中央：${s.base.toFixed(3)}×${s.q50.toFixed(3)}＝${s.p50.toFixed(2)}%${has?`<br>　${y(s.open)}×(1−${(s.p50/100).toFixed(4)})＝${y(s.l50)}`:''}<br>80%：${s.base.toFixed(3)}×${s.q80.toFixed(3)}＝${s.p80.toFixed(2)}%${has?`<br>　${y(s.open)}×(1−${(s.p80/100).toFixed(4)})＝${y(s.l80)}`:''}</div></details></div>`};
   const S=J.stocks||[],K=J.score||{n:0},L=J.last,late=S.some(s=>s.late);
-  el.innerHTML=`<div class="ttl"><span class="nm">下値の線（${md(J.date)}）</span></div><div class="note">その日の安値が線の内側に収まる割合の目安です。上がるか下がるかは予測していません。</div>
+  el.innerHTML=`<div class="ttl"><span class="nm">大幅安の確率と下値の線（${md(J.date)}）</span></div>
+   ${same?`<div style="font-size:17px;font-weight:700;margin:8px 0;color:${al.length?'#ff6b6b':'inherit'}">${al.length?'大幅安の警報：'+al.map(x=>x.name).join('、'):'大幅安の警報なし'}</div>${al.length?'':'<div class="note">警報がない日にも大幅安は来ます。</div>'}`:'<div class="note">大幅安の確率は、当日の朝（9時まで）に出ます。</div>'}
+   <div class="note">確率は前日比5%以上の下落、線は始値からの下げ幅の目安です。</div>
    ${S.slice(0,3).map(card).join('')}${S.length>3?`<details data-c="more" ${open.more?'open':''}><summary style="cursor:pointer;padding:10px 0;font-weight:700">ほか${S.length-3}銘柄を開く</summary>${S.slice(3).map(card).join('')}</details>`:''}
    <div style="border-top:1px solid var(--line);padding-top:12px;font-weight:700">採点</div>
    ${L?`<div class="row" style="border:0"><span>${md(L.d)}　80%の線の内側</span><b>${L.in80}/${L.n}銘柄</b></div>${L.miss.length?`<div class="note">外れ：${L.miss.join('、')}</div>`:''}<div class="row" style="border:0"><span>累計 ${K.days}日（狙い80%）</span><b>${(K.in80/K.n*100).toFixed(0)}%</b></div><div class="row" style="border:0"><span>中央の線（狙い50%）</span><b>${(K.in50/K.n*100).toFixed(0)}%</b></div>`:'<div class="note">最初の採点はこれからです</div>'}
+   ${B?`<div style="font-weight:700;margin-top:12px">大幅安の警報の成績${low?'　<span style="color:#ff6b6b">信頼性 低</span>':''}</div>${low?`<div class="note">${B.trust.why}。通知は止めています。</div>`:''}
+    <div class="row" style="border:0"><span>検証：警報の的中</span><b>${B.past.hits}/${B.past.alerts}回</b></div><div class="row" style="border:0"><span>検証：大幅安の見逃し</span><b>${B.past.miss}/${B.past.big}回</b></div>
+    ${B.score.days?`<div class="row" style="border:0"><span>本番${B.score.days}日：警報の的中</span><b>${B.score.hits}/${B.score.alerts}回</b></div><div class="row" style="border:0"><span>本番：大幅安の見逃し</span><b>${B.score.miss}/${B.score.big}回</b></div>`:'<div class="note">本番の採点はこれからです</div>'}
+    ${same&&(B.stocks||[]).some(x=>x.late)?'<div class="note">この日の確率は9時より後に計算したため、採点に入れません。</div>':''}${(B.errors||[]).map(e=>`<div class="note" style="color:#ffb84d">・${e}</div>`).join('')}`:''}
    ${late?'<div class="note">この日の線は9時より後に計算したため、採点に入れません。</div>':''}${(J.errors||[]).map(e=>`<div class="note" style="color:#ffb84d">・${e}</div>`).join('')}
    <div class="note">更新 ${J.updatedAt.slice(5,16).replace('T',' ')}（取引中は約20分おき。株価は遅れて届きます）</div>`;
   el.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{open[d.dataset.c]=d.open}))}

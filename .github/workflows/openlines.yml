@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scanner/openlines.py", "scanner/openlines_core.py", ".github/workflows/openlines.yml"]
+    paths: ["scanner/openlines.py", "scanner/openlines_core.py", "scanner/bigdrop.py", "scanner/bigdrop_core.py", ".github/workflows/openlines.yml"]
 permissions:
   contents: write
 concurrency:
@@ -26,9 +26,13 @@ jobs:
         with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
-      - run: pip install yfinance pandas jpholiday
+      - run: pip install yfinance pandas jpholiday holidays
       - run: python scanner/openlines.py
-      - run: |
+      - run: python scanner/bigdrop.py   # 大幅安の確率：朝6:15〜9:00に固定、引け後に採点
+        if: always()
+        env: { NTFY_TOPIC: "${{ secrets.NTFY_TOPIC }}" }
+      - if: always()
+        run: |
           git config user.name "kabu-bot"; git config user.email "kabu-bot@users.noreply.github.com"
-          git add data/openlines.json; git diff --cached --quiet && exit 0
+          git add data/openlines.json; [ -f data/bigdrop.json ] && git add data/bigdrop.json; git diff --cached --quiet && exit 0
           git commit -qm "openlines"; for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && exit 0; sleep $((RANDOM%10+5)); done; exit 1
