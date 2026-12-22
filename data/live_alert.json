@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T05:25+09:00",
+ "at": "2026-12-23T05:28+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -54,6 +54,10 @@
   ],
   [
    "news",
+   "usstocksfallaschinachipexportr"
+  ],
+  [
+   "news",
    "newblowfornvidiacompanyitsshar"
   ],
   [
@@ -78,12 +82,6 @@
   ]
  ],
  "night": [
-  [
-   "ASML stock falls nearly 3% as US chip export curbs threaten China sales - Invezz",
-   "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYmkzQkJhdGJVWFdPd2lNUnRibldWMDBkQzhLd1hKdWZnRUVnQUdSTG9sVGJfUUxfdmt4QnQxSW15eVEyeEIwSFdoQnItNG1zN1F5cUlGQl9BVGotT3B6M29JLS1aVVN5bjNfNm5kR0QtVF92Xy1QRU13N3lrNGpILUFkRWQ1Ujh6d2MtT3NyaUNRSEx6ZFFLYzZ6SFRWMUF6VkdGN29GQ1BFRUR1dUwtdmtfVkhvQ1E?oc=5",
-   1,
-   "12/22 18:17"
-  ],
   [
    "China warns of countermeasures if US proceeds with AI export controls passed by Congress - Newsday",
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdzVETjFPeGxENnF5RUp0OXJrWTNmZzhPNkg0TEp2cVBaWV9ITFZmT2Q4elN3SGhhRURnRzlxallDRnFUcFplY0J6Rzc5Q1lZeUNvVjZBOVZ6ZlkxZkd1ZG96aFJkSi0tT3psMkMyZHczcDVheFNLOTJLMGNjQ0VCT0Z4RXRjNDA?oc=5",
@@ -197,6 +195,12 @@
    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR09RNFRkZEtwU2EwbGpra20zcjZmYmZmNk5HckF0eF9BTnF4WTljQ2tIUURFcjgtdGM0cGZpZkNpMFdUOWNVMVVuMkpqR0c5Q1hDNWhMOTl6U0JsMXduUUdyY01Dckl1dnlxWkpUUEw1ekZsWnZlOE1iOWZFa0IxQlJKcU1pcVNiLUZ3dnh4LXZ5Z2NlaVRBTG5KTk8zYVQ5WFFWcVhwYmZheFNGOUlqTQ?oc=5",
    4,
    "12/23 05:22"
+  ],
+  [
+   "US Stocks Fall as China Chip Export Rules Threaten Tech Rally - cwibc.co.id",
+   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kTXJNcy1GQmJLb09RQzFkd3hzRnRoMWIybWg5dXZNN0RlVmV3bnRDZ0I1R0d2cjBmR0ZVSGk3dDNmcnltdk9wMm1rdXRRemhHVHdwQkxGZmZfNmlHTFA5NU5XemRfSFU?oc=5",
+   14,
+   "12/23 05:28"
   ]
  ],
  "avg_fh": null,
