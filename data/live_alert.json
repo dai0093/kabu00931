@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T07:28+09:00",
+ "at": "2026-12-23T07:31+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -14,7 +14,15 @@
   ],
   [
    "news",
+   "anthropicpbcnasdaqantstockfall"
+  ],
+  [
+   "news",
    "nvidiastocksinks4asspcutschipg"
+  ],
+  [
+   "news",
+   "nvidiacreditratingdowngradedov"
   ],
   [
    "news",
@@ -275,18 +283,6 @@
  ],
  "night": [
   [
-   "Nvidia (NASDAQ:NVDA) Stock Falls Over 4% as S&P Cuts Credit Rating Amid Chip Export Concerns - Stocks Down Under",
-   "https://news.google.com/rss/articles/CBMie0FVX3lxTE12cmVlWGdrSzVKQnROZ0hLZjBfdlRuVkxxQS1fUmxlR2loaE1VamdBcUtrUF80dng5c01LMDhpWHA1SGg0WEVkRVd3VTlPbWREWmwteHRzNTJveWFCdnA4TUd5WVMxZUdPTFdMWXdFNFk3ZkQ3R2FRZ3FmYw?oc=5",
-   5,
-   "12/23 06:44"
-  ],
-  [
-   "ダウ平均は横ばい ナスダックは大幅安 半導体に売り強まる＝米国株概況 - 株探",
-   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tUk42eXoxb1h1ME9hdXpLZ2J2SXhPUXY0NDVSa09YVERVZDJmQjRuWlJRM2pGUHVaUmhaTHlEcHdSRUxFampRdVg2Tzl5OUNrY3c?oc=5",
-   12,
-   "12/23 06:47"
-  ],
-  [
    "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due - Investor's Business Daily",
    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5",
    4,
@@ -393,6 +389,18 @@
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTDdEdTV3NmFGVVNyTkhSWjNJV19FUDFDYUhVaW92d2lLckZnRlJmWkZZMzhEb2tPR2NNMzVWeXUyQ1pDRHdQdHhXalYzc3NXQTJQZmlfZVpFRmk2YlJMdDVVaXdBUmVzNWNXcGI1THdwaUpKMVllSGFDZDZQZGJBQWJjeVNFa2piNm4zS1g0bmdCbXZPX2lSQmFVZEpKODA?oc=5",
    3,
    "12/23 07:28"
+  ],
+  [
+   "Nvidia Credit Rating Downgraded Over Jensen Huang Scandal - 조선일보",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdEo5VHQwSlprYmJyekZjSnNWSjByay02bXZwcW1IZVh4djVvcVdaMXdvMGc5aHI5LS1GbUtjTDByZU5xQnJFN1ZFTDRVc2tjVmdhOEtZTmRNWktPcEVtdkktYW1aUGFRR1hNdVRpcXdYSmRrdFMwUzhNZTlsUGZ1cjI3NjhSbTF6UmViVktn?oc=5",
+   1,
+   "12/23 07:31"
+  ],
+  [
+   "Anthropic PBC (NASDAQ:ANT) Stock Falls 7.2% - Should You Sell? - MarketBeat",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcm8zVzRmMFJudW8yQWVCWkp1d2ZuclRFT2d5bUxTakw3c1FTbzB5d2M1ZTZ4SFlsY3lYMTRiR1ptN3FJTkdsa0Rhb3NEVldBSjU2WENBdGEwc19qVlRLdG5aNFhkNEkwdFJfRTM5R1E2NENBNkdVU2xXS0YwOU9jTHhsd3NoWlBZWUxaLW90dUlaTGlTUFNiQTg5T0VNRzM4eGdpY0NmcGN4OTBGbVRnaW9XZ3BGdw?oc=5",
+   0,
+   "12/23 07:31"
   ]
  ],
  "avg_fh": null,
