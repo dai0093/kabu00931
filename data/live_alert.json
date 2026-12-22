@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T06:57+09:00",
+ "at": "2026-12-23T07:00+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -122,6 +122,10 @@
   ],
   [
    "news",
+   "usmarketswraptechstocksselloff"
+  ],
+  [
+   "news",
    "dropsfornvidiaandotherchipstoc"
   ],
   [
@@ -230,12 +234,6 @@
   ]
  ],
  "night": [
-  [
-   "Michael Burry doubles down on AI stock shorts, says the bubble has already popped - Blockspace Media",
-   "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV1U2cVhXTXVXNExKeG80aWxseHFRUzZ3ZFAxZVBuVnB0bWEyYmpjdngyOGFzN0M3aEZMcWhYaDJ6aDVxRHNKUXJSQzVWckQzMWg2VEJYblFnbDFqemJzZngyQlpLME0ydUFrekh0UzBBbUl3ekU5c2gycFVkMHhjUHRubzNHaktzMWhKbFU5NUljbEQxTXN0QmJxdHRBXzdZVE5ua0lHbUpnMXJ3VEMzQ3l3?oc=5",
-   7,
-   "12/23 06:19"
-  ],
   [
    "米半導体株指数5%安、輸出規制で中国報復警戒 NVIDIA格下げも響く - 日本経済新聞",
    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vTUZHSHpXeGxnTVFndzlNS1FGajVIN3N3VXNjVVl5d1RfbFBSMWVJS0ZsY3lSLUpGdDRhdmNyWS1IZlQ4TWlzMDRGMFM1Ym9lNVVGbHNmNzlHdDlPVzh2SC1aYnc1ME02Q3lMWQ?oc=5",
@@ -349,6 +347,12 @@
    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQnhHMG5TVHN3TV92NjJyX0Q2ckFYV2lhNk5nSURvZml2ZEtQWE91MVJiT2ZhZjVMT05jVVRmbFNyX2YwSlh2UE9OWGp5Ni1iNmJtNEs4SzEtRHh5RlA3RWNjR3RleUhvUG80ejU2MHREOWZSdmQ5aHVLTVJzMUdzWGM2eVpmek9VZ2VFc2hWOA?oc=5",
    1,
    "12/23 06:57"
+  ],
+  [
+   "US Markets Wrap: Tech stocks sell-off as Congress move to restrict China access to chips - Business Post",
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWS1NdTBIeVdoLWtRTVdncmw5M0tjbjBUN21NdF94NDNyb3ZQOUtRWmpjTElQUEpfbGZiZUFtalAyQ3BaazBHT19EX1ZxTy1tdi1tdGRseGgxbU5xdThTUVZkejRiVjJnVjMwaFJPV1NORzFKNlpjbDZ0RW1UOEpJOWl6bk9uQVdQY3RJOTQ5MEFTRWlQandfRldadmg0ZEYtMjg1OTQtQ0J3WEJpLUQwLVhqNlAwNzVSOE00NDdzNmJ2Zw?oc=5",
+   14,
+   "12/23 07:00"
   ]
  ],
  "avg_fh": null,
