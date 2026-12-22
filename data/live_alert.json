@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T17:33+09:00",
+ "at": "2026-12-22T17:36+09:00",
  "date": "2026-12-22",
  "alerts": [
   {
@@ -151,6 +151,10 @@
   [
    "news",
    "isaiabubblespendingwarningscou"
+  ],
+  [
+   "news",
+   "asmlsharesdrop3ashousetightens"
   ],
   [
    "news",
@@ -378,6 +382,12 @@
    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3Y2bTB3NE5BZ1FYOXpXRTZZZldSVkZfa1c3QWI1VGQ0bUhENnJNbW8xaTdmTENkSnAwQkRWOEhTS3hIMkxJNnhDeVFXeDd3bzBHQmlibUhjWG1jSWVhTXdHRnB0MkxFbl83VjA4NmdpUl9QZjBYOXBSdlZ2Q2VtN3JkeDPSAYoBQVVfeXFMTk9WQ2lCeU5fem9VOHRmZ25VNWk3M09oRDdQZ2pfaGNscUowUVR0SnB5Q2lsc0VjTm1oNElkMl85S0NVUVp3VDB0STMwV0picnpITnhScmNYM3N0a3hHMnJYNHdkTkZnNmhodnh5OWtHeUN4ZjVDV1I2NzdsS1JpeWIwZVdPZmVpQkJ3?oc=5",
    28,
    "12/22 17:17"
+  ],
+  [
+   "ASML Shares Drop 3% as House Tightens AI Chip Export Rules - The Tech Buzz",
+   "https://news.google.com/rss/articles/CBMilAFBVV95cUxOekhncDh3ejN0OUgxMlJtbk5NOHhsNXNxS3B2STVsT3ZxVkthZlhmek5nUk9uSzgxMDgyRUZhVmNLbDhiQTRxUzdmZkpyQ1huZ3d0S05XSGg4YlRTRmhvUl9KRVdoWXZ4VzVUNzBBNnk0bjE2b2xrTFlEUUFwNkI0dW5KdUVCX1lRaTY0NnFQcF9JYWQ4?oc=5",
+   7,
+   "12/22 17:36"
   ]
  ],
  "avg_fh": null,
