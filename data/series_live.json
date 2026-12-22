@@ -1,66 +1,66 @@
 {
  "vix": {
-  "value": 17.0,
-  "observedAt": "2026-12-21",
-  "change": "前日比 -0.39（Yahoo確定終値）",
+  "value": 17.35,
+  "observedAt": "2026-12-22",
+  "change": "前日比 +0.35（Yahoo確定終値）",
   "source": "https://finance.yahoo.com/quote/%5EVIX/"
  },
  "vixd": {
   "value": 0,
-  "observedAt": "2026-12-21",
+  "observedAt": "2026-12-22",
   "change": "VIX25以上の連続日数（確定終値から計算）",
   "source": "https://finance.yahoo.com/quote/%5EVIX/"
  },
  "us10": {
-  "value": 5.01,
-  "observedAt": "2026-12-21",
-  "change": "前日比 +0.031（Yahoo確定終値）",
+  "value": 5.011,
+  "observedAt": "2026-12-22",
+  "change": "前日比 +0.001（Yahoo確定終値）",
   "source": "https://finance.yahoo.com/quote/%5ETNX/"
  },
  "t10y2y": {
-  "value": 0.16,
-  "observedAt": "2026-12-21",
+  "value": 0.17,
+  "observedAt": "2026-12-22",
   "change": "財務省の利回り曲線（10年−2年）",
   "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
  },
  "soxdd": {
-  "value": -30.8,
-  "observedAt": "2026-12-21",
+  "value": -34.0,
+  "observedAt": "2026-12-22",
   "change": "250日高値比（Yahoo）",
   "source": "https://finance.yahoo.com/quote/%5ESOX/"
  },
  "sox40": {
-  "value": -30.8,
+  "value": -34.0,
   "on": false,
-  "observedAt": "2026-12-21"
+  "observedAt": "2026-12-22"
  },
  "sox": {
-  "value": 10125.62,
-  "observedAt": "2026-12-21",
+  "value": 9662.63,
+  "observedAt": "2026-12-22",
   "change": "",
   "source": "https://finance.yahoo.com/quote/%5ESOX/"
  },
  "nkf": {
-  "value": 0.13,
-  "observedAt": "2026-12-21",
+  "value": -1.02,
+  "observedAt": "2026-12-22",
   "change": "CME日経先物 前日比%（Yahoo）",
   "source": "https://finance.yahoo.com/quote/NKD%3DF/"
  },
  "hy_px": {
-  "value": 1.17,
-  "observedAt": "2026-12-21",
+  "value": 0.81,
+  "observedAt": "2026-12-22",
   "change": "HYG÷IEF 20日変化%（HY OASの代替・検証46）",
   "source": "https://finance.yahoo.com/quote/HYG/"
  },
  "nfci_px": {
-  "value": -0.2,
-  "observedAt": "2026-12-21",
+  "value": 0.04,
+  "observedAt": "2026-12-22",
   "change": "金融ストレス合成（VIX・社債・米銀のzスコア平均、NFCIの代替・検証46）",
   "source": "https://finance.yahoo.com/quote/%5EVIX/"
  },
  "pc_px": {
-  "value": 6.64,
-  "observedAt": "2026-12-21",
+  "value": 7.34,
+  "observedAt": "2026-12-22",
   "change": "私募信用運用会社株（BX・APO・KKR・ARES）5日中央値%（代替・検証46）",
   "source": "https://finance.yahoo.com/quote/BX/"
  },
@@ -71,28 +71,28 @@
   "source": "https://data.ecb.europa.eu/"
  },
  "brent": {
-  "value": 90.61,
-  "observedAt": "2026-12-21",
-  "change": "前日比 +0.66%（Yahoo BZ=F）",
+  "value": 91.43,
+  "observedAt": "2026-12-22",
+  "change": "前日比 +0.90%（Yahoo BZ=F）",
   "source": "https://finance.yahoo.com/quote/BZ%3DF/"
  },
  "usdjpy": {
-  "value": 161.69,
-  "observedAt": "2026-12-21",
-  "change": "前日比 +0.12%（Yahoo JPY=X）",
+  "value": 161.68,
+  "observedAt": "2026-12-22",
+  "change": "前日比 -0.01%（Yahoo JPY=X）",
   "source": "https://finance.yahoo.com/quote/JPY%3DX/"
  },
  "spx": {
-  "value": 7349.16,
-  "observedAt": "2026-12-21",
-  "change": "前日比 +0.66%（Yahoo ^GSPC）",
+  "value": 7318.07,
+  "observedAt": "2026-12-22",
+  "change": "前日比 -0.42%（Yahoo ^GSPC）",
   "source": "https://finance.yahoo.com/quote/%5EGSPC/"
  },
  "nasdaq": {
-  "value": 25017.28,
-  "observedAt": "2026-12-21",
-  "change": "前日比 +0.52%（Yahoo ^IXIC）",
+  "value": 24745.98,
+  "observedAt": "2026-12-22",
+  "change": "前日比 -1.08%（Yahoo ^IXIC）",
   "source": "https://finance.yahoo.com/quote/%5EIXIC/"
  },
- "_at": "2026-12-23T00:21+09:00"
+ "_at": "2026-12-23T06:59+09:00"
 }
