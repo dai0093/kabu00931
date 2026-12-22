@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T06:44+09:00",
+ "at": "2026-12-23T06:47+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -50,6 +50,10 @@
   ],
   [
    "news",
+   "dowjonesfuturesmarketfallsfrom"
+  ],
+  [
+   "news",
    "nvidianasdaqnvdastockfallsover"
   ],
   [
@@ -59,6 +63,10 @@
   [
    "news",
    "spcutsnvidiascreditratingwarns"
+  ],
+  [
+   "news",
+   "ダウ平均は横ばいナスダックは大幅安半導体に売り強まる米国株概"
   ],
   [
    "news",
@@ -79,6 +87,10 @@
   [
    "news",
    "michaelburrydoublesdownonaisto"
+  ],
+  [
+   "news",
+   "22日の米国株5日ぶり反落ai輸出規制法案とエヌビディア格下"
   ],
   [
    "news",
@@ -135,6 +147,10 @@
   [
    "news",
    "idontwanttolookatstocksondaysh"
+  ],
+  [
+   "news",
+   "techstocksfellascongresspassed"
   ],
   [
    "news",
@@ -198,30 +214,6 @@
   ]
  ],
  "night": [
-  [
-   "“I Don’t Want to Look at Stocks on Days Hynix Falls”...Why Even Samsung Electronics Shareholders Feel Deflated - 매일경제",
-   "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43M3R1YnQ5cE5aZFR5eWNwby1jbkNvMkZITXhEWWdiZmVzdm14T1JzYTVKZGhYVmRzZ0tzS2NOOEx0S1B5eDQ3UkxZZ3BIbHM?oc=5",
-   7,
-   "12/23 05:53"
-  ],
-  [
-   "SpaceX Shares Fall as AI Spending Raises Profit Concerns - Limapagi",
-   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSzRvNzRKMmJ4WUREeGJiVDk2T2x1ZlFsbWtPWGdrakM1d2puYWxBSER3TlZBemxQams1UlMwOUdMeFZiSWJqRkJObGJ6TGVuWHdjYWJhdTFmLVc5ZU8waWt3Sk5mWDUxVTlrLUFn?oc=5",
-   5,
-   "12/23 06:03"
-  ],
-  [
-   "Nvidia shares drop 40% in fourth quarter, handing inverse ETF traders a windfall - Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Fek5kQUZhVVBWVmpKekRaRFhxcTU2RFNZMHk5WjU2V012bEdmYUl2QTFPQVNhMGZ3QUxJNnNwTjZaLTFXYXU3dWVqU0w4RUVEcUlORldUYWZzVE9wWF9KeWE3WHMyRVF3aUVKUHZRUngzazg?oc=5",
-   4,
-   "12/23 06:06"
-  ],
-  [
-   "S&P Downgrades NVIDIA's Credit Rating, Sending Shares Tumbling - news.sbs.co.kr",
-   "https://news.google.com/rss/articles/CBMibkFVX3lxTE04NnQxZ05wdFlicllxMkE0Z283Z09iSFE4dHptSmV2ZmJfWkViMTAyZWFLV2xuWjNnT1k4UzhiLWhDeEZtVHozZm93Q1hnVmlHWVdrMC1FVzZzc2lFNHVoeVlkYnNwQUt0V3dScUJB?oc=5",
-   9,
-   "12/23 06:06"
-  ],
   [
    "New York Stocks Fall on US Curbs on China Chip Exports; Nasdaq Drops 1.08% - bloomingbit",
    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CYUI5OFZiR2RXMXJFbldKMzJDRW45d1NfU0lVbXpteFBQWl80YXBpVmFNVk01SHJpYWFpY0FSMnluMnlaSWwyUFhyOXFLcnctUjlhaQ?oc=5",
@@ -317,6 +309,30 @@
    "https://news.google.com/rss/articles/CBMie0FVX3lxTE12cmVlWGdrSzVKQnROZ0hLZjBfdlRuVkxxQS1fUmxlR2loaE1VamdBcUtrUF80dng5c01LMDhpWHA1SGg0WEVkRVd3VTlPbWREWmwteHRzNTJveWFCdnA4TUd5WVMxZUdPTFdMWXdFNFk3ZkQ3R2FRZ3FmYw?oc=5",
    5,
    "12/23 06:44"
+  ],
+  [
+   "ダウ平均は横ばい ナスダックは大幅安 半導体に売り強まる＝米国株概況 - 株探",
+   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tUk42eXoxb1h1ME9hdXpLZ2J2SXhPUXY0NDVSa09YVERVZDJmQjRuWlJRM2pGUHVaUmhaTHlEcHdSRUxFampRdVg2Tzl5OUNrY3c?oc=5",
+   12,
+   "12/23 06:47"
+  ],
+  [
+   "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due - Investor's Business Daily",
+   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5",
+   4,
+   "12/23 06:47"
+  ],
+  [
+   "Tech stocks fell as Congress passed China chip restrictions and S&P cut Nvidia’s credit rating to AA-. - Pluang",
+   "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeEdsNTBBa2E3QmozYWh3R1l2bHQ2VVd3MTh2RHV4NFQ4QW9yNXhxMzNNdHZGdmxBcGhwNGdVQ3ozbVYtU1dsOFc3a0xzWGFNS0hPMDlZWmxHR1Q0WE1KZjIydkJhNWdfQ3hGSmlZMzdmLUdfYnBwazYzOHVtWXlKYmZ0UEc?oc=5",
+   1,
+   "12/23 06:47"
+  ],
+  [
+   "22日の米国株、5日ぶり反落―AI輸出規制法案とエヌビディア格下げが重荷 - 財経新聞",
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DRFRnc29uX21iMnUzZDVaUE41b2FqNUVsUWY4eDlPaERqVkcwQmI1b2t6WUkwdXlXNFFrTjNUSnJWLUdoVEpzVUwwOXBmdUZscDdPM3F0c3hiSkZGM19PNWJVb9IBaEFVX3lxTE45QzJUcENIWURfaWtDcXpTSzVxMGJMWmpBU2NVQnktLVhYaDNlbW1UZUpPblNEODZqcGk2VlduZ2VuNzNtUEJkWlBuMWdHNTlveDBzcUFSZFhvX0psbXh4UjloMm5oVzdS?oc=5",
+   7,
+   "12/23 06:47"
   ]
  ],
  "avg_fh": null,
