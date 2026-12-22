@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T05:31+09:00",
+ "at": "2026-12-23T05:35+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -31,6 +31,10 @@
   [
    "news",
    "warrenbuffettissuedawarningabo"
+  ],
+  [
+   "news",
+   "spcutsnvidiascreditratingwarns"
   ],
   [
    "news",
@@ -86,12 +90,6 @@
   ]
  ],
  "night": [
-  [
-   "Retail prices for the GeForce RTX 5090 have begun to drop from $9000 to below $7000 amid the crisis at NVIDIA. - GameGPU",
-   "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONHV1bWVNMTBWeFBZSzNucFVkdm5QQlFFX3o3eXZoLWhGbDkwd0dkclNVNUotR3FjTTN4RkR6dW1FZENQOEE0RHFSU0tROC1xdDRSWUFxdkJtWWg1RC1HbWJIVHd4VmZZeDdvb0xwR0pneUpyMHNhVU5rek0ya2p6blg5VDVXYTdnSGw0eDJ4MWF2WnF6QTZBaHF2WmtpQ3pYMnRPQnlidUp3MGdrbFYyU3FmLTdoS2tmU3B5N010ckhNeHpYOEJpeF9McXdGczdXWm5DZHNQeExRYVZuYUNJRmZQVFRIZw?oc=5",
-   7,
-   "12/23 04:47"
-  ],
   [
    "Nvidia’s Credit Rating Gets Downgraded – Here’s Why - TipRanks",
    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbkp3Ujk3V1dmOTR3N2l5WXNyekJsTFR0dEUycmlZNUN2V3JlMVItSmx2blJ1SGJnblh2aVE2RFpVd1U0eXJ4M0plMGRxYl9PQlowT2tDdm9zMVRGb3JVTlI2bnU5eGtRYjJ5Rjd0MEVVazFZYzJVd2dlLVE5THJWa0NCTQ?oc=5",
@@ -205,6 +203,12 @@
    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPekNkYW1Kc1cteldBUkZhbk5qalJtTHZHZ3k5U0tqNHM0X2JoVklMZzB6cFlKZXdjOXdwZGY5TU5Nejl2b1I1cDQzclhHd0g5aG9vSmI5dG4zU2VEN1ZobDlSM1FSRlNUUFBMN3UzSC15d2NOcTdBdVQ4QVAxQXJ2NnYxMlpUWXhkWWV0dElPZjJYS2gtR2JwQ0lsbzRCWG95OS1QcGZ5ejRBcml0WEVXUnVZWnhqSElMNnF1emU5OElhVkpxOTlCYkJiLXpXbURsTFBFWW8yd2RBeGE1aUhv?oc=5",
    8,
    "12/23 05:31"
+  ],
+  [
+   "S&P cuts Nvidia’s credit rating, warns of another downgrade over China risks - Investing.com India",
+   "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRHliTEZoSzhrcjRPcG1tUGNQTFl3LWRaMWw4LWZSbndyZzV1UVlYMkVDV3pFMEJLckp3VEpIbGVwN25IRFl1dlE4amc4OEFNeVN2YnlVVjJTeWpFdnZjQnU3b0JuZzlkcktQaGlaS1ozalI2TjltZXNSbzV6dXA0MkVGdnZCempoZUZnd3pSNDh4aTV1WVF4azJjR3M5UTJhajNJcnVNTE9UQVdOX1J3d1U0c1Vpd1VvM1M0T0JXTGcwd1RNZ1NnUC1hMDQ?oc=5",
+   8,
+   "12/23 05:35"
   ]
  ],
  "avg_fh": null,
