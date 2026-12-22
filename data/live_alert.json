@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T06:25+09:00",
+ "at": "2026-12-23T06:28+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -42,6 +42,10 @@
   ],
   [
    "news",
+   "nvidiacreditratingdowngradedst"
+  ],
+  [
+   "news",
    "spcutsnvidiascreditratingwarns"
   ],
   [
@@ -51,6 +55,10 @@
   [
    "news",
    "続落米半導体株指数の急落原油高などで見切り売りny金概況みん"
+  ],
+  [
+   "news",
+   "nvidiaexportcurbsputtheseusaii"
   ],
   [
    "news",
@@ -67,6 +75,10 @@
   [
    "news",
    "nvidiadropsasnewaiexportcontro"
+  ],
+  [
+   "news",
+   "spcutsnvidiascreditratingafter"
   ],
   [
    "news",
@@ -162,24 +174,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia's Credit Rating Downgraded by S&P Global Ratings Over Executive Oversight Deficiencies - marketscreener.com",
-   "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPekNkYW1Kc1cteldBUkZhbk5qalJtTHZHZ3k5U0tqNHM0X2JoVklMZzB6cFlKZXdjOXdwZGY5TU5Nejl2b1I1cDQzclhHd0g5aG9vSmI5dG4zU2VEN1ZobDlSM1FSRlNUUFBMN3UzSC15d2NOcTdBdVQ4QVAxQXJ2NnYxMlpUWXhkWWV0dElPZjJYS2gtR2JwQ0lsbzRCWG95OS1QcGZ5ejRBcml0WEVXUnVZWnhqSElMNnF1emU5OElhVkpxOTlCYkJiLXpXbURsTFBFWW8yd2RBeGE1aUhv?oc=5",
-   8,
-   "12/23 05:31"
-  ],
-  [
-   "S&P cuts Nvidia’s credit rating, warns of another downgrade over China risks - Investing.com India",
-   "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRHliTEZoSzhrcjRPcG1tUGNQTFl3LWRaMWw4LWZSbndyZzV1UVlYMkVDV3pFMEJLckp3VEpIbGVwN25IRFl1dlE4amc4OEFNeVN2YnlVVjJTeWpFdnZjQnU3b0JuZzlkcktQaGlaS1ozalI2TjltZXNSbzV6dXA0MkVGdnZCempoZUZnd3pSNDh4aTV1WVF4azJjR3M5UTJhajNJcnVNTE9UQVdOX1J3d1U0c1Vpd1VvM1M0T0JXTGcwd1RNZ1NnUC1hMDQ?oc=5",
-   8,
-   "12/23 05:35"
-  ],
-  [
-   "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’ - Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmQwS2djVjJiTjg5OS1fNllGT1BaQmtINnA3UU1mQ0oxaVYwZWlSV0pZcEJrRzZTSHhIMXp0eHNJM1dsVndHdDBxMlI2Tzc3amZ3TlBPRUNybklxdEh3X0JkQ3gxTnR2SzdEa3MwVXMwX1lsalh2MENodG55c1lpVXV0VHdJTjVEOGhTNDRfbmlVT1BFcWRYbml1SFNjSjktYTVyWlBFZzJmdy1DbE1NUUw5VQ?oc=5",
-   19,
-   "12/23 05:41"
-  ],
   [
    "Nvidia’s credit downgrade tightens financing risks for neoclouds: analysis - Investing.com",
    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcnBKaC1LY2pPa1RMZ3JmQ3hmQUxwcWxLOGxzeUs1a2JXVGtuVHdyQ2x1ZWVTX05iaXgwNUgwczk0dDZYdmhKYUliY0F5bzdfQ0RlSXVzZVBVclAyT2RPUjlNVk9FRDJXS3FJd040VDQ4ZUxRSGprODc2bmV1bjVTOV9nbTJqd0tsRXI4U3plTS1pR3JvYjRFTTViSGo2M010SEtvbnlfSXZSNnFMRkpUcVctRGVDYUM3bG1VazMya1VLeHE4TVdDc3E3TFFHcFU?oc=5",
@@ -281,6 +275,24 @@
    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN01Na0pmNURnd1daMENRT0tqcXJCbVA0VHhPUTQwZDlJc1BhNjBCb1N6MUJtME9zdzlWemNuaGdIN2czcTBQa0dqY1lOOUJYZ1Bkcmhmdm95ajYwSnF3Wk5fbE1mQjhjZFJTOFlCZXNWTWFiQlVlazRkdHg5VTBxejhzdkVMRGcwSm5MZm92dw?oc=5",
    1,
    "12/23 06:25"
+  ],
+  [
+   "S&P cuts Nvidia's credit rating after Jensen Huang's message to workers - www.thenationalnews.com",
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT2FXOHI5ME5PcnpwSUdKOFFnVTQ1dUhRM1IxSk9hTnlsdjNXVFp6SXJwZEdpaFI2ajAwNHhKZnYyRnluSFZETmQtV1YzRTRPb1lSc2VuZ2ItZWtEN0JYQXloQkphR0h3SWZicnlwNnpqaDI3VElqUDJ1TDg5RzlTQjlsZm1QTHM4WmZWVjM5aUl6UQ?oc=5",
+   2,
+   "12/23 06:28"
+  ],
+  [
+   "Nvidia Credit Rating Downgraded, Stock Price Falls - SBS 뉴스",
+   "https://news.google.com/rss/articles/CBMibkFVX3lxTE45a2owM3hkS1NiVTdhdHJvWDRIM1lZQUhEMGF4Wm5WUjVZeTVMQUdHNkpoak91a3V1VVdNcy1jN1NkbTdyN19hQUl3REJ6dmxOR0dWWHZDV2lrOUdRQ1ZTMDJuallDTVRfSlhhREl30gFmQVVfeXFMTXVmV1dvNzFWcGJGM3FfbnVGaEV5YmNrZnVaRHR1WjZkYVhkaFpUSkZHU0dLc3E0c1dHWVNlZlFYcVlqaThZWXZGU0M1ME1pWlFDXzY3UjhMN29rcGpQT2NIMENuNWRB?oc=5",
+   8,
+   "12/23 06:28"
+  ],
+  [
+   "Nvidia Export Curbs Put These US AI Infrastructure Stocks In Focus - Simply Wall St",
+   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdktGZ054UUtEN2xmLUxMNEl6ZXpOa1lsLThXQjVUcDlubUF1cVJ0c3pGNUZESmJvcXFNa0Q2WndJUVR0WEJnMzJjY2JuLVhTM1hzYnRCV2RtNzQ4Zm5TOWFfN0JMNkdrOTJTM1R2WmpnYVpPakpZbFYtN296c3Q0dWEyUEJwNjBWQ3BSc1ZEOU1NWk5DT3NNM2tUa3BXU0dVZ1RtQnJid1FwejlJWk9WcDU0bkJ0UzZEZE9mOF9qV1l2QjROQU5kQzdOYzNpRDNEbkJN0gHYAUFVX3lxTE9JSV9uU3ZtNmdMbHcxYlN1TG1QT1NoVFkydnRMdjNpMFJoZmdJcVZsejJmOXEtZ0szMW14WVFtNGhpOGJpZnVDYzlLWjBjall3UlQybWtjWVY4WHk0eUpwdE03bnZwR2pBY3IxZE1JQ2xEelZPdTY3T0hxclVweTZWUHJFRUNONThHbVpBdnhqSFIzclJYN1JkWkRZeGxMbmRQYjBfQUxLQ3d6Nk1WV3ZyUnhnd2ZUVXplRERQUE9WcGgtelRZaFJyQThCLXVYZXNLR0hzNFJqaA?oc=5",
+   16,
+   "12/23 06:28"
   ]
  ],
  "avg_fh": null,
