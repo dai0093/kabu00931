@@ -27,7 +27,7 @@ def apply(tree, st, note=""):
     # 資産ごとの段階（暫定・未検証）：資産に関係する項目だけで同じ計算をする
     AS = {"日経平均": None,
           "200A（半導体）": {"origin": ["地政学", "日米金利", "AI債務"], "trans": ["HY OAS", "AI→銀行", "金融機関株価"], "fund": None, "market": None},
-          "SOXL": {"origin": ["日米金利", "AI債務"], "trans": ["HY OAS", "IG OAS"], "fund": None, "market": ["VIX", "SOX下落"]}}
+          "SOXL": {"origin": ["日米金利", "AI債務"], "trans": ["HY OAS", "IG OAS"], "fund": None, "market": ["VIX"]}}
     by = {}
     for an, sel in AS.items():
         ly = {k: [x for x in v if sel is None or sel.get(k) is None or x[0] in sel[k]] for k, v in tree["layers"].items()}

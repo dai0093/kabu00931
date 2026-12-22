@@ -39,7 +39,6 @@ RULE = {
     "vix": lambda v: "lit" if (val("vixd") or 0) >= 3 else "near" if v >= 25 else "ok",
     "pcdef": lambda v: "lit" if v >= 6.0 else "near" if v >= 5.5 else "ok",
     "nkf": lambda v: "lit" if v <= -2.5 else "near" if v <= -1.5 else "ok",
-    "soxdd": lambda v: "lit" if v <= -20 else "near" if v <= -10 else "ok",
     "frspread": lambda v: "lit" if v >= 150 else "near" if v >= 120 else "ok",
 }
 st = lambda k: "na" if val(k) is None or k not in RULE else RULE[k](val(k))
@@ -53,7 +52,7 @@ L = {"origin": [["地政学", "lit" if f.get("geo") else "ok"], ["原油", st("b
                ["欧州ソブリン", st("frspread")],
                ["逆イールド", st("t10y2y")]],
      "fund": [["NFCI", st("nfci")], ["生保", "lit" if f.get("ins") else "ok"]],
-     "market": [["VIX", st("vix")], ["日経先物", st("nkf")], ["SOX下落", st("soxdd")]]}
+     "market": [["VIX", st("vix")], ["日経先物", st("nkf")]]}   # SOX下落（250日高値比≤−20%）は検証134で予測出来なかったため削除（2026-12-22）
 c = lambda k: sum(1 for x in L[k] if x[1] == "lit")
 r, t, fu, mk = c("origin"), c("trans"), c("fund"), c("market")
 ph = 0
@@ -83,7 +82,7 @@ for s in S["series"]:
 # 期限切れの扱い（仕様書の課題1）：古い値で「未点灯」を安全の根拠にしない。
 #  未点灯＋期限切れ → 「期限切れ」（判定不能。安全とは表示しない）／点灯・接近＋期限切れ → 状態は保持（自動解除しない）
 ITEM_SER = {"原油": ["brent"], "日米金利": ["us10", "jgb10"], "私募信用": ["pcdef"], "HY OAS": ["hy"], "IG OAS": ["ig"], "逆イールド": ["t10y2y"],
-            "NFCI": ["nfci"], "VIX": ["vix"], "日経先物": ["nkf"], "SOX下落": ["soxdd"], "欧州ソブリン": ["frspread"]}
+            "NFCI": ["nfci"], "VIX": ["vix"], "日経先物": ["nkf"], "欧州ソブリン": ["frspread"]}
 unjudged, held = [], []
 for ly in L:
     for it in L[ly]:
