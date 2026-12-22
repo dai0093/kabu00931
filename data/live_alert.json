@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T06:09+09:00",
+ "at": "2026-12-23T06:12+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -67,6 +67,10 @@
   [
    "news",
    "intelfalls4despitechinaaichipp"
+  ],
+  [
+   "news",
+   "nvidiastockfallsnearly5asspdow"
   ],
   [
    "news",
@@ -138,12 +142,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia (NASDAQ:NVDA) Credit Rating Cut to AA- by S&P Over Export Control Risks - kalkine.ca",
-   "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZFBhYmdCbUphZFhLd0dXb2NMcmNJR2M0dGNFTWp2empwcGF2dzhuTjNFVDJRZWVEVVdaXzl4YWs3NnBPU0FpNVVXV0JiaTJSZXVodHV0a29XTUN2bnFaS3dXMXpLNHU4a3hSLU1qbjNKSUhySm1CY1FlX01SWi1yM2xmR21lelYyRWtfZVpFU0RyUXE0eTRoN2FJeEg0R21pN3IzbmlwWkJRdFdRbjdR?oc=5",
-   17,
-   "12/23 05:19"
-  ],
   [
    "Warren Buffett Issued a Warning About Transformative Technologies More Than 25 Years Ago. AI Investors Should Listen - The Globe and Mail",
    "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNYjV2Tk9kU1ZTLXAzY0VSb0hpQkJqaGpnNEUxOTVMQ091S3o1Q1VlY0I3c0J2MUp3dGQ5VU40NlFGNnBvQVFjRThvS1ZKUDk4eDNzai1ZU0R4WGJNYV9QSWZycHZnMFI3T09CdHNGa3BZZGx6Y0pNV1cxQXMwdEtpUzNtLVpkZjNQcUFzaTdvQTNTR25mdXpSM1kxcDR3aUttYTdqV1YwcF9WbDU3Ti1peFM3SWRCMTZ5LUowZndoMnlvZ1ZRWU9oeGNyWlJpeGFYdTVpbko0cG91VnVmS3hoWmt1QWY3WW9JQmtBNEhEbng3ZkVmekx6UHVPZVpBclJxY2VuRDY0VDhKbGNtX0piT0M5UWU2ZmloYnNUbERFdkY1M3NiMzNaa3RR?oc=5",
@@ -257,6 +255,12 @@
    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CYUI5OFZiR2RXMXJFbldKMzJDRW45d1NfU0lVbXpteFBQWl80YXBpVmFNVk01SHJpYWFpY0FSMnluMnlaSWwyUFhyOXFLcnctUjlhaQ?oc=5",
    5,
    "12/23 06:09"
+  ],
+  [
+   "Nvidia Stock Falls Nearly 5% as S&P Downgrades Its Credit Rating - Coinpaper",
+   "https://news.google.com/rss/articles/CBMimwFBVV95cUxNejRzdEplWkVZLXVNZlJ5M0lZTzdMZ1JGREFqcHdXMjdad2xEQWZSd25NSy16dWx4bGNHTkxTUnl4d0lNR0hGb3hwaVBwaDQ4Vm40RmVHQlF6ZzYwVUtaLTJrTldkZS1IbXN4ck11eEdoY0RhUHV0NW1BOE5Md1JleFVVTmcwMFFlU2F2TDJRM2h0VkF6Y2ROaDV3TQ?oc=5",
+   1,
+   "12/23 06:12"
   ]
  ],
  "avg_fh": null,
