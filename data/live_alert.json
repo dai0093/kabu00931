@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T07:15+09:00",
+ "at": "2026-12-23T07:19+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -23,6 +23,10 @@
   [
    "news",
    "newyorkstockmarketthreeusindex"
+  ],
+  [
+   "news",
+   "anthropicsharesfall7amidpushfo"
   ],
   [
    "news",
@@ -259,12 +263,6 @@
  ],
  "night": [
   [
-   "米国株式市場＝5営業日ぶり反落、半導体輸出規制とエヌビディア格下げで - Reuters",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbURFLTVNTnZIdC1wdFUyV3F2QnhxQ0M5YlpUY0RkZ0ZmQXlvR3lqQm9tUm5tUUQ3aEtHaTFmMnFkT09CUzNWZFNQZVhqRFRCRE4tbThxMFpvd0YwcFFuRFlLMnBUREUxbFRNZUVxUkJBcmxLbVZxM0JkZUMyVFBOZURxSHBCNHVWUjFrUi1wTEE?oc=5",
-   3,
-   "12/23 06:31"
-  ],
-  [
    "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working - TIKR.com",
    "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQ0hHYjZoendRZ1ZmNnZnYTJZaEF2RUttTUFPRHdiRmhqR0RrU0VsRWpwNHp6MWhSY0daRWFXMWFZdFRBaUFJNkdKbkt0RkV5ZXpuczRTM3ZFRkpsUVFaaldwaDIyUS1aVVhlRFRQN1V0SVZ3amNNdDFidExfTXdGODJDdkhlZUdMQmpQbWExbzMwN2Y1WlhxVVFZWGVSMmxwbTlTbWhWU0xqaE1MMjg4MzJZNHdQbjNoSkVlUlFEWDVOOUVYS0V5OVdURzJ3YTE3N2NySmRPczAyeVk5SGMxMlI1bDRWTTkxNmJOYzllY1J5dVZpTWhwT0xDdHdTY1gwWDFMR2s1VQ?oc=5",
    2,
@@ -377,6 +375,12 @@
    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
    7,
    "12/23 07:12"
+  ],
+  [
+   "Anthropic shares fall ~7% amid push for tighter US AI chip export limits - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tbWo0T2hFTGppWEF5MmJRUVVSU2o4U2ZWbE1CN2hBOG41SmRDakpTaFhCa0VlNzRrS0pIcms0MzRNQnlLZEdiLTAyM0VFS01leVpNNzlMUElwcG5NNktaOTFIRGRUTkJheXFFS1RFOFZ1MTRtRGlGOENCaw?oc=5",
+   5,
+   "12/23 07:19"
   ]
  ],
  "avg_fh": null,
