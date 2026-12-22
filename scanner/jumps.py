@@ -2,6 +2,7 @@
 2026-12-16 検証123：一律の前日比−7%は、通知の66%が市場全体の下げの日で、値動きの大きいAI株ばかり鳴っていた。銘柄ごとのβ（日経に対する同じ日の連動、250日）と、残りの揺れの標準偏差で判定する。
 市場全体の急落は news_watch（一斉急落・1日の中の急落）が受け持つ。
 先物・指数では分からない個別の悪材料（接収・不祥事・業績急変など）を拾うため。data/jumps.json"""
+import sys as _s,os as _o;_s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__)));import ntfy_once
 import json, os, sys, urllib.parse, urllib.request, re, html
 from datetime import datetime, timedelta, timezone
 import pandas as pd, yfinance as yf
@@ -102,7 +103,7 @@ T = os.environ.get("NTFY_TOPIC")
 if T and new:
     body = "\n".join(f"{h['name']}({h['code']}) " + (h.get("note") or f"{h['r']}% {h['price']:,}円") + (f"\n  {h['news'][0]['title']}" if h["news"] else "") for h in new)
     q = urllib.parse.urlencode({"title": "【個別株の急落】日経で説明できない下げ（ふだんの揺れの3倍以上）", "priority": "4", "click": "https://dai0093.github.io/kabu00931/signals.html"})
-    urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{T}?{q}", data=body.encode("utf-8"), method="POST"), timeout=30)
+    ntfy_once.urlopen(urllib.request.Request(f"https://ntfy.sh/{T}?{q}", data=body.encode("utf-8"), method="POST"), timeout=30)
 print(out["at"], [(h["name"], h["r"]) for h in hits])
 try:
     print("JT", float(m["2914.T"].dropna().iloc[-1]), d["2914.T"].dropna().tail(3).to_dict())

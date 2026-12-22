@@ -1,4 +1,5 @@
 """AI関連の決算予定（毎朝）。今日〜2日以内なら通知。OpenAI・Anthropicは非上場で発表日が無い＝報道は事前に分からない"""
+import sys as _s,os as _o;_s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__)));import ntfy_once
 import os,json,urllib.parse,urllib.request,pandas as pd,yfinance as yf
 from datetime import datetime,timedelta,timezone
 JST=timezone(timedelta(hours=9))
@@ -19,4 +20,4 @@ T=os.environ.get("NTFY_TOPIC")
 if T and soon:
     body="\n".join(f"・{r['at'][5:16].replace('T',' ')} {r['name']}（{r['t']}）" for r in soon)+"\n検証102：エヌビディア・マイクロン・マイクロソフトの決算の翌日、アドバンテストの値動きはふだんの約1.4倍（2.3%→3.2〜3.6%）。ただし下げやすいわけではない（−3%以下の割合は増えない）。判定は防御方針Cのまま。"
     q=urllib.parse.urlencode({"title":"【AI決算の予定】2日以内","priority":"4"})
-    urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{T}?{q}",data=body.encode(),method="POST"),timeout=20)
+    ntfy_once.urlopen(urllib.request.Request(f"https://ntfy.sh/{T}?{q}",data=body.encode(),method="POST"),timeout=20)

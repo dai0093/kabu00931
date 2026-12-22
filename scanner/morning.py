@@ -2,6 +2,7 @@
 前日夕方の判定から「今日出す注文」と、前夜の米国市場から「暴落警戒」を通知する。
 暴落警戒（検証8で採用）：米SOX指数の前夜騰落が −3%以下
   試験期間2017-2026：日経−3%以下の暴落40日のうち22日（55%）で事前に警告。警告175日のうち暴落は13%"""
+import sys as _s,os as _o;_s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__)));import ntfy_once
 import json
 import os
 import urllib.parse
@@ -85,7 +86,7 @@ if TOPIC:
         title = "【暴落警戒】" + title
     q = urllib.parse.urlencode({"title": title, "priority": "5" if alert else "3",
                                 "click": "https://dai0093.github.io/kabu00931/signals.html"})
-    urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{TOPIC}?{q}",
+    ntfy_once.urlopen(urllib.request.Request(f"https://ntfy.sh/{TOPIC}?{q}",
                            data=body.encode("utf-8"), method="POST"), timeout=30)
     open(SENT, "w").write(today)
 # run 2026-10-19_07:00:34

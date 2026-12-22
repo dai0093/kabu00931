@@ -1,3 +1,4 @@
+import sys as _s,os as _o;_s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__)));import ntfy_once
 import json
 import urllib.request
 import urllib.parse
@@ -68,7 +69,7 @@ try:
         if _ddall <= -40 and not _was and os.environ.get("NTFY_TOPIC"):
             _q = urllib.parse.urlencode({"title": "【注意】SOXが高値から−40%超", "priority": "4", "click": "https://dai0093.github.io/kabu00931/signals.html"})
             _b = f"SOX {float(sx.iloc[-1]):,.0f}（高値{_hi:,.0f}から{_ddall:.1f}%）。2009年以降に例のない下げ。1997〜2008年に−40%を超えた5回は最終的に−42〜−69%まで下げた（後半の例がなく未検証のため目標%には入れない）"
-            urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{os.environ['NTFY_TOPIC']}?{_q}", data=_b.encode("utf-8"), method="POST"), timeout=30)
+            ntfy_once.urlopen(urllib.request.Request(f"https://ntfy.sh/{os.environ['NTFY_TOPIC']}?{_q}", data=_b.encode("utf-8"), method="POST"), timeout=30)
         json.dump({"on": _ddall <= -40}, open(_sf, "w"))
     except Exception as _e: print("sox40通知失敗", _e)
     out["sox"] = {"value": round(float(sx.iloc[-1]), 2), "observedAt": str(sx.index[-1].date()), "change": "", "source": "https://finance.yahoo.com/quote/%5ESOX/"}

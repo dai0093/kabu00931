@@ -1,5 +1,6 @@
 """AIニュースと先物の監視（3分おき）。①AI関連の悪い見出し（30分以内） ②ナスダック100先物・日経先物の急落 を見つけたら即通知。
 判定（持ち高）には使わない＝通知だけ（効き目は未検証）。"""
+import sys as _s,os as _o;_s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__)));import ntfy_once
 import os,re,time,json,html,urllib.parse,urllib.request
 from datetime import datetime,timedelta,timezone
 from email.utils import parsedate_to_datetime
@@ -58,7 +59,7 @@ def push(title,body,prio="5"):
     except Exception: pass
     if not T: return
     q=urllib.parse.urlencode({"title":title,"priority":prio,"tags":"rotating_light","click":"https://dai0093.github.io/kabu00931/signals.html"})
-    try: urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{T}?{q}",data=body.encode(),method="POST"),timeout=20)
+    try: ntfy_once.urlopen(urllib.request.Request(f"https://ntfy.sh/{T}?{q}",data=body.encode(),method="POST"),timeout=20)
     except Exception as e: print("ntfy失敗",e)
 def news():
     hits=[]

@@ -15,6 +15,7 @@ SBIは国内株のトレーリング注文が無いため、
 
 検証：python scanner/exits.py --replay 4062 6679  → data/exits_replay.md
 """
+import sys as _s,os as _o;_s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__)));import ntfy_once
 import base64, json, os, sys, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -119,7 +120,7 @@ def ntfy(title, body, pr):
         print("[通知]", title, body)
         return
     q = urllib.parse.urlencode({"title": title, "priority": str(pr), "tags": "money_with_wings", "click": CLICK})
-    urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{T}?{q}", data=body.encode("utf-8"), method="POST"), timeout=30)
+    ntfy_once.urlopen(urllib.request.Request(f"https://ntfy.sh/{T}?{q}", data=body.encode("utf-8"), method="POST"), timeout=30)
 
 
 def held():

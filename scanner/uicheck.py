@@ -1,4 +1,5 @@
 """画面の自動点検：実際に描画し、表示とデータを突き合わせる。食い違いは data/uicheck.json と通知へ"""
+import sys as _s,os as _o;_s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__)));import ntfy_once
 import asyncio,json,os,re,subprocess,time,urllib.parse,urllib.request
 from datetime import datetime,timedelta,timezone
 from playwright.async_api import async_playwright
@@ -74,4 +75,4 @@ json.dump(out,open("data/uicheck.json","w"),ensure_ascii=False,indent=1);print(j
 T=os.environ.get("NTFY_TOPIC")
 if T and P and P!=old.get("problems"):
     q=urllib.parse.urlencode({"title":"【Tool点検】表示とデータの食い違い","priority":"4","click":"https://dai0093.github.io/kabu00931/signals.html"})
-    urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{T}?{q}",data="\n".join(P).encode(),method="POST"),timeout=30)
+    ntfy_once.urlopen(urllib.request.Request(f"https://ntfy.sh/{T}?{q}",data="\n".join(P).encode(),method="POST"),timeout=30)

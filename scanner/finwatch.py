@@ -2,6 +2,7 @@
 data/finwatch_source.txt（富士さん提供の名簿、2026-10-20）を元に、上場している主体の株価を毎回取得し、
 急落（1日/5日/高値からの下落）を検知して data/finwatch.json に書く。非上場は報道監視（ダッシュボード側）に回す。
 独自の売買判断はしない。警戒の閾値は下記 TH（検証前の暫定値）。"""
+import sys as _s,os as _o;_s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__)));import ntfy_once
 import json, os, re, sys, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 import yfinance as yf
@@ -170,7 +171,7 @@ if INTRA:
         body = "【未確定の途中値】引けで変わる可能性あり\n" + "\n".join(f"{k}: 1日{v['med_d1']}% / 5日{v['med_d5']}%" for k, v in groups.items() if k in ("日本", "欧州銀", "米銀")) + \
                f"\nSOX5日 {out['tree']['sox5']}%  状態:{tst}" + ("\n【強警戒（未確定）】" + "／".join(swhy) if strong else "") + ("\n銀行群 1日≤-4%：検証（後半）で10営業日内に日経-7%が約29%（平常の約4.7倍）。外れる確率が約7割あります。縮小の検討：日経関連・半導体を半分程度に（判断は富士さん）" if groups.get("日本", {}).get("med_d1", 0) <= -4 else "")
         q = urllib.parse.urlencode({"title": "【速報・未確定】金融機関株価", "priority": "4", "click": "https://dai0093.github.io/kabu00931/signals.html"})
-        urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{TOPIC}?{q}", data=body.encode("utf-8"), method="POST"), timeout=30)
+        ntfy_once.urlopen(urllib.request.Request(f"https://ntfy.sh/{TOPIC}?{q}", data=body.encode("utf-8"), method="POST"), timeout=30)
         sent = sig
     out["sent_sig"] = sent; out["provisional"] = True
     json.dump(out, open(SI, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -197,7 +198,7 @@ try:
     if _ah and _sg != _pa and os.environ.get("NTFY_TOPIC") and "--no-notify" not in sys.argv:
         _q = urllib.parse.urlencode({"title": "【注意】米大型株が時間外で急落", "priority": "3", "click": "https://dai0093.github.io/kabu00931/signals.html"})
         _b = "、".join(_ah) + "\n検証37：当日の東京エレクトロン・アドバンテストは下落しやすい（どの時期でも6割程度。逆に上がる日も4割）。暴落の予兆ではない（検証38）。"
-        urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{os.environ['NTFY_TOPIC']}?{_q}", data=_b.encode("utf-8"), method="POST"), timeout=30)
+        ntfy_once.urlopen(urllib.request.Request(f"https://ntfy.sh/{os.environ['NTFY_TOPIC']}?{_q}", data=_b.encode("utf-8"), method="POST"), timeout=30)
     json.dump({"sig": _sg, "items": _ah, "at": datetime.now(JST).isoformat(timespec="minutes")}, open(_AHF, "w"), ensure_ascii=False)
 except Exception as _e:
     print("AH check skip", repr(_e)[:80])
@@ -353,12 +354,12 @@ try:
     if _TOP and _prev is not None and abs(_prev - target) > 1e-9 and "--no-notify" not in sys.argv:
         _body = ("【注意】戻す方向の変更ですが、下げが続いている兆候があります：\n・" + "\n・".join(_warn) + "\n\n" if _warn else "") + f"持ち高の目安 {int(_prev*100)}% → {int(target*100)}%\n直近20営業日の最大信号本数 {sh}本（本日{_hist[-1]['score']}本）" + ("\n【未確定の途中値】" if INTRA else "") + ("\n" + dfn["note"] if dfn["note"] else "") + "\n自動売買はしません。判断は富士さん。検証：急落40件の最悪損失 -44%→-8%、後半の上昇は約8割逃す"
         _q = urllib.parse.urlencode({"title": "【防御方針C】持ち高の目安が変わりました", "priority": "4", "click": "https://dai0093.github.io/kabu00931/signals.html"})
-        urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{_TOP}?{_q}", data=_body.encode("utf-8"), method="POST"), timeout=30)
+        ntfy_once.urlopen(urllib.request.Request(f"https://ntfy.sh/{_TOP}?{_q}", data=_body.encode("utf-8"), method="POST"), timeout=30)
     try: _prev_reb = json.load(open(_DS)).get("reb", False)
     except Exception: _prev_reb = False
     if _TOP and _reb["on"] and not _prev_reb and not INTRA and "--no-notify" not in sys.argv:
         _q2 = urllib.parse.urlencode({"title": "【戻りの合図】SOX5日が+5%以上", "priority": "3", "click": "https://dai0093.github.io/kabu00931/signals.html"})
-        urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{_TOP}?{_q2}", data=f"SOX5日 {_reb['sox5']:+.1f}%・当日の危険信号0本。防御中のため、戻してよい合図です。\n検証31：合図の日の20日後の日経は平均+1.9%（合図なし+0.2〜0.7%）。ただし戻した後の最悪損失は−8%→−12.5%に広がります。判断は富士さん。".encode("utf-8"), method="POST"), timeout=30)
+        ntfy_once.urlopen(urllib.request.Request(f"https://ntfy.sh/{_TOP}?{_q2}", data=f"SOX5日 {_reb['sox5']:+.1f}%・当日の危険信号0本。防御中のため、戻してよい合図です。\n検証31：合図の日の20日後の日経は平均+1.9%（合図なし+0.2〜0.7%）。ただし戻した後の最悪損失は−8%→−12.5%に広がります。判断は富士さん。".encode("utf-8"), method="POST"), timeout=30)
     if not _kept and ((not INTRA) or _prev != target): json.dump({"target": target, "at": dfn["updatedAt"], "reb": bool(_reb["on"]) if not INTRA else _prev_reb}, open(_DS, "w"))
     print("防御方針C", target, "本日", _hist[-1]["score"], "10日最大", sh, dfn["note"])
 except Exception as _e:
@@ -411,13 +412,13 @@ RANK = {"ok": 0, "stale": 0, "near": 1, "lit": 2}
 if TOPIC and (RANK[tst] > RANK[prev_tree] or (strong and not prev_strong)) and "--no-notify" not in sys.argv:
     q = urllib.parse.urlencode({"title": f"【ロジックツリー】金融機関株価が{'点灯' if tst=='lit' else '接近'}", "priority": "4",
                                 "click": "https://dai0093.github.io/kabu00931/signals.html"})
-    urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{TOPIC}?{q}", data=("\n".join(thit) + ("\n【強警戒】" + "／".join(swhy) + "\n縮小の検討：日経関連・半導体ETFを半分程度に（自動売買はしません。判断は富士さん）" if strong else "") + "\n根拠：検証16（10営業日内に日経-7%の発生率が平均の約" + ("3" if tst=="lit" else "2") + "倍）").encode("utf-8"), method="POST"), timeout=30)
+    ntfy_once.urlopen(urllib.request.Request(f"https://ntfy.sh/{TOPIC}?{q}", data=("\n".join(thit) + ("\n【強警戒】" + "／".join(swhy) + "\n縮小の検討：日経関連・半導体ETFを半分程度に（自動売買はしません。判断は富士さん）" if strong else "") + "\n根拠：検証16（10営業日内に日経-7%の発生率が平均の約" + ("3" if tst=="lit" else "2") + "倍）").encode("utf-8"), method="POST"), timeout=30)
 if TOPIC and (new and (len(new) >= 2 or dk)) and "--no-notify" not in sys.argv:
     body = "新しく警戒：" + "、".join(new[:10]) + ("\n群で警戒：" + "、".join(dk) if dk else "") + \
            "\n閾値：1日≤-4% / 5日≤-8% / 60日高値比≤-20%（暫定）"
     q = urllib.parse.urlencode({"title": "【金融機関 株価警戒】", "priority": "4",
                                 "click": "https://dai0093.github.io/kabu00931/signals.html"})
-    urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{TOPIC}?{q}", data=body.encode("utf-8"), method="POST"), timeout=30)
+    ntfy_once.urlopen(urllib.request.Request(f"https://ntfy.sh/{TOPIC}?{q}", data=body.encode("utf-8"), method="POST"), timeout=30)
 json.dump({"names": out["flagged"], "at": out["updatedAt"], "strong": strong}, open(SENT, "w"), ensure_ascii=False)
 # run 2026-10-20_16:25:10
 # run 2026-10-21 06:57 JST

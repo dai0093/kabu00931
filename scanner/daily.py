@@ -2,6 +2,7 @@
 - 買い候補：data/signals.json に書き、スマホへ通知
 - 過去の候補：保有中なら毎日「売るべきか」を判定し、売り指示も通知
 - 成否（予測出来た／出来なかった）は data/history.json で追跡"""
+import sys as _s,os as _o;_s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__)));import ntfy_once
 import json
 import pandas as pd
 import os
@@ -302,7 +303,7 @@ else:
 q = urllib.parse.urlencode({"title": title, "click": APP_URL})
 req = urllib.request.Request(f"https://ntfy.sh/{NTFY_TOPIC}?{q}",
                              data=body.encode("utf-8"), method="POST")
-urllib.request.urlopen(req, timeout=30)
+ntfy_once.urlopen(req, timeout=30)
 print(title)
 print(body)
 # paper

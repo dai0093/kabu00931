@@ -1,5 +1,6 @@
 """配分の一本化（2026-12-09）。持つ割合 ＝ min(防御方針Cの持ち高, 月次ルール)。中身＝FOLIO公表配分、残りは円の現金。
 防御方針Cの今日の値は data/defense.json（finwatch.py）をそのまま使う＝画面の全タブで同じ値。検証は policy_c.py で同じ規則を再現。"""
+import sys as _s,os as _o;_s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__)));import ntfy_once
 import json, os, urllib.parse, urllib.request, datetime as dt
 import pandas as pd, yfinance as yf
 from policy_c import frac as pc_frac
@@ -58,7 +59,7 @@ elif last_m is not None and last_m != cm:
 Tp = os.environ.get("NTFY_TOPIC")
 if title and Tp:
     q = urllib.parse.urlencode({"title": title, "priority": "5" if "緊急" in title else "3", "click": "https://dai0093.github.io/kabu00931/signals.html#robo"})
-    try: urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{Tp}?{q}", data=body.encode("utf-8"), method="POST"), timeout=30)
+    try: ntfy_once.urlopen(urllib.request.Request(f"https://ntfy.sh/{Tp}?{q}", data=body.encode("utf-8"), method="POST"), timeout=30)
     except Exception as e: print("通知失敗", e)
 out["state"] = {"frac": fr, "month": cm, "at": now.isoformat(timespec="minutes")}; out["events"] = ev_[-30:]
 json.dump(out, open(fp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

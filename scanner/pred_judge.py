@@ -1,6 +1,7 @@
 """予測の答え合わせ（毎日）と、ロジックの信頼性の自動判定。
 出典ごと（取り込み資料／Toolの予測）に、判定が出た予測を日付順に並べ、直近3つが続けてハズレなら信頼性『低』。
 低になった時はntfyで1回知らせる。直近10件の当たり率が6割以上なら『高』、それ以外は『中』"""
+import sys as _s,os as _o;_s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__)));import ntfy_once
 import json,os,urllib.request,urllib.parse
 from datetime import datetime,timezone,timedelta
 JST=timezone(timedelta(hours=9));now=datetime.now(JST)
@@ -121,7 +122,7 @@ for k,v in out["src"].items():
     if k in("Tool","翌日の向き") and v["state"]=="低" and (prev.get(k) or {}).get("state")!="低" and TOP:
         nm={"資料":"取り込み資料のシナリオ・日程","Tool":"Toolの株価予測","翌日の向き":"翌日の向きの予測（毎朝7時）"}[k]
         q=urllib.parse.urlencode({"title":f"【信頼性 低】{nm}が3回続けてハズレ","priority":"3","click":"https://dai0093.github.io/kabu00931/signals.html"})
-        try: urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{TOP}?{q}",data=f"判定の並び（古い順）：{v['seq']}\nこの予測は参考にしないでください。判定は画面の各項目に表示しています。".encode(),method="POST"),timeout=30)
+        try: ntfy_once.urlopen(urllib.request.Request(f"https://ntfy.sh/{TOP}?{q}",data=f"判定の並び（古い順）：{v['seq']}\nこの予測は参考にしないでください。判定は画面の各項目に表示しています。".encode(),method="POST"),timeout=30)
         except Exception as e: print("通知失敗",e)
 json.dump(out,open("data/pred_judge.json","w"),ensure_ascii=False,indent=1)
 for k,v in out["src"].items(): print(k,v["state"],v["seq"],[(x["d"],x["res"],x.get("note")) for x in v["items"]])

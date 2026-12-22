@@ -3,6 +3,7 @@
 - 通知する：フェーズ変化、枝の状態変化（点灯／接近／未点灯）、新しい事象（実行済み・接近・緩和・訂正）
 - 通知しない：既知情報の再掲、価格更新だけ
 - 同じ事象・同じ状態は重複させない（事象は 日付|見出し|状態 で識別）"""
+import sys as _s,os as _o;_s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__)));import ntfy_once
 import json
 import os
 import subprocess
@@ -45,7 +46,7 @@ if lines and TOPIC:
     q = urllib.parse.urlencode({"title": title, "click": LINK})
     for k in range(3):
         try:
-            urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{TOPIC}?{q}",
+            ntfy_once.urlopen(urllib.request.Request(f"https://ntfy.sh/{TOPIC}?{q}",
                                    data=body.encode("utf-8"), method="POST"), timeout=30)
             log["sent"] = True; break
         except Exception as e:

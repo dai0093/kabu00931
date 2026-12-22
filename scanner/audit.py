@@ -1,4 +1,5 @@
 # データ監査：Toolの主な数字を、元データから別計算＋別の取得元(Stooq)で照合
+import sys as _s,os as _o;_s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__)));import ntfy_once
 import json,io,requests,pandas as pd,numpy as np,yfinance as yf
 P=[];OKS=[]
 def L(f): return json.load(open(f))
@@ -107,4 +108,4 @@ json.dump(_o,open("data/audit.json","w"),ensure_ascii=False,indent=1)
 _T=os.environ.get("NTFY_TOPIC")
 if _T and P and P!=_old.get("problems"):
     q=urllib.parse.urlencode({"title":"【Tool監査】数字の食い違い","priority":"4","click":"https://dai0093.github.io/kabu00931/signals.html"})
-    urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{_T}?{q}",data="\n".join(P).encode(),method="POST"),timeout=30)
+    ntfy_once.urlopen(urllib.request.Request(f"https://ntfy.sh/{_T}?{q}",data="\n".join(P).encode(),method="POST"),timeout=30)

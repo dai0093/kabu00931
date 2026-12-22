@@ -1,4 +1,5 @@
 """データの健全性チェック：判定に使うデータが欠けていたり古いと、指摘される前に通知し、画面最上部に出す（data/health.json）。"""
+import sys as _s,os as _o;_s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__)));import ntfy_once
 import json, os, urllib.request, urllib.parse
 from datetime import datetime, timedelta, timezone, date
 JST = timezone(timedelta(hours=9)); now = datetime.now(JST); P = []
@@ -52,5 +53,5 @@ new = [p for p in P if p not in (old.get("problems") or [])]
 T_ = os.environ.get("NTFY_TOPIC")
 if T_ and new:
     q = urllib.parse.urlencode({"title": "【データ欠損】判定が不完全です", "priority": "4", "click": "https://dai0093.github.io/kabu00931/signals.html"})
-    urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{T_}?{q}", data="\n".join(new).encode("utf-8"), method="POST"), timeout=30)
+    ntfy_once.urlopen(urllib.request.Request(f"https://ntfy.sh/{T_}?{q}", data="\n".join(new).encode("utf-8"), method="POST"), timeout=30)
 print(H)
