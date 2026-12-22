@@ -1,6 +1,6 @@
 {
  "updatedAt": "2026-12-21T12:25:00+09:00",
- "builtAt": "2026-12-23T07:02+09:00",
+ "builtAt": "2026-12-23T08:47+09:00",
  "phase": 2,
  "phaseName": "通り道の予兆",
  "phaseDesc": "信用層に1つ点灯。　※期限切れのまま点灯・接近を保持：私募信用、HY OAS、欧州ソブリン",
@@ -64,7 +64,8 @@
    ],
    [
     "金融機関株価",
-    "ok"
+    "ok",
+    " 代替で補った10銘柄（最新値・ADR）"
    ]
   ],
   "fund": [
@@ -140,10 +141,10 @@
    "source": "https://www.gaitame.com/media/entry/2026/12/18/164503"
   },
   "brent": {
-   "value": 91.49,
+   "value": 91.33,
    "unit": "$",
    "observedAt": "2026-12-22",
-   "change": "前日比 +0.97%（Yahoo BZ=F）",
+   "change": "前日比 +0.79%（Yahoo BZ=F）",
    "source": "https://finance.yahoo.com/quote/BZ%3DF/"
   },
   "hy": {
@@ -175,10 +176,10 @@
    "source": "https://fred.stlouisfed.org/data/NFCI"
   },
   "usdjpy": {
-   "value": 161.6,
+   "value": 161.62,
    "unit": "円",
    "observedAt": "2026-12-22",
-   "change": "前日比 -0.05%（Yahoo JPY=X）",
+   "change": "前日比 -0.04%（Yahoo JPY=X）",
    "source": "https://finance.yahoo.com/quote/JPY%3DX/"
   }
  },
