@@ -93,6 +93,17 @@ try:  # 欧州ソブリン：ECBの長期金利（月次）で仏−独スプレ
     fr, de = ecb("FR"), ecb("DE")
     out["frspread_m"] = {"value": round((float(fr.OBS_VALUE) - float(de.OBS_VALUE)) * 100, 1), "observedAt": str(fr.TIME_PERIOD) + "-28", "change": "仏−独10年 月次平均（ECB）", "source": "https://data.ecb.europa.eu/"}
 except Exception as e: print("ECB失敗", str(e)[:80])
+# ---- 2026-12-22 追加：原油・ドル円・S&P500・Nasdaq を自動取得（一覧に入っておらず、ロジックツリーで原油が「判定不能」になっていた） ----
+def ydone(t):  # 確定した日だけ使う（risk.pyと同じ基準：日本時間の翌朝6時以降に確定）
+    x = yf.download(t, period="3mo", auto_adjust=False, progress=False)["Close"].squeeze().dropna()
+    x.index = pd.to_datetime(x.index).tz_localize(None)
+    return x[x.index.date < (datetime.now(JST) - timedelta(hours=6)).date()]
+for _id, _t, _nd, _lim in (("brent", "BZ=F", 2, 0.15), ("usdjpy", "JPY=X", 2, 0.06), ("spx", "^GSPC", 2, 0.15), ("nasdaq", "^IXIC", 2, 0.15)):
+    try:
+        _x = ydone(_t); _c = float(_x.iloc[-1] / _x.iloc[-2] - 1)
+        if abs(_c) > _lim: print("異常値のため使わない", _id, _c); continue   # Yahooの先物は壊れた値が混じる（検証128）
+        out[_id] = {"value": round(float(_x.iloc[-1]), _nd), "observedAt": str(_x.index[-1].date()), "change": f"前日比 {_c*100:+.2f}%（Yahoo {_t}）", "source": f"https://finance.yahoo.com/quote/{urllib.parse.quote(_t)}/"}
+    except Exception as e: print("取得失敗", _id, str(e)[:80])
 out["_at"] = datetime.now(JST).isoformat(timespec="minutes")
 json.dump(out, open("data/series_live.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print({k: (v["value"], v["observedAt"]) for k, v in out.items() if k != "_at"})
