@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T06:47+09:00",
+ "at": "2026-12-23T06:50+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -146,6 +146,10 @@
   ],
   [
    "news",
+   "chipmakerswerehitbycongressaie"
+  ],
+  [
+   "news",
    "idontwanttolookatstocksondaysh"
   ],
   [
@@ -214,12 +218,6 @@
   ]
  ],
  "night": [
-  [
-   "New York Stocks Fall on US Curbs on China Chip Exports; Nasdaq Drops 1.08% - bloomingbit",
-   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CYUI5OFZiR2RXMXJFbldKMzJDRW45d1NfU0lVbXpteFBQWl80YXBpVmFNVk01SHJpYWFpY0FSMnluMnlaSWwyUFhyOXFLcnctUjlhaQ?oc=5",
-   5,
-   "12/23 06:09"
-  ],
   [
    "Nvidia Stock Falls Nearly 5% as S&P Downgrades Its Credit Rating - Coinpaper",
    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNejRzdEplWkVZLXVNZlJ5M0lZTzdMZ1JGREFqcHdXMjdad2xEQWZSd25NSy16dWx4bGNHTkxTUnl4d0lNR0hGb3hwaVBwaDQ4Vm40RmVHQlF6ZzYwVUtaLTJrTldkZS1IbXN4ck11eEdoY0RhUHV0NW1BOE5Md1JleFVVTmcwMFFlU2F2TDJRM2h0VkF6Y2ROaDV3TQ?oc=5",
@@ -333,6 +331,12 @@
    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DRFRnc29uX21iMnUzZDVaUE41b2FqNUVsUWY4eDlPaERqVkcwQmI1b2t6WUkwdXlXNFFrTjNUSnJWLUdoVEpzVUwwOXBmdUZscDdPM3F0c3hiSkZGM19PNWJVb9IBaEFVX3lxTE45QzJUcENIWURfaWtDcXpTSzVxMGJMWmpBU2NVQnktLVhYaDNlbW1UZUpPblNEODZqcGk2VlduZ2VuNzNtUEJkWlBuMWdHNTlveDBzcUFSZFhvX0psbXh4UjloMm5oVzdS?oc=5",
    7,
    "12/23 06:47"
+  ],
+  [
+   "Chipmakers Were Hit By Congress' AI Export Control Bills. Stocks Ended a Four-Day Rally and Fell. - Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMzZob2dLVGpXaFFpQWFhdXJSMm5yU0NOMkZ3cXd3M29BRXM2VklrZ0p0eDhLTDdtN29ObWR4OEIzUF9keTk3WUJkYk1xYnlpemM0akJma3NINi1xZmY3ZnY1dDJCYzZPQlFBVFpCLWVXZWpYc1N6NUFKMG5FdkpTM1RGWmtCek8tXzhnZi1iZ0dGeHNNWVh6a1NCSWk?oc=5",
+   26,
+   "12/23 06:50"
   ]
  ],
  "avg_fh": null,
