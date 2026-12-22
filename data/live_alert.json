@@ -1,340 +1,35 @@
 {
- "at": "2026-12-22T18:23+09:00",
- "date": "2026-12-22",
- "alerts": [
-  {
-   "d": "2026-12-22",
-   "t": "08:00",
-   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
-   "body": "・12/21 15:33 Japanese chip equipment stocks fall after US Senate export curbs - NewsBytes\n・12/21 15:39 Nadella Warns AI Could Turn Security Spending Into a Permanent Tax - www.tokenpost.com\n・12/21 15:55 Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazo",
-   "prio": "5"
-  },
-  {
-   "d": "2026-12-22",
-   "t": "08:03",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・US Congress Votes 331-0 to Track AI Chips After Nvidia Smuggling Row - NewsGhana（8分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "d": "2026-12-22",
-   "t": "08:35",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・House unanimously passes chip export controls after Nvidia chip-smuggling hearings - Yahoo（17分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "d": "2026-12-22",
-   "t": "09:24",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - macau daily times 澳門每日時報（3分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "d": "2026-12-22",
-   "t": "09:57",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・日経平均が反落、半導体関連株に売り先行 - Traders Union（29分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "d": "2026-12-22",
-   "t": "15:05",
-   "title": "【AI株 急落の予兆】",
-   "body": "【ゆっくり下げ】7銘柄の平均がその日の高値（10:55）から-3.0%。検証105：急落日15/15で出た（空振り16/45）",
-   "prio": "5"
-  }
- ],
+ "at": "2026-12-23T04:47+09:00",
+ "date": "2026-12-23",
+ "alerts": [],
  "stocks": [],
  "keys": [
   [
    "news",
-   "congressrushestotightenaiexpor"
+   "newblowfornvidiacompanyitsshar"
   ],
   [
    "news",
-   "日経平均が反落半導体関連株に売り先行tradersunion"
-  ],
-  [
-   "B",
-   "2026-12-22"
-  ],
-  [
-   "newspush",
-   "2026-12-22",
-   1797901020.3878477
+   "nvidiascreditratinggetsdowngra"
   ],
   [
    "news",
-   "tomleesayswallstreetsbuyerstri"
+   "retailpricesforthegeforcertx50"
   ],
   [
    "news",
-   "ai半導体規制法案が可決台湾株は1日で853ポイント急落3万"
+   "asmlsharesfall44ascongressadva"
   ],
   [
    "news",
-   "samsungq4operatingprofitforeca"
+   "micronfalls3ascongresssendstru"
   ],
   [
    "news",
-   "chinaslamsuschipexportcontrolb"
-  ],
-  [
-   "news",
-   "nvidianvdastockholdsupascongre"
-  ],
-  [
-   "news",
-   "anthropicantstockfalls42onnasd"
-  ],
-  [
-   "news",
-   "ushouseapprovesbilltocrackdown"
-  ],
-  [
-   "news",
-   "congressnearsfinalvoteonaichip"
-  ],
-  [
-   "news",
-   "nasdaq100futuresfall08asaichip"
-  ],
-  [
-   "news",
-   "ウォンドル相場13393ウォンで取引終了米半導体輸出規制でk"
-  ],
-  [
-   "news",
-   "kospiretreatsto5100amidussemic"
-  ],
-  [
-   "news",
-   "半導体関連株売りと内需ディフェンシブへの買いが交錯クロージン"
-  ],
-  [
-   "news",
-   "asiantechstocksmaydeclineasair"
-  ],
-  [
-   "news",
-   "japansouthkoreastocksopenlower"
-  ],
-  [
-   "news",
-   "asiantechstocksslumpasuspasses"
-  ],
-  [
-   "news",
-   "uscongressvotes3310totrackaich"
-  ],
-  [
-   "news",
-   "top1investorssnapupsamsungelec"
-  ],
-  [
-   "news",
-   "記憶體上昇相場の天井示唆か機関投資家が3つの警告を指摘nan"
-  ],
-  [
-   "news",
-   "asmlsharesfall296afterhousepas"
-  ],
-  [
-   "news",
-   "chinawarnsofcountermeasuresifu"
-  ],
-  [
-   "news",
-   "houseunanimouslypasseschipexpo"
-  ],
-  [
-   "news",
-   "samsungskhynixsharesfallasusho"
-  ],
-  [
-   "news",
-   "housepassesbilltocurbaichipsmu"
-  ],
-  [
-   "news",
-   "isaiabubblespendingwarningscou"
-  ],
-  [
-   "news",
-   "asmlsharesdrop3ashousetightens"
-  ],
-  [
-   "news",
-   "nvidiawantstorentoutaigpusfor5"
-  ],
-  [
-   "news",
-   "insidetheallegedplottosmugglen"
-  ],
-  [
-   "news",
-   "anthropicfalls4onfirstdayinnas"
-  ],
-  [
-   "news",
-   "micronsbuybackheadroomanda2029"
-  ],
-  [
-   "news",
-   "ussenatebacksaichiptrackingrul"
-  ],
-  [
-   "news",
-   "asmlstockfallsnearly3asuschipe"
-  ],
-  [
-   "news",
-   "whatdoestheaichipsmugglingbill"
-  ],
-  [
-   "news",
-   "japansouthkoreastockscloselowe"
-  ],
-  [
-   "news",
-   "aiinvestmentnearlydoubledthisy"
-  ],
-  [
-   "news",
-   "uscongressapprovesbilltocrackd"
-  ],
-  [
-   "news",
-   "commentaryコラム2026年金融市場を振り返る5つの"
-  ],
-  [
-   "news",
-   "usmarketstodaywhydidanthropics"
-  ],
-  [
-   "news",
-   "micronsphoneandpcunitgrewjust3"
-  ],
-  [
-   "news",
-   "usmovestoblockaichipsmugglingt"
-  ],
-  [
-   "news",
-   "寄前成行注文売り越しランキングキオクシアｓｂｇ日経レバ083"
-  ],
-  [
-   "news",
-   "nikkei225edgesupto61554astokyo"
-  ],
-  [
-   "news",
-   "houseapprovesbilltocrackdownon"
-  ],
-  [
-   "news",
-   "ukweighsaitaxasipprwarnsof110b"
-  ],
-  [
-   "newspush",
-   "2026-12-22",
-   1797894234.3818202
-  ],
-  [
-   "newspush",
-   "2026-12-22",
-   1797896153.547995
-  ],
-  [
-   "news",
-   "microntradesbelow5xdespitea735"
-  ],
-  [
-   "news",
-   "oraclelayoffsandstockrecoveryh"
-  ],
-  [
-   "news",
-   "uscongresspassesbilltotightena"
-  ],
-  [
-   "news",
-   "housesendscrackdownonaichipsmu"
-  ],
-  [
-   "news",
-   "chinapushesbackagainstusexport"
-  ],
-  [
-   "news",
-   "日経平均4日ぶり反落ai半導体株に売り圧力米輸出規制法案可決"
-  ],
-  [
-   "news",
-   "アンソロピック株がナスダック100採用初日に7超急落データセ"
-  ],
-  [
-   "newspush",
-   "2026-12-22",
-   1797899059.819078
-  ],
-  [
-   "news",
-   "asiansharesmostlyfallafterusap"
-  ],
-  [
-   "news",
-   "oracleslidesbelow120amidaidebt"
-  ],
-  [
-   "news",
-   "asmlsharesfallaround3afterhous"
-  ],
-  [
-   "news",
-   "2027centralbankstresstestinfla"
-  ],
-  [
-   "news",
-   "cannotbesmuggledlawmakersappro"
-  ],
-  [
-   "news",
-   "anthropichasanewtoprankedclaud"
+   "coreweavestockfallsover4asinde"
   ]
  ],
  "night": [
-  [
-   "China Pushes Back Against U.S. Export Control Bill, Warns of Retaliation as Semiconductor and AI Tensions Flare Again - finance.biggo.com",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UZlFvdmpsdDZBWXdZWlBKYk1pVlg3RlhHRHQ2cExOcmZqZUZLZ095RFR3dzduS1J4SlpDN3EzbnIzOHJtMmlyMkdnOWEwb2lRSU5iQ241bjJCd09ScG5zOHFTOWVjVzZNY0NvSzBNTENtZi0xMWc?oc=5",
-   8,
-   "12/22 15:33"
-  ],
-  [
-   "AI半導体規制法案が可決、台湾株は1日で853ポイント急落 3万9,000ポイント台は一時的に消失 - BigGo ファイナンス",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WT21EVnh4X2lkNUhyUkNoOC1LNVNuR3RUWHgzMDNxRUgxWU1vVG1qZTNIRV9EMjIzbVViV0NJOWgzdnEzOTR6akxiSnRqajVwZkhsM2xXd1JRS3J4TTFLR0JuMEZ1ZVZIQmgzd1gzWVpWMVgx?oc=5",
-   27,
-   "12/22 15:52"
-  ],
-  [
-   "China slams US chip export control bill for recklessly erecting barriers to AI and tech co-op, warns of countermeasures - Global Times",
-   "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMcmNLRVFWM3pPRWFPcm50RWt0NjQzLWJaeDRVYWpVdHBRVGZCcWlYS0tKQlB6STA2LXN0QTNlYUtfTldZT2ZuYktXZFhzVVhhQm1XMXRFek1zajRkMFJXcU1B?oc=5",
-   18,
-   "12/22 15:56"
-  ],
-  [
-   "AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027 - Morningstar",
-   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNk5KcG1xT2tnc3pOZzRGclRyMm5fb0pKRHZfUm9fc0FidVBCVGlVdHFEb1d5NGNJdndKYUd0amIySmc5YTl0dFdzOUQ1X0xxZjNSemhGWUtndmVfNTBrQV9HZEtra2JCbXNTYV9CTGVtTWw2blB6MXpkM1QtaFR6bjE3SC13Q1R1U1lmUEFLTWluY0dwb2hHYjdKOTk4bmQtUk1fVG1JTDJCY0NhTkJaTDNSMXRZbmZTVXQ0?oc=5",
-   8,
-   "12/22 16:08"
-  ],
-  [
-   "Japan, South Korea Stocks Close Lower as Kospi Falls 2.21%, SK Hynix Drops Over 5% - TradingKey",
-   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPd3ZrTjU0Y1I4UUZ6dlYzVGI0MmtfWExOVzlUclR3SnBUYXNpaVlTR2h4aXF5dFNuclFrU3BhZEhBcW1XVWMwNkhiSVBnZFlHOVMyTkFPUElXRTJPM1piS1prYTh6dVBlUWJFSGhaNWNIaFpWTVFaa0J0RXJhaDR2V2stUVZLT3NCMkg3QTR1aVRmOTRVdWtQY0F2dmZRQ0xJVFdacHdrMXoxMi02bjFaOF8xRXExRVV5VjJ3VzU3QkhZVVgxTkZzVFRIVWZwaGR2dmkyVmtR?oc=5",
-   3,
-   "12/22 16:08"
-  ],
   [
    "日経平均4日ぶり反落、AI・半導体株に売り圧力 米輸出規制法案可決が重荷 - BigGo ファイナンス",
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OZk9NQkZSV0hZLXFOc2dJUVo4N3JIVURraDQ0YnZjSS0wb01KZm5sMHhVN1NYRV9LM0l4b0hhY1NjQlRJR1N4OWVOYi1SNGJDMmVGMFViYm9hSTBDdVROZ2Z3YlY1Q1ZUOTVfUXp6MllpZ2hl?oc=5",
@@ -418,6 +113,42 @@
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdzVETjFPeGxENnF5RUp0OXJrWTNmZzhPNkg0TEp2cVBaWV9ITFZmT2Q4elN3SGhhRURnRzlxallDRnFUcFplY0J6Rzc5Q1lZeUNvVjZBOVZ6ZlkxZkd1ZG96aFJkSi0tT3psMkMyZHczcDVheFNLOTJLMGNjQ0VCT0Z4RXRjNDA?oc=5",
    2,
    "12/22 18:20"
+  ],
+  [
+   "Retail prices for the GeForce RTX 5090 have begun to drop from $9000 to below $7000 amid the crisis at NVIDIA. - GameGPU",
+   "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONHV1bWVNMTBWeFBZSzNucFVkdm5QQlFFX3o3eXZoLWhGbDkwd0dkclNVNUotR3FjTTN4RkR6dW1FZENQOEE0RHFSU0tROC1xdDRSWUFxdkJtWWg1RC1HbWJIVHd4VmZZeDdvb0xwR0pneUpyMHNhVU5rek0ya2p6blg5VDVXYTdnSGw0eDJ4MWF2WnF6QTZBaHF2WmtpQ3pYMnRPQnlidUp3MGdrbFYyU3FmLTdoS2tmU3B5N010ckhNeHpYOEJpeF9McXdGczdXWm5DZHNQeExRYVZuYUNJRmZQVFRIZw?oc=5",
+   7,
+   "12/23 04:47"
+  ],
+  [
+   "Nvidia’s Credit Rating Gets Downgraded – Here’s Why - TipRanks",
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbkp3Ujk3V1dmOTR3N2l5WXNyekJsTFR0dEUycmlZNUN2V3JlMVItSmx2blJ1SGJnblh2aVE2RFpVd1U0eXJ4M0plMGRxYl9PQlowT2tDdm9zMVRGb3JVTlI2bnU5eGtRYjJ5Rjd0MEVVazFZYzJVd2dlLVE5THJWa0NCTQ?oc=5",
+   29,
+   "12/23 04:47"
+  ],
+  [
+   "New blow for Nvidia company/ Its shares fall by 4% - cna.al",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUnBDU3FiaGxzY3QwT1FoVVQ1LWU0Tl8yNVpNSW1MME9mLWFlZUlhT1JKb1ZpUnpIUExQeHl5eFVEdTYwSEgyY3ZPVFB0QlhlXzZTQVNYZUsyN2NOYlc4UHA5bG1IZFhKa2tIUUpIeU9CNkZBeWJSSG12NXAzQzNJUGFXRzRLNjlPQjFMSUppSWtBSFFaWEExeERnM090dVk?oc=5",
+   23,
+   "12/23 04:47"
+  ],
+  [
+   "CoreWeave stock falls over 4% as index reshuffle and overbought signals weigh - Traders Union",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTkZ4b0NNSWdZWGNWSUd2ZE9VSUJaZUdfeTRhQUxBWXJzYzJEQk93REpCWXR4YlRDZjV2TFRoMFVldmdvODRNOS1ubndraUdCbkZFaWc4WWFMXzBYUkVFR0RiYURXNkh1bWFFWnhuZ0dxTEdKWXpESllfMG9pRjBoR2ExMjFqZ1R3QV9KcnFB?oc=5",
+   4,
+   "12/23 04:47"
+  ],
+  [
+   "Micron Falls 3% as Congress Sends Trump the “Strongest Package of Export Controls of All Time” - TIKR.com",
+   "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMjgxYlExWVRxQmdzb29JTEN4NFhRcUhueG04cjdtUUZWWnJGMGtMS2JJS0hSZXd2X05qYjY5aHpESTlYMGpIbVh3RVJpa1U0LTFsVXpHRU8xZEtPWHhEbUtZZzZtX1p2dktLOGlKVXUwQzBrVVB2SnBEclFGSUhONkZvMTdyMWhtSklVVzJkdk5CQjhPNFJETXk3ck9xYWNieUxveDFnZERHVGk1bXdYTXNQTXVnNDBENFE?oc=5",
+   29,
+   "12/23 04:47"
+  ],
+  [
+   "ASML shares fall 4.4% as Congress advances chip export controls - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JQURraTg0eEIzeGpqY1hSYm0wVDhDMEpVcG5iTzcwdmswWlpVVGpwT3QzVW1SVXk0a1NOVjllX0Z1TTZXanh6eUsxNmpTTk9ZM0FjcThSLW1LdlpXNXBFOHh4amxCa21pd3BjNWxILWthWFo1Y3JIRA?oc=5",
+   21,
+   "12/23 04:47"
   ]
  ],
  "avg_fh": null,
