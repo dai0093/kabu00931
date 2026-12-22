@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T18:14+09:00",
+ "at": "2026-12-22T18:17+09:00",
  "date": "2026-12-22",
  "alerts": [
   {
@@ -179,6 +179,10 @@
   [
    "news",
    "ussenatebacksaichiptrackingrul"
+  ],
+  [
+   "news",
+   "asmlstockfallsnearly3asuschipe"
   ],
   [
    "news",
@@ -398,6 +402,12 @@
    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSXcyckFneXd4dTRUV3RtaVQ4MHdycHdQOXVsamxiaURaeFpNZ2ZTRkw0Znp0bUpjUU9xLVRmZWZBR0ZINmlBaGJOa0hyQm9RN0ktTUVfTU4xQkZIR0pMNlI0WDk5N25qQ0ktU3lZSXVIMS1BMVZCVFNFZmU0QUtURzRSZGh3b25ZT2FjYmYwYzUwVEtvTVZSME9BTmxpc2w1bEw4?oc=5",
    5,
    "12/22 18:07"
+  ],
+  [
+   "ASML stock falls nearly 3% as US chip export curbs threaten China sales - Invezz",
+   "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYmkzQkJhdGJVWFdPd2lNUnRibldWMDBkQzhLd1hKdWZnRUVnQUdSTG9sVGJfUUxfdmt4QnQxSW15eVEyeEIwSFdoQnItNG1zN1F5cUlGQl9BVGotT3B6M29JLS1aVVN5bjNfNm5kR0QtVF92Xy1QRU13N3lrNGpILUFkRWQ1Ujh6d2MtT3NyaUNRSEx6ZFFLYzZ6SFRWMUF6VkdGN29GQ1BFRUR1dUwtdmtfVkhvQ1E?oc=5",
+   1,
+   "12/22 18:17"
   ]
  ],
  "avg_fh": null,
