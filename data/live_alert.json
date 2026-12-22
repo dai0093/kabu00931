@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T04:54+09:00",
+ "at": "2026-12-23T04:57+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -22,7 +22,15 @@
   ],
   [
    "news",
+   "jensenhuangcontroversyputspres"
+  ],
+  [
+   "news",
    "micronfalls3ascongresssendstru"
+  ],
+  [
+   "news",
+   "spglobaldowngradesnvidiascredi"
   ],
   [
    "news",
@@ -34,18 +42,6 @@
   ]
  ],
  "night": [
-  [
-   "記憶體上昇相場の天井示唆か？機関投資家が3つの警告を指摘、NANDは早ければ2027年上半期に軟化へ - BigGo ファイナンス",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NU3MzX2l1a3N4X1Jocl9iX3FWVXNjQjM0WVpILUVNVURlLWpwampjdWFMN1NPNWFxUTVBVlVnMEtDemNSZGo0eHZVUGJTc1NMZ1Z4TUhLRkppTmR3eVlnQlY0WlJoNGFGS1FsWTNEUmVRMkI4?oc=5",
-   20,
-   "12/22 16:15"
-  ],
-  [
-   "KOSPI retreats to 5100 amid U.S. semiconductor export controls…Foreigners' 1.1 Trillion 'Sell-off' - 뉴스웍스",
-   "https://news.google.com/rss/articles/CBMibEFVX3lxTE80VEplMk1jbkZjdmY4RmtHWG9jRzJmOTB3TVhKYUk0RHBBQXBTSVB2a2x1Um9pTUxHNHhsVlF0MG5fX3RicnhnRWRsLVFIT2FvRURkWWJIQXU1WDVyUGMxZjFRZ0RwZm5PeGFRcw?oc=5",
-   0,
-   "12/22 16:18"
-  ],
   [
    "ウォン・ドル相場1,339.3ウォンで取引終了…米半導体輸出規制でKOSPI 2.21%急落 - BigGo ファイナンス",
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mZFNfekl4UW9WNDBrM2VIbk5JWkdYdUVkOVFHczltSXNhYk1YWV9rWFVtUUJyOUdkQk15N1FJZ2t6cEpaV1UxSzNUMjJjVm9JeVNqSjM1SUZuelFCdW1IX2RmaHNMMmZ3UFh3NkloQmNoY0Vy?oc=5",
@@ -153,6 +149,18 @@
    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdDhUZWY5SkFkSEd0cThEWkx5RUdtTFh1cWFmTC02VHRkT1p5eUNKQXFKVmxuTXRzU0QyOUkta1B1ZjgxRlRoMnlMVkJxMm80N1FfenBfU21Rd3hkcHJnc180UjFLeHA3ckZneHJKR2FBWmdleVBON0hqVU9abURlcjItWXowUTVYc0x2ZmVBVm9SVVNablQyWTBFRVFGX0tVSjJDTmlEV2VCcW93UEdEbzBQNFJJWHdmaXR0djJmeGpONWhhMEVWS3loWWdyNWZyeC1XNGZnTkxrZlloLUk3dmtMTXQ?oc=5",
    3,
    "12/23 04:54"
+  ],
+  [
+   "Jensen Huang Controversy Puts Pressure on Nvidia as Credit Rating Is Downgraded - International Business Times",
+   "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZQ0NUaEtvNUNHODE3RVMzNnhCdEpkTEdZUmpBSVl2QzhOcVBYeXNvank0c25BZ09XQUVqVUhTekRfM1d2WmpWU3NnRl9CZjE0akJoa2tFcThpcGdEUGYwTDdNeDhEVzNXWUxBdF9PZkZ4dw?oc=5",
+   7,
+   "12/23 04:57"
+  ],
+  [
+   "S&P Global Downgrades Nvidia’s Credit Rating by One Notch - Breitbart",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPai02dFBZQ25WMlBXTWZLbXdZX0RPeDNJVXZIaVIwR2tYTE93YVZWUXd1bEpkTGU4OU1sMW5nMG82elZ3VzlmZlgxN05vbl9YejBHRmcwbmtMQk82c3FYRnpUM2Rab095RHRlMHY5d3FScm85a3VOWmRkcE5qVkUtc2t5LVBoUXhmakw2em5hZ2ZsXzBJS3QtVGZ0QzN6cW8?oc=5",
+   2,
+   "12/23 04:57"
   ]
  ],
  "avg_fh": null,
