@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T07:03+09:00",
+ "at": "2026-12-23T07:06+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -83,6 +83,10 @@
   [
    "news",
    "anthropicstockfalls11intwodays"
+  ],
+  [
+   "news",
+   "nvidiasharesfall46afterspdowng"
   ],
   [
    "news",
@@ -178,6 +182,10 @@
   ],
   [
    "news",
+   "nvidiacreditratingdowngradedto"
+  ],
+  [
+   "news",
    "techstocksfellascongresspassed"
   ],
   [
@@ -242,18 +250,6 @@
   ]
  ],
  "night": [
-  [
-   "S&P cuts Nvidia's credit rating after Jensen Huang's message to workers - www.thenationalnews.com",
-   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT2FXOHI5ME5PcnpwSUdKOFFnVTQ1dUhRM1IxSk9hTnlsdjNXVFp6SXJwZEdpaFI2ajAwNHhKZnYyRnluSFZETmQtV1YzRTRPb1lSc2VuZ2ItZWtEN0JYQXloQkphR0h3SWZicnlwNnpqaDI3VElqUDJ1TDg5RzlTQjlsZm1QTHM4WmZWVjM5aUl6UQ?oc=5",
-   2,
-   "12/23 06:28"
-  ],
-  [
-   "Nvidia Credit Rating Downgraded, Stock Price Falls - SBS 뉴스",
-   "https://news.google.com/rss/articles/CBMibkFVX3lxTE45a2owM3hkS1NiVTdhdHJvWDRIM1lZQUhEMGF4Wm5WUjVZeTVMQUdHNkpoak91a3V1VVdNcy1jN1NkbTdyN19hQUl3REJ6dmxOR0dWWHZDV2lrOUdRQ1ZTMDJuallDTVRfSlhhREl30gFmQVVfeXFMTXVmV1dvNzFWcGJGM3FfbnVGaEV5YmNrZnVaRHR1WjZkYVhkaFpUSkZHU0dLc3E0c1dHWVNlZlFYcVlqaThZWXZGU0M1ME1pWlFDXzY3UjhMN29rcGpQT2NIMENuNWRB?oc=5",
-   8,
-   "12/23 06:28"
-  ],
   [
    "Nvidia Export Curbs Put These US AI Infrastructure Stocks In Focus - Simply Wall St",
    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdktGZ054UUtEN2xmLUxMNEl6ZXpOa1lsLThXQjVUcDlubUF1cVJ0c3pGNUZESmJvcXFNa0Q2WndJUVR0WEJnMzJjY2JuLVhTM1hzYnRCV2RtNzQ4Zm5TOWFfN0JMNkdrOTJTM1R2WmpnYVpPakpZbFYtN296c3Q0dWEyUEJwNjBWQ3BSc1ZEOU1NWk5DT3NNM2tUa3BXU0dVZ1RtQnJid1FwejlJWk9WcDU0bkJ0UzZEZE9mOF9qV1l2QjROQU5kQzdOYzNpRDNEbkJN0gHYAUFVX3lxTE9JSV9uU3ZtNmdMbHcxYlN1TG1QT1NoVFkydnRMdjNpMFJoZmdJcVZsejJmOXEtZ0szMW14WVFtNGhpOGJpZnVDYzlLWjBjall3UlQybWtjWVY4WHk0eUpwdE03bnZwR2pBY3IxZE1JQ2xEelZPdTY3T0hxclVweTZWUHJFRUNONThHbVpBdnhqSFIzclJYN1JkWkRZeGxMbmRQYjBfQUxLQ3d6Nk1WV3ZyUnhnd2ZUVXplRERQUE9WcGgtelRZaFJyQThCLXVYZXNLR0hzNFJqaA?oc=5",
@@ -361,6 +357,18 @@
    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zd0hqSjFuSXMybjRkdUhqN0ZZdHpjZnhMampCTGs1d0kyYko1dTU1ZHZEV1RKTkNKeTBGNjhpYURXM0NWa1duWjR3QjlfLWdMbTRsYWZKV3J0Z1o5WWZz?oc=5",
    1,
    "12/23 07:03"
+  ],
+  [
+   "Nvidia credit rating downgraded to AA- amid export control probe - 재경일보",
+   "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFa1hiRC1BQzRKeGx2aFh3cDJfVjFITHUyQWhoTldVQ3BsUldQbGdqT2EwV3FDR1lFLW9kd0x6dFozYzdESmZqYjFjWkYySUljaVRUejRGWTBiM0FqMDc0am5B?oc=5",
+   11,
+   "12/23 07:06"
+  ],
+  [
+   "Nvidia Shares Fall 4.6% After S&P Downgrade and Passage of Export-Control Bill - 재경일보",
+   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CRzI5amlBSVNNV3NwQ3NkUWc2aUNmLXJNa09wdTNIWV9kTjhETEh2SkNjNTZFVjJYOEdaUnVFSE9LNGpNVW8tSWgyelFCSm1CMW9OXzAxRlVDcVl3MFdPWGdR?oc=5",
+   19,
+   "12/23 07:06"
   ]
  ],
  "avg_fh": null,
