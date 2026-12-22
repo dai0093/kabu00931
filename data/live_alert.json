@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T16:52+09:00",
+ "at": "2026-12-22T16:55+09:00",
  "date": "2026-12-22",
  "alerts": [
   {
@@ -188,6 +188,10 @@
   ],
   [
    "news",
+   "nvidianvdastockholdsupascongre"
+  ],
+  [
+   "news",
    "ushouseapprovesbilltocrackdown"
   ],
   [
@@ -206,6 +210,10 @@
   [
    "news",
    "anthropicfalls4onfirstdayinnas"
+  ],
+  [
+   "news",
+   "nasdaq100futuresfall08asaichip"
   ],
   [
    "news",
@@ -318,6 +326,18 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mZFNfekl4UW9WNDBrM2VIbk5JWkdYdUVkOVFHczltSXNhYk1YWV9rWFVtUUJyOUdkQk15N1FJZ2t6cEpaV1UxSzNUMjJjVm9JeVNqSjM1SUZuelFCdW1IX2RmaHNMMmZ3UFh3NkloQmNoY0Vy?oc=5",
    17,
    "12/22 16:52"
+  ],
+  [
+   "Nvidia (NVDA) Stock Holds Up as Congress Passes Chip Export Bill and SOX Falls - www.mexc.co",
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaEd3YXZDZUpWY3NzWFlFQ28wakprZGgxZHZLUlVSN3FiM1JfbC1zdlV5RUlwT3ZyUDJ4eE5nTHFvSzNsVHpnanFCcWRxdmVZZjBmYm1WZkhtX1ZvT0pQMDAxWjNGcTJnTlZQWUxSN0VzMFU3Z0FxbzNPbHc3ZWNSakVTRjR1cWo1eTdCRUgxb0JNZnZyNDZJd1R0XzliMFZvOHEyNjNVR1NVU251bkxJR0lEa3djYWY3NTNZZHJBa19FQQ?oc=5",
+   1,
+   "12/22 16:55"
+  ],
+  [
+   "Nasdaq 100 Futures Fall 0.8% as AI Chip Stocks Decline - www.tokenpost.com",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1TEhSdWJKcFFkRlVLelpOd1UyRnJvd1ZtNVRJUW1IUFB2c2ptWVhGWEt0cWg1VmtGWVJSUHg0blF6X0d4SGw2ZjB4ZzJXblhVSk85T2pqTFJidw?oc=5",
+   16,
+   "12/22 16:55"
   ]
  ],
  "avg_fh": null,
