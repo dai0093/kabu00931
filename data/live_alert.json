@@ -1,9 +1,13 @@
 {
- "at": "2026-12-23T06:34+09:00",
+ "at": "2026-12-23T06:38+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "sp500falls04aschipstocksslidea"
+  ],
   [
    "news",
    "nvidiastocksinks4asspcutschipg"
@@ -187,12 +191,6 @@
  ],
  "night": [
   [
-   "Nvidia Slump Shows Investors Still Worried About Leadership, Research CEO Says - Business Insider",
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMXM2RUhYSDEyTklYbGJhUmtlRzdlOGNveC1BMjZ1bWJ4cUtiRC1ZYlh6WUhxLVlTT1JFVkd4U1N1RVdtNjdOUldELUFUWDJRYTBSbDJLb0ozM1d1eGlLVmtSQmZLTF9EZzhCbGFOMXF4SU5hX0g2N2RlbDFYeEZiYUowZzVNXzMtMHVQZnJ6bnRidFhCWlpXMkN4VHBiLUFhcUE?oc=5",
-   2,
-   "12/23 05:47"
-  ],
-  [
    "S&P's Nvidia downgrade 'one more nail in the coffin,' market expert says - Reuters",
    "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyR093cW9SODVZWjc1YVhYMjR3aVdkZnRaVWMzWkpJTW8wcFRnYkFuVnlKOWJQODRDU3FwYldEenNINjZEbEdab2JhSDZYMXFQU0xFTExTRC1NOExDWFJnSTdYbTR3aDBWcWlnX0FUSjN3QkEzc3BhX19n?oc=5",
    1,
@@ -305,6 +303,12 @@
    "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQ0hHYjZoendRZ1ZmNnZnYTJZaEF2RUttTUFPRHdiRmhqR0RrU0VsRWpwNHp6MWhSY0daRWFXMWFZdFRBaUFJNkdKbkt0RkV5ZXpuczRTM3ZFRkpsUVFaaldwaDIyUS1aVVhlRFRQN1V0SVZ3amNNdDFidExfTXdGODJDdkhlZUdMQmpQbWExbzMwN2Y1WlhxVVFZWGVSMmxwbTlTbWhWU0xqaE1MMjg4MzJZNHdQbjNoSkVlUlFEWDVOOUVYS0V5OVdURzJ3YTE3N2NySmRPczAyeVk5SGMxMlI1bDRWTTkxNmJOYzllY1J5dVZpTWhwT0xDdHdTY1gwWDFMR2s1VQ?oc=5",
    2,
    "12/23 06:34"
+  ],
+  [
+   "S&P 500 falls 0.4% as chip stocks slide and Anthropic drops 7% - MLQ.ai",
+   "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYzg5VFBFb29vd0pzb0xfdHljUDhHVmN0eUlkSEhxbzN0OFZCdjNPY1JpYmZtLXZVdm9IVVBycWdvdFk0QXF1WXQ5SVRSektkeE5WdWRxalNwaDMtOW94UjhWbVNNYmlpel9meVBtWmJIczZHNHhSMkJnNzltNUdwWUJvdUJldw?oc=5",
+   2,
+   "12/23 06:38"
   ]
  ],
  "avg_fh": null,
