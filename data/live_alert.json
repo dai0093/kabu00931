@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T07:31+09:00",
+ "at": "2026-12-23T07:34+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -70,6 +70,10 @@
   ],
   [
    "news",
+   "spcutsnvidiacreditratingtoaaam"
+  ],
+  [
+   "news",
    "米国株式市場5営業日ぶり反落半導体輸出規制とエヌビディア格下"
   ],
   [
@@ -127,6 +131,10 @@
   [
    "news",
    "bloomenergyfalls3vertivdown7as"
+  ],
+  [
+   "news",
+   "spcutsnvidiacreditratingwarnso"
   ],
   [
    "news",
@@ -234,6 +242,10 @@
   ],
   [
    "news",
+   "ny概況ダウ1860ドル安対中輸出規制懸念で半導体株が急落ト"
+  ],
+  [
+   "news",
    "spglobaldowngradesnvidiascredi"
   ],
   [
@@ -282,24 +294,6 @@
   ]
  ],
  "night": [
-  [
-   "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due - Investor's Business Daily",
-   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5",
-   4,
-   "12/23 06:47"
-  ],
-  [
-   "Tech stocks fell as Congress passed China chip restrictions and S&P cut Nvidia’s credit rating to AA-. - Pluang",
-   "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeEdsNTBBa2E3QmozYWh3R1l2bHQ2VVd3MTh2RHV4NFQ4QW9yNXhxMzNNdHZGdmxBcGhwNGdVQ3ozbVYtU1dsOFc3a0xzWGFNS0hPMDlZWmxHR1Q0WE1KZjIydkJhNWdfQ3hGSmlZMzdmLUdfYnBwazYzOHVtWXlKYmZ0UEc?oc=5",
-   1,
-   "12/23 06:47"
-  ],
-  [
-   "22日の米国株、5日ぶり反落―AI輸出規制法案とエヌビディア格下げが重荷 - 財経新聞",
-   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DRFRnc29uX21iMnUzZDVaUE41b2FqNUVsUWY4eDlPaERqVkcwQmI1b2t6WUkwdXlXNFFrTjNUSnJWLUdoVEpzVUwwOXBmdUZscDdPM3F0c3hiSkZGM19PNWJVb9IBaEFVX3lxTE45QzJUcENIWURfaWtDcXpTSzVxMGJMWmpBU2NVQnktLVhYaDNlbW1UZUpPblNEODZqcGk2VlduZ2VuNzNtUEJkWlBuMWdHNTlveDBzcUFSZFhvX0psbXh4UjloMm5oVzdS?oc=5",
-   7,
-   "12/23 06:47"
-  ],
   [
    "Chipmakers Were Hit By Congress' AI Export Control Bills. Stocks Ended a Four-Day Rally and Fell. - Yahoo Finance",
    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMzZob2dLVGpXaFFpQWFhdXJSMm5yU0NOMkZ3cXd3M29BRXM2VklrZ0p0eDhLTDdtN29ObWR4OEIzUF9keTk3WUJkYk1xYnlpemM0akJma3NINi1xZmY3ZnY1dDJCYzZPQlFBVFpCLWVXZWpYc1N6NUFKMG5FdkpTM1RGWmtCek8tXzhnZi1iZ0dGeHNNWVh6a1NCSWk?oc=5",
@@ -401,6 +395,24 @@
    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcm8zVzRmMFJudW8yQWVCWkp1d2ZuclRFT2d5bUxTakw3c1FTbzB5d2M1ZTZ4SFlsY3lYMTRiR1ptN3FJTkdsa0Rhb3NEVldBSjU2WENBdGEwc19qVlRLdG5aNFhkNEkwdFJfRTM5R1E2NENBNkdVU2xXS0YwOU9jTHhsd3NoWlBZWUxaLW90dUlaTGlTUFNiQTg5T0VNRzM4eGdpY0NmcGN4OTBGbVRnaW9XZ3BGdw?oc=5",
    0,
    "12/23 07:31"
+  ],
+  [
+   "S&P Cuts Nvidia Credit Rating, Warns of Further Downgrade - Seoul Economic Daily",
+   "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV3Yxb2EwbzY5dmNOSUE4Z0tZb25fNExNMFpvWmpDVWxaNXdfUHpBdHlZQWtvV2llNkdHbzVUdmxoSEpUUEYxWW9KQVR5Wkpvcmx5bnhGUUFMbVFDTjlYa3ZUY1dfUVVNcDBsVlVRbGlZR29CRTE1Z0dqVnUzdDZNS21sMnhPTUg4ZW5qa0VzX19hX1p0NkJ5cng4dw?oc=5",
+   21,
+   "12/23 07:34"
+  ],
+  [
+   "S&P cuts Nvidia credit rating to AA- amid governance and export concerns - BusinessLine",
+   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSkRraHprb3pBaDh4Q1lEekZ6RnFfbVdJNDQ0dzJheWlmM3FUWDVnZmgzSE1yWEJJVUI3UkhVME82RGFnSDdjV2lldUl1dkhuaVVqQ3J6cFAzR0ZIX0Z3V2NIQXA0bFJHUEpMS1Z5RFhSUDRDdTdaUWZNcTZYaXZ4dVhSLVpGYW1TQkhUcEdCUWpmTmloWkZTSk1IeEl4QTB3ajNPc2kyMGxwWUJwaGp6UERwZ3FNSWFrZ0pMYUktbF9jdlpkdWFjcEx3VFNQREppXzdR0gHaAUFVX3lxTE80QW04MUdaRVItRThqeUFIaUlKREhReVNBbVVmRkZseUdWbHNJR3hqWTBVNExtUXBCUnZRUFd1RU9KenFVcl9BYXUzTUs3TWx6bEM0NHVwTHNFNmltNXF4Ym9SZHJKVUtpS2VRUWM1eVo1akJ3ZjFXNVFuY2g1ek1EV3ZVT2laOHB2OGRSZXVGdDAzVERZS1dOOGRYYnJBV3FMY2YxeGVqb0p2dWpELWxjUGVqdVkxQlRPS01uWnVZT25INU9YRHhFN2dtYkp4SjVSYWR6Q0tFN2t3?oc=5",
+   8,
+   "12/23 07:34"
+  ],
+  [
+   "NY概況－ダウ 18.60ドル安 対中輸出規制懸念で半導体株が急落(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUk5RcnZFT1ZHQmhadUdKMFpMSmo2bHRvMnFfeC0tUTBja3NUVzRUVUV1bWc0bEJWV3BiRXNIVUdjVkRsU0hNSmVZbkpsYmozZERxNEV2RnFqanlYN0tUX0pMajVkRzVOaHV5QWdCZGItRXpZYWdZa3IyeFdHcVhoVy1TbFk5REk?oc=5",
+   3,
+   "12/23 07:34"
   ]
  ],
  "avg_fh": null,
