@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T06:41+09:00",
+ "at": "2026-12-23T06:44+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -50,6 +50,10 @@
   ],
   [
    "news",
+   "nvidianasdaqnvdastockfallsover"
+  ],
+  [
+   "news",
    "nvidiacreditratingdowngradedst"
   ],
   [
@@ -83,6 +87,10 @@
   [
    "news",
    "nvidiadropsasnewaiexportcontro"
+  ],
+  [
+   "news",
+   "marketfallsfromkeylevelsaschip"
   ],
   [
    "news",
@@ -191,18 +199,6 @@
  ],
  "night": [
   [
-   "S&P's Nvidia downgrade 'one more nail in the coffin,' market expert says - Reuters",
-   "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyR093cW9SODVZWjc1YVhYMjR3aVdkZnRaVWMzWkpJTW8wcFRnYkFuVnlKOWJQODRDU3FwYldEenNINjZEbEdab2JhSDZYMXFQU0xFTExTRC1NOExDWFJnSTdYbTR3aDBWcWlnX0FUSjN3QkEzc3BhX19n?oc=5",
-   1,
-   "12/23 05:47"
-  ],
-  [
-   "Intel Falls 4% Despite China AI Chip Pledges as House Passes “Most Comprehensive Package of Export Controls” - TIKR.com",
-   "https://news.google.com/rss/articles/CBMiggJBVV95cUxQQWI1bzJuTVhEZjVTb2FiS2tJQTlGZXNwNHJTVldsTTJlTW1OQkRCc0E2bTRoaFBLQ2hTckxvamp2M1o4WW5IcEw0RmxtNnNvOFdOb0k2a190eE9HdG9ucmM2R21JWEctSzdmUU54eXhNX1hBcHhfWUZuOU91eXhhLUtFN2J3RzNWRVNCZDhwN0lZRTIyblpwd0ZKYkZBamEzTTNYaDE0QlNjUzhzSkVUZmd4dUczS3htRXd2S19SbnhGV3JqejhDUm9XQk5USlMzd2xUSW5GelFGVVVUQjVjblJYN2Njam1Jekc3UF9nY0V5LTVVbHRTOWVSV1hNV2FlRWc?oc=5",
-   20,
-   "12/23 05:50"
-  ],
-  [
    "“I Don’t Want to Look at Stocks on Days Hynix Falls”...Why Even Samsung Electronics Shareholders Feel Deflated - 매일경제",
    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43M3R1YnQ5cE5aZFR5eWNwby1jbkNvMkZITXhEWWdiZmVzdm14T1JzYTVKZGhYVmRzZ0tzS2NOOEx0S1B5eDQ3UkxZZ3BIbHM?oc=5",
    7,
@@ -309,6 +305,18 @@
    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYzg5VFBFb29vd0pzb0xfdHljUDhHVmN0eUlkSEhxbzN0OFZCdjNPY1JpYmZtLXZVdm9IVVBycWdvdFk0QXF1WXQ5SVRSektkeE5WdWRxalNwaDMtOW94UjhWbVNNYmlpel9meVBtWmJIczZHNHhSMkJnNzltNUdwWUJvdUJldw?oc=5",
    2,
    "12/23 06:38"
+  ],
+  [
+   "Market Falls From Key Levels As Chips Dive; Fed Inflation Data Due - Investor's Business Daily",
+   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5",
+   2,
+   "12/23 06:44"
+  ],
+  [
+   "Nvidia (NASDAQ:NVDA) Stock Falls Over 4% as S&P Cuts Credit Rating Amid Chip Export Concerns - Stocks Down Under",
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTE12cmVlWGdrSzVKQnROZ0hLZjBfdlRuVkxxQS1fUmxlR2loaE1VamdBcUtrUF80dng5c01LMDhpWHA1SGg0WEVkRVd3VTlPbWREWmwteHRzNTJveWFCdnA4TUd5WVMxZUdPTFdMWXdFNFk3ZkQ3R2FRZ3FmYw?oc=5",
+   5,
+   "12/23 06:44"
   ]
  ],
  "avg_fh": null,
