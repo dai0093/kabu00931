@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T06:28+09:00",
+ "at": "2026-12-23T06:31+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -35,6 +35,10 @@
   [
    "news",
    "newyorkstocksfallonuscurbsonch"
+  ],
+  [
+   "news",
+   "米国株式市場5営業日ぶり反落半導体輸出規制とエヌビディア格下"
   ],
   [
    "news",
@@ -154,6 +158,10 @@
   ],
   [
    "news",
+   "usstocksfallascoherentdrops129"
+  ],
+  [
+   "news",
    "nvidiasharesdrop40infourthquar"
   ],
   [
@@ -174,18 +182,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia’s credit downgrade tightens financing risks for neoclouds: analysis - Investing.com",
-   "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcnBKaC1LY2pPa1RMZ3JmQ3hmQUxwcWxLOGxzeUs1a2JXVGtuVHdyQ2x1ZWVTX05iaXgwNUgwczk0dDZYdmhKYUliY0F5bzdfQ0RlSXVzZVBVclAyT2RPUjlNVk9FRDJXS3FJd040VDQ4ZUxRSGprODc2bmV1bjVTOV9nbTJqd0tsRXI4U3plTS1pR3JvYjRFTTViSGo2M010SEtvbnlfSXZSNnFMRkpUcVctRGVDYUM3bG1VazMya1VLeHE4TVdDc3E3TFFHcFU?oc=5",
-   3,
-   "12/23 05:41"
-  ],
-  [
-   "続落、米半導体株指数の急落・原油高などで見切り売り＝NY金概況 - みんかぶ FX/為替",
-   "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB5UGdoZ3hUUFhaOVF6STV5b2dfYm1hYlkxd3NCNjZpcENJbWtGSU9idlFRbmlHeFJRelRSTlcyY3RvdmJtajJsVQ?oc=5",
-   6,
-   "12/23 05:41"
-  ],
   [
    "ASML Says U.S. Chip Bill Could Disrupt China Servicing as Stock Falls 5% - TradingView",
    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRGowR05mbTNfbDJ6cXVmTV9BN3ZNRHpQcnk0WG41MDhQdUs0UEJuc1RMcW5XNlNFTHc0Ti04V21ob2RDenRQLVlHR1htbWtjT2lPTlV2SjJWUDJoSmYyYTQ5QzU0V0xHOEZHam5IbVRDTGVtWjc3djZjLVNnMUZLSFoyYzQxaWVoX19TaGhMYUtyYkY0SGJLQ21jcXNtNUdlYVRRNm1ZTmlscFNZajNBWTA5cHpsUXluMG9MT2JodGRLNkNLR0ZHeHFR?oc=5",
@@ -293,6 +289,18 @@
    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdktGZ054UUtEN2xmLUxMNEl6ZXpOa1lsLThXQjVUcDlubUF1cVJ0c3pGNUZESmJvcXFNa0Q2WndJUVR0WEJnMzJjY2JuLVhTM1hzYnRCV2RtNzQ4Zm5TOWFfN0JMNkdrOTJTM1R2WmpnYVpPakpZbFYtN296c3Q0dWEyUEJwNjBWQ3BSc1ZEOU1NWk5DT3NNM2tUa3BXU0dVZ1RtQnJid1FwejlJWk9WcDU0bkJ0UzZEZE9mOF9qV1l2QjROQU5kQzdOYzNpRDNEbkJN0gHYAUFVX3lxTE9JSV9uU3ZtNmdMbHcxYlN1TG1QT1NoVFkydnRMdjNpMFJoZmdJcVZsejJmOXEtZ0szMW14WVFtNGhpOGJpZnVDYzlLWjBjall3UlQybWtjWVY4WHk0eUpwdE03bnZwR2pBY3IxZE1JQ2xEelZPdTY3T0hxclVweTZWUHJFRUNONThHbVpBdnhqSFIzclJYN1JkWkRZeGxMbmRQYjBfQUxLQ3d6Nk1WV3ZyUnhnd2ZUVXplRERQUE9WcGgtelRZaFJyQThCLXVYZXNLR0hzNFJqaA?oc=5",
    16,
    "12/23 06:28"
+  ],
+  [
+   "U.S. Stocks Fall as Coherent Drops 12.9% and Nvidia Slides 4.64% - www.tokenpost.com",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55UVMtU2dfTFJ4VjR1LU4tU1ZEY2xtTERuckpheHBwNFJRWkxHc2tXQ2ROUFJWLUxtLUMxUTAtUEFCdDVEcEpuVlUydVA2ZGN3WjZGaUxkSVBOdw?oc=5",
+   14,
+   "12/23 06:31"
+  ],
+  [
+   "米国株式市場＝5営業日ぶり反落、半導体輸出規制とエヌビディア格下げで - Reuters",
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbURFLTVNTnZIdC1wdFUyV3F2QnhxQ0M5YlpUY0RkZ0ZmQXlvR3lqQm9tUm5tUUQ3aEtHaTFmMnFkT09CUzNWZFNQZVhqRFRCRE4tbThxMFpvd0YwcFFuRFlLMnBUREUxbFRNZUVxUkJBcmxLbVZxM0JkZUMyVFBOZURxSHBCNHVWUjFrUi1wTEE?oc=5",
+   3,
+   "12/23 06:31"
   ]
  ],
  "avg_fh": null,
