@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T07:00+09:00",
+ "at": "2026-12-23T07:03+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -42,6 +42,10 @@
   ],
   [
    "news",
+   "ナスダック株価指数下落半導体規制やエヌビディア格下げでnhk"
+  ],
+  [
+   "news",
    "nvidiadowngradechiptraderestri"
   ],
   [
@@ -67,6 +71,10 @@
   [
    "news",
    "nvidiacreditratingdowngradedst"
+  ],
+  [
+   "news",
+   "newyorkstocksfallforfirsttimei"
   ],
   [
    "news",
@@ -235,18 +243,6 @@
  ],
  "night": [
   [
-   "米半導体株指数5%安、輸出規制で中国報復警戒 NVIDIA格下げも響く - 日本経済新聞",
-   "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vTUZHSHpXeGxnTVFndzlNS1FGajVIN3N3VXNjVVl5d1RfbFBSMWVJS0ZsY3lSLUpGdDRhdmNyWS1IZlQ4TWlzMDRGMFM1Ym9lNVVGbHNmNzlHdDlPVzh2SC1aYnc1ME02Q3lMWQ?oc=5",
-   1,
-   "12/23 06:22"
-  ],
-  [
-   "Nvidia drops as new AI export controls and an S&P credit downgrade weigh on chip stocks - International Business Times",
-   "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN01Na0pmNURnd1daMENRT0tqcXJCbVA0VHhPUTQwZDlJc1BhNjBCb1N6MUJtME9zdzlWemNuaGdIN2czcTBQa0dqY1lOOUJYZ1Bkcmhmdm95ajYwSnF3Wk5fbE1mQjhjZFJTOFlCZXNWTWFiQlVlazRkdHg5VTBxejhzdkVMRGcwSm5MZm92dw?oc=5",
-   1,
-   "12/23 06:25"
-  ],
-  [
    "S&P cuts Nvidia's credit rating after Jensen Huang's message to workers - www.thenationalnews.com",
    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT2FXOHI5ME5PcnpwSUdKOFFnVTQ1dUhRM1IxSk9hTnlsdjNXVFp6SXJwZEdpaFI2ajAwNHhKZnYyRnluSFZETmQtV1YzRTRPb1lSc2VuZ2ItZWtEN0JYQXloQkphR0h3SWZicnlwNnpqaDI3VElqUDJ1TDg5RzlTQjlsZm1QTHM4WmZWVjM5aUl6UQ?oc=5",
    2,
@@ -353,6 +349,18 @@
    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWS1NdTBIeVdoLWtRTVdncmw5M0tjbjBUN21NdF94NDNyb3ZQOUtRWmpjTElQUEpfbGZiZUFtalAyQ3BaazBHT19EX1ZxTy1tdi1tdGRseGgxbU5xdThTUVZkejRiVjJnVjMwaFJPV1NORzFKNlpjbDZ0RW1UOEpJOWl6bk9uQVdQY3RJOTQ5MEFTRWlQandfRldadmg0ZEYtMjg1OTQtQ0J3WEJpLUQwLVhqNlAwNzVSOE00NDdzNmJ2Zw?oc=5",
    14,
    "12/23 07:00"
+  ],
+  [
+   "New York Stocks Fall for First Time in Five Days on Semiconductor Export Controls and NVIDIA Credit Downgrade - 조선일보",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbTZGaDVFSEtYR1ZGRVREQWVxZjA0SjhkeUVIR0dvVkZIa3ZQUVhndUQyTkRwQ290bm1ZY1ZWZzhUTUp1OWZzQVRMTi0xdlRXTDJ4SUNwN01XbDM4cEd4d3JBbjJXV1BWbHNCRVBJb3dPOEhqeGxiUjdOSERRVGhKWHBYZ0duRHVFSXpHZU13?oc=5",
+   3,
+   "12/23 07:03"
+  ],
+  [
+   "ナスダック株価指数下落 半導体規制やエヌビディア格下げで - NHKニュース",
+   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zd0hqSjFuSXMybjRkdUhqN0ZZdHpjZnhMampCTGs1d0kyYko1dTU1ZHZEV1RKTkNKeTBGNjhpYURXM0NWa1duWjR3QjlfLWdMbTRsYWZKV3J0Z1o5WWZz?oc=5",
+   1,
+   "12/23 07:03"
   ]
  ],
  "avg_fh": null,
