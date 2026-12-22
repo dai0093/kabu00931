@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T06:16+09:00",
+ "at": "2026-12-23T06:19+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -23,6 +23,10 @@
   [
    "news",
    "spacexsharesfallasaispendingco"
+  ],
+  [
+   "news",
+   "inversenvidiaetfsgaininfourthq"
   ],
   [
    "news",
@@ -126,6 +130,10 @@
   ],
   [
    "news",
+   "michaelburrydoublesdownonaisto"
+  ],
+  [
+   "news",
    "nvidiadowngradechiptraderestri"
   ],
   [
@@ -146,18 +154,6 @@
   ]
  ],
  "night": [
-  [
-   "SpaceX Shares Fall on AI Spending Concerns December 22 - Demokratis.co.id",
-   "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QR3dpeWpsWHFzWlZMbmU3cWlHa0l4Q1BHclZxcVhaUXplUGl2Sk5lY29iVllHT00zbVdSMGdoV0lseXdwb0hxRC1uc3dDMHptQ2d5SUFNOHZnMUY3YnpabDhBYVNVdmFEMWc?oc=5",
-   7,
-   "12/23 05:19"
-  ],
-  [
-   "米S&PがNVIDIA格下げ、内部統制に不備 目標株価下げも相次ぐ - 日本経済新聞",
-   "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ueGNJQ01iWmd3c091UDM3RFlldmFmMmswODZqU0h0ci1PS3VJNi03Q3V3QkJ0QTZ5UzJzWjZtMlhMZUl2UVpMQWJFVEladVdyTTNhb0V5dHN4WDZfZ1lJZVc5VGRzZVFnTnhfSQ?oc=5",
-   1,
-   "12/23 05:22"
-  ],
   [
    "Bloom Energy Falls 3%, Vertiv Down 7% as Chip Export Curbs Hit AI Infrastructure Stocks - TIKR.com",
    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR09RNFRkZEtwU2EwbGpra20zcjZmYmZmNk5HckF0eF9BTnF4WTljQ2tIUURFcjgtdGM0cGZpZkNpMFdUOWNVMVVuMkpqR0c5Q1hDNWhMOTl6U0JsMXduUUdyY01Dckl1dnlxWkpUUEw1ekZsWnZlOE1iOWZFa0IxQlJKcU1pcVNiLUZ3dnh4LXZ5Z2NlaVRBTG5KTk8zYVQ5WFFWcVhwYmZheFNGOUlqTQ?oc=5",
@@ -265,6 +261,18 @@
    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXVidVdkY1ZVVE9GWFhOVjRJSEhuSVg5WkdNTG80bnZlX2k5ekdNWmpOanhOQUh0WXo5dFdvcUg0SEt0UzNUMzM3ZHJmR3RDdXNqcTdEeWtZczRxQ3hQNjZPR0drTWxMbXlfcUtibWF6MHh1V2c5WXhTT1Q3RzgwN2t1c3Jla2syRkREdlh5WEpTUTE0NnRyLVp6WkJNdkw5a00zUGZNZUV3TUZJNXJmRm9GT2NRQzhLRzl0X1Nn?oc=5",
    8,
    "12/23 06:16"
+  ],
+  [
+   "Inverse Nvidia ETFs Gain in Fourth Quarter as Shares Decline - www.tokenpost.com",
+   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sUkRYVjNjWlUwXy1YeVpxOUY2Ti1MRWJCQWRGVm0tY2ZWTXVMeU1RY0hjMkRaQUZmQkJtOGZqU3V4UnZoMUpYckpwbHhXaXBOdEg4VTBGSzFWQQ?oc=5",
+   18,
+   "12/23 06:19"
+  ],
+  [
+   "Michael Burry doubles down on AI stock shorts, says the bubble has already popped - Blockspace Media",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV1U2cVhXTXVXNExKeG80aWxseHFRUzZ3ZFAxZVBuVnB0bWEyYmpjdngyOGFzN0M3aEZMcWhYaDJ6aDVxRHNKUXJSQzVWckQzMWg2VEJYblFnbDFqemJzZngyQlpLME0ydUFrekh0UzBBbUl3ekU5c2gycFVkMHhjUHRubzNHaktzMWhKbFU5NUljbEQxTXN0QmJxdHRBXzdZVE5ua0lHbUpnMXJ3VEMzQ3l3?oc=5",
+   7,
+   "12/23 06:19"
   ]
  ],
  "avg_fh": null,
