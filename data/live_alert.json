@@ -1,28 +1,12 @@
 {
- "at": "2026-12-23T06:22+09:00",
+ "at": "2026-12-23T06:25+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
  "keys": [
   [
    "news",
-   "nvidiascreditratingdowngradedb"
-  ],
-  [
-   "news",
-   "coreweavestockfallsover4asinde"
-  ],
-  [
-   "news",
-   "klastockis51belowitsjune30clos"
-  ],
-  [
-   "news",
    "nvidiastocksinks4asspcutschipg"
-  ],
-  [
-   "news",
-   "spacexsharesfallasaispendingco"
   ],
   [
    "news",
@@ -30,11 +14,59 @@
   ],
   [
    "news",
-   "spglobaldowngradesnvidiascredi"
+   "asmlsharesfall44ascongressadva"
   ],
   [
    "news",
-   "idontwanttolookatstocksondaysh"
+   "nvidiastockfallsnearly5asspdow"
+  ],
+  [
+   "news",
+   "intelfalls4despitechinaaichipp"
+  ],
+  [
+   "news",
+   "米半導体株指数5安輸出規制で中国報復警戒nvidia格下げも"
+  ],
+  [
+   "news",
+   "nvidiadowngradechiptraderestri"
+  ],
+  [
+   "news",
+   "newyorkstocksfallonuscurbsonch"
+  ],
+  [
+   "news",
+   "klastockis51belowitsjune30clos"
+  ],
+  [
+   "news",
+   "spcutsnvidiascreditratingwarns"
+  ],
+  [
+   "news",
+   "米spがnvidia格下げ内部統制に不備目標株価下げも相次ぐ"
+  ],
+  [
+   "news",
+   "続落米半導体株指数の急落原油高などで見切り売りny金概況みん"
+  ],
+  [
+   "news",
+   "bloomenergyfalls3vertivdown7as"
+  ],
+  [
+   "news",
+   "michaelburrydoublesdownonaisto"
+  ],
+  [
+   "news",
+   "nvidiaslumpshowsinvestorsstill"
+  ],
+  [
+   "news",
+   "nvidiadropsasnewaiexportcontro"
   ],
   [
    "news",
@@ -46,19 +78,7 @@
   ],
   [
    "news",
-   "spcutsnvidiascreditratingwarns"
-  ],
-  [
-   "news",
    "nvidiascreditratinggetsdowngra"
-  ],
-  [
-   "news",
-   "asmlsaysuschipbillcoulddisrupt"
-  ],
-  [
-   "news",
-   "asmlsharesfall44ascongressadva"
   ],
   [
    "news",
@@ -70,51 +90,7 @@
   ],
   [
    "news",
-   "nvidianasdaqnvdacreditratingcu"
-  ],
-  [
-   "news",
-   "intelfalls4despitechinaaichipp"
-  ],
-  [
-   "news",
-   "nvidiastockfallsnearly5asspdow"
-  ],
-  [
-   "news",
-   "米半導体株指数5安輸出規制で中国報復警戒nvidia格下げも"
-  ],
-  [
-   "news",
-   "米spがnvidia格下げ内部統制に不備目標株価下げも相次ぐ"
-  ],
-  [
-   "news",
    "usstocksfallaschinachipexportr"
-  ],
-  [
-   "news",
-   "nvidiascreditdowngradetightens"
-  ],
-  [
-   "news",
-   "続落米半導体株指数の急落原油高などで見切り売りny金概況みん"
-  ],
-  [
-   "news",
-   "newblowfornvidiacompanyitsshar"
-  ],
-  [
-   "news",
-   "bloomenergyfalls3vertivdown7as"
-  ],
-  [
-   "news",
-   "newyorkstocksfallonuscurbsonch"
-  ],
-  [
-   "news",
-   "retailpricesforthegeforcertx50"
   ],
   [
    "news",
@@ -126,19 +102,47 @@
   ],
   [
    "news",
+   "idontwanttolookatstocksondaysh"
+  ],
+  [
+   "news",
+   "nvidiascreditratingdowngradedb"
+  ],
+  [
+   "news",
+   "coreweavestockfallsover4asinde"
+  ],
+  [
+   "news",
+   "spacexsharesfallasaispendingco"
+  ],
+  [
+   "news",
+   "spglobaldowngradesnvidiascredi"
+  ],
+  [
+   "news",
+   "asmlsaysuschipbillcoulddisrupt"
+  ],
+  [
+   "news",
+   "nvidianasdaqnvdacreditratingcu"
+  ],
+  [
+   "news",
+   "nvidiascreditdowngradetightens"
+  ],
+  [
+   "news",
+   "newblowfornvidiacompanyitsshar"
+  ],
+  [
+   "news",
+   "retailpricesforthegeforcertx50"
+  ],
+  [
+   "news",
    "nvidiasharesdrop40infourthquar"
-  ],
-  [
-   "news",
-   "nvidiaslumpshowsinvestorsstill"
-  ],
-  [
-   "news",
-   "michaelburrydoublesdownonaisto"
-  ],
-  [
-   "news",
-   "nvidiadowngradechiptraderestri"
   ],
   [
    "news",
@@ -158,12 +162,6 @@
   ]
  ],
  "night": [
-  [
-   "US Stocks Fall as China Chip Export Rules Threaten Tech Rally - cwibc.co.id",
-   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kTXJNcy1GQmJLb09RQzFkd3hzRnRoMWIybWg5dXZNN0RlVmV3bnRDZ0I1R0d2cjBmR0ZVSGk3dDNmcnltdk9wMm1rdXRRemhHVHdwQkxGZmZfNmlHTFA5NU5XemRfSFU?oc=5",
-   14,
-   "12/23 05:28"
-  ],
   [
    "Nvidia's Credit Rating Downgraded by S&P Global Ratings Over Executive Oversight Deficiencies - marketscreener.com",
    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPekNkYW1Kc1cteldBUkZhbk5qalJtTHZHZ3k5U0tqNHM0X2JoVklMZzB6cFlKZXdjOXdwZGY5TU5Nejl2b1I1cDQzclhHd0g5aG9vSmI5dG4zU2VEN1ZobDlSM1FSRlNUUFBMN3UzSC15d2NOcTdBdVQ4QVAxQXJ2NnYxMlpUWXhkWWV0dElPZjJYS2gtR2JwQ0lsbzRCWG95OS1QcGZ5ejRBcml0WEVXUnVZWnhqSElMNnF1emU5OElhVkpxOTlCYkJiLXpXbURsTFBFWW8yd2RBeGE1aUhv?oc=5",
@@ -277,6 +275,12 @@
    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vTUZHSHpXeGxnTVFndzlNS1FGajVIN3N3VXNjVVl5d1RfbFBSMWVJS0ZsY3lSLUpGdDRhdmNyWS1IZlQ4TWlzMDRGMFM1Ym9lNVVGbHNmNzlHdDlPVzh2SC1aYnc1ME02Q3lMWQ?oc=5",
    1,
    "12/23 06:22"
+  ],
+  [
+   "Nvidia drops as new AI export controls and an S&P credit downgrade weigh on chip stocks - International Business Times",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN01Na0pmNURnd1daMENRT0tqcXJCbVA0VHhPUTQwZDlJc1BhNjBCb1N6MUJtME9zdzlWemNuaGdIN2czcTBQa0dqY1lOOUJYZ1Bkcmhmdm95ajYwSnF3Wk5fbE1mQjhjZFJTOFlCZXNWTWFiQlVlazRkdHg5VTBxejhzdkVMRGcwSm5MZm92dw?oc=5",
+   1,
+   "12/23 06:25"
   ]
  ],
  "avg_fh": null,
