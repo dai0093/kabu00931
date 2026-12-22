@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T07:41+09:00",
+ "at": "2026-12-23T07:44+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -194,6 +194,10 @@
   ],
   [
    "news",
+   "earningsafterthebellsp500drops"
+  ],
+  [
+   "news",
    "gpurentalforwardpricesfallincl"
   ],
   [
@@ -250,6 +254,10 @@
   ],
   [
    "news",
+   "spcutsnvidiascreditratingtoaaw"
+  ],
+  [
+   "news",
    "asmlsaysuschipbillcoulddisrupt"
   ],
   [
@@ -294,18 +302,6 @@
   ]
  ],
  "night": [
-  [
-   "Chipmakers Were Hit By Congress' AI Export Control Bills. Stocks Ended a Four-Day Rally and Fell. - Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMzZob2dLVGpXaFFpQWFhdXJSMm5yU0NOMkZ3cXd3M29BRXM2VklrZ0p0eDhLTDdtN29ObWR4OEIzUF9keTk3WUJkYk1xYnlpemM0akJma3NINi1xZmY3ZnY1dDJCYzZPQlFBVFpCLWVXZWpYc1N6NUFKMG5FdkpTM1RGWmtCek8tXzhnZi1iZ0dGeHNNWVh6a1NCSWk?oc=5",
-   26,
-   "12/23 06:50"
-  ],
-  [
-   "[New York Stock Market] Three U.S. Indexes Turn Lower After Four-Day Rally as Nvidia Plunges 4.6% - 파이낸셜뉴스",
-   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRV2ZFeGpuRTMzMHdTZVVrVUx1ZFFtMDBnVjZPVTFTOHk1LU12MmVMakljUUotUHRHbExpN1VfSGk0cXRfN3lxZVM4ZW5lTVU1TnV3N1ViTEE?oc=5",
-   23,
-   "12/23 06:53"
-  ],
   [
    "Nvidia chips found in Iranian drones, demonstrating extent of smuggling: report - Seeking Alpha",
    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdl9VNEZZV0w5OFY0MDZWemJ3WUpFaDZhQ3Z1QThkX0NkMUtZUldCN1EyNXg3YzFjZDJBVFZUWTUza0k2WVdNR0xkb0lmS2pQZXRDTGxlQk9qcmFUN245ZkJONjNScmxvX2JpejBYVjY1TWlCTXFIeE1RTGphb2UwemZOTGo2d1R0OUgwa2wtd2VjVlQyTkY2eG5jOHljRFNjNWU0THlETjJiOUFmaGM4cE5kQlN1QQ?oc=5",
@@ -413,6 +409,18 @@
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUk5RcnZFT1ZHQmhadUdKMFpMSmo2bHRvMnFfeC0tUTBja3NUVzRUVUV1bWc0bEJWV3BiRXNIVUdjVkRsU0hNSmVZbkpsYmozZERxNEV2RnFqanlYN0tUX0pMajVkRzVOaHV5QWdCZGItRXpZYWdZa3IyeFdHcVhoVy1TbFk5REk?oc=5",
    3,
    "12/23 07:34"
+  ],
+  [
+   "S&P cuts Nvidia’s credit rating to AA- with negative outlook, citing governance and export-control risks - Social News XYZ",
+   "https://news.google.com/rss/articles/CBMilgNBVV95cUxOMDRId25xaGVfMkdELWdfOFRUR09DLUNhUXl5MHRDczlLMGNtQ0dxTml0NUVjdVVHNE95WUlRSkVza0FjR0RQam1Dc0R2RGJHcHUtV3d4TnBUSDRFQnpmYW5tUTNUSWZSa1NvYmlNVXQ2YVp0cjd5aWZXV0pXS240cUVna0t3c3U2a1cyLVJrVnd3eU90YlFQTWJLWjVZVEtodGNFa2YweW9CVmJTa2hvS3NxQ3JIblNxRFQ5OGNZcVZMV3dsSjZaMTN3Sm1oREVuQ2dIZ1kzcU1zOUJSOEFyRXZqbFVLUndNanpFSlN2MHVKT0k1NVFIV1liTEJWSGVjYm5SUHRBV1dZTnRRZXlrU182Tm1ibHZEY2VsZHNGajJpZW5LLUhuRFp6SVFJWS15MDVtSTZHQWQxLXFuUTBYcGdvSEgtU2NkWnZaMEdqdzRjZDJ5N2dkRnV0WkpfZFZjZXBiQ1YzNXRYb0k2eU1QeXN0dmhzWFJQSDlwTjZTb0JtZ3pjaDNTbi1MTnFoeVg1VnlqRER30gGWA0FVX3lxTE4wNEh3bnFoZV8yR0QtZ184VFRHT0MtQ2FReXkwdENzOUswY21DR3FOaXQ1RWN1VUc0T3lZSVFKRXNrQWNHRFBqbUNzRHZEYkdwdS1Xd3hOcFRINEVCemZhbm1RM1RJZlJrU29iaU1VdDZhWnRyN3lpZldXSldLbjRxRWdrS3dzdTZrVzItUmtWd3d5T3RiUVBNYktaNVlUS2h0Y0VrZjB5b0JWYlNraG9Lc3FDckhuU3FEVDk4Y1lxVkxXd2xKNloxM3dKbWhERW5DZ0hnWTNxTXM5QlI4QXJFdmpsVUtSd01qekVKU3YwdUpPSTU1UUhXWWJMQlZIZWNiblJQdEFXV1lOdFFleWtTXzZObWJsdkRjZWxkc0ZqMmllbkstSG5EWnpJUUlZLXkwNW1JNkdBZDEtcW5RMFhwZ29ISC1TY2RadlowR2p3NGNkMnk3Z2RGdXRaSl9kVmNlcGJDVjM1dFhvSTZ5TVB5c3R2aHNYUlBIOXBONlNvQm1nemNoM1NuLUxOcWh5WDVWeWpERHc?oc=5",
+   7,
+   "12/23 07:44"
+  ],
+  [
+   "Earnings After the Bell: S&P 500 Drops 0.42% on Chip Curbs - JournalArta",
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVjg0Mzh4VDRNSGZxYm1CdWNHUXVTNTZ2dWllRk9Pcmh3bF9EWkh0cnpGNGJiamN4STdicFhZbWVRNlh3QXB5R2wwYXh6VjNDSEpoRVBDdk83YnZDQVVQN1hQVWliMlZOTHpEMlNJY3lpN2hKMnpjVWl5X3ZhNzlhVVBzUFpFb1NmVlQzLXZWT3dCVXUxTkU4STBhUE5xUk51ZzI2aXdGRE8?oc=5",
+   10,
+   "12/23 07:44"
   ]
  ],
  "avg_fh": null,
