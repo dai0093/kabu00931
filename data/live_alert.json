@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T07:47+09:00",
+ "at": "2026-12-23T07:50+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -131,6 +131,10 @@
   [
    "news",
    "nvidiaexportcurbsputtheseusaii"
+  ],
+  [
+   "news",
+   "uschipexportcontrolbillpassesn"
   ],
   [
    "news",
@@ -311,12 +315,6 @@
  ],
  "night": [
   [
-   "US Markets Wrap: Tech stocks sell-off as Congress move to restrict China access to chips - Business Post",
-   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWS1NdTBIeVdoLWtRTVdncmw5M0tjbjBUN21NdF94NDNyb3ZQOUtRWmpjTElQUEpfbGZiZUFtalAyQ3BaazBHT19EX1ZxTy1tdi1tdGRseGgxbU5xdThTUVZkejRiVjJnVjMwaFJPV1NORzFKNlpjbDZ0RW1UOEpJOWl6bk9uQVdQY3RJOTQ5MEFTRWlQandfRldadmg0ZEYtMjg1OTQtQ0J3WEJpLUQwLVhqNlAwNzVSOE00NDdzNmJ2Zw?oc=5",
-   14,
-   "12/23 07:00"
-  ],
-  [
    "New York Stocks Fall for First Time in Five Days on Semiconductor Export Controls and NVIDIA Credit Downgrade - 조선일보",
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbTZGaDVFSEtYR1ZGRVREQWVxZjA0SjhkeUVIR0dvVkZIa3ZQUVhndUQyTkRwQ290bm1ZY1ZWZzhUTUp1OWZzQVRMTi0xdlRXTDJ4SUNwN01XbDM4cEd4d3JBbjJXV1BWbHNCRVBJb3dPOEhqeGxiUjdOSERRVGhKWHBYZ0duRHVFSXpHZU13?oc=5",
    3,
@@ -429,6 +427,12 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9idEFSS01ZeHBPRmNtbGYzMEtJUlE0NUJYS0lYdk5OVDFiT0IxU3lOVTlJLWR2djdWN0JUNEk4ajQ2MjIyck1YYkVMMDVNU1AtT09SX21tVWd1R1hVNFpQUURUd2xoMURETndMdGlzcG5WTDU1?oc=5",
    12,
    "12/23 07:47"
+  ],
+  [
+   "U.S. Chip Export Control Bill Passes; Nasdaq Plunges 271 Points, Philadelphia Semiconductor Index Craters 4.57% - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0TDFGc3JvdExSU3RsYVJ4cURNbF8wd2VMMDA3MkJFNFVXcUxpSTRyOFc4WEVZcThVcEhfRGstWFRTel9sbkU3ME5yWWptSUtuY1YzeVRlRFQycndVd3RRUEVCZVhCTmJnQmdxRDNzNjJ5NXZDZ1E?oc=5",
+   15,
+   "12/23 07:50"
   ]
  ],
  "avg_fh": null,
