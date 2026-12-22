@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T08:00+09:00",
+ "at": "2026-12-23T08:03+09:00",
  "date": "2026-12-23",
  "alerts": [
   {
@@ -54,6 +54,10 @@
   ],
   [
    "news",
+   "ナスダック100の振り返りと見通し半導体株安で133下落エヌ"
+  ],
+  [
+   "news",
    "newyorkstockmarketthreeusindex"
   ],
   [
@@ -75,6 +79,10 @@
   [
    "news",
    "米半導体株指数5安輸出規制で中国報復警戒nvidia格下げも"
+  ],
+  [
+   "news",
+   "chinawarnsofcountermeasuresifu"
   ],
   [
    "news",
@@ -242,6 +250,10 @@
   ],
   [
    "news",
+   "stockmarkettodaydec22aistockst"
+  ],
+  [
+   "news",
    "nvidiascreditratingcutbysponse"
   ],
   [
@@ -295,6 +307,10 @@
   [
    "news",
    "asmlsaysuschipbillcoulddisrupt"
+  ],
+  [
+   "news",
+   "nvidiaandchipstocksfallashouse"
   ],
   [
    "news",
