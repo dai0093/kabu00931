@@ -118,7 +118,8 @@ try:
         L["trans"] = [it for it in L["trans"] if it[0] != "IG OAS"]
         if "IG OAS" in unjudged: unjudged.remove("IG OAS")
         if "IG OAS" in held: held.remove("IG OAS")
-    if "frspread" in stale_ids and "frspread_m" in _px:
+    # 2026-12-22修正：日次の値の方が新しい時は、古い月次平均で置き換えない（12/18の132bp＝接近を、11月平均の151.7bp＝点灯で上書きしていた）
+    if "frspread" in stale_ids and "frspread_m" in _px and str(_px["frspread_m"]["observedAt"]) > str(ser["frspread"].get("observedAt", "")):
         v = _px["frspread_m"]["value"]; _setv("欧州ソブリン", RULE["frspread"](v), f"ECB月次 仏−独 {v}bp")
     c = lambda k: sum(1 for x in L[k] if x[1] == "lit")
     r, t, fu, mk = c("origin"), c("trans"), c("fund"), c("market")
