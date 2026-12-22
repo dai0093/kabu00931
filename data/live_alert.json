@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T05:19+09:00",
+ "at": "2026-12-23T05:22+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -50,7 +50,15 @@
   ],
   [
    "news",
+   "米spがnvidia格下げ内部統制に不備目標株価下げも相次ぐ"
+  ],
+  [
+   "news",
    "newblowfornvidiacompanyitsshar"
+  ],
+  [
+   "news",
+   "bloomenergyfalls3vertivdown7as"
   ],
   [
    "news",
@@ -70,18 +78,6 @@
   ]
  ],
  "night": [
-  [
-   "ASML Shares Drop 3% as House Tightens AI Chip Export Rules - The Tech Buzz",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxOekhncDh3ejN0OUgxMlJtbk5NOHhsNXNxS3B2STVsT3ZxVkthZlhmek5nUk9uSzgxMDgyRUZhVmNLbDhiQTRxUzdmZkpyQ1huZ3d0S05XSGg4YlRTRmhvUl9KRVdoWXZ4VzVUNzBBNnk0bjE2b2xrTFlEUUFwNkI0dW5KdUVCX1lRaTY0NnFQcF9JYWQ4?oc=5",
-   7,
-   "12/22 17:36"
-  ],
-  [
-   "ASML shares fall 2.96% after House passes MATCH Act on chip export controls - PrimeXBT",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSXcyckFneXd4dTRUV3RtaVQ4MHdycHdQOXVsamxiaURaeFpNZ2ZTRkw0Znp0bUpjUU9xLVRmZWZBR0ZINmlBaGJOa0hyQm9RN0ktTUVfTU4xQkZIR0pMNlI0WDk5N25qQ0ktU3lZSXVIMS1BMVZCVFNFZmU0QUtURzRSZGh3b25ZT2FjYmYwYzUwVEtvTVZSME9BTmxpc2w1bEw4?oc=5",
-   5,
-   "12/22 18:07"
-  ],
   [
    "ASML stock falls nearly 3% as US chip export curbs threaten China sales - Invezz",
    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYmkzQkJhdGJVWFdPd2lNUnRibldWMDBkQzhLd1hKdWZnRUVnQUdSTG9sVGJfUUxfdmt4QnQxSW15eVEyeEIwSFdoQnItNG1zN1F5cUlGQl9BVGotT3B6M29JLS1aVVN5bjNfNm5kR0QtVF92Xy1QRU13N3lrNGpILUFkRWQ1Ujh6d2MtT3NyaUNRSEx6ZFFLYzZ6SFRWMUF6VkdGN29GQ1BFRUR1dUwtdmtfVkhvQ1E?oc=5",
@@ -189,6 +185,18 @@
    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QR3dpeWpsWHFzWlZMbmU3cWlHa0l4Q1BHclZxcVhaUXplUGl2Sk5lY29iVllHT00zbVdSMGdoV0lseXdwb0hxRC1uc3dDMHptQ2d5SUFNOHZnMUY3YnpabDhBYVNVdmFEMWc?oc=5",
    7,
    "12/23 05:19"
+  ],
+  [
+   "米S&PがNVIDIA格下げ、内部統制に不備 目標株価下げも相次ぐ - 日本経済新聞",
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ueGNJQ01iWmd3c091UDM3RFlldmFmMmswODZqU0h0ci1PS3VJNi03Q3V3QkJ0QTZ5UzJzWjZtMlhMZUl2UVpMQWJFVEladVdyTTNhb0V5dHN4WDZfZ1lJZVc5VGRzZVFnTnhfSQ?oc=5",
+   1,
+   "12/23 05:22"
+  ],
+  [
+   "Bloom Energy Falls 3%, Vertiv Down 7% as Chip Export Curbs Hit AI Infrastructure Stocks - TIKR.com",
+   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR09RNFRkZEtwU2EwbGpra20zcjZmYmZmNk5HckF0eF9BTnF4WTljQ2tIUURFcjgtdGM0cGZpZkNpMFdUOWNVMVVuMkpqR0c5Q1hDNWhMOTl6U0JsMXduUUdyY01Dckl1dnlxWkpUUEw1ekZsWnZlOE1iOWZFa0IxQlJKcU1pcVNiLUZ3dnh4LXZ5Z2NlaVRBTG5KTk8zYVQ5WFFWcVhwYmZheFNGOUlqTQ?oc=5",
+   4,
+   "12/23 05:22"
   ]
  ],
  "avg_fh": null,
