@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T07:50+09:00",
+ "at": "2026-12-23T07:53+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -298,6 +298,10 @@
   ],
   [
    "news",
+   "sp500falls042aschipcurbsoversh"
+  ],
+  [
+   "news",
    "spdowngradesnvidiascreditratin"
   ],
   [
@@ -314,12 +318,6 @@
   ]
  ],
  "night": [
-  [
-   "New York Stocks Fall for First Time in Five Days on Semiconductor Export Controls and NVIDIA Credit Downgrade - 조선일보",
-   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbTZGaDVFSEtYR1ZGRVREQWVxZjA0SjhkeUVIR0dvVkZIa3ZQUVhndUQyTkRwQ290bm1ZY1ZWZzhUTUp1OWZzQVRMTi0xdlRXTDJ4SUNwN01XbDM4cEd4d3JBbjJXV1BWbHNCRVBJb3dPOEhqeGxiUjdOSERRVGhKWHBYZ0duRHVFSXpHZU13?oc=5",
-   3,
-   "12/23 07:03"
-  ],
   [
    "ナスダック株価指数下落 半導体規制やエヌビディア格下げで - NHKニュース",
    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zd0hqSjFuSXMybjRkdUhqN0ZZdHpjZnhMampCTGs1d0kyYko1dTU1ZHZEV1RKTkNKeTBGNjhpYURXM0NWa1duWjR3QjlfLWdMbTRsYWZKV3J0Z1o5WWZz?oc=5",
@@ -433,6 +431,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0TDFGc3JvdExSU3RsYVJ4cURNbF8wd2VMMDA3MkJFNFVXcUxpSTRyOFc4WEVZcThVcEhfRGstWFRTel9sbkU3ME5yWWptSUtuY1YzeVRlRFQycndVd3RRUEVCZVhCTmJnQmdxRDNzNjJ5NXZDZ1E?oc=5",
    15,
    "12/23 07:50"
+  ],
+  [
+   "S&P 500 Falls 0.42% as Chip Curbs Overshadow Earnings After the Bell - JournalArta",
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVjg0Mzh4VDRNSGZxYm1CdWNHUXVTNTZ2dWllRk9Pcmh3bF9EWkh0cnpGNGJiamN4STdicFhZbWVRNlh3QXB5R2wwYXh6VjNDSEpoRVBDdk83YnZDQVVQN1hQVWliMlZOTHpEMlNJY3lpN2hKMnpjVWl5X3ZhNzlhVVBzUFpFb1NmVlQzLXZWT3dCVXUxTkU4STBhUE5xUk51ZzI2aXdGRE8?oc=5",
+   20,
+   "12/23 07:53"
   ]
  ],
  "avg_fh": null,
