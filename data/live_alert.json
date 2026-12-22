@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T06:31+09:00",
+ "at": "2026-12-23T06:34+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -110,6 +110,10 @@
   ],
   [
    "news",
+   "geminipassesopenaiandanthropic"
+  ],
+  [
+   "news",
    "nvidiascreditratingcutbysponse"
   ],
   [
@@ -182,12 +186,6 @@
   ]
  ],
  "night": [
-  [
-   "ASML Says U.S. Chip Bill Could Disrupt China Servicing as Stock Falls 5% - TradingView",
-   "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRGowR05mbTNfbDJ6cXVmTV9BN3ZNRHpQcnk0WG41MDhQdUs0UEJuc1RMcW5XNlNFTHc0Ti04V21ob2RDenRQLVlHR1htbWtjT2lPTlV2SjJWUDJoSmYyYTQ5QzU0V0xHOEZHam5IbVRDTGVtWjc3djZjLVNnMUZLSFoyYzQxaWVoX19TaGhMYUtyYkY0SGJLQ21jcXNtNUdlYVRRNm1ZTmlscFNZajNBWTA5cHpsUXluMG9MT2JodGRLNkNLR0ZHeHFR?oc=5",
-   28,
-   "12/23 05:41"
-  ],
   [
    "Nvidia Slump Shows Investors Still Worried About Leadership, Research CEO Says - Business Insider",
    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMXM2RUhYSDEyTklYbGJhUmtlRzdlOGNveC1BMjZ1bWJ4cUtiRC1ZYlh6WUhxLVlTT1JFVkd4U1N1RVdtNjdOUldELUFUWDJRYTBSbDJLb0ozM1d1eGlLVmtSQmZLTF9EZzhCbGFOMXF4SU5hX0g2N2RlbDFYeEZiYUowZzVNXzMtMHVQZnJ6bnRidFhCWlpXMkN4VHBiLUFhcUE?oc=5",
@@ -301,6 +299,12 @@
    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbURFLTVNTnZIdC1wdFUyV3F2QnhxQ0M5YlpUY0RkZ0ZmQXlvR3lqQm9tUm5tUUQ3aEtHaTFmMnFkT09CUzNWZFNQZVhqRFRCRE4tbThxMFpvd0YwcFFuRFlLMnBUREUxbFRNZUVxUkJBcmxLbVZxM0JkZUMyVFBOZURxSHBCNHVWUjFrUi1wTEE?oc=5",
    3,
    "12/23 06:31"
+  ],
+  [
+   "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working - TIKR.com",
+   "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQ0hHYjZoendRZ1ZmNnZnYTJZaEF2RUttTUFPRHdiRmhqR0RrU0VsRWpwNHp6MWhSY0daRWFXMWFZdFRBaUFJNkdKbkt0RkV5ZXpuczRTM3ZFRkpsUVFaaldwaDIyUS1aVVhlRFRQN1V0SVZ3amNNdDFidExfTXdGODJDdkhlZUdMQmpQbWExbzMwN2Y1WlhxVVFZWGVSMmxwbTlTbWhWU0xqaE1MMjg4MzJZNHdQbjNoSkVlUlFEWDVOOUVYS0V5OVdURzJ3YTE3N2NySmRPczAyeVk5SGMxMlI1bDRWTTkxNmJOYzllY1J5dVZpTWhwT0xDdHdTY1gwWDFMR2s1VQ?oc=5",
+   2,
+   "12/23 06:34"
   ]
  ],
  "avg_fh": null,
