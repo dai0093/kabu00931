@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T16:11+09:00",
+ "at": "2026-12-22T16:15+09:00",
  "date": "2026-12-22",
  "alerts": [
   {
@@ -58,6 +58,10 @@
   [
    "news",
    "houseapprovesbilltocrackdownon"
+  ],
+  [
+   "news",
+   "記憶體上昇相場の天井示唆か機関投資家が3つの警告を指摘nan"
   ],
   [
    "news",
@@ -288,6 +292,12 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OZk9NQkZSV0hZLXFOc2dJUVo4N3JIVURraDQ0YnZjSS0wb01KZm5sMHhVN1NYRV9LM0l4b0hhY1NjQlRJR1N4OWVOYi1SNGJDMmVGMFViYm9hSTBDdVROZ2Z3YlY1Q1ZUOTVfUXp6MllpZ2hl?oc=5",
    6,
    "12/22 16:11"
+  ],
+  [
+   "記憶體上昇相場の天井示唆か？機関投資家が3つの警告を指摘、NANDは早ければ2027年上半期に軟化へ - BigGo ファイナンス",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NU3MzX2l1a3N4X1Jocl9iX3FWVXNjQjM0WVpILUVNVURlLWpwampjdWFMN1NPNWFxUTVBVlVnMEtDemNSZGo0eHZVUGJTc1NMZ1Z4TUhLRkppTmR3eVlnQlY0WlJoNGFGS1FsWTNEUmVRMkI4?oc=5",
+   20,
+   "12/22 16:15"
   ]
  ],
  "avg_fh": null,
