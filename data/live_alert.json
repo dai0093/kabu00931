@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T05:47+09:00",
+ "at": "2026-12-23T05:50+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -62,6 +62,10 @@
   ],
   [
    "news",
+   "intelfalls4despitechinaaichipp"
+  ],
+  [
+   "news",
    "米spがnvidia格下げ内部統制に不備目標株価下げも相次ぐ"
   ],
   [
@@ -114,12 +118,6 @@
   ]
  ],
  "night": [
-  [
-   "Jensen Huang Controversy Puts Pressure on Nvidia as Credit Rating Is Downgraded - International Business Times",
-   "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZQ0NUaEtvNUNHODE3RVMzNnhCdEpkTEdZUmpBSVl2QzhOcVBYeXNvank0c25BZ09XQUVqVUhTekRfM1d2WmpWU3NnRl9CZjE0akJoa2tFcThpcGdEUGYwTDdNeDhEVzNXWUxBdF9PZkZ4dw?oc=5",
-   7,
-   "12/23 04:57"
-  ],
   [
    "S&P Global Downgrades Nvidia’s Credit Rating by One Notch - Breitbart",
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPai02dFBZQ25WMlBXTWZLbXdZX0RPeDNJVXZIaVIwR2tYTE93YVZWUXd1bEpkTGU4OU1sMW5nMG82elZ3VzlmZlgxN05vbl9YejBHRmcwbmtMQk82c3FYRnpUM2Rab095RHRlMHY5d3FScm85a3VOWmRkcE5qVkUtc2t5LVBoUXhmakw2em5hZ2ZsXzBJS3QtVGZ0QzN6cW8?oc=5",
@@ -233,6 +231,12 @@
    "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyR093cW9SODVZWjc1YVhYMjR3aVdkZnRaVWMzWkpJTW8wcFRnYkFuVnlKOWJQODRDU3FwYldEenNINjZEbEdab2JhSDZYMXFQU0xFTExTRC1NOExDWFJnSTdYbTR3aDBWcWlnX0FUSjN3QkEzc3BhX19n?oc=5",
    1,
    "12/23 05:47"
+  ],
+  [
+   "Intel Falls 4% Despite China AI Chip Pledges as House Passes “Most Comprehensive Package of Export Controls” - TIKR.com",
+   "https://news.google.com/rss/articles/CBMiggJBVV95cUxQQWI1bzJuTVhEZjVTb2FiS2tJQTlGZXNwNHJTVldsTTJlTW1OQkRCc0E2bTRoaFBLQ2hTckxvamp2M1o4WW5IcEw0RmxtNnNvOFdOb0k2a190eE9HdG9ucmM2R21JWEctSzdmUU54eXhNX1hBcHhfWUZuOU91eXhhLUtFN2J3RzNWRVNCZDhwN0lZRTIyblpwd0ZKYkZBamEzTTNYaDE0QlNjUzhzSkVUZmd4dUczS3htRXd2S19SbnhGV3JqejhDUm9XQk5USlMzd2xUSW5GelFGVVVUQjVjblJYN2Njam1Jekc3UF9nY0V5LTVVbHRTOWVSV1hNV2FlRWc?oc=5",
+   20,
+   "12/23 05:50"
   ]
  ],
  "avg_fh": null,
