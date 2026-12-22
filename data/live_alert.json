@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T05:38+09:00",
+ "at": "2026-12-23T05:41+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -42,6 +42,10 @@
   ],
   [
    "news",
+   "asmlsaysuschipbillcoulddisrupt"
+  ],
+  [
+   "news",
    "asmlsharesfall44ascongressadva"
   ],
   [
@@ -66,6 +70,14 @@
   ],
   [
    "news",
+   "nvidiascreditdowngradetightens"
+  ],
+  [
+   "news",
+   "続落米半導体株指数の急落原油高などで見切り売りny金概況みん"
+  ],
+  [
+   "news",
    "newblowfornvidiacompanyitsshar"
   ],
   [
@@ -75,6 +87,10 @@
   [
    "news",
    "retailpricesforthegeforcertx50"
+  ],
+  [
+   "news",
+   "nvidiascreditratingcutbysponse"
   ],
   [
    "news",
@@ -90,30 +106,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia’s Credit Rating Gets Downgraded – Here’s Why - TipRanks",
-   "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbkp3Ujk3V1dmOTR3N2l5WXNyekJsTFR0dEUycmlZNUN2V3JlMVItSmx2blJ1SGJnblh2aVE2RFpVd1U0eXJ4M0plMGRxYl9PQlowT2tDdm9zMVRGb3JVTlI2bnU5eGtRYjJ5Rjd0MEVVazFZYzJVd2dlLVE5THJWa0NCTQ?oc=5",
-   29,
-   "12/23 04:47"
-  ],
-  [
-   "New blow for Nvidia company/ Its shares fall by 4% - cna.al",
-   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUnBDU3FiaGxzY3QwT1FoVVQ1LWU0Tl8yNVpNSW1MME9mLWFlZUlhT1JKb1ZpUnpIUExQeHl5eFVEdTYwSEgyY3ZPVFB0QlhlXzZTQVNYZUsyN2NOYlc4UHA5bG1IZFhKa2tIUUpIeU9CNkZBeWJSSG12NXAzQzNJUGFXRzRLNjlPQjFMSUppSWtBSFFaWEExeERnM090dVk?oc=5",
-   23,
-   "12/23 04:47"
-  ],
-  [
-   "CoreWeave stock falls over 4% as index reshuffle and overbought signals weigh - Traders Union",
-   "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTkZ4b0NNSWdZWGNWSUd2ZE9VSUJaZUdfeTRhQUxBWXJzYzJEQk93REpCWXR4YlRDZjV2TFRoMFVldmdvODRNOS1ubndraUdCbkZFaWc4WWFMXzBYUkVFR0RiYURXNkh1bWFFWnhuZ0dxTEdKWXpESllfMG9pRjBoR2ExMjFqZ1R3QV9KcnFB?oc=5",
-   4,
-   "12/23 04:47"
-  ],
-  [
-   "Micron Falls 3% as Congress Sends Trump the “Strongest Package of Export Controls of All Time” - TIKR.com",
-   "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMjgxYlExWVRxQmdzb29JTEN4NFhRcUhueG04cjdtUUZWWnJGMGtMS2JJS0hSZXd2X05qYjY5aHpESTlYMGpIbVh3RVJpa1U0LTFsVXpHRU8xZEtPWHhEbUtZZzZtX1p2dktLOGlKVXUwQzBrVVB2SnBEclFGSUhONkZvMTdyMWhtSklVVzJkdk5CQjhPNFJETXk3ck9xYWNieUxveDFnZERHVGk1bXdYTXNQTXVnNDBENFE?oc=5",
-   29,
-   "12/23 04:47"
-  ],
   [
    "ASML shares fall 4.4% as Congress advances chip export controls - Crypto Briefing",
    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JQURraTg0eEIzeGpqY1hSYm0wVDhDMEpVcG5iTzcwdmswWlpVVGpwT3QzVW1SVXk0a1NOVjllX0Z1TTZXanh6eUsxNmpTTk9ZM0FjcThSLW1LdlpXNXBFOHh4amxCa21pd3BjNWxILWthWFo1Y3JIRA?oc=5",
@@ -209,6 +201,30 @@
    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRHliTEZoSzhrcjRPcG1tUGNQTFl3LWRaMWw4LWZSbndyZzV1UVlYMkVDV3pFMEJLckp3VEpIbGVwN25IRFl1dlE4amc4OEFNeVN2YnlVVjJTeWpFdnZjQnU3b0JuZzlkcktQaGlaS1ozalI2TjltZXNSbzV6dXA0MkVGdnZCempoZUZnd3pSNDh4aTV1WVF4azJjR3M5UTJhajNJcnVNTE9UQVdOX1J3d1U0c1Vpd1VvM1M0T0JXTGcwd1RNZ1NnUC1hMDQ?oc=5",
    8,
    "12/23 05:35"
+  ],
+  [
+   "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’ - Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmQwS2djVjJiTjg5OS1fNllGT1BaQmtINnA3UU1mQ0oxaVYwZWlSV0pZcEJrRzZTSHhIMXp0eHNJM1dsVndHdDBxMlI2Tzc3amZ3TlBPRUNybklxdEh3X0JkQ3gxTnR2SzdEa3MwVXMwX1lsalh2MENodG55c1lpVXV0VHdJTjVEOGhTNDRfbmlVT1BFcWRYbml1SFNjSjktYTVyWlBFZzJmdy1DbE1NUUw5VQ?oc=5",
+   19,
+   "12/23 05:41"
+  ],
+  [
+   "Nvidia’s credit downgrade tightens financing risks for neoclouds: analysis - Investing.com",
+   "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcnBKaC1LY2pPa1RMZ3JmQ3hmQUxwcWxLOGxzeUs1a2JXVGtuVHdyQ2x1ZWVTX05iaXgwNUgwczk0dDZYdmhKYUliY0F5bzdfQ0RlSXVzZVBVclAyT2RPUjlNVk9FRDJXS3FJd040VDQ4ZUxRSGprODc2bmV1bjVTOV9nbTJqd0tsRXI4U3plTS1pR3JvYjRFTTViSGo2M010SEtvbnlfSXZSNnFMRkpUcVctRGVDYUM3bG1VazMya1VLeHE4TVdDc3E3TFFHcFU?oc=5",
+   3,
+   "12/23 05:41"
+  ],
+  [
+   "続落、米半導体株指数の急落・原油高などで見切り売り＝NY金概況 - みんかぶ FX/為替",
+   "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB5UGdoZ3hUUFhaOVF6STV5b2dfYm1hYlkxd3NCNjZpcENJbWtGSU9idlFRbmlHeFJRelRSTlcyY3RvdmJtajJsVQ?oc=5",
+   6,
+   "12/23 05:41"
+  ],
+  [
+   "ASML Says U.S. Chip Bill Could Disrupt China Servicing as Stock Falls 5% - TradingView",
+   "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRGowR05mbTNfbDJ6cXVmTV9BN3ZNRHpQcnk0WG41MDhQdUs0UEJuc1RMcW5XNlNFTHc0Ti04V21ob2RDenRQLVlHR1htbWtjT2lPTlV2SjJWUDJoSmYyYTQ5QzU0V0xHOEZHam5IbVRDTGVtWjc3djZjLVNnMUZLSFoyYzQxaWVoX19TaGhMYUtyYkY0SGJLQ21jcXNtNUdlYVRRNm1ZTmlscFNZajNBWTA5cHpsUXluMG9MT2JodGRLNkNLR0ZHeHFR?oc=5",
+   28,
+   "12/23 05:41"
   ]
  ],
  "avg_fh": null,
