@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T07:53+09:00",
+ "at": "2026-12-23T07:56+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -242,6 +242,10 @@
   ],
   [
    "news",
+   "usindexesfallamidselloffinchip"
+  ],
+  [
+   "news",
    "nvidiascreditratingdowngradedb"
   ],
   [
@@ -318,12 +322,6 @@
   ]
  ],
  "night": [
-  [
-   "ナスダック株価指数下落 半導体規制やエヌビディア格下げで - NHKニュース",
-   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zd0hqSjFuSXMybjRkdUhqN0ZZdHpjZnhMampCTGs1d0kyYko1dTU1ZHZEV1RKTkNKeTBGNjhpYURXM0NWa1duWjR3QjlfLWdMbTRsYWZKV3J0Z1o5WWZz?oc=5",
-   1,
-   "12/23 07:03"
-  ],
   [
    "Nvidia credit rating downgraded to AA- amid export control probe - 재경일보",
    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFa1hiRC1BQzRKeGx2aFh3cDJfVjFITHUyQWhoTldVQ3BsUldQbGdqT2EwV3FDR1lFLW9kd0x6dFozYzdESmZqYjFjWkYySUljaVRUejRGWTBiM0FqMDc0am5B?oc=5",
@@ -437,6 +435,12 @@
    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVjg0Mzh4VDRNSGZxYm1CdWNHUXVTNTZ2dWllRk9Pcmh3bF9EWkh0cnpGNGJiamN4STdicFhZbWVRNlh3QXB5R2wwYXh6VjNDSEpoRVBDdk83YnZDQVVQN1hQVWliMlZOTHpEMlNJY3lpN2hKMnpjVWl5X3ZhNzlhVVBzUFpFb1NmVlQzLXZWT3dCVXUxTkU4STBhUE5xUk51ZzI2aXdGRE8?oc=5",
    20,
    "12/23 07:53"
+  ],
+  [
+   "US indexes fall amid sell-off in chipmaker shares — Anadolu - UA.NEWS",
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbm9SNHpTOU5ndVNXNGJLdlJTanl0UThOZ1lPUmVQWU15STNMaFAxdmpHdmVKalFvSW1DZmJyS0VzRHNaZnV5UVVfUDBlRUlNQmZHUWJoaVRBMU5zZjQ4a25GR0ZrcnBSSlVTdHEzaENNbmZBT3paMV9aaU96bGx2VnA3RjhCYlA0T3Y2VlY2ODdDY3BpbXBjQWp2UEV2Znh6eGowcg?oc=5",
+   2,
+   "12/23 07:56"
   ]
  ],
  "avg_fh": null,
