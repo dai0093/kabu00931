@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T12:10+09:00",
+ "at": "2026-12-22T12:39+09:00",
  "date": "2026-12-22",
  "alerts": [
   {
@@ -92,15 +92,24 @@
  "keys": [
   [
    "news",
-   "housepassesbilltocurbaichipsmu"
+   "top1investorssnapupsamsungelec"
   ],
   [
    "news",
-   "asiantechstocksslumpasuspasses"
+   "nikkei225edgesupto61554astokyo"
   ],
   [
    "news",
-   "micronsphoneandpcunitgrewjust3"
+   "houseapprovesbilltocrackdownon"
+  ],
+  [
+   "news",
+   "ukweighsaitaxasipprwarnsof110b"
+  ],
+  [
+   "newspush",
+   "2026-12-22",
+   1797894234.3818202
   ],
   [
    "newspush",
@@ -109,16 +118,11 @@
   ],
   [
    "news",
-   "アンソロピック株がナスダック100採用初日に7超急落データセ"
-  ],
-  [
-   "newspush",
-   "2026-12-22",
-   1797894234.3818202
+   "congressrushestotightenaiexpor"
   ],
   [
    "news",
-   "uscongresspassesbilltotightena"
+   "日経平均が反落半導体関連株に売り先行tradersunion"
   ],
   [
    "news",
@@ -126,11 +130,15 @@
   ],
   [
    "news",
-   "top1investorssnapupsamsungelec"
+   "houseunanimouslypasseschipexpo"
   ],
   [
    "news",
-   "congressrushestotightenaiexpor"
+   "samsungskhynixsharesfallasusho"
+  ],
+  [
+   "news",
+   "housepassesbilltocurbaichipsmu"
   ],
   [
    "newspush",
@@ -139,27 +147,11 @@
   ],
   [
    "news",
-   "congressnearsfinalvoteonaichip"
+   "tomleesayswallstreetsbuyerstri"
   ],
   [
    "news",
-   "samsungskhynixsharesfallasusho"
-  ],
-  [
-   "news",
-   "ukweighsaitaxasipprwarnsof110b"
-  ],
-  [
-   "news",
-   "nikkei225edgesupto61554astokyo"
-  ],
-  [
-   "news",
-   "uscongressvotes3310totrackaich"
-  ],
-  [
-   "news",
-   "housesendscrackdownonaichipsmu"
+   "uscongressapprovesbilltocrackd"
   ],
   [
    "news",
@@ -167,7 +159,43 @@
   ],
   [
    "news",
-   "whatdoestheaichipsmugglingbill"
+   "commentaryコラム2026年金融市場を振り返る5つの"
+  ],
+  [
+   "news",
+   "uscongresspassesbilltotightena"
+  ],
+  [
+   "news",
+   "housesendscrackdownonaichipsmu"
+  ],
+  [
+   "news",
+   "usmarketstodaywhydidanthropics"
+  ],
+  [
+   "news",
+   "samsungq4operatingprofitforeca"
+  ],
+  [
+   "news",
+   "micronsphoneandpcunitgrewjust3"
+  ],
+  [
+   "news",
+   "usmovestoblockaichipsmugglingt"
+  ],
+  [
+   "news",
+   "nvidiawantstorentoutaigpusfor5"
+  ],
+  [
+   "news",
+   "congressnearsfinalvoteonaichip"
+  ],
+  [
+   "news",
+   "アンソロピック株がナスダック100採用初日に7超急落データセ"
   ],
   [
    "newspush",
@@ -176,47 +204,7 @@
   ],
   [
    "news",
-   "houseapprovesbilltocrackdownon"
-  ],
-  [
-   "news",
-   "usmovestoblockaichipsmugglingt"
-  ],
-  [
-   "news",
-   "ussenatebacksaichiptrackingrul"
-  ],
-  [
-   "news",
-   "tomleesayswallstreetsbuyerstri"
-  ],
-  [
-   "news",
-   "usmarketstodaywhydidanthropics"
-  ],
-  [
-   "news",
-   "uscongressapprovesbilltocrackd"
-  ],
-  [
-   "news",
-   "houseunanimouslypasseschipexpo"
-  ],
-  [
-   "news",
-   "commentaryコラム2026年金融市場を振り返る5つの"
-  ],
-  [
-   "news",
-   "nvidiawantstorentoutaigpusfor5"
-  ],
-  [
-   "news",
    "寄前成行注文売り越しランキングキオクシアｓｂｇ日経レバ083"
-  ],
-  [
-   "news",
-   "japansouthkoreastocksopenlower"
   ],
   [
    "news",
@@ -224,11 +212,23 @@
   ],
   [
    "news",
-   "samsungq4operatingprofitforeca"
+   "japansouthkoreastocksopenlower"
   ],
   [
    "news",
-   "日経平均が反落半導体関連株に売り先行tradersunion"
+   "ussenatebacksaichiptrackingrul"
+  ],
+  [
+   "news",
+   "asiantechstocksslumpasuspasses"
+  ],
+  [
+   "news",
+   "whatdoestheaichipsmugglingbill"
+  ],
+  [
+   "news",
+   "uscongressvotes3310totrackaich"
   ]
  ],
  "night": [],
