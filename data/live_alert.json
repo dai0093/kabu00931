@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T07:09+09:00",
+ "at": "2026-12-23T07:12+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -54,6 +54,10 @@
   ],
   [
    "news",
+   "asianstockssettofallasuschipcu"
+  ],
+  [
+   "news",
    "米国株式市場5営業日ぶり反落半導体輸出規制とエヌビディア格下"
   ],
   [
@@ -99,6 +103,10 @@
   [
    "news",
    "続落米半導体株指数の急落原油高などで見切り売りny金概況みん"
+  ],
+  [
+   "news",
+   "icymispcutsnvidiascreditrating"
   ],
   [
    "news",
@@ -251,18 +259,6 @@
  ],
  "night": [
   [
-   "Nvidia Export Curbs Put These US AI Infrastructure Stocks In Focus - Simply Wall St",
-   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdktGZ054UUtEN2xmLUxMNEl6ZXpOa1lsLThXQjVUcDlubUF1cVJ0c3pGNUZESmJvcXFNa0Q2WndJUVR0WEJnMzJjY2JuLVhTM1hzYnRCV2RtNzQ4Zm5TOWFfN0JMNkdrOTJTM1R2WmpnYVpPakpZbFYtN296c3Q0dWEyUEJwNjBWQ3BSc1ZEOU1NWk5DT3NNM2tUa3BXU0dVZ1RtQnJid1FwejlJWk9WcDU0bkJ0UzZEZE9mOF9qV1l2QjROQU5kQzdOYzNpRDNEbkJN0gHYAUFVX3lxTE9JSV9uU3ZtNmdMbHcxYlN1TG1QT1NoVFkydnRMdjNpMFJoZmdJcVZsejJmOXEtZ0szMW14WVFtNGhpOGJpZnVDYzlLWjBjall3UlQybWtjWVY4WHk0eUpwdE03bnZwR2pBY3IxZE1JQ2xEelZPdTY3T0hxclVweTZWUHJFRUNONThHbVpBdnhqSFIzclJYN1JkWkRZeGxMbmRQYjBfQUxLQ3d6Nk1WV3ZyUnhnd2ZUVXplRERQUE9WcGgtelRZaFJyQThCLXVYZXNLR0hzNFJqaA?oc=5",
-   16,
-   "12/23 06:28"
-  ],
-  [
-   "U.S. Stocks Fall as Coherent Drops 12.9% and Nvidia Slides 4.64% - www.tokenpost.com",
-   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55UVMtU2dfTFJ4VjR1LU4tU1ZEY2xtTERuckpheHBwNFJRWkxHc2tXQ2ROUFJWLUxtLUMxUTAtUEFCdDVEcEpuVlUydVA2ZGN3WjZGaUxkSVBOdw?oc=5",
-   14,
-   "12/23 06:31"
-  ],
-  [
    "米国株式市場＝5営業日ぶり反落、半導体輸出規制とエヌビディア格下げで - Reuters",
    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbURFLTVNTnZIdC1wdFUyV3F2QnhxQ0M5YlpUY0RkZ0ZmQXlvR3lqQm9tUm5tUUQ3aEtHaTFmMnFkT09CUzNWZFNQZVhqRFRCRE4tbThxMFpvd0YwcFFuRFlLMnBUREUxbFRNZUVxUkJBcmxLbVZxM0JkZUMyVFBOZURxSHBCNHVWUjFrUi1wTEE?oc=5",
    3,
@@ -369,6 +365,18 @@
    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CRzI5amlBSVNNV3NwQ3NkUWc2aUNmLXJNa09wdTNIWV9kTjhETEh2SkNjNTZFVjJYOEdaUnVFSE9LNGpNVW8tSWgyelFCSm1CMW9OXzAxRlVDcVl3MFdPWGdR?oc=5",
    19,
    "12/23 07:06"
+  ],
+  [
+   "ICYMI: S&P cuts Nvidia's credit rating, why it matters for $118 billion of AI guarantees - investingLive",
+   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSTVsb3BLS19SOTNhdXdKRDBpUGNFYk52bUthN0lsZXJCRWRjdkdWX0dad3NZRlVMbG1ZOUdGcUhSMUN2V2Q3aTVJMEhHZzd6RFJXSl9nOFFUQ1dJbnF3ZzRjTkprU3JhX2RTbThtM09aYV9tZlM3Q2ZQX3lKNlVWMWVTZXB3Zm1zX2x1YlBqaVhsSjJwUktyQ3NEZ2JFR3huRWZJTElGX1c4bGtZVXpveEplUjJUTTZMdHZr?oc=5",
+   22,
+   "12/23 07:12"
+  ],
+  [
+   "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap - Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+   7,
+   "12/23 07:12"
   ]
  ],
  "avg_fh": null,
