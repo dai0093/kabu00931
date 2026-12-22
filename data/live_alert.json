@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T06:19+09:00",
+ "at": "2026-12-23T06:22+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -82,6 +82,10 @@
   ],
   [
    "news",
+   "米半導体株指数5安輸出規制で中国報復警戒nvidia格下げも"
+  ],
+  [
+   "news",
    "米spがnvidia格下げ内部統制に不備目標株価下げも相次ぐ"
   ],
   [
@@ -154,12 +158,6 @@
   ]
  ],
  "night": [
-  [
-   "Bloom Energy Falls 3%, Vertiv Down 7% as Chip Export Curbs Hit AI Infrastructure Stocks - TIKR.com",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR09RNFRkZEtwU2EwbGpra20zcjZmYmZmNk5HckF0eF9BTnF4WTljQ2tIUURFcjgtdGM0cGZpZkNpMFdUOWNVMVVuMkpqR0c5Q1hDNWhMOTl6U0JsMXduUUdyY01Dckl1dnlxWkpUUEw1ekZsWnZlOE1iOWZFa0IxQlJKcU1pcVNiLUZ3dnh4LXZ5Z2NlaVRBTG5KTk8zYVQ5WFFWcVhwYmZheFNGOUlqTQ?oc=5",
-   4,
-   "12/23 05:22"
-  ],
   [
    "US Stocks Fall as China Chip Export Rules Threaten Tech Rally - cwibc.co.id",
    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kTXJNcy1GQmJLb09RQzFkd3hzRnRoMWIybWg5dXZNN0RlVmV3bnRDZ0I1R0d2cjBmR0ZVSGk3dDNmcnltdk9wMm1rdXRRemhHVHdwQkxGZmZfNmlHTFA5NU5XemRfSFU?oc=5",
@@ -273,6 +271,12 @@
    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV1U2cVhXTXVXNExKeG80aWxseHFRUzZ3ZFAxZVBuVnB0bWEyYmpjdngyOGFzN0M3aEZMcWhYaDJ6aDVxRHNKUXJSQzVWckQzMWg2VEJYblFnbDFqemJzZngyQlpLME0ydUFrekh0UzBBbUl3ekU5c2gycFVkMHhjUHRubzNHaktzMWhKbFU5NUljbEQxTXN0QmJxdHRBXzdZVE5ua0lHbUpnMXJ3VEMzQ3l3?oc=5",
    7,
    "12/23 06:19"
+  ],
+  [
+   "米半導体株指数5%安、輸出規制で中国報復警戒 NVIDIA格下げも響く - 日本経済新聞",
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vTUZHSHpXeGxnTVFndzlNS1FGajVIN3N3VXNjVVl5d1RfbFBSMWVJS0ZsY3lSLUpGdDRhdmNyWS1IZlQ4TWlzMDRGMFM1Ym9lNVVGbHNmNzlHdDlPVzh2SC1aYnc1ME02Q3lMWQ?oc=5",
+   1,
+   "12/23 06:22"
   ]
  ],
  "avg_fh": null,
