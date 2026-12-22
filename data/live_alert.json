@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T06:06+09:00",
+ "at": "2026-12-23T06:09+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -94,6 +94,10 @@
   ],
   [
    "news",
+   "newyorkstocksfallonuscurbsonch"
+  ],
+  [
+   "news",
    "retailpricesforthegeforcertx50"
   ],
   [
@@ -134,12 +138,6 @@
   ]
  ],
  "night": [
-  [
-   "SpaceX Shares Fall as AI Spending Concerns Grow - cwibc.co.id",
-   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50UDhPTWlRX3VpLV9QUzYtMVZ1QnBJWnZsNWxuZmlpQ2VtVlh4aDUxdjFGOXY4WXB1UVZqZWowbGFEX2NLTG1SOExnMXlCb2Z2c2tCVVVpWkl3eFhPbE1BS0RKOEpEc0ZL?oc=5",
-   6,
-   "12/23 05:12"
-  ],
   [
    "Nvidia (NASDAQ:NVDA) Credit Rating Cut to AA- by S&P Over Export Control Risks - kalkine.ca",
    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZFBhYmdCbUphZFhLd0dXb2NMcmNJR2M0dGNFTWp2empwcGF2dzhuTjNFVDJRZWVEVVdaXzl4YWs3NnBPU0FpNVVXV0JiaTJSZXVodHV0a29XTUN2bnFaS3dXMXpLNHU4a3hSLU1qbjNKSUhySm1CY1FlX01SWi1yM2xmR21lelYyRWtfZVpFU0RyUXE0eTRoN2FJeEg0R21pN3IzbmlwWkJRdFdRbjdR?oc=5",
@@ -253,6 +251,12 @@
    "https://news.google.com/rss/articles/CBMibkFVX3lxTE04NnQxZ05wdFlicllxMkE0Z283Z09iSFE4dHptSmV2ZmJfWkViMTAyZWFLV2xuWjNnT1k4UzhiLWhDeEZtVHozZm93Q1hnVmlHWVdrMC1FVzZzc2lFNHVoeVlkYnNwQUt0V3dScUJB?oc=5",
    9,
    "12/23 06:06"
+  ],
+  [
+   "New York Stocks Fall on US Curbs on China Chip Exports; Nasdaq Drops 1.08% - bloomingbit",
+   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CYUI5OFZiR2RXMXJFbldKMzJDRW45d1NfU0lVbXpteFBQWl80YXBpVmFNVk01SHJpYWFpY0FSMnluMnlaSWwyUFhyOXFLcnctUjlhaQ?oc=5",
+   5,
+   "12/23 06:09"
   ]
  ],
  "avg_fh": null,
