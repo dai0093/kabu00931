@@ -1,9 +1,13 @@
 {
- "at": "2026-12-23T05:28+09:00",
+ "at": "2026-12-23T05:31+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "nvidiascreditratingdowngradedb"
+  ],
   [
    "news",
    "coreweavestockfallsover4asinde"
@@ -82,12 +86,6 @@
   ]
  ],
  "night": [
-  [
-   "China warns of countermeasures if US proceeds with AI export controls passed by Congress - Newsday",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdzVETjFPeGxENnF5RUp0OXJrWTNmZzhPNkg0TEp2cVBaWV9ITFZmT2Q4elN3SGhhRURnRzlxallDRnFUcFplY0J6Rzc5Q1lZeUNvVjZBOVZ6ZlkxZkd1ZG96aFJkSi0tT3psMkMyZHczcDVheFNLOTJLMGNjQ0VCT0Z4RXRjNDA?oc=5",
-   2,
-   "12/22 18:20"
-  ],
   [
    "Retail prices for the GeForce RTX 5090 have begun to drop from $9000 to below $7000 amid the crisis at NVIDIA. - GameGPU",
    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONHV1bWVNMTBWeFBZSzNucFVkdm5QQlFFX3o3eXZoLWhGbDkwd0dkclNVNUotR3FjTTN4RkR6dW1FZENQOEE0RHFSU0tROC1xdDRSWUFxdkJtWWg1RC1HbWJIVHd4VmZZeDdvb0xwR0pneUpyMHNhVU5rek0ya2p6blg5VDVXYTdnSGw0eDJ4MWF2WnF6QTZBaHF2WmtpQ3pYMnRPQnlidUp3MGdrbFYyU3FmLTdoS2tmU3B5N010ckhNeHpYOEJpeF9McXdGczdXWm5DZHNQeExRYVZuYUNJRmZQVFRIZw?oc=5",
@@ -201,6 +199,12 @@
    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kTXJNcy1GQmJLb09RQzFkd3hzRnRoMWIybWg5dXZNN0RlVmV3bnRDZ0I1R0d2cjBmR0ZVSGk3dDNmcnltdk9wMm1rdXRRemhHVHdwQkxGZmZfNmlHTFA5NU5XemRfSFU?oc=5",
    14,
    "12/23 05:28"
+  ],
+  [
+   "Nvidia's Credit Rating Downgraded by S&P Global Ratings Over Executive Oversight Deficiencies - marketscreener.com",
+   "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPekNkYW1Kc1cteldBUkZhbk5qalJtTHZHZ3k5U0tqNHM0X2JoVklMZzB6cFlKZXdjOXdwZGY5TU5Nejl2b1I1cDQzclhHd0g5aG9vSmI5dG4zU2VEN1ZobDlSM1FSRlNUUFBMN3UzSC15d2NOcTdBdVQ4QVAxQXJ2NnYxMlpUWXhkWWV0dElPZjJYS2gtR2JwQ0lsbzRCWG95OS1QcGZ5ejRBcml0WEVXUnVZWnhqSElMNnF1emU5OElhVkpxOTlCYkJiLXpXbURsTFBFWW8yd2RBeGE1aUhv?oc=5",
+   8,
+   "12/23 05:31"
   ]
  ],
  "avg_fh": null,
