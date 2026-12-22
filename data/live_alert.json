@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T17:14+09:00",
+ "at": "2026-12-22T17:17+09:00",
  "date": "2026-12-22",
  "alerts": [
   {
@@ -273,6 +273,10 @@
   ],
   [
    "news",
+   "asmlsharesfallaround3afterhous"
+  ],
+  [
+   "news",
    "2027centralbankstresstestinfla"
   ],
   [
@@ -368,6 +372,12 @@
    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlNWdtRjFraEZGMi10TjNwTnRSeXo1T2VMM0d3c2VNUEZvWDA2aTlfNWVnbzEyWVZTM1VSSExxZFM4Y0dLVk1LUUh0U0RQdHBSdVhPWEp6NTV1XzlRNjloa1I2YlNtdW8?oc=5",
    14,
    "12/22 17:14"
+  ],
+  [
+   "ASML shares fall around 3% after House passes bill tightening AI export controls - CNBC",
+   "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3Y2bTB3NE5BZ1FYOXpXRTZZZldSVkZfa1c3QWI1VGQ0bUhENnJNbW8xaTdmTENkSnAwQkRWOEhTS3hIMkxJNnhDeVFXeDd3bzBHQmlibUhjWG1jSWVhTXdHRnB0MkxFbl83VjA4NmdpUl9QZjBYOXBSdlZ2Q2VtN3JkeDPSAYoBQVVfeXFMTk9WQ2lCeU5fem9VOHRmZ25VNWk3M09oRDdQZ2pfaGNscUowUVR0SnB5Q2lsc0VjTm1oNElkMl85S0NVUVp3VDB0STMwV0picnpITnhScmNYM3N0a3hHMnJYNHdkTkZnNmhodnh5OWtHeUN4ZjVDV1I2NzdsS1JpeWIwZVdPZmVpQkJ3?oc=5",
+   28,
+   "12/22 17:17"
   ]
  ],
  "avg_fh": null,
