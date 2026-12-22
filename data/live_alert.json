@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T07:19+09:00",
+ "at": "2026-12-23T07:22+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -158,6 +158,10 @@
   ],
   [
    "news",
+   "usstockscloseloweraschipmakers"
+  ],
+  [
+   "news",
    "nvidiascreditratinggetsdowngra"
   ],
   [
@@ -262,12 +266,6 @@
   ]
  ],
  "night": [
-  [
-   "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working - TIKR.com",
-   "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQ0hHYjZoendRZ1ZmNnZnYTJZaEF2RUttTUFPRHdiRmhqR0RrU0VsRWpwNHp6MWhSY0daRWFXMWFZdFRBaUFJNkdKbkt0RkV5ZXpuczRTM3ZFRkpsUVFaaldwaDIyUS1aVVhlRFRQN1V0SVZ3amNNdDFidExfTXdGODJDdkhlZUdMQmpQbWExbzMwN2Y1WlhxVVFZWGVSMmxwbTlTbWhWU0xqaE1MMjg4MzJZNHdQbjNoSkVlUlFEWDVOOUVYS0V5OVdURzJ3YTE3N2NySmRPczAyeVk5SGMxMlI1bDRWTTkxNmJOYzllY1J5dVZpTWhwT0xDdHdTY1gwWDFMR2s1VQ?oc=5",
-   2,
-   "12/23 06:34"
-  ],
   [
    "S&P 500 falls 0.4% as chip stocks slide and Anthropic drops 7% - MLQ.ai",
    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYzg5VFBFb29vd0pzb0xfdHljUDhHVmN0eUlkSEhxbzN0OFZCdjNPY1JpYmZtLXZVdm9IVVBycWdvdFk0QXF1WXQ5SVRSektkeE5WdWRxalNwaDMtOW94UjhWbVNNYmlpel9meVBtWmJIczZHNHhSMkJnNzltNUdwWUJvdUJldw?oc=5",
@@ -381,6 +379,12 @@
    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tbWo0T2hFTGppWEF5MmJRUVVSU2o4U2ZWbE1CN2hBOG41SmRDakpTaFhCa0VlNzRrS0pIcms0MzRNQnlLZEdiLTAyM0VFS01leVpNNzlMUElwcG5NNktaOTFIRGRUTkJheXFFS1RFOFZ1MTRtRGlGOENCaw?oc=5",
    5,
    "12/23 07:19"
+  ],
+  [
+   "US stocks close lower as chipmakers tumble over export restrictions - Anadolu Ajansı",
+   "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWYtR2FUSzEyRDVQeFl2cmV0U2RrVTlPTFRaSTZ5RTRLZWtoMl9BbmxPdkNuc1gtTUV2blhVZlFqbms2aG1pSWk4TGdQUzVTbFRqOW00WE42bkpOSTVsMlVYQmN4dEQ0bWxTMVc3bFdFNTBaTU5vMkRlRW1zNHhES21rZ3pJZHBvR2xVdnZWMk9FY19rSHZkWEZiZDRqMW1RRkJCbVZGaw?oc=5",
+   0,
+   "12/23 07:22"
   ]
  ],
  "avg_fh": null,
