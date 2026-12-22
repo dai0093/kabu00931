@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T05:50+09:00",
+ "at": "2026-12-23T05:53+09:00",
  "date": "2026-12-23",
  "alerts": [],
  "stocks": [],
@@ -23,6 +23,10 @@
   [
    "news",
    "spglobaldowngradesnvidiascredi"
+  ],
+  [
+   "news",
+   "idontwanttolookatstocksondaysh"
   ],
   [
    "news",
@@ -118,12 +122,6 @@
   ]
  ],
  "night": [
-  [
-   "S&P Global Downgrades Nvidia’s Credit Rating by One Notch - Breitbart",
-   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPai02dFBZQ25WMlBXTWZLbXdZX0RPeDNJVXZIaVIwR2tYTE93YVZWUXd1bEpkTGU4OU1sMW5nMG82elZ3VzlmZlgxN05vbl9YejBHRmcwbmtMQk82c3FYRnpUM2Rab095RHRlMHY5d3FScm85a3VOWmRkcE5qVkUtc2t5LVBoUXhmakw2em5hZ2ZsXzBJS3QtVGZ0QzN6cW8?oc=5",
-   2,
-   "12/23 04:57"
-  ],
   [
    "KLA Stock Is 51% Below Its June 30 Close. Time to Buy Before Trump Decides on the Chip Bill? - 24/7 Wall St.",
    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVW9ESnQ1bFlmUHJSTFM3WGxfbkViSnMyc1N4ZklIY1l0OElZRzZ2eW4zUW8zNnZySVV1aVV6VEhOQWt6cXhmTHc1YTFoeDV4WHdnSFQzbUU0ZDIyWTBBTnRzbzJQV2hnSlduTXFxZXQ4QTJLZzdfa2czT0QySUdzRVVGdWlxSmtFcTJCbWZBZVFmamVJYnpfWkVpUVNQUTc4MVVWUUZ3MHl1Q3dURlFOWGQ5czc3SmtmV2piSkl5TW1vSHliUkdpQURJRUNRdw?oc=5",
@@ -237,6 +235,12 @@
    "https://news.google.com/rss/articles/CBMiggJBVV95cUxQQWI1bzJuTVhEZjVTb2FiS2tJQTlGZXNwNHJTVldsTTJlTW1OQkRCc0E2bTRoaFBLQ2hTckxvamp2M1o4WW5IcEw0RmxtNnNvOFdOb0k2a190eE9HdG9ucmM2R21JWEctSzdmUU54eXhNX1hBcHhfWUZuOU91eXhhLUtFN2J3RzNWRVNCZDhwN0lZRTIyblpwd0ZKYkZBamEzTTNYaDE0QlNjUzhzSkVUZmd4dUczS3htRXd2S19SbnhGV3JqejhDUm9XQk5USlMzd2xUSW5GelFGVVVUQjVjblJYN2Njam1Jekc3UF9nY0V5LTVVbHRTOWVSV1hNV2FlRWc?oc=5",
    20,
    "12/23 05:50"
+  ],
+  [
+   "“I Don’t Want to Look at Stocks on Days Hynix Falls”...Why Even Samsung Electronics Shareholders Feel Deflated - 매일경제",
+   "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43M3R1YnQ5cE5aZFR5eWNwby1jbkNvMkZITXhEWWdiZmVzdm14T1JzYTVKZGhYVmRzZ0tzS2NOOEx0S1B5eDQ3UkxZZ3BIbHM?oc=5",
+   7,
+   "12/23 05:53"
   ]
  ],
  "avg_fh": null,
