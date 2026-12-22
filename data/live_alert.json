@@ -1,7 +1,22 @@
 {
- "at": "2026-12-23T07:56+09:00",
+ "at": "2026-12-23T08:00+09:00",
  "date": "2026-12-23",
- "alerts": [],
+ "alerts": [
+  {
+   "d": "2026-12-23",
+   "t": "08:00",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/22 15:33 China Pushes Back Against U.S. Export Control Bill, Warns of Retaliation as Semiconductor and AI Tensions Flare Again - finance.biggo.com\n・12/22 15:52 AI半導体規制法案が可決、台湾株は1日で853ポイント急落 3万9,000ポイント台は一時的に消失 - BigGo ファイナンス\n・12/22 15:56 China slams US chip export control bill for recklessly ere",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "08:00",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・S&P downgrades Nvidia credit rating over Jensen Huang scandal - South China Morning Post（17分前）\n・NY市場概況－ダウ 18.60ドル安 対中輸出規制懸念で半導体株が急落(トレーダーズ・ウェブ) - Yahoo!ファイナンス（3分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  }
+ ],
  "stocks": [],
  "keys": [
   [
@@ -9,8 +24,17 @@
    "nvidiachipsfoundiniraniandrone"
   ],
   [
+   "newspush",
+   "2026-12-23",
+   1797980402.0950413
+  ],
+  [
    "news",
    "sp500falls04aschipstocksslidea"
+  ],
+  [
+   "news",
+   "ny市場概況ダウ1860ドル安対中輸出規制懸念で半導体株が急"
   ],
   [
    "news",
@@ -306,6 +330,10 @@
   ],
   [
    "news",
+   "spdowngradesnvidiacreditrating"
+  ],
+  [
+   "news",
    "spdowngradesnvidiascreditratin"
   ],
   [
@@ -321,128 +349,7 @@
    "spacexsharesfallasaispendingra"
   ]
  ],
- "night": [
-  [
-   "Nvidia credit rating downgraded to AA- amid export control probe - 재경일보",
-   "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFa1hiRC1BQzRKeGx2aFh3cDJfVjFITHUyQWhoTldVQ3BsUldQbGdqT2EwV3FDR1lFLW9kd0x6dFozYzdESmZqYjFjWkYySUljaVRUejRGWTBiM0FqMDc0am5B?oc=5",
-   11,
-   "12/23 07:06"
-  ],
-  [
-   "Nvidia Shares Fall 4.6% After S&P Downgrade and Passage of Export-Control Bill - 재경일보",
-   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CRzI5amlBSVNNV3NwQ3NkUWc2aUNmLXJNa09wdTNIWV9kTjhETEh2SkNjNTZFVjJYOEdaUnVFSE9LNGpNVW8tSWgyelFCSm1CMW9OXzAxRlVDcVl3MFdPWGdR?oc=5",
-   19,
-   "12/23 07:06"
-  ],
-  [
-   "ICYMI: S&P cuts Nvidia's credit rating, why it matters for $118 billion of AI guarantees - investingLive",
-   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSTVsb3BLS19SOTNhdXdKRDBpUGNFYk52bUthN0lsZXJCRWRjdkdWX0dad3NZRlVMbG1ZOUdGcUhSMUN2V2Q3aTVJMEhHZzd6RFJXSl9nOFFUQ1dJbnF3ZzRjTkprU3JhX2RTbThtM09aYV9tZlM3Q2ZQX3lKNlVWMWVTZXB3Zm1zX2x1YlBqaVhsSjJwUktyQ3NEZ2JFR3huRWZJTElGX1c4bGtZVXpveEplUjJUTTZMdHZr?oc=5",
-   22,
-   "12/23 07:12"
-  ],
-  [
-   "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap - Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
-   7,
-   "12/23 07:12"
-  ],
-  [
-   "Anthropic shares fall ~7% amid push for tighter US AI chip export limits - Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tbWo0T2hFTGppWEF5MmJRUVVSU2o4U2ZWbE1CN2hBOG41SmRDakpTaFhCa0VlNzRrS0pIcms0MzRNQnlLZEdiLTAyM0VFS01leVpNNzlMUElwcG5NNktaOTFIRGRUTkJheXFFS1RFOFZ1MTRtRGlGOENCaw?oc=5",
-   5,
-   "12/23 07:19"
-  ],
-  [
-   "US stocks close lower as chipmakers tumble over export restrictions - Anadolu Ajansı",
-   "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWYtR2FUSzEyRDVQeFl2cmV0U2RrVTlPTFRaSTZ5RTRLZWtoMl9BbmxPdkNuc1gtTUV2blhVZlFqbms2aG1pSWk4TGdQUzVTbFRqOW00WE42bkpOSTVsMlVYQmN4dEQ0bWxTMVc3bFdFNTBaTU5vMkRlRW1zNHhES21rZ3pJZHBvR2xVdnZWMk9FY19rSHZkWEZiZDRqMW1RRkJCbVZGaw?oc=5",
-   0,
-   "12/23 07:22"
-  ],
-  [
-   "S&P Global reportedly downgrades Nvidia's credit rating, triggering steep chip stock selloff - CEO Economy",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRldPRmJEQUdidXhGV2Y1VllkOFBGM2ZSM2hNNTBGdVpqYk5GM0dHampGMkQwSXdyeHBCNnJRUEFmWGVLMFR2TGxBM2VsaWwtZUFJU2FKSVlsVXc4R3R5N3lzTWVXREQ2NTk3RzVOa1VmUzk5cnFwcUpLSjNhR3AxRlBxYzVCek1hZFNGb0ZOc3pvZ0ctZ01wSnpJYjRRTXJ3R0lV?oc=5",
-   19,
-   "12/23 07:25"
-  ],
-  [
-   "GPU rental forward prices fall, including Nvidia B300s: Jefferies report - Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTDdEdTV3NmFGVVNyTkhSWjNJV19FUDFDYUhVaW92d2lLckZnRlJmWkZZMzhEb2tPR2NNMzVWeXUyQ1pDRHdQdHhXalYzc3NXQTJQZmlfZVpFRmk2YlJMdDVVaXdBUmVzNWNXcGI1THdwaUpKMVllSGFDZDZQZGJBQWJjeVNFa2piNm4zS1g0bmdCbXZPX2lSQmFVZEpKODA?oc=5",
-   3,
-   "12/23 07:28"
-  ],
-  [
-   "Nvidia Credit Rating Downgraded Over Jensen Huang Scandal - 조선일보",
-   "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdEo5VHQwSlprYmJyekZjSnNWSjByay02bXZwcW1IZVh4djVvcVdaMXdvMGc5aHI5LS1GbUtjTDByZU5xQnJFN1ZFTDRVc2tjVmdhOEtZTmRNWktPcEVtdkktYW1aUGFRR1hNdVRpcXdYSmRrdFMwUzhNZTlsUGZ1cjI3NjhSbTF6UmViVktn?oc=5",
-   1,
-   "12/23 07:31"
-  ],
-  [
-   "Anthropic PBC (NASDAQ:ANT) Stock Falls 7.2% - Should You Sell? - MarketBeat",
-   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcm8zVzRmMFJudW8yQWVCWkp1d2ZuclRFT2d5bUxTakw3c1FTbzB5d2M1ZTZ4SFlsY3lYMTRiR1ptN3FJTkdsa0Rhb3NEVldBSjU2WENBdGEwc19qVlRLdG5aNFhkNEkwdFJfRTM5R1E2NENBNkdVU2xXS0YwOU9jTHhsd3NoWlBZWUxaLW90dUlaTGlTUFNiQTg5T0VNRzM4eGdpY0NmcGN4OTBGbVRnaW9XZ3BGdw?oc=5",
-   0,
-   "12/23 07:31"
-  ],
-  [
-   "S&P Cuts Nvidia Credit Rating, Warns of Further Downgrade - Seoul Economic Daily",
-   "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV3Yxb2EwbzY5dmNOSUE4Z0tZb25fNExNMFpvWmpDVWxaNXdfUHpBdHlZQWtvV2llNkdHbzVUdmxoSEpUUEYxWW9KQVR5Wkpvcmx5bnhGUUFMbVFDTjlYa3ZUY1dfUVVNcDBsVlVRbGlZR29CRTE1Z0dqVnUzdDZNS21sMnhPTUg4ZW5qa0VzX19hX1p0NkJ5cng4dw?oc=5",
-   21,
-   "12/23 07:34"
-  ],
-  [
-   "S&P cuts Nvidia credit rating to AA- amid governance and export concerns - BusinessLine",
-   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSkRraHprb3pBaDh4Q1lEekZ6RnFfbVdJNDQ0dzJheWlmM3FUWDVnZmgzSE1yWEJJVUI3UkhVME82RGFnSDdjV2lldUl1dkhuaVVqQ3J6cFAzR0ZIX0Z3V2NIQXA0bFJHUEpMS1Z5RFhSUDRDdTdaUWZNcTZYaXZ4dVhSLVpGYW1TQkhUcEdCUWpmTmloWkZTSk1IeEl4QTB3ajNPc2kyMGxwWUJwaGp6UERwZ3FNSWFrZ0pMYUktbF9jdlpkdWFjcEx3VFNQREppXzdR0gHaAUFVX3lxTE80QW04MUdaRVItRThqeUFIaUlKREhReVNBbVVmRkZseUdWbHNJR3hqWTBVNExtUXBCUnZRUFd1RU9KenFVcl9BYXUzTUs3TWx6bEM0NHVwTHNFNmltNXF4Ym9SZHJKVUtpS2VRUWM1eVo1akJ3ZjFXNVFuY2g1ek1EV3ZVT2laOHB2OGRSZXVGdDAzVERZS1dOOGRYYnJBV3FMY2YxeGVqb0p2dWpELWxjUGVqdVkxQlRPS01uWnVZT25INU9YRHhFN2dtYkp4SjVSYWR6Q0tFN2t3?oc=5",
-   8,
-   "12/23 07:34"
-  ],
-  [
-   "NY概況－ダウ 18.60ドル安 対中輸出規制懸念で半導体株が急落(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUk5RcnZFT1ZHQmhadUdKMFpMSmo2bHRvMnFfeC0tUTBja3NUVzRUVUV1bWc0bEJWV3BiRXNIVUdjVkRsU0hNSmVZbkpsYmozZERxNEV2RnFqanlYN0tUX0pMajVkRzVOaHV5QWdCZGItRXpZYWdZa3IyeFdHcVhoVy1TbFk5REk?oc=5",
-   3,
-   "12/23 07:34"
-  ],
-  [
-   "S&P cuts Nvidia’s credit rating to AA- with negative outlook, citing governance and export-control risks - Social News XYZ",
-   "https://news.google.com/rss/articles/CBMilgNBVV95cUxOMDRId25xaGVfMkdELWdfOFRUR09DLUNhUXl5MHRDczlLMGNtQ0dxTml0NUVjdVVHNE95WUlRSkVza0FjR0RQam1Dc0R2RGJHcHUtV3d4TnBUSDRFQnpmYW5tUTNUSWZSa1NvYmlNVXQ2YVp0cjd5aWZXV0pXS240cUVna0t3c3U2a1cyLVJrVnd3eU90YlFQTWJLWjVZVEtodGNFa2YweW9CVmJTa2hvS3NxQ3JIblNxRFQ5OGNZcVZMV3dsSjZaMTN3Sm1oREVuQ2dIZ1kzcU1zOUJSOEFyRXZqbFVLUndNanpFSlN2MHVKT0k1NVFIV1liTEJWSGVjYm5SUHRBV1dZTnRRZXlrU182Tm1ibHZEY2VsZHNGajJpZW5LLUhuRFp6SVFJWS15MDVtSTZHQWQxLXFuUTBYcGdvSEgtU2NkWnZaMEdqdzRjZDJ5N2dkRnV0WkpfZFZjZXBiQ1YzNXRYb0k2eU1QeXN0dmhzWFJQSDlwTjZTb0JtZ3pjaDNTbi1MTnFoeVg1VnlqRER30gGWA0FVX3lxTE4wNEh3bnFoZV8yR0QtZ184VFRHT0MtQ2FReXkwdENzOUswY21DR3FOaXQ1RWN1VUc0T3lZSVFKRXNrQWNHRFBqbUNzRHZEYkdwdS1Xd3hOcFRINEVCemZhbm1RM1RJZlJrU29iaU1VdDZhWnRyN3lpZldXSldLbjRxRWdrS3dzdTZrVzItUmtWd3d5T3RiUVBNYktaNVlUS2h0Y0VrZjB5b0JWYlNraG9Lc3FDckhuU3FEVDk4Y1lxVkxXd2xKNloxM3dKbWhERW5DZ0hnWTNxTXM5QlI4QXJFdmpsVUtSd01qekVKU3YwdUpPSTU1UUhXWWJMQlZIZWNiblJQdEFXV1lOdFFleWtTXzZObWJsdkRjZWxkc0ZqMmllbkstSG5EWnpJUUlZLXkwNW1JNkdBZDEtcW5RMFhwZ29ISC1TY2RadlowR2p3NGNkMnk3Z2RGdXRaSl9kVmNlcGJDVjM1dFhvSTZ5TVB5c3R2aHNYUlBIOXBONlNvQm1nemNoM1NuLUxOcWh5WDVWeWpERHc?oc=5",
-   7,
-   "12/23 07:44"
-  ],
-  [
-   "Earnings After the Bell: S&P 500 Drops 0.42% on Chip Curbs - JournalArta",
-   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVjg0Mzh4VDRNSGZxYm1CdWNHUXVTNTZ2dWllRk9Pcmh3bF9EWkh0cnpGNGJiamN4STdicFhZbWVRNlh3QXB5R2wwYXh6VjNDSEpoRVBDdk83YnZDQVVQN1hQVWliMlZOTHpEMlNJY3lpN2hKMnpjVWl5X3ZhNzlhVVBzUFpFb1NmVlQzLXZWT3dCVXUxTkU4STBhUE5xUk51ZzI2aXdGRE8?oc=5",
-   10,
-   "12/23 07:44"
-  ],
-  [
-   "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits - Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTWhqV0xNVjBXTXhNazkzVWZwNHZ3aU5FLTVUQmtsaTRDSUIxeDhvSlFOY0ZJMmdHLW54U3BVRFNWWmIwQmg3Ylp1YThfOG1PY2RUeHo5V2p1bXZQRWY5TFUwQmRFVXpNRXdkNTFtSEFCVEluRC1LT2dQUDFPWGljZ2M2RzhuM2JNeVp3N1V4YlJIRzJn?oc=5",
-   19,
-   "12/23 07:47"
-  ],
-  [
-   "米国の半導体輸出管理法案が可決、ナスダックは271ポイント下落、フィラデルフィア半導体指数は4.57%急落 - BigGo ファイナンス",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9idEFSS01ZeHBPRmNtbGYzMEtJUlE0NUJYS0lYdk5OVDFiT0IxU3lOVTlJLWR2djdWN0JUNEk4ajQ2MjIyck1YYkVMMDVNU1AtT09SX21tVWd1R1hVNFpQUURUd2xoMURETndMdGlzcG5WTDU1?oc=5",
-   12,
-   "12/23 07:47"
-  ],
-  [
-   "U.S. Chip Export Control Bill Passes; Nasdaq Plunges 271 Points, Philadelphia Semiconductor Index Craters 4.57% - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0TDFGc3JvdExSU3RsYVJ4cURNbF8wd2VMMDA3MkJFNFVXcUxpSTRyOFc4WEVZcThVcEhfRGstWFRTel9sbkU3ME5yWWptSUtuY1YzeVRlRFQycndVd3RRUEVCZVhCTmJnQmdxRDNzNjJ5NXZDZ1E?oc=5",
-   15,
-   "12/23 07:50"
-  ],
-  [
-   "S&P 500 Falls 0.42% as Chip Curbs Overshadow Earnings After the Bell - JournalArta",
-   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVjg0Mzh4VDRNSGZxYm1CdWNHUXVTNTZ2dWllRk9Pcmh3bF9EWkh0cnpGNGJiamN4STdicFhZbWVRNlh3QXB5R2wwYXh6VjNDSEpoRVBDdk83YnZDQVVQN1hQVWliMlZOTHpEMlNJY3lpN2hKMnpjVWl5X3ZhNzlhVVBzUFpFb1NmVlQzLXZWT3dCVXUxTkU4STBhUE5xUk51ZzI2aXdGRE8?oc=5",
-   20,
-   "12/23 07:53"
-  ],
-  [
-   "US indexes fall amid sell-off in chipmaker shares — Anadolu - UA.NEWS",
-   "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbm9SNHpTOU5ndVNXNGJLdlJTanl0UThOZ1lPUmVQWU15STNMaFAxdmpHdmVKalFvSW1DZmJyS0VzRHNaZnV5UVVfUDBlRUlNQmZHUWJoaVRBMU5zZjQ4a25GR0ZrcnBSSlVTdHEzaENNbmZBT3paMV9aaU96bGx2VnA3RjhCYlA0T3Y2VlY2ODdDY3BpbXBjQWp2UEV2Znh6eGowcg?oc=5",
-   2,
-   "12/23 07:56"
-  ]
- ],
+ "night": [],
  "avg_fh": null,
  "avg_fp": null
 }
