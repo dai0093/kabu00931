@@ -27,3 +27,4 @@ print("\n## 全銘柄", st(T)); print(" 前半", st(T[T.d < mid])); print(" 後�
 print("確率の帯ごと（出した確率の平均→実際）"); [print(f"  {lo:.0%}〜{hi:.0%}: {x.p.mean():.1%} → {x.y.mean():.1%}（{len(x)}件）") for lo, hi in ((0, .02), (.02, .05), (.05, .1), (.1, .2), (.2, .3), (.3, .5), (.5, 1.01)) if len(x := T[(T.p >= lo) & (T.p < hi)])]
 w = fit(A[A.d < ds[-1]]); print("係数", w, "\n最後の日", A[A.d == ds[-1]][["c", "sox", "vol", "p", "ret"]].to_string())
 json.dump(O, open("data/bigdrop_check.json", "w"), ensure_ascii=False, indent=1)
+# run2

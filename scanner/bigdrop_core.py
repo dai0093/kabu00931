@@ -11,7 +11,7 @@ def feats(close, sox):
     return pd.DataFrame({"sox": s / s.shift(1) - 1, "vol": r.rolling(N).std().shift(1), "ret": r})
 def X(d): return np.c_[np.ones(len(d)), d["sox"].values * 50, d["vol"].values * 20]
 def fit(d):
-    d = d.dropna(); A = X(d); y = (d["ret"].values <= BIG).astype(float); w = np.zeros(3)
+    d = d.dropna(subset=["sox", "vol", "ret"]); A = X(d); y = (d["ret"].values <= BIG).astype(float); w = np.zeros(3)
     if y.sum() < 30: return None
     for _ in range(40):
         p = 1 / (1 + np.exp(-A @ w)); g = A.T @ (y - p) - .5 * w; H = (A * (p * (1 - p))[:, None]).T @ A + .5 * np.eye(3); w = w + np.linalg.solve(H, g)
