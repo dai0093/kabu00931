@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T10:32+09:00",
+ "at": "2026-12-23T12:01+09:00",
  "date": "2026-12-23",
  "alerts": [
   {
@@ -41,188 +41,62 @@
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 28305.0,
-   "fh": -1.9,
-   "fp": -1.7,
+   "px": 27720.0,
+   "fh": -4.0,
+   "fp": -3.7,
    "hi_t": "09:25"
   },
   {
    "n": "キオクシア",
-   "px": 9445.0,
-   "fh": -0.9,
-   "fp": 3.8,
+   "px": 9216.0,
+   "fh": -3.3,
+   "fp": 1.3,
    "hi_t": "09:35"
   },
   {
    "n": "イビデン",
-   "px": 5727.0,
-   "fh": -1.2,
-   "fp": 2.0,
+   "px": 5587.0,
+   "fh": -3.6,
+   "fp": -0.5,
    "hi_t": "09:35"
   },
   {
    "n": "フジクラ",
-   "px": 2388.0,
-   "fh": -0.6,
-   "fp": -0.1,
+   "px": 2343.0,
+   "fh": -2.5,
+   "fp": -2.0,
    "hi_t": "09:35"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8237.0,
-   "fh": -1.0,
-   "fp": -0.3,
+   "px": 8053.0,
+   "fh": -3.2,
+   "fp": -2.6,
    "hi_t": "09:30"
   },
   {
    "n": "ソフトバンクG",
-   "px": 4392.0,
-   "fh": -1.4,
-   "fp": -2.0,
-   "hi_t": "09:55"
+   "px": 4432.0,
+   "fh": -0.8,
+   "fp": -1.1,
+   "hi_t": "11:05"
   },
   {
    "n": "半導体ETF",
-   "px": 3140.0,
-   "fh": -0.7,
-   "fp": 0.3,
+   "px": 3088.0,
+   "fh": -2.4,
+   "fp": -1.4,
    "hi_t": "09:30"
   }
  ],
  "keys": [
   [
    "news",
-   "nvidiachipsfoundiniraniandrone"
-  ],
-  [
-   "news",
-   "stocksfallonchipcurbsasnvidiar"
-  ],
-  [
-   "newspush",
-   "2026-12-23",
-   1797980402.0950413
-  ],
-  [
-   "news",
    "sp500falls04aschipstocksslidea"
   ],
   [
    "news",
-   "ny市場概況ダウ1860ドル安対中輸出規制懸念で半導体株が急"
-  ],
-  [
-   "news",
-   "anthropicpbcnasdaqantstockfall"
-  ],
-  [
-   "news",
-   "nvidiastocksinks4asspcutschipg"
-  ],
-  [
-   "newspush",
-   "2026-12-23",
-   1797982894.5160737
-  ],
-  [
-   "news",
-   "nvidiacreditratingdowngradedov"
-  ],
-  [
-   "news",
-   "inversenvidiaetfsgaininfourthq"
-  ],
-  [
-   "news",
-   "ナスダック100の振り返りと見通し半導体株安で133下落エヌ"
-  ],
-  [
-   "news",
-   "アドバンテスト売り気配米ハイテク株安を嫌気ｓｐがエヌビディア"
-  ],
-  [
-   "news",
-   "usstockmarkettrendsdecember23n"
-  ],
-  [
-   "news",
-   "newyorkstockmarketthreeusindex"
-  ],
-  [
-   "news",
-   "anthropicsharesfall7amidpushfo"
-  ],
-  [
-   "news",
-   "半導体株急落時間外取引で先物は堅調moomoo"
-  ],
-  [
-   "news",
-   "asmlsharesfall44ascongressadva"
-  ],
-  [
-   "news",
-   "nvidiastockfallsnearly5asspdow"
-  ],
-  [
-   "news",
-   "intelfalls4despitechinaaichipp"
-  ],
-  [
-   "news",
-   "米半導体株指数5安輸出規制で中国報復警戒nvidia格下げも"
-  ],
-  [
-   "news",
-   "米輸出規制強化でフィラデルフィア半導体株指数が457急落재경"
-  ],
-  [
-   "news",
-   "newyorkfedchiefwarnsaispending"
-  ],
-  [
-   "news",
-   "chinawarnsofcountermeasuresifu"
-  ],
-  [
-   "news",
-   "ナスダック株価指数下落半導体規制やエヌビディア格下げでnhk"
-  ],
-  [
-   "news",
-   "nvidiadowngradechiptraderestri"
-  ],
-  [
-   "news",
-   "東京株式寄り付き続落スタート半導体関連などに売り先行株探"
-  ],
-  [
-   "news",
-   "newyorkstocksfallonuscurbsonch"
-  ],
-  [
-   "news",
-   "wallstreetendsloweraschipexpor"
-  ],
-  [
-   "news",
-   "asianstockssettofallasuschipcu"
-  ],
-  [
-   "news",
-   "micronforecastcutclouds6361bil"
-  ],
-  [
-   "news",
-   "spcutsnvidiacreditratingtoaaam"
-  ],
-  [
-   "news",
-   "米国株式市場5営業日ぶり反落半導体輸出規制とエヌビディア格下"
-  ],
-  [
-   "news",
-   "klastockis51belowitsjune30clos"
+   "usindexesfallamidselloffinchip"
   ],
   [
    "news",
@@ -230,31 +104,7 @@
   ],
   [
    "news",
-   "wallstreetfallsastechstocksand"
-  ],
-  [
-   "news",
-   "dowjonesfuturesmarketfallsfrom"
-  ],
-  [
-   "news",
-   "米国の半導体輸出管理法案が可決ナスダックは271ポイント下落"
-  ],
-  [
-   "news",
-   "nvidiadowngradedchipexportcont"
-  ],
-  [
-   "news",
-   "nvidianasdaqnvdastockfallsover"
-  ],
-  [
-   "news",
-   "nvidiacreditratingdowngradedst"
-  ],
-  [
-   "news",
-   "newyorkstocksfallforfirsttimei"
+   "newyorkstocksfallonuscurbsonch"
   ],
   [
    "newspush",
@@ -263,84 +113,11 @@
   ],
   [
    "news",
-   "spcutsnvidiascreditratingwarns"
+   "chinawarnsofcountermeasuresifa"
   ],
   [
    "news",
-   "anthropicstockfalls11intwodays"
-  ],
-  [
-   "news",
-   "nvidiasharesfall46afterspdowng"
-  ],
-  [
-   "news",
-   "ダウ平均は横ばいナスダックは大幅安半導体に売り強まる米国株概"
-  ],
-  [
-   "newspush",
-   "2026-12-23",
-   1797987768.3998775
-  ],
-  [
-   "news",
-   "米spがnvidia格下げ内部統制に不備目標株価下げも相次ぐ"
-  ],
-  [
-   "news",
-   "coherentstockcohrfalls126below"
-  ],
-  [
-   "news",
-   "続落米半導体株指数の急落原油高などで見切り売りny金概況みん"
-  ],
-  [
-   "news",
-   "icymispcutsnvidiascreditrating"
-  ],
-  [
-   "news",
-   "nvidiaexportcurbsputtheseusaii"
-  ],
-  [
-   "news",
-   "uschipexportcontrolbillpassesn"
-  ],
-  [
-   "news",
-   "bloomenergyfalls3vertivdown7as"
-  ],
-  [
-   "news",
-   "spcutsnvidiaslongtermcreditrat"
-  ],
-  [
-   "news",
-   "spcutsnvidiacreditratingwarnso"
-  ],
-  [
-   "news",
-   "michaelburrydoublesdownonaisto"
-  ],
-  [
-   "news",
-   "22日の米国株5日ぶり反落ai輸出規制法案とエヌビディア格下"
-  ],
-  [
-   "news",
-   "nvidiaslumpshowsinvestorsstill"
-  ],
-  [
-   "news",
-   "softbankstockfalls35intokyoaft"
-  ],
-  [
-   "news",
-   "nvidiadropsasnewaiexportcontro"
-  ],
-  [
-   "news",
-   "marketfallsfromkeylevelsaschip"
+   "東京株式寄り付き続落スタート半導体関連などに売り先行株探"
   ],
   [
    "news",
@@ -348,63 +125,27 @@
   ],
   [
    "news",
-   "spcutsnvidiascreditratingafter"
-  ],
-  [
-   "news",
-   "usmarketswraptechstocksselloff"
-  ],
-  [
-   "news",
-   "dropsfornvidiaandotherchipstoc"
-  ],
-  [
-   "news",
-   "warrenbuffettissuedawarningabo"
-  ],
-  [
-   "news",
-   "usstockscloseloweraschipmakers"
-  ],
-  [
-   "news",
-   "spglobalreportedlydowngradesnv"
-  ],
-  [
-   "news",
-   "nvidiascreditratinggetsdowngra"
-  ],
-  [
-   "news",
-   "jensenhuangcontroversyputspres"
-  ],
-  [
-   "news",
-   "micronfalls3ascongresssendstru"
-  ],
-  [
-   "news",
-   "earningsafterthebellsp500drops"
-  ],
-  [
-   "news",
-   "ニューヨーク株式市場半導体規制法案エヌビディア格下げで下落ナ"
-  ],
-  [
-   "news",
    "frbの物価指標発表を控え先物は小幅高エヌビディアは格下げで"
   ],
   [
    "news",
-   "gpurentalforwardpricesfallincl"
+   "nvidiastocksinks4asspcutschipg"
   ],
   [
    "news",
-   "usstocksfallaschinachipexportr"
+   "米国株式市場5営業日ぶり反落半導体輸出規制とエヌビディア格下"
   ],
   [
    "news",
-   "geminipassesopenaiandanthropic"
+   "ny市場概況ダウ1860ドル安対中輸出規制懸念で半導体株が急"
+  ],
+  [
+   "news",
+   "marketfallsfromkeylevelsaschip"
+  ],
+  [
+   "news",
+   "寄前成行注文売り越しランキング三井住友ｆｇキオクシアアドテス"
   ],
   [
    "news",
@@ -412,43 +153,31 @@
   ],
   [
    "news",
-   "nvidiascreditratingcutbysponse"
+   "nvidiasharesfall46afterspdowng"
   ],
   [
    "news",
-   "spcutsnvidiascreditratingoneno"
+   "usstocksclosethechipsacttrigge"
   ],
   [
    "news",
-   "chipmakerswerehitbycongressaie"
+   "spcutsnvidiascreditratingafter"
   ],
   [
    "news",
-   "エヌビディア格下げ半導体輸出管理法案可決フィラデルフィア半導"
+   "klastockis51belowitsjune30clos"
   ],
   [
    "news",
-   "idontwanttolookatstocksondaysh"
+   "nvidiachipsfoundiniraniandrone"
   ],
   [
    "news",
-   "nvidiastockfalls40inq4asinvers"
+   "newyorkfedchiefwarnsaispending"
   ],
   [
    "news",
-   "nvidiacreditratingdowngradedto"
-  ],
-  [
-   "news",
-   "techstocksfellascongresspassed"
-  ],
-  [
-   "news",
-   "usindexesfallamidselloffinchip"
-  ],
-  [
-   "news",
-   "nvidiascreditratingdowngradedb"
+   "米国の半導体輸出管理法案が可決ナスダックは271ポイント下落"
   ],
   [
    "news",
@@ -460,35 +189,7 @@
   ],
   [
    "news",
-   "ny概況ダウ1860ドル安対中輸出規制懸念で半導体株が急落ト"
-  ],
-  [
-   "news",
-   "spglobaldowngradesnvidiascredi"
-  ],
-  [
-   "news",
-   "theinformationdetailshowsmuggl"
-  ],
-  [
-   "news",
-   "sandiskstockdrops6ascongressad"
-  ],
-  [
-   "news",
-   "寄前成行注文売り越しランキング三井住友ｆｇキオクシアアドテス"
-  ],
-  [
-   "news",
-   "spcutsnvidiascreditratingtoaaw"
-  ],
-  [
-   "news",
-   "asmlsaysuschipbillcoulddisrupt"
-  ],
-  [
-   "news",
-   "nvidiaandchipstocksfallashouse"
+   "softbankstockfalls35intokyoaft"
   ],
   [
    "news",
@@ -496,31 +197,19 @@
   ],
   [
    "news",
-   "wallstreetplummetsamidussemico"
+   "michaelburrydoublesdownonaisto"
   ],
   [
    "news",
-   "spcutsnvidiacreditratingasitpl"
+   "dropsfornvidiaandotherchipstoc"
   ],
   [
    "news",
-   "spdowngradesnvidiaoverexportco"
+   "spacexsharesfallasaispendingra"
   ],
   [
    "news",
-   "nvidiascreditdowngradetightens"
-  ],
-  [
-   "news",
-   "stockmarkettodaydec22anthropic"
-  ],
-  [
-   "news",
-   "newblowfornvidiacompanyitsshar"
-  ],
-  [
-   "news",
-   "usstocksclosethechipsacttrigge"
+   "nvidiaslumpshowsinvestorsstill"
   ],
   [
    "news",
@@ -528,27 +217,7 @@
   ],
   [
    "news",
-   "whysandiskstockplungedtodaythe"
-  ],
-  [
-   "news",
-   "chinawarnsofcountermeasuresifa"
-  ],
-  [
-   "news",
-   "usstocksfallascoherentdrops129"
-  ],
-  [
-   "news",
-   "nvidiasharesdrop40infourthquar"
-  ],
-  [
-   "news",
-   "sp500falls042aschipcurbsoversh"
-  ],
-  [
-   "news",
-   "spdowngradesnvidiacreditrating"
+   "dowjonesfuturesmarketfallsfrom"
   ],
   [
    "news",
@@ -556,7 +225,177 @@
   ],
   [
    "news",
-   "spacexsharesfallonaispendingco"
+   "spglobalreportedlydowngradesnv"
+  ],
+  [
+   "news",
+   "米半導体株指数5安輸出規制で中国報復警戒nvidia格下げも"
+  ],
+  [
+   "news",
+   "nvidiacreditratingdowngradedov"
+  ],
+  [
+   "news",
+   "usstocksfallascoherentdrops129"
+  ],
+  [
+   "news",
+   "idontwanttolookatstocksondaysh"
+  ],
+  [
+   "news",
+   "usmarketswraptechstocksselloff"
+  ],
+  [
+   "news",
+   "usmarketstodayanthropicstockcr"
+  ],
+  [
+   "news",
+   "inversenvidiaetfsgaininfourthq"
+  ],
+  [
+   "news",
+   "bloomenergyfalls3vertivdown7as"
+  ],
+  [
+   "news",
+   "sandiskstockdrops6ascongressad"
+  ],
+  [
+   "news",
+   "nvidiadowngradechiptraderestri"
+  ],
+  [
+   "news",
+   "asianstockssettofallasuschipcu"
+  ],
+  [
+   "news",
+   "chipmakerswerehitbycongressaie"
+  ],
+  [
+   "news",
+   "usstockscloseloweraschipmakers"
+  ],
+  [
+   "news",
+   "wallstreetplummetsamidussemico"
+  ],
+  [
+   "news",
+   "asmlsaysuschipbillcoulddisrupt"
+  ],
+  [
+   "news",
+   "spglobaldowngradesnvidiascredi"
+  ],
+  [
+   "news",
+   "asmlsharesfall44ascongressadva"
+  ],
+  [
+   "news",
+   "gpurentalforwardpricesfallincl"
+  ],
+  [
+   "news",
+   "ダウ平均は横ばいナスダックは大幅安半導体に売り強まる米国株概"
+  ],
+  [
+   "news",
+   "ナスダック株価指数下落半導体規制やエヌビディア格下げでnhk"
+  ],
+  [
+   "news",
+   "theinformationdetailshowsmuggl"
+  ],
+  [
+   "news",
+   "wallstreetendsloweraschipexpor"
+  ],
+  [
+   "news",
+   "chinawarnsofcountermeasuresifu"
+  ],
+  [
+   "news",
+   "ny概況ダウ1860ドル安対中輸出規制懸念で半導体株が急落ト"
+  ],
+  [
+   "news",
+   "nvidiascreditratingcutbysponse"
+  ],
+  [
+   "news",
+   "spdowngradesnvidiacreditrating"
+  ],
+  [
+   "news",
+   "anthropicpbcnasdaqantstockfall"
+  ],
+  [
+   "newspush",
+   "2026-12-23",
+   1797980402.0950413
+  ],
+  [
+   "news",
+   "nvidiaandchipstocksfallashouse"
+  ],
+  [
+   "news",
+   "coherentstockcohrfalls126below"
+  ],
+  [
+   "news",
+   "uschipexportcontrolbillpassesn"
+  ],
+  [
+   "newspush",
+   "2026-12-23",
+   1797982894.5160737
+  ],
+  [
+   "news",
+   "nvidiastockfalls40inq4asinvers"
+  ],
+  [
+   "news",
+   "usstockmarkettrendsdecember23n"
+  ],
+  [
+   "news",
+   "newblowfornvidiacompanyitsshar"
+  ],
+  [
+   "news",
+   "newyorkstockmarketthreeusindex"
+  ],
+  [
+   "news",
+   "wallstreetfallsastechstocksand"
+  ],
+  [
+   "news",
+   "spcutsnvidiascreditratingoneno"
+  ],
+  [
+   "news",
+   "spcutsnvidiascreditratingwarns"
+  ],
+  [
+   "news",
+   "エヌビディア格下げ半導体輸出管理法案可決フィラデルフィア半導"
+  ],
+  [
+   "news",
+   "micronforecastcutclouds6361bil"
+  ],
+  [
+   "news",
+   "spcutsnvidiacreditratingasitpl"
   ],
   [
    "news",
@@ -564,10 +403,175 @@
   ],
   [
    "news",
-   "spacexsharesfallasaispendingra"
+   "ナスダック100の振り返りと見通し半導体株安で133下落エヌ"
+  ],
+  [
+   "news",
+   "intelfalls4despitechinaaichipp"
+  ],
+  [
+   "news",
+   "spcutsnvidiacreditratingwarnso"
+  ],
+  [
+   "news",
+   "nvidiacreditratingdowngradedto"
+  ],
+  [
+   "news",
+   "techstocksfellascongresspassed"
+  ],
+  [
+   "news",
+   "nvidiasharesdrop40infourthquar"
+  ],
+  [
+   "news",
+   "ニューヨーク株式市場半導体規制法案エヌビディア格下げで下落ナ"
+  ],
+  [
+   "news",
+   "jensenhuangcontroversyputspres"
+  ],
+  [
+   "news",
+   "米輸出規制強化でフィラデルフィア半導体株指数が457急落재경"
+  ],
+  [
+   "news",
+   "micronfalls3ascongresssendstru"
+  ],
+  [
+   "news",
+   "nvidiacreditratingdowngradedst"
+  ],
+  [
+   "news",
+   "stockmarkettodaydec22anthropic"
+  ],
+  [
+   "news",
+   "アドバンテスト売り気配米ハイテク株安を嫌気ｓｐがエヌビディア"
+  ],
+  [
+   "news",
+   "半導体株急落時間外取引で先物は堅調moomoo"
+  ],
+  [
+   "news",
+   "icymispcutsnvidiascreditrating"
+  ],
+  [
+   "news",
+   "nvidiascreditratinggetsdowngra"
+  ],
+  [
+   "news",
+   "sp500falls042aschipcurbsoversh"
+  ],
+  [
+   "news",
+   "anthropicstockfalls11intwodays"
+  ],
+  [
+   "news",
+   "anthropicsharesfall7amidpushfo"
+  ],
+  [
+   "news",
+   "warrenbuffettissuedawarningabo"
+  ],
+  [
+   "news",
+   "nvidianasdaqnvdastockfallsover"
+  ],
+  [
+   "news",
+   "spcutsnvidiacreditratingtoaaam"
+  ],
+  [
+   "news",
+   "nvidiaexportcurbsputtheseusaii"
+  ],
+  [
+   "news",
+   "newyorkstocksfallforfirsttimei"
+  ],
+  [
+   "news",
+   "spcutsnvidiascreditratingtoaaw"
+  ],
+  [
+   "news",
+   "nvidiadropsasnewaiexportcontro"
+  ],
+  [
+   "news",
+   "geminipassesopenaiandanthropic"
+  ],
+  [
+   "news",
+   "earningsafterthebellsp500drops"
+  ],
+  [
+   "news",
+   "spacexsharesfallonaispendingco"
+  ],
+  [
+   "news",
+   "spdowngradesnvidiaoverexportco"
+  ],
+  [
+   "newspush",
+   "2026-12-23",
+   1797987768.3998775
+  ],
+  [
+   "news",
+   "nvidiadowngradedchipexportcont"
+  ],
+  [
+   "news",
+   "stocksfallonchipcurbsasnvidiar"
+  ],
+  [
+   "news",
+   "whysandiskstockplungedtodaythe"
+  ],
+  [
+   "news",
+   "米spがnvidia格下げ内部統制に不備目標株価下げも相次ぐ"
+  ],
+  [
+   "news",
+   "nvidiascreditdowngradetightens"
+  ],
+  [
+   "news",
+   "22日の米国株5日ぶり反落ai輸出規制法案とエヌビディア格下"
+  ],
+  [
+   "news",
+   "続落米半導体株指数の急落原油高などで見切り売りny金概況みん"
+  ],
+  [
+   "news",
+   "nvidiastockfallsnearly5asspdow"
+  ],
+  [
+   "news",
+   "usstocksfallaschinachipexportr"
+  ],
+  [
+   "news",
+   "nvidiascreditratingdowngradedb"
+  ],
+  [
+   "news",
+   "spcutsnvidiaslongtermcreditrat"
   ]
  ],
  "night": [],
- "avg_fh": -1.1,
- "avg_fp": 0.3
+ "avg_fh": -2.8,
+ "avg_fp": -1.4
 }
