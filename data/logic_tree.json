@@ -1,6 +1,6 @@
 {
  "updatedAt": "2026-12-21T12:25:00+09:00",
- "builtAt": "2026-12-23T08:47+09:00",
+ "builtAt": "2026-12-23T10:32+09:00",
  "phase": 2,
  "phaseName": "通り道の予兆",
  "phaseDesc": "信用層に1つ点灯。　※期限切れのまま点灯・接近を保持：私募信用、HY OAS、欧州ソブリン",
@@ -65,14 +65,14 @@
    [
     "金融機関株価",
     "ok",
-    " 代替で補った10銘柄（最新値・ADR）"
+    "未更新の群あり（BDC：前日までの値で判定） 代替で補った34銘柄（最新値・ADR）"
    ]
   ],
   "fund": [
    [
     "NFCI",
     "ok",
-    "代替：金融ストレス合成 0.04（≥1.5点灯・≥1.0接近、検証46で予測出来た）"
+    "代替：金融ストレス合成 -0.2（≥1.5点灯・≥1.0接近、検証46で予測出来た）"
    ],
    [
     "生保",
@@ -141,10 +141,10 @@
    "source": "https://www.gaitame.com/media/entry/2026/12/18/164503"
   },
   "brent": {
-   "value": 91.33,
+   "value": 91.06,
    "unit": "$",
    "observedAt": "2026-12-22",
-   "change": "前日比 +0.79%（Yahoo BZ=F）",
+   "change": "前日比 +0.50%（Yahoo BZ=F）",
    "source": "https://finance.yahoo.com/quote/BZ%3DF/"
   },
   "hy": {
@@ -176,10 +176,10 @@
    "source": "https://fred.stlouisfed.org/data/NFCI"
   },
   "usdjpy": {
-   "value": 161.62,
+   "value": 161.69,
    "unit": "円",
    "observedAt": "2026-12-22",
-   "change": "前日比 -0.04%（Yahoo JPY=X）",
+   "change": "前日比 +0.00%（Yahoo JPY=X）",
    "source": "https://finance.yahoo.com/quote/JPY%3DX/"
   }
  },
