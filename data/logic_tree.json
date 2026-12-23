@@ -1,6 +1,6 @@
 {
  "updatedAt": "2026-12-21T12:25:00+09:00",
- "builtAt": "2026-12-23T11:11+09:00",
+ "builtAt": "2026-12-23T15:46+09:00",
  "phase": 2,
  "phaseName": "通り道の予兆",
  "phaseDesc": "信用層に1つ点灯。　※期限切れのまま点灯・接近を保持：私募信用、HY OAS、欧州ソブリン",
@@ -65,7 +65,7 @@
    [
     "金融機関株価",
     "ok",
-    "未更新の群あり（BDC：前日までの値で判定） 代替で補った34銘柄（最新値・ADR）"
+    "未更新の群あり（BDC：前日までの値で判定） 代替で補った33銘柄（最新値・ADR）"
    ]
   ],
   "fund": [
@@ -120,17 +120,17 @@
  ],
  "values": {
   "vix": {
-   "value": 17.35,
+   "value": 17.0,
    "unit": "",
-   "observedAt": "2026-12-22",
-   "change": "前日比 +0.35（Yahoo確定終値）",
+   "observedAt": "2026-12-21",
+   "change": "前日比 -0.39（Yahoo確定終値）",
    "source": "https://finance.yahoo.com/quote/%5EVIX/"
   },
   "us10": {
-   "value": 5.011,
+   "value": 5.01,
    "unit": "%",
-   "observedAt": "2026-12-22",
-   "change": "前日比 +0.001（Yahoo確定終値）",
+   "observedAt": "2026-12-21",
+   "change": "前日比 +0.031（Yahoo確定終値）",
    "source": "https://finance.yahoo.com/quote/%5ETNX/"
   },
   "jgb10": {
@@ -141,10 +141,10 @@
    "source": "https://www.gaitame.com/media/entry/2026/12/18/164503"
   },
   "brent": {
-   "value": 91.01,
+   "value": 93.9,
    "unit": "$",
    "observedAt": "2026-12-22",
-   "change": "前日比 +0.44%（Yahoo BZ=F）",
+   "change": "前日比 +3.63%（Yahoo BZ=F）",
    "source": "https://finance.yahoo.com/quote/BZ%3DF/"
   },
   "hy": {
