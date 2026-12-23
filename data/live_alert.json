@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T06:57+09:00",
+ "at": "2026-12-24T07:00+09:00",
  "date": "2026-12-24",
  "alerts": [],
  "stocks": [],
@@ -46,6 +46,10 @@
   ],
   [
    "news",
+   "citisetssp500targetat8300foren"
+  ],
+  [
+   "news",
    "semianalysiswarnsuschipexportc"
   ],
   [
@@ -74,12 +78,6 @@
   ]
  ],
  "night": [
-  [
-   "3 Numbers From Micron's Earnings That Are a Major Warning That the Stock May Have Already Peaked - The Motley Fool",
-   "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeUNJZGpuZ2RyS1BNV0VfeDBuVVVSU3ZNREFmNUp6UTFYdUxxaFBWV29vd2FnYkZYbGlVcUtCQkVRb2dBSkViaXlpMXp4XzJWWVd4VUxGMFVLRGtZU1JBakZ2Ym1Wc2c4RFVRanROM2lhelZ1M2JRc0tkd0FaZ3R1QTBtYUd3VUtqamZyb0h3U2dMNWpmSzhTOGkxd1RGNWpLM0N5OC1UeWlKRXFFVFF5b25FNWdwZkIyR01uRV9hU3RjUGRWUkJMX1pGQkpRMTIwdmZyX25CRXhlajJySG9pM041TEd1bXI5?oc=5",
-   5,
-   "12/23 17:16"
-  ],
   [
    "【↑】日経平均 大引け｜ 大幅続落、AI・半導体関連を中心に売り優勢 (12月23日)(株探ニュース) - Yahoo!ファイナンス",
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVUFmU2l6SUFOdzJReEROOFNBVFhJMTR0ZlpvcnNueF9jdXJqeXE4QzVnTWNYZmdISUNxSktHQmJBNEF0clhIRWVJM1hoLXZYWHlOQ2tMTks2NFBuZFdwRi00NWhMNHZSYWxDY2VKXzhnZjl5UUtWbDlSY2JnWWVtWnZPUGJIVk0?oc=5",
@@ -193,6 +191,12 @@
    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVVFXM3NEQWM3MXB5b0VJX2xjdzdISDJRS29tNEx2cEFSN3dvNldyclc0TWpZdTJrV2FBOHg0VUN0WWNEaE9KSTQtdVpGNV8wMXFMUko1QVg2TlJsb3NLeDF0SWhqT2ZxeEU1NFlsV29TVlFIeHhGTFlQakZWQkZNY3RnVFdQbER5RkxDTnNsMzBlX2xQR3plNTB4eENXQ2pJWXRKTjE1MXVlWktTNFBDZC02LXNxS0FVVUFPeHhkY3JVd2ViaUFERHJpUk5OeDVHalpFWGtFbzlFZ2Z2TTVRR2pjdnVZVHhYWDh5bmtETQ?oc=5",
    1,
    "12/24 06:54"
+  ],
+  [
+   "Citi Sets S&P 500 Target at 8,300 for End-2027, Sees Rebound Despite Slowing Chip Earnings - bloomingbit",
+   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51dlVqZEhabXFSdjVKcUhfbmhIR0JjWnd2RUNGeTZQM0I0TEJ1OFYwWHJMMUVzcThZRWRIblUyM001Z2EwTUVxNGFDWGF2bzBSNTRhbA?oc=5",
+   18,
+   "12/24 07:00"
   ]
  ],
  "avg_fh": null,
