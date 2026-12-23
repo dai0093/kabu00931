@@ -1,0 +1,31 @@
+{
+ "56": {
+  "len": 73728,
+  "head": "{\"next_page_cursor\":\"eyJ0aW1lIjoiMjAwMS0wOS0wMVQwOTowMDowMFoiLCJpZCI6NjkyMTR9\",\"occurrences\":[{\"actual\":0.3,\"actual_to_forecast\":\"positive\",\"event_id\":56,\"forecast\":0.2,\"occurrence_id\":557978,\"occurrence_time\":\"2026-10-14T12:30:00Z\",\"precision\":1,\"preliminary\":false,\"previous\":0.3,\"reference_period\":\"Sep\",\"revised_to_previous\":\"neutral\",\"unit\":\"%\"},{\"actual\":0.3,\"actual_to_forecast\":\"positive\",\"event_id\":56,\"forecast\":0.2,\"occurrence_id\":555916,\"occurrence_time\":\"2026-09-11T12:30:00Z\",\"precision\":1,\"preliminary\":false,\"previous\":0.2,\"reference_period\":\"Aug\",\"revised_to_previous\":\"neutral\",\"uni"
+ },
+ "733": {
+  "len": 74594,
+  "head": "{\"next_page_cursor\":\"eyJ0aW1lIjoiMjAwMS0xMC0wMVQwOTowMDowMFoiLCJpZCI6MTU3Nzg2fQ==\",\"occurrences\":[{\"actual\":3.7,\"actual_to_forecast\":\"positive\",\"event_id\":733,\"forecast\":3.6,\"occurrence_id\":557980,\"occurrence_time\":\"2026-10-14T12:30:00Z\",\"precision\":1,\"preliminary\":false,\"previous\":3.4,\"reference_period\":\"Sep\",\"revised_to_previous\":\"neutral\",\"unit\":\"%\"},{\"actual\":3.4,\"actual_to_forecast\":\"neutral\",\"event_id\":733,\"forecast\":3.4,\"occurrence_id\":555915,\"occurrence_time\":\"2026-09-11T12:30:00Z\",\"precision\":1,\"preliminary\":false,\"previous\":3.4,\"reference_period\":\"Aug\",\"revised_to_previous\":\"neutral\""
+ },
+ "227": {
+  "len": 80334,
+  "head": "{\"next_page_cursor\":\"eyJ0aW1lIjoiMjAwMS0xMS0wMlQxMjozMDowMFoiLCJpZCI6NjI4MTB9\",\"occurrences\":[{\"actual\":29,\"actual_to_forecast\":\"negative\",\"event_id\":227,\"forecast\":89,\"occurrence_id\":557300,\"occurrence_time\":\"2026-10-02T12:30:00Z\",\"precision\":0,\"preliminary\":false,\"previous\":133,\"previous_revised_from\":162,\"reference_period\":\"Sep\",\"revised_to_previous\":\"negative\",\"unit\":\"K\"},{\"actual\":162,\"actual_to_forecast\":\"positive\",\"event_id\":227,\"forecast\":55,\"occurrence_id\":555500,\"occurrence_time\":\"2026-09-04T12:30:00Z\",\"precision\":0,\"preliminary\":false,\"previous\":21,\"previous_revised_from\":-23,\"refer"
+ },
+ "300": {
+  "len": 74070,
+  "head": "{\"next_page_cursor\":\"eyJ0aW1lIjoiMjAwMS0xMC0wMVQxMjozMDowMFoiLCJpZCI6NjE3NzR9\",\"occurrences\":[{\"actual\":4.2,\"actual_to_forecast\":\"negative\",\"event_id\":300,\"forecast\":4.1,\"occurrence_id\":557301,\"occurrence_time\":\"2026-10-02T12:30:00Z\",\"precision\":1,\"preliminary\":false,\"previous\":4.1,\"reference_period\":\"Sep\",\"revised_to_previous\":\"neutral\",\"unit\":\"%\"},{\"actual\":4.1,\"actual_to_forecast\":\"neutral\",\"event_id\":300,\"forecast\":4.1,\"occurrence_id\":555503,\"occurrence_time\":\"2026-09-04T12:30:00Z\",\"precision\":1,\"preliminary\":false,\"previous\":4.1,\"reference_period\":\"Aug\",\"revised_to_previous\":\"neutral\",\"un"
+ },
+ "61": {
+  "len": 74597,
+  "head": "{\"next_page_cursor\":\"eyJ0aW1lIjoiMjAwMS0xMS0wMVQwOTowMDowMFoiLCJpZCI6NzAyMTB9\",\"occurrences\":[{\"actual_to_forecast\":\"neutral\",\"event_id\":61,\"occurrence_id\":558919,\"occurrence_time\":\"2026-10-29T12:30:00Z\",\"precision\":1,\"preliminary\":false,\"previous\":0.2,\"reference_period\":\"Sep\",\"revised_to_previous\":\"neutral\",\"unit\":\"%\"},{\"actual\":0.2,\"actual_to_forecast\":\"negative\",\"event_id\":61,\"forecast\":0.3,\"occurrence_id\":557117,\"occurrence_time\":\"2026-09-30T12:30:00Z\",\"precision\":1,\"preliminary\":false,\"previous\":0.1,\"previous_revised_from\":0.2,\"reference_period\":\"Aug\",\"revised_to_previous\":\"negative\",\"uni"
+ },
+ "173": {
+  "len": 71673,
+  "head": "{\"next_page_cursor\":\"eyJ0aW1lIjoiMjAwMS0xMi0wMVQwOTowMDowMFoiLCJpZCI6ODkyMDZ9\",\"occurrences\":[{\"actual_to_forecast\":\"neutral\",\"event_id\":173,\"occurrence_id\":559211,\"occurrence_time\":\"2026-11-02T15:00:00Z\",\"precision\":1,\"preliminary\":false,\"previous\":54.5,\"reference_period\":\"Oct\",\"revised_to_previous\":\"neutral\"},{\"actual\":54.5,\"actual_to_forecast\":\"negative\",\"event_id\":173,\"forecast\":54.8,\"occurrence_id\":557228,\"occurrence_time\":\"2026-10-01T14:00:00Z\",\"precision\":1,\"preliminary\":false,\"previous\":54.6,\"reference_period\":\"Sep\",\"revised_to_previous\":\"neutral\"},{\"actual\":54.6,\"actual_to_forecast\":\""
+ },
+ "256": {
+  "len": 79123,
+  "head": "{\"next_page_cursor\":\"eyJ0aW1lIjoiMjAwMS0xMC0wMVQwOTowMDowMFoiLCJpZCI6OTc1Njd9\",\"occurrences\":[{\"actual_to_forecast\":\"neutral\",\"event_id\":256,\"forecast\":0.3,\"occurrence_id\":558082,\"occurrence_time\":\"2026-10-15T12:30:00Z\",\"precision\":1,\"preliminary\":false,\"previous\":1.2,\"reference_period\":\"Sep\",\"revised_to_previous\":\"neutral\",\"unit\":\"%\"},{\"actual\":1.2,\"actual_to_forecast\":\"positive\",\"event_id\":256,\"forecast\":0.8,\"occurrence_id\":556266,\"occurrence_time\":\"2026-09-16T12:30:00Z\",\"precision\":1,\"preliminary\":false,\"previous\":-0.5,\"previous_revised_from\":-0.6,\"reference_period\":\"Aug\",\"revised_to_previo"
+ },
+ "238": {
+  "len"
