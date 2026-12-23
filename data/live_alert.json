@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T04:33+09:00",
+ "at": "2026-12-24T04:36+09:00",
  "date": "2026-12-24",
  "alerts": [],
  "stocks": [],
@@ -7,6 +7,10 @@
   [
    "news",
    "nvidiastockdropraisesconcernsf"
+  ],
+  [
+   "news",
+   "spdowngradesnvidiacreditrating"
   ],
   [
    "news",
@@ -18,12 +22,6 @@
   ]
  ],
  "night": [
-  [
-   "S&P Cuts Nvidia's Credit Rating to AA- Over Governance, Export Probes - ShiftDelete.Net",
-   "https://news.google.com/rss/articles/CBMingFBVV95cUxOUHlIRHF6dGVoaGxmZUhuU1o3Wng1amZOalhwVkMyT2d4czExd3VQT21sbXRTQ0R3b005V012TVFKel93VnNuTC0yVUFBWVFoOGJCUHhoNTBCclBBQUhfdjZjVjV0OU1sOWRtV21QM1d5VnNrWHEzRVJ3a2N0c3U5SlFZclhmT3Q3dU9rY2c2aExFWkYxTXYyTTlVUVpYdw?oc=5",
-   23,
-   "12/23 16:20"
-  ],
   [
    "Nvidia’s Chip Smuggling Problem Takes a Troubling Turn as US Intelligence Uncovers Iran, China Links: Rep - Benzinga",
    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQelRVSjhhN3JDaXBrcUd5bVVCYlJ6Y3pvMC1VaDQyNHQzWE9USWRfYmxfRFJtdDFCWUswaUxfOFFxTHpZMXY0RXJNNFJOVGJwbHlkUXhNY1NGdXRMY3ZWdjgyLTdHaVoybHpnMDNYY01MdXBzdUlHMy0wbjJZdUdWNGZtdUREV2hjeXZ1RUJpTy00QzdRSVNrUFlGMUxzS2FkZGlqeHpvRlFsdEdJdmVNY0ZOYjN2dw?oc=5",
@@ -137,6 +135,12 @@
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTnpDNTBTUWUxNTRUekZEa2RYek9uQjFXLXdQUTdmWEZXb095SlA5dEtaREtuUTlibDZOTnpVVElVejVnQjRJUzMyMjlXOWJVbU9tMzNBanU2M09GcWx6N0g3VlFLQVlqNGZ0bmlHcTF3Sk5oQWs3MGRvZkNtdjhIdDJNR0FzQXloM0hoV3h1WkEycGVjOTlleF9TeFR2RmRxOGxzY2VVMFRJdWNCTV9aa2RiWVE?oc=5",
    8,
    "12/24 04:27"
+  ],
+  [
+   "S&P downgrades Nvidia credit rating over Huang scandal - The Daily Star",
+   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQWJmNGdJaU01SmNuczhyWnctX0hzY1pIajI5NnhoRldKZGhMakJlTnQ4bFBaRUV6dmlMa1RNZjJYdzhwa0ZjTHVBanRwUTU1YWoxTnNYTnpyLTZZcHlqTzJHdmx1XzhsLWtEdmtWbzNyMDFXSk9yTnNHdTZOSGNGX0ZqblJPQnRXbFRyRkd1LW1YdElhUTBmdVdaSHJzTnVSWHBnRm1iNElQM3RCNU9JSklsTHJpQkNNdWdJ?oc=5",
+   9,
+   "12/24 04:36"
   ]
  ],
  "avg_fh": null,
