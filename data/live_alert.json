@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T15:46+09:00",
+ "at": "2026-12-23T15:49+09:00",
  "date": "2026-12-23",
  "alerts": [
   {
@@ -485,6 +485,10 @@
   ],
   [
    "news",
+   "nvdanvidiastockslides46aftercr"
+  ],
+  [
+   "news",
    "sp500falls042aschipcurbsoversh"
   ],
   [
@@ -631,6 +635,12 @@
    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uS1V4d2ZwcEZCaWszZDBIdXlUVzhMZzBnTF9pUGt2b3Rncy1xbzlOVTdkZkJrV09mVVRnZ3VubjR6V2RWc05pWlAtOTZIUmd4aG9yci1tM1IyN3g5clJpc1R3VXhHTHM2T1ZlX3NLcC1vM05Ybmk5Sw?oc=5",
    4,
    "12/23 15:42"
+  ],
+  [
+   "NVDA: Nvidia Stock Slides 4.6% After Credit Rating Downgrade Deepens Chip Export Troubles - TradingView",
+   "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONWdTUE4wZ0dOa1FTSUlYVmZHMGNNalE1T1VmN1ZvejM2YV94N1pDMFlmTGlQUnVVUzYtNHh1QkRnQ1FySVdzODRhNEhOc3U3QmhFQlBuQjVoekZYMkdsbEYzWWs0V3VkcEFHOGtRWEsxN1l3dVBPMWV1STlNdlozamp0RmRZODRyaW1NR1YzdGEyVy1BVEp1bVFIeWJzbXU3TVpjc1lxMWpMU0R2RE4xQ29VQ0ZieGlJdXlUamR4MFhJM0R4X0IyYkZvYzZYVUk3SnBrS3R3VkE4MV9pM29tRDZKWQ?oc=5",
+   14,
+   "12/23 15:49"
   ]
  ],
  "avg_fh": null,
