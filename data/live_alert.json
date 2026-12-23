@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T06:16+09:00",
+ "at": "2026-12-24T06:19+09:00",
  "date": "2026-12-24",
  "alerts": [],
  "stocks": [],
@@ -23,6 +23,10 @@
   [
    "news",
    "oppenheimerwarnschipinvestorsa"
+  ],
+  [
+   "news",
+   "anthropicsharesgainascitimapsa"
   ],
   [
    "news",
@@ -54,12 +58,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia Credit Rating Cut; Huang Forms Emergency Management Team - Seoul Economic Daily",
-   "https://news.google.com/rss/articles/CBMingFBVV95cUxNTDlMcGYzdXVxeWNhTU9fVXh4R09xaExoU2FyS0NGQmgwb3FwaV94TEVuTi1BUVlsSUtvQTEwbFZfcUtYRHVTTndsMHB0N0FnY1Q2STExRVU2WWU0S1llRkdHYzQtcG1GZUhVYmNRRGF0SEphSWcyLWRHS3liWjdXWDJIMENvSFdjTllWQmtvbTI4ZmhnUzdwQjdCeEJlQQ?oc=5",
-   21,
-   "12/23 16:57"
-  ],
   [
    "オープンAI未公開株の人気が急落…アンソロピック上場後、売りが買いの約30倍に上昇 - Business Insider Japan",
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRHRWb01GOXNjR0Y0Y3JvZ0dQMUlJOTBMcjhLVkJzVlpPZHkxX3k1SUpJR1JCQzF2SzFhbnl3RFhjREJpY2NZQWFSLW94ZWRiaU9zQXVCUW0xZ1czcUJHMEVkdGQ2bXoxVjBMblZjQVg4VEV4LW9UUVJibFdLelBVbWk2bGZybEc4RHVrUTZFVzNrU28wcWhyTktfQ1dWNFFRMDRxUklkdExaeUFBVnc?oc=5",
@@ -173,6 +171,12 @@
    "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZGNPbnFncUtrek52X25Ec24xRXFmOExFUEozMDdyN1pZTGxXU3ZjRm1UdkZ6bmRhTm1lMnM3MDJ1OGxyX2ZQRFc3YmpvV2k0cUZNc2NNX3U3WGtWa2JuZGpWVmhqdFl3NC1TSVlGdzlSMkJRMTNNd1Vyb1NsRUpiT3RDendBYkkxVU45bkxqWUZQd0Etd05RTVREVDFMVm9Mb25wM3ctQlNFb1g3d1BUVEdNaWpuVWRCTWlEbm1XclUtNVM2YTlRb0NfbU0yM1BteThUUHFaaFdHLTN1czd1LU9RTU9heXlUVFpXNTMwYUpuUEJRQXNuSVhBZFI?oc=5",
    7,
    "12/24 06:00"
+  ],
+  [
+   "Anthropic Shares Gain as Citi Maps a $1.15 Trillion Revenue Path and METR Probes Agent Oversight - AD HOC NEWS",
+   "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZlBSZVc4N2VkSHBWb2RhVFdDQXdUTlpudkdRcUo2ZWZ2bkdlaFBWWmV1VnNzQ3ZJdHVHOHEtaWZXcGRkWkpiRDlvUVJiazI4Rm5RaFRyTVEwRG5NTVFQQklBVF9zS25yVDA4Z19SakxleE5nNm5RaWt2UEdkQlhhUFByODV1Yktud0tJTjV6NVExT1RRUEw4czdTZkJhd2hDbDd1OUVScGd1TWdad0FNMVZBdmNWVTUwNEFzNjdaTUxYRFpyY1dEVWdZbFQyS1pKOVJvSzg3S3BrbG5jZV9hOEZSZnMwSjYxSEpUbU5WYXZaWWRwLVlBTllabw?oc=5",
+   7,
+   "12/24 06:19"
   ]
  ],
  "avg_fh": null,
