@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T07:47+09:00",
+ "at": "2026-12-24T07:50+09:00",
  "date": "2026-12-24",
  "alerts": [],
  "stocks": [],
@@ -62,6 +62,10 @@
   ],
   [
    "news",
+   "senatorurgesfbitoseizenvidiace"
+  ],
+  [
+   "news",
    "trumpsignalsoppositiontoaichip"
   ],
   [
@@ -90,12 +94,6 @@
   ]
  ],
  "night": [
-  [
-   "Nvidia Stock Drop Raises Concerns for Palo Alto and AI Growth - rswebsols",
-   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU2xrdllJUW1xb0FSUWlZQmx2NlJGYWFuNnlqak5DN1JacUVzRGYySVpHRDlDWlQ0N0ZQS3RtUUx0NF9kMy1SalB3ZjRiU0tVRE0yQTlHOFZTV1R4eTVNLUljWGUyLThGYnhhMFQ1QVBJalUzLUt4b01hOXBqbXdPT1VTZmp6M2ZPb2hHYkVsYTJSWW5fbU8tdW8wUjZ1cHRWNlY2a2FqSkliSlVCc19MVW00dkdBdw?oc=5",
-   27,
-   "12/24 04:27"
-  ],
   [
    "Allies and China unite against US chip bill as investor warns of 'obvious mistake - Dealroom",
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTnpDNTBTUWUxNTRUekZEa2RYek9uQjFXLXdQUTdmWEZXb095SlA5dEtaREtuUTlibDZOTnpVVElVejVnQjRJUzMyMjlXOWJVbU9tMzNBanU2M09GcWx6N0g3VlFLQVlqNGZ0bmlHcTF3Sk5oQWs3MGRvZkNtdjhIdDJNR0FzQXloM0hoV3h1WkEycGVjOTlleF9TeFR2RmRxOGxzY2VVMFRJdWNCTV9aa2RiWVE?oc=5",
@@ -209,6 +207,12 @@
    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WQmVpdlFVUlIyUG9tcGlDYWZsRzRiYnprX1d6VWVReGI0S0xzYjhqRkRic1JQN29pTkN3c0NKREZGUVYzeGNLbkFNekd6ejJmZ2NyVzBDVTd3VFNBNEVWd3lHRUJ2VTdBTWdkYWlZWUZHTU10S0VGSmxzUU9LaTA?oc=5",
    2,
    "12/24 07:25"
+  ],
+  [
+   "Senator Urges FBI to Seize Nvidia CEO’s Devices in Chip Smuggling Investigation - Law Commentary",
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxNamxveVhXdFk0SEZ2YUN0R3BMTmVTSzgxMHhwOGo1Sm83dE5kd2JCTUk4MTZkX290WHpCaEVRS2xISktyVVNSN3BMUUxLM1VBSF9KMkZWN0FoRWRld3RHQTFiSjB3MXBmUDFtSXRhTXRhTDZzWG9lNUNGSjk3SHRhTkFMcVdoRm5KbHlteU1pd0FMN2hoeXlBcC05YUs?oc=5",
+   3,
+   "12/24 07:50"
   ]
  ],
  "avg_fh": null,
