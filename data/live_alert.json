@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T05:57+09:00",
+ "at": "2026-12-24T06:00+09:00",
  "date": "2026-12-24",
  "alerts": [],
  "stocks": [],
@@ -38,6 +38,10 @@
   ],
   [
    "news",
+   "vanguardallworldetfrecovers046"
+  ],
+  [
+   "news",
    "spdowngradesnvidiacreditrating"
   ],
   [
@@ -50,12 +54,6 @@
   ]
  ],
  "night": [
-  [
-   "Memory Market to Reach $2.1 Trillion by 2030: Professor Park Jae-keun Says \"Too Early to Call a Peak-Out — The Next Five Years Are the Decisive Battle\" - BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0ZjdTSFdFdllQN0c5bDZNOS1TeGpXOUZVTDEyV3RWUlpCTHZ5ay16dXBDc3A0ZHBKU3ZJY3hOMWpPMGpjbE5wWHBDSm1DRlFHbWRIVld1TThEZDkwWExTNGtMUTV5OTVwaGZLN3dQeWVzd1ZRS1E?oc=5",
-   18,
-   "12/23 16:54"
-  ],
   [
    "Nvidia Credit Rating Cut; Huang Forms Emergency Management Team - Seoul Economic Daily",
    "https://news.google.com/rss/articles/CBMingFBVV95cUxNTDlMcGYzdXVxeWNhTU9fVXh4R09xaExoU2FyS0NGQmgwb3FwaV94TEVuTi1BUVlsSUtvQTEwbFZfcUtYRHVTTndsMHB0N0FnY1Q2STExRVU2WWU0S1llRkdHYzQtcG1GZUhVYmNRRGF0SEphSWcyLWRHS3liWjdXWDJIMENvSFdjTllWQmtvbTI4ZmhnUzdwQjdCeEJlQQ?oc=5",
@@ -169,6 +167,12 @@
    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnNfYkdvWldzdl9NV0wzQnZGb0tNdkQyNFNsYzgzZW5XSWRLV2trWjgtRFE3OXV4X1BkUk96amN6NkdGZl9lY3hxT1Qxdlp4aTVxR1hPcEpWV2Q5bDduZWJJbWRYaUdTN2FSTlB0SFRqcTQ5cmpSSkJfeWxpdG9TNXR2UFlkX1NCNUNIbDV5Umd6WGVpSTZrUEI4WmpLengya2JCdUJabUZYck5YVTE4RkJDSkZwU3c4WlpnXzdVNTMtdzdi?oc=5",
    4,
    "12/24 05:48"
+  ],
+  [
+   "Vanguard All-World ETF Recovers 0.46% as Nvidia's Credit Downgrade Tests Investors' Nerves - AD HOC NEWS",
+   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZGNPbnFncUtrek52X25Ec24xRXFmOExFUEozMDdyN1pZTGxXU3ZjRm1UdkZ6bmRhTm1lMnM3MDJ1OGxyX2ZQRFc3YmpvV2k0cUZNc2NNX3U3WGtWa2JuZGpWVmhqdFl3NC1TSVlGdzlSMkJRMTNNd1Vyb1NsRUpiT3RDendBYkkxVU45bkxqWUZQd0Etd05RTVREVDFMVm9Mb25wM3ctQlNFb1g3d1BUVEdNaWpuVWRCTWlEbm1XclUtNVM2YTlRb0NfbU0yM1BteThUUHFaaFdHLTN1czd1LU9RTU9heXlUVFpXNTMwYUpuUEJRQXNuSVhBZFI?oc=5",
+   7,
+   "12/24 06:00"
   ]
  ],
  "avg_fh": null,
