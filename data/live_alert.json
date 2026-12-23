@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T07:16+09:00",
+ "at": "2026-12-24T07:19+09:00",
  "date": "2026-12-24",
  "alerts": [],
  "stocks": [],
@@ -74,6 +74,10 @@
   ],
   [
    "news",
+   "nytsmugglednvidiachipsfoundini"
+  ],
+  [
+   "news",
    "smugglednvidiachipsfoundiniran"
   ],
   [
@@ -82,12 +86,6 @@
   ]
  ],
  "night": [
-  [
-   "Smugglers reportedly pass off Nvidia servers as e-waste to reach China - MLQ.ai",
-   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaklmYTJWcnhXeXBCcmREQWZfWmZ1bkd3WFd1eTlkRkVQT29Na2xnZ2FUUjlGNFBQY2ZEclo3MHdOa2t3eVVfSkdySHowUFRoRzhWNHBOMkpqNEVZT1pFYzZlSUJFcnhtWU9ULS1GQ09VZzVKSnozT2o3b1N6UEZ1REhNbkYyLWpwUklRWjlIVE5lTnFNRVE?oc=5",
-   2,
-   "12/23 17:41"
-  ],
   [
    "Smuggled Nvidia chips FOUND in Iranian DRONES | Report - Modern Ghana",
    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aRkRrMFlERzVFVXdxLVFQQS1tZkVlaExtZENnbDJjVFg5SXlJU1JUVlRuVEZ3eTZERmxNSzNXZDBBN0oxRjdLZHVBcXVLbll6Q2ptcnBlb3NOYTJVN0840gFcQVVfeXFMTkFqTjhCQXdoMjFtZmpoeXJfSGwyU2lDOGMwemx4V3lheTZPMDBSRVRWX2R2Sk91VU5pOFJmRkdPM1JXTnJUQnktYjdXRWlqZ2JHQXVGS3lHUk44YjE?oc=5",
@@ -201,6 +199,12 @@
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWkUzSEFUQ3FBMExFalFaUDBFZDFDN2VsT2ota2FuR3lKMFl3S1NBVmVXTzRQVWh0Y2FhN2I5QmlGMjRCS3pLeWFBdkxHSkVETU9XX2lRUTJsZGdEZ044Q1p6LWRCMmdHU1VqSnhELWRPNTBibU4wRGxuNlNENVpwaExRWm9iRk1nOGlMLWxGenN4Q1Q3OFk1eHpuY3pSZy01M21XVk42S1M5dXZJ?oc=5",
    3,
    "12/24 07:03"
+  ],
+  [
+   "NYT: Smuggled Nvidia chips FOUND in Iranian drones that attacked American forces - Modern Ghana",
+   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96eWdlSi1ZYjdOMGdnU1FoTGhpT0ZYb0p5NmZJUVFmYXo3UFAycGxDTzl3X1N5RHl0Mk1tN0lsRXRfRkhoV1Vtbk1yeXdmdkFTc1hVUEpWcXQxQ0h1UHpR0gFcQVVfeXFMUHBoZ3hOS3ItZGhOc1prS25uU2NGMWJkd0pfbThySmpRMkVVOFZrRHNIMXNUMGZkUWJvRno5cE5oYXBSeGRSNWdZX3Bad05sakFJS19FY3Rna2RpQkk?oc=5",
+   9,
+   "12/24 07:19"
   ]
  ],
  "avg_fh": null,
