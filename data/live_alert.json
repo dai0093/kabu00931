@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T16:17+09:00",
+ "at": "2026-12-23T16:20+09:00",
  "date": "2026-12-23",
  "alerts": [
   {
@@ -541,6 +541,10 @@
   ],
   [
    "news",
+   "spcutsnvidiascreditratingtoaao"
+  ],
+  [
+   "news",
    "geminipassesopenaiandanthropic"
   ],
   [
@@ -641,6 +645,12 @@
    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONWdTUE4wZ0dOa1FTSUlYVmZHMGNNalE1T1VmN1ZvejM2YV94N1pDMFlmTGlQUnVVUzYtNHh1QkRnQ1FySVdzODRhNEhOc3U3QmhFQlBuQjVoekZYMkdsbEYzWWs0V3VkcEFHOGtRWEsxN1l3dVBPMWV1STlNdlozamp0RmRZODRyaW1NR1YzdGEyVy1BVEp1bVFIeWJzbXU3TVpjc1lxMWpMU0R2RE4xQ29VQ0ZieGlJdXlUamR4MFhJM0R4X0IyYkZvYzZYVUk3SnBrS3R3VkE4MV9pM29tRDZKWQ?oc=5",
    14,
    "12/23 15:49"
+  ],
+  [
+   "S&P Cuts Nvidia's Credit Rating to AA- Over Governance, Export Probes - ShiftDelete.Net",
+   "https://news.google.com/rss/articles/CBMingFBVV95cUxOUHlIRHF6dGVoaGxmZUhuU1o3Wng1amZOalhwVkMyT2d4czExd3VQT21sbXRTQ0R3b005V012TVFKel93VnNuTC0yVUFBWVFoOGJCUHhoNTBCclBBQUhfdjZjVjV0OU1sOWRtV21QM1d5VnNrWHEzRVJ3a2N0c3U5SlFZclhmT3Q3dU9rY2c2aExFWkYxTXYyTTlVUVpYdw?oc=5",
+   23,
+   "12/23 16:20"
   ]
  ],
  "avg_fh": null,
