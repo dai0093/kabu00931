@@ -1,6 +1,6 @@
 {
  "updatedAt": "2026-12-21T12:25:00+09:00",
- "builtAt": "2026-12-24T00:16+09:00",
+ "builtAt": "2026-12-24T06:59+09:00",
  "phase": 2,
  "phaseName": "通り道の予兆",
  "phaseDesc": "信用層に1つ点灯。　※期限切れのまま点灯・接近を保持：私募信用、HY OAS、欧州ソブリン",
@@ -64,15 +64,14 @@
    ],
    [
     "金融機関株価",
-    "ok",
-    "未更新の群あり（PC、BDC、米銀、加豪銀、日本：前日までの値で判定） 代替で補った14銘柄（最新値・ADR）"
+    "ok"
    ]
   ],
   "fund": [
    [
     "NFCI",
     "ok",
-    "代替：金融ストレス合成 -0.2（≥1.5点灯・≥1.0接近、検証46で予測出来た）"
+    "代替：金融ストレス合成 -0.14（≥1.5点灯・≥1.0接近、検証46で予測出来た）"
    ],
    [
     "生保",
@@ -120,17 +119,17 @@
  ],
  "values": {
   "vix": {
-   "value": 17.0,
+   "value": 15.68,
    "unit": "",
-   "observedAt": "2026-12-21",
-   "change": "前日比 -0.39（Yahoo確定終値）",
+   "observedAt": "2026-12-23",
+   "change": "前日比 -1.32（Yahoo確定終値）",
    "source": "https://finance.yahoo.com/quote/%5EVIX/"
   },
   "us10": {
-   "value": 5.01,
+   "value": 5.028,
    "unit": "%",
-   "observedAt": "2026-12-21",
-   "change": "前日比 +0.031（Yahoo確定終値）",
+   "observedAt": "2026-12-23",
+   "change": "前日比 +0.018（Yahoo確定終値）",
    "source": "https://finance.yahoo.com/quote/%5ETNX/"
   },
   "jgb10": {
@@ -141,10 +140,10 @@
    "source": "https://www.gaitame.com/media/entry/2026/12/18/164503"
   },
   "brent": {
-   "value": 93.9,
+   "value": 88.4,
    "unit": "$",
-   "observedAt": "2026-12-22",
-   "change": "前日比 +3.63%（Yahoo BZ=F）",
+   "observedAt": "2026-12-23",
+   "change": "前日比 -5.86%（Yahoo BZ=F）",
    "source": "https://finance.yahoo.com/quote/BZ%3DF/"
   },
   "hy": {
@@ -164,7 +163,7 @@
   "t10y2y": {
    "value": 0.17,
    "unit": "%",
-   "observedAt": "2026-12-22",
+   "observedAt": "2026-12-23",
    "change": "財務省の利回り曲線（10年−2年）",
    "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
   },
@@ -176,10 +175,10 @@
    "source": "https://fred.stlouisfed.org/data/NFCI"
   },
   "usdjpy": {
-   "value": 161.69,
+   "value": 161.81,
    "unit": "円",
-   "observedAt": "2026-12-22",
-   "change": "前日比 +0.00%（Yahoo JPY=X）",
+   "observedAt": "2026-12-23",
+   "change": "前日比 +0.07%（Yahoo JPY=X）",
    "source": "https://finance.yahoo.com/quote/JPY%3DX/"
   }
  },
