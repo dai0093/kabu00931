@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T15:39+09:00",
+ "at": "2026-12-23T15:42+09:00",
  "date": "2026-12-23",
  "alerts": [
   {
@@ -618,10 +618,21 @@
   ],
   [
    "news",
+   "nvidiascreditratingfallstoaaat"
+  ],
+  [
+   "news",
    "spcutsnvidiaslongtermcreditrat"
   ]
  ],
- "night": [],
+ "night": [
+  [
+   "Nvidia's credit rating falls to AA- at S&P, with debt far below the next trigger - www.techi.com",
+   "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uS1V4d2ZwcEZCaWszZDBIdXlUVzhMZzBnTF9pUGt2b3Rncy1xbzlOVTdkZkJrV09mVVRnZ3VubjR6V2RWc05pWlAtOTZIUmd4aG9yci1tM1IyN3g5clJpc1R3VXhHTHM2T1ZlX3NLcC1vM05Ybmk5Sw?oc=5",
+   4,
+   "12/23 15:42"
+  ]
+ ],
  "avg_fh": null,
  "avg_fp": null
 }
