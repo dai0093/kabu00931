@@ -1,9 +1,13 @@
 {
- "at": "2026-12-24T04:58+09:00",
+ "at": "2026-12-24T05:01+09:00",
  "date": "2026-12-24",
  "alerts": [],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "nvidiachipssmuggledthroughchin"
+  ],
   [
    "news",
    "nvidiastockdropraisesconcernsf"
@@ -26,12 +30,6 @@
   ]
  ],
  "night": [
-  [
-   "KOSPI shrugs off Wall Street slump as Korean chip stocks stabilize - The Korea Times",
-   "https://news.google.com/rss/articles/CBMitwFBVV95cUxONGFGOURqUTBJVXUteGtoRTRjSTU1Q3d0bi1XU0tZNXlCMVRTNjJWWXpWUHA0QUp0ZnMxei1oVVVVVmlRMXc2RE5qN202SjBOMmZXM2VuVlZwSmE2cFVMWHh2RTMtNjJSZHpDUkpFdHVYUWpxd1hLbGpMeGpra3BaNkF5eHNUeUpPRXdxRGFYNjlURnZPaHc2dkJwVlRfODZfbm01UkQtOWZuUlNWbVVnMFdIVXFYVnPSAbcBQVVfeXFMTjRhRjlEalEwSVV1LXhraEU0Y0k1NUN3dG4tV1NLWTV5QjFUUzYyVll6VlBwNEFKdGZzMXotaFVVVVZpUTF3NkROajdtNkowTjJmVzNlblZWcEphNnBVTFh4dkUzLTYyUmR6Q1JKRXR1WFFqcXdYS2xqTHhqa2twWjZBeXhzVHlKT0V3cURhWDY5VEZ2T2h3NnZCcFZUXzg2X25tNVJELTlmblJTVm1VZzBXSFVxWFZz?oc=5",
-   11,
-   "12/23 16:39"
-  ],
   [
    "DDR5メモリのスポット価格が12月初めから16％下落、NANDは高値22ドルから約9ドルで底入れの兆し TrendForce調査 - Yahoo!ニュース",
    "https://news.google.com/rss/articles/CBMif0FVX3lxTE8ybUJ6ZEY3VDlWaU5qa3huVWtWYmdXRjd5cDJMY0ZlSFRmOVdlUld3U3RBazdsOWo2NkkzMUltTUlVNVZYbUxJMExEb1hCTzR2V25rSm41U2d1Z0FrOUxackFvc09HQnl4N1hZOTJ4Q0RmUFJ4b2NCR21kQTFuNmM?oc=5",
@@ -145,6 +143,12 @@
    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORVI2dzlQSzFJTmstRzlFQjJOWjJDdm1oRFVEM0VMNXFIVHNXdnc3YUd3eVhNajh4a3BHclphci05OFRiU0pBUkh1R2V0TEhheU5JVjlpXzVqangtajlORlY0Yl9rVXpFYnFnWDc3aWhTYTB0UVhLSXA2UEduMDI5MTFfdkwzNVkydXY1RFc4RWNmOUlNa2hPUFdPNjh3Zkl2aHFCdHFBd2lMWS01aUdxdERoZ1Q2dVBqOGNtcjdmVjJKVENkQWp5eU03SUttSnJiZVhRdEhsV3RjdGs3Q1k1blpHcHdIRldsdjBj?oc=5",
    9,
    "12/24 04:39"
+  ],
+  [
+   "NVIDIA Chips Smuggled Through China Found in Iranian Drones Used Against US Forces, Intelligence Report Reveals - International Business Times UK",
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JOTN0dS1WNk5vYkoyRGcyUDh2N2UzTkw0VklvLW5JNkhzd0JlNmtGZk1hczJhOUF1RWRLWm0yckFHeWJ0RzhoT0RuZzM5OVdNVG1DcFhLeXU3T2V4akRINU04NnFnX0lpVkFLVnI5ZmxKeEpzeEE5Vkkwaw?oc=5",
+   6,
+   "12/24 05:01"
   ]
  ],
  "avg_fh": null,
