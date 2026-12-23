@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T12:20+09:00",
+ "at": "2026-12-23T12:23+09:00",
  "date": "2026-12-23",
  "alerts": [
   {
@@ -322,6 +322,10 @@
   [
    "news",
    "chinawarnsofcountermeasuresifu"
+  ],
+  [
+   "news",
+   "nvidiafacescreditratingdowngra"
   ],
   [
    "news",
