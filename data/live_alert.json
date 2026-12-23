@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T05:23+09:00",
+ "at": "2026-12-24T05:26+09:00",
  "date": "2026-12-24",
  "alerts": [],
  "stocks": [],
@@ -30,16 +30,14 @@
   ],
   [
    "news",
+   "oraclestocksteadiesamidaiserve"
+  ],
+  [
+   "news",
    "alliesandchinauniteagainstusch"
   ]
  ],
  "night": [
-  [
-   "AI・半導体関連株への売りが継続し61000円割れ【クロージング】 - 株探",
-   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5feVc2MjZyWmdHSmFDbVI3YWtjWlZlcy1ueWZkbmJTMUU4RW0tUGNxN2tycTRVSGk2UnVkZFdKRUtjektSMjBBU0puRHJfOEZPc3c?oc=5",
-   4,
-   "12/23 16:45"
-  ],
   [
    "Smugglers fake damage, claim Korea fire to sneak Nvidia GPUs into China: report - The Standard (HK)",
    "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYVpPQzlRZm9ramdfdklSLXVmM0d1dEdBVWZFUUVxNENOQ1JWbUpQUmhCVzVEVW96Z3cwdHhMNUpueG9ncElpdUxUeFZNbGZZdUhXS0tjMHRSUFM2NWZlcHdmcWhzczZnUTdTLU41UDRYbTc2M25ENmpyaUoyNmFIX2NJOERLS1RYV1FNWkFRV19qSXFZWkxWVG41UXRwczdlb2JIRDdEOHQtTzU3cF9WSnJYWmlJa05TcEMwc05HNF94ck9VLVFhcFlHY2J5aTQ?oc=5",
@@ -153,6 +151,12 @@
    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLTlER2cyNkVjeklPUWF3YW5UOHdkb0pvVTdDeVpMcFAwU1NMV29CZFRRSm1Nc1dNODh0by1BaS1JTmJoOHhLcWo4Y0ZaLTlzajdiODBxZWJ4cGhiZVphSm4xcVVFb2E3bEZXTTJEbktTeEFkaFJNbTZ1dEs5ZGIydlJQbUNtREI0MXQtTlE5aFhrWkVFcFIydDdmblNhTXBUQ2lUaFlvNlprcTZObnM5czdpUkRzODRW?oc=5",
    9,
    "12/24 05:07"
+  ],
+  [
+   "Oracle Stock Steadies Amid AI Server Outlook Cut and China Regulations - KuCoin",
+   "https://news.google.com/rss/articles/CBMipwFBVV95cUxPemJaSG54WkxoR0hGU2ZEa3MwTnp3X2s5cVBaajJIZjZYTkp4eGVXdHFadGhJMzNVdDNKN2otWkhpdTZsSUZHWkg2SjdDTjdla1VDcTUzZE9nbWt0M1Q4NDJyMVRPMjVOZ2xwTDFDTjUwRU1xRHdsTjMwYVZVcE04VXdyczJsZUx2bU9tMGV6MzhUX01xX2xnVmVoYlRrdmlKSFlWNlVXZw?oc=5",
+   12,
+   "12/24 05:26"
   ]
  ],
  "avg_fh": null,
