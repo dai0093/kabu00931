@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T16:54+09:00",
+ "at": "2026-12-23T16:57+09:00",
  "date": "2026-12-23",
  "alerts": [
   {
@@ -208,6 +208,10 @@
   [
    "news",
    "usstocksfallascoherentdrops129"
+  ],
+  [
+   "news",
+   "nvidiacreditratingcuthuangform"
   ],
   [
    "news",
@@ -731,6 +735,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0ZjdTSFdFdllQN0c5bDZNOS1TeGpXOUZVTDEyV3RWUlpCTHZ5ay16dXBDc3A0ZHBKU3ZJY3hOMWpPMGpjbE5wWHBDSm1DRlFHbWRIVld1TThEZDkwWExTNGtMUTV5OTVwaGZLN3dQeWVzd1ZRS1E?oc=5",
    18,
    "12/23 16:54"
+  ],
+  [
+   "Nvidia Credit Rating Cut; Huang Forms Emergency Management Team - Seoul Economic Daily",
+   "https://news.google.com/rss/articles/CBMingFBVV95cUxNTDlMcGYzdXVxeWNhTU9fVXh4R09xaExoU2FyS0NGQmgwb3FwaV94TEVuTi1BUVlsSUtvQTEwbFZfcUtYRHVTTndsMHB0N0FnY1Q2STExRVU2WWU0S1llRkdHYzQtcG1GZUhVYmNRRGF0SEphSWcyLWRHS3liWjdXWDJIMENvSFdjTllWQmtvbTI4ZmhnUzdwQjdCeEJlQQ?oc=5",
+   21,
+   "12/23 16:57"
   ]
  ],
  "avg_fh": null,
