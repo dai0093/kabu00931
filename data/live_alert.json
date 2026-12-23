@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T05:04+09:00",
+ "at": "2026-12-24T05:07+09:00",
  "date": "2026-12-24",
  "alerts": [],
  "stocks": [],
@@ -7,6 +7,10 @@
   [
    "news",
    "nvidiachipssmuggledthroughchin"
+  ],
+  [
+   "news",
+   "oppenheimerwarnschipinvestorsa"
   ],
   [
    "news",
@@ -30,12 +34,6 @@
   ]
  ],
  "night": [
-  [
-   "DDR5メモリのスポット価格が12月初めから16％下落、NANDは高値22ドルから約9ドルで底入れの兆し TrendForce調査 - Yahoo!ニュース",
-   "https://news.google.com/rss/articles/CBMif0FVX3lxTE8ybUJ6ZEY3VDlWaU5qa3huVWtWYmdXRjd5cDJMY0ZlSFRmOVdlUld3U3RBazdsOWo2NkkzMUltTUlVNVZYbUxJMExEb1hCTzR2V25rSm41U2d1Z0FrOUxackFvc09HQnl4N1hZOTJ4Q0RmUFJ4b2NCR21kQTFuNmM?oc=5",
-   6,
-   "12/23 16:39"
-  ],
   [
    "AI・半導体関連株への売りが継続し61000円割れ【クロージング】 - 株探",
    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5feVc2MjZyWmdHSmFDbVI3YWtjWlZlcy1ueWZkbmJTMUU4RW0tUGNxN2tycTRVSGk2UnVkZFdKRUtjektSMjBBU0puRHJfOEZPc3c?oc=5",
@@ -149,6 +147,12 @@
    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JOTN0dS1WNk5vYkoyRGcyUDh2N2UzTkw0VklvLW5JNkhzd0JlNmtGZk1hczJhOUF1RWRLWm0yckFHeWJ0RzhoT0RuZzM5OVdNVG1DcFhLeXU3T2V4akRINU04NnFnX0lpVkFLVnI5ZmxKeEpzeEE5Vkkwaw?oc=5",
    6,
    "12/24 05:01"
+  ],
+  [
+   "Oppenheimer Warns Chip Investors Are Overlooking Big Risk - TradingView",
+   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLTlER2cyNkVjeklPUWF3YW5UOHdkb0pvVTdDeVpMcFAwU1NMV29CZFRRSm1Nc1dNODh0by1BaS1JTmJoOHhLcWo4Y0ZaLTlzajdiODBxZWJ4cGhiZVphSm4xcVVFb2E3bEZXTTJEbktTeEFkaFJNbTZ1dEs5ZGIydlJQbUNtREI0MXQtTlE5aFhrWkVFcFIydDdmblNhTXBUQ2lUaFlvNlprcTZObnM5czdpUkRzODRW?oc=5",
+   9,
+   "12/24 05:07"
   ]
  ],
  "avg_fh": null,
