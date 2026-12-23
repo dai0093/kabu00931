@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T06:51+09:00",
+ "at": "2026-12-24T06:54+09:00",
  "date": "2026-12-24",
  "alerts": [],
  "stocks": [],
@@ -46,6 +46,10 @@
   ],
   [
    "news",
+   "semianalysiswarnsuschipexportc"
+  ],
+  [
+   "news",
    "spacexspcxcouldmissmusksaitarg"
   ],
   [
@@ -70,12 +74,6 @@
   ]
  ],
  "night": [
-  [
-   "NVIDIA (NVDA) Stock Price Prediction: $135.62 tests the pivot as delayed filings and export probes keep traders cautious - blockchain.news",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaW1nZFd2SjZxdEJQWThYMm1IaEllaVY0aC1qZ1RxOHJqaGY2WUdKcjRKRXhxaExfYXZfRjl2X1Nic1J5Q1paN3E0WlFoeGdFMjV3RjBERWVhQ0RwV1BfNE9FaEQ3LWFzU3dzY094OVVGMXpuZGdhQTY5TzN1VlVGT3phaW56VkJXSEc3bG9qTk9heUpza05J?oc=5",
-   8,
-   "12/23 17:16"
-  ],
   [
    "3 Numbers From Micron's Earnings That Are a Major Warning That the Stock May Have Already Peaked - The Motley Fool",
    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeUNJZGpuZ2RyS1BNV0VfeDBuVVVSU3ZNREFmNUp6UTFYdUxxaFBWV29vd2FnYkZYbGlVcUtCQkVRb2dBSkViaXlpMXp4XzJWWVd4VUxGMFVLRGtZU1JBakZ2Ym1Wc2c4RFVRanROM2lhelZ1M2JRc0tkd0FaZ3R1QTBtYUd3VUtqamZyb0h3U2dMNWpmSzhTOGkxd1RGNWpLM0N5OC1UeWlKRXFFVFF5b25FNWdwZkIyR01uRV9hU3RjUGRWUkJMX1pGQkpRMTIwdmZyX25CRXhlajJySG9pM041TEd1bXI5?oc=5",
@@ -189,6 +187,12 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uTk54NDlqdFZfZW5YTmQzQ3MwQk9nbW53UmlkUE5zcVd4RjRtdm91MklidTJuNm1OamJfRFk0UkhTNXl2QVNOaFRFaERVdFlab3VTdFBMenlFT0YzMjFaeTNaajRicUgyOWtIdzVxNy1tSVZy?oc=5",
    16,
    "12/24 06:41"
+  ],
+  [
+   "SemiAnalysis warns U.S. chip export controls could bring AI infrastructure development to a standstill - WEEX",
+   "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVVFXM3NEQWM3MXB5b0VJX2xjdzdISDJRS29tNEx2cEFSN3dvNldyclc0TWpZdTJrV2FBOHg0VUN0WWNEaE9KSTQtdVpGNV8wMXFMUko1QVg2TlJsb3NLeDF0SWhqT2ZxeEU1NFlsV29TVlFIeHhGTFlQakZWQkZNY3RnVFdQbER5RkxDTnNsMzBlX2xQR3plNTB4eENXQ2pJWXRKTjE1MXVlWktTNFBDZC02LXNxS0FVVUFPeHhkY3JVd2ViaUFERHJpUk5OeDVHalpFWGtFbzlFZ2Z2TTVRR2pjdnVZVHhYWDh5bmtETQ?oc=5",
+   1,
+   "12/24 06:54"
   ]
  ],
  "avg_fh": null,
