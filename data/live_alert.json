@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T16:26+09:00",
+ "at": "2026-12-23T16:29+09:00",
  "date": "2026-12-23",
  "alerts": [
   {
@@ -630,6 +630,10 @@
   ],
   [
    "news",
+   "nvidiaschipsmugglingproblemtak"
+  ],
+  [
+   "news",
    "spcutsnvidiaslongtermcreditrat"
   ]
  ],
@@ -651,6 +655,12 @@
    "https://news.google.com/rss/articles/CBMingFBVV95cUxOUHlIRHF6dGVoaGxmZUhuU1o3Wng1amZOalhwVkMyT2d4czExd3VQT21sbXRTQ0R3b005V012TVFKel93VnNuTC0yVUFBWVFoOGJCUHhoNTBCclBBQUhfdjZjVjV0OU1sOWRtV21QM1d5VnNrWHEzRVJ3a2N0c3U5SlFZclhmT3Q3dU9rY2c2aExFWkYxTXYyTTlVUVpYdw?oc=5",
    23,
    "12/23 16:20"
+  ],
+  [
+   "Nvidia’s Chip Smuggling Problem Takes a Troubling Turn as US Intelligence Uncovers Iran, China Links: Rep - Benzinga",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQelRVSjhhN3JDaXBrcUd5bVVCYlJ6Y3pvMC1VaDQyNHQzWE9USWRfYmxfRFJtdDFCWUswaUxfOFFxTHpZMXY0RXJNNFJOVGJwbHlkUXhNY1NGdXRMY3ZWdjgyLTdHaVoybHpnMDNYY01MdXBzdUlHMy0wbjJZdUdWNGZtdUREV2hjeXZ1RUJpTy00QzdRSVNrUFlGMUxzS2FkZGlqeHpvRlFsdEdJdmVNY0ZOYjN2dw?oc=5",
+   5,
+   "12/23 16:29"
   ]
  ],
  "avg_fh": null,
