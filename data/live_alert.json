@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T16:42+09:00",
+ "at": "2026-12-23T16:45+09:00",
  "date": "2026-12-23",
  "alerts": [
   {
@@ -80,6 +80,10 @@
   [
    "news",
    "frbの物価指標発表を控え先物は小幅高エヌビディアは格下げで"
+  ],
+  [
+   "news",
+   "ai半導体関連株への売りが継続し61000円割れクロージング"
   ],
   [
    "news",
@@ -272,6 +276,10 @@
   [
    "news",
    "ダウ平均は横ばいナスダックは大幅安半導体に売り強まる米国株概"
+  ],
+  [
+   "news",
+   "nvidiacreditratingcuttoaawhynv"
   ],
   [
    "news",
@@ -572,6 +580,10 @@
    "anthropicsharesplungenearly12a"
   ],
   [
+   "news",
+   "smugglersfakedamageclaimkoreaf"
+  ],
+  [
    "newspush",
    "2026-12-23",
    1797987768.3998775
@@ -681,6 +693,24 @@
    "https://news.google.com/rss/articles/CBMif0FVX3lxTE8ybUJ6ZEY3VDlWaU5qa3huVWtWYmdXRjd5cDJMY0ZlSFRmOVdlUld3U3RBazdsOWo2NkkzMUltTUlVNVZYbUxJMExEb1hCTzR2V25rSm41U2d1Z0FrOUxackFvc09HQnl4N1hZOTJ4Q0RmUFJ4b2NCR21kQTFuNmM?oc=5",
    6,
    "12/23 16:39"
+  ],
+  [
+   "AI・半導体関連株への売りが継続し61000円割れ【クロージング】 - 株探",
+   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5feVc2MjZyWmdHSmFDbVI3YWtjWlZlcy1ueWZkbmJTMUU4RW0tUGNxN2tycTRVSGk2UnVkZFdKRUtjektSMjBBU0puRHJfOEZPc3c?oc=5",
+   4,
+   "12/23 16:45"
+  ],
+  [
+   "Smugglers fake damage, claim Korea fire to sneak Nvidia GPUs into China: report - The Standard (HK)",
+   "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYVpPQzlRZm9ramdfdklSLXVmM0d1dEdBVWZFUUVxNENOQ1JWbUpQUmhCVzVEVW96Z3cwdHhMNUpueG9ncElpdUxUeFZNbGZZdUhXS0tjMHRSUFM2NWZlcHdmcWhzczZnUTdTLU41UDRYbTc2M25ENmpyaUoyNmFIX2NJOERLS1RYV1FNWkFRV19qSXFZWkxWVG41UXRwczdlb2JIRDdEOHQtTzU3cF9WSnJYWmlJa05TcEMwc05HNF94ck9VLVFhcFlHY2J5aTQ?oc=5",
+   6,
+   "12/23 16:45"
+  ],
+  [
+   "Nvidia Credit Rating Cut to AA-: Why NVDA Stock Fell 4.6% - MEXC",
+   "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSEEwNlhUcjZjcEpGWFl4SnlnMVRsMXVLcmxFVS1mQVJVV00tMFFRcjVqODFOaUhsMlZRNXpPVFFhZjZKWDY1TGY3Sm9tNGVkYWRaV0dEVWV3YnJHR1JLcUNsRjczZG43V3QzSVRqWmJQNUgtLVp6aW5KMG0tX1ZaQnZuN1dkdw?oc=5",
+   1,
+   "12/23 16:45"
   ]
  ],
  "avg_fh": null,
