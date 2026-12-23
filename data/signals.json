@@ -32,8 +32,8 @@
    "hy": null,
    "hy_20": null,
    "nfci": null,
-   "brent": 91.28,
-   "brent_20": -0.001,
+   "brent": 90.98,
+   "brent_20": -0.005,
    "usdjpy": 161.692,
    "yen_20": 0.017,
    "credit_20": 0.007
@@ -44,7 +44,7 @@
    "last": 61439,
    "prev5": 58198
   },
-  "refreshed": "2026-12-23 10:17"
+  "refreshed": "2026-12-23 10:45"
  },
  "blocked": [],
  "updated": "2026-12-23 08:47",
