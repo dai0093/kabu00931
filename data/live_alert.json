@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T06:38+09:00",
+ "at": "2026-12-24T06:41+09:00",
  "date": "2026-12-24",
  "alerts": [],
  "stocks": [],
@@ -15,6 +15,10 @@
   [
    "news",
    "alliesandchinauniteagainstusch"
+  ],
+  [
+   "news",
+   "韓国株安半導体不確実性で消費心理が8カ月ぶり最低住宅価格期待"
   ],
   [
    "news",
@@ -46,6 +50,10 @@
   ],
   [
    "news",
+   "trumpsignalsoppositiontoaichip"
+  ],
+  [
+   "news",
    "vanguardallworldetfrecovers046"
   ],
   [
@@ -62,18 +70,6 @@
   ]
  ],
  "night": [
-  [
-   "DDR5スポット価格が12月に入り16％急落、NANDは底入れの兆し TrendForce週次調査 - BigGo ファイナンス",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MX296ZnJmVUQ2c0V6MEs5cW1WOFFGNDV3NFg4Q3M5SU5sbHdXbWZidndjZU4zb3lDcUhHSHNJdzF2eThoOVRhc3ktS1p2X3IyajNkbTJQajYxUHBRVV9OdlZINi1RdWY2VjdQdjZQZnlzVWJS?oc=5",
-   14,
-   "12/23 17:10"
-  ],
-  [
-   "Trump to Veto Chip Export Restrictions Bill? President Warns Curbs Could Hurt Semiconductor Stocks 'Very - Benzinga",
-   "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUy1KU2gwTVlqcDdjZ1A0WkJsSC11RG9BUFE1RS1mZDZfaGtfQVNGRnRaaW5tYUdydEZEMUNyLW41Y3lBU2hzTHhleW8yZHp2SFpHWGp4QVY0dk9TcTl4YU9UbHBBTXhFUDlRZlo5d2c1TnlwY0s5dUE3SW5KbS1sQmFpMzRJdkdtc2NNZFNZSllKd0NNTDlDdk9TSWNPUWpaeS00Z2d1UkFwenhSXy13UkpKM0J2UFdGVjBWLXNaMzdVM01aR0J3ZE9nNWpYd3J6elZDZy1wTlZqT0hncVFVa29yLWJxUFR3aGduOGw1Ml9CWXd6aDhzS2lpLXJQZw?oc=5",
-   4,
-   "12/23 17:13"
-  ],
   [
    "NVIDIA (NVDA) Stock Price Prediction: $135.62 tests the pivot as delayed filings and export probes keep traders cautious - blockchain.news",
    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaW1nZFd2SjZxdEJQWThYMm1IaEllaVY0aC1qZ1RxOHJqaGY2WUdKcjRKRXhxaExfYXZfRjl2X1Nic1J5Q1paN3E0WlFoeGdFMjV3RjBERWVhQ0RwV1BfNE9FaEQ3LWFzU3dzY094OVVGMXpuZGdhQTY5TzN1VlVGT3phaW56VkJXSEc3bG9qTk9heUpza05J?oc=5",
@@ -181,6 +177,18 @@
    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QWFdrRlhsQzJ3dGlIV1ZLSmhibUpoS2FTUkdqblZIRUVKYnA4UGhYRDFMZ1RWY0ZXTUU1NWJuSXBlZTZaUzhSU3o4T0RSTVk1Y0ZzMHg3d2Uzb1FSWkNMdFdYUi1Sd2pQelRV?oc=5",
    7,
    "12/24 06:25"
+  ],
+  [
+   "Trump Signals Opposition To AI Chips Bill, Warns Of China Trade War - Investor's Business Daily",
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVRIcmQ2WDBfQlpvc3hueHRfRldWTDlrbEJiVXotY3RVYlVDMWtlazhoSjBLRks5S0JVTlZPUkd2MjhnTHRkUlVaTmdzRy1mZjc5Ny12ZFR1RGs0ZXZLY0hObGUxVFhUR1hjalpLX2I5R243YUxWSlpSYk02b3BTdVNRbDRDemVZSWgxekpXeHozZUZ0NHNV?oc=5",
+   7,
+   "12/24 06:41"
+  ],
+  [
+   "韓国、株安・半導体不確実性で消費心理が8カ月ぶり最低…住宅価格期待も12ポイント急落 - BigGo ファイナンス",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uTk54NDlqdFZfZW5YTmQzQ3MwQk9nbW53UmlkUE5zcVd4RjRtdm91MklidTJuNm1OamJfRFk0UkhTNXl2QVNOaFRFaERVdFlab3VTdFBMenlFT0YzMjFaeTNaajRicUgyOWtIdzVxNy1tSVZy?oc=5",
+   16,
+   "12/24 06:41"
   ]
  ],
  "avg_fh": null,
