@@ -1,0 +1,47 @@
+{
+ "start": "2026-10-12",
+ "nodes": {
+  "地政学": {
+   "st": "lit",
+   "since": "2026-10-12",
+   "lit_since": "2026-10-12",
+   "before_start": true
+  },
+  "日米金利": {
+   "st": "lit",
+   "since": "2026-10-12",
+   "lit_since": "2026-12-22",
+   "before_start": true
+  },
+  "AI債務": {
+   "st": "lit",
+   "since": "2026-10-12",
+   "lit_since": "2026-10-12",
+   "before_start": true
+  },
+  "HY OAS": {
+   "st": "lit",
+   "since": "2026-10-12",
+   "lit_since": "2026-10-12",
+   "before_start": true
+  },
+  "AI→銀行": {
+   "st": "near",
+   "since": "2026-10-12",
+   "lit_since": null,
+   "before_start": true
+  },
+  "私募信用": {
+   "since": "2026-11-06",
+   "lit_since": "2026-11-06",
+   "before_start": false,
+   "st": "lit"
+  },
+  "欧州ソブリン": {
+   "since": "2026-11-10",
+   "lit_since": null,
+   "before_start": false,
+   "st": "near"
+  }
+ }
+}
