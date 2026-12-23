@@ -1,9 +1,13 @@
 {
- "at": "2026-12-24T05:45+09:00",
+ "at": "2026-12-24T05:48+09:00",
  "date": "2026-12-24",
  "alerts": [],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "nvidianowtradesat15timesearnin"
+  ],
   [
    "news",
    "nvidiastockdropraisesconcernsf"
@@ -46,12 +50,6 @@
   ]
  ],
  "night": [
-  [
-   "Iranian drones with smuggled Nvidia chips used in attacks against US forces: Report - myind.net",
-   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUUYyVC1sdndzVFVyMmN5OUJLVEh1NGlVVzZmSjZ1bHZqa2xrcEdsMHp1Zk42SzVtdE1NckZaYUpHcmJwQmtMQ3pBMkRCSTVLeTdiNUU1SmctakZfUVFOOUlpOFdHeXVlSUN3X1JkVEpJNGtqak9BcVVidG9MWG9ZQTNfOVF2akx5MFVRWG91cWZXTFl2V1RSV2x3ZzVtb1ZaX1FHbnNmbzVTaXdwaThQak53UFdIR2ti?oc=5",
-   3,
-   "12/23 16:51"
-  ],
   [
    "Memory Market to Reach $2.1 Trillion by 2030: Professor Park Jae-keun Says \"Too Early to Call a Peak-Out — The Next Five Years Are the Decisive Battle\" - BigGo Finance",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0ZjdTSFdFdllQN0c5bDZNOS1TeGpXOUZVTDEyV3RWUlpCTHZ5ay16dXBDc3A0ZHBKU3ZJY3hOMWpPMGpjbE5wWHBDSm1DRlFHbWRIVld1TThEZDkwWExTNGtMUTV5OTVwaGZLN3dQeWVzd1ZRS1E?oc=5",
@@ -165,6 +163,12 @@
    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3VBYmQwN1ZCZTFNTlBxaDF3dkd2c2tTNDN4a1FNVlg1TWVpOHRtNmsxOENQcnIwWWxzakN2OHV2VkdtRFVnaWM4eUU5SWVRZlplSHpvZk01cGh1bU8yalRiSzFGNi1IMGU1QXI1YkpyNUItRjFpRDhUSDdNZnRuZnhGWEZycjdVelp4aGJzeXNWdGVwZVE?oc=5",
    12,
    "12/24 05:39"
+  ],
+  [
+   "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy? - The Motley Fool",
+   "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnNfYkdvWldzdl9NV0wzQnZGb0tNdkQyNFNsYzgzZW5XSWRLV2trWjgtRFE3OXV4X1BkUk96amN6NkdGZl9lY3hxT1Qxdlp4aTVxR1hPcEpWV2Q5bDduZWJJbWRYaUdTN2FSTlB0SFRqcTQ5cmpSSkJfeWxpdG9TNXR2UFlkX1NCNUNIbDV5Umd6WGVpSTZrUEI4WmpLengya2JCdUJabUZYck5YVTE4RkJDSkZwU3c4WlpnXzdVNTMtdzdi?oc=5",
+   4,
+   "12/24 05:48"
   ]
  ],
  "avg_fh": null,
