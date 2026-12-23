@@ -1,9 +1,13 @@
 {
- "at": "2026-12-24T05:32+09:00",
+ "at": "2026-12-24T05:35+09:00",
  "date": "2026-12-24",
  "alerts": [],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "2027aiservershipmentgrowthfore"
+  ],
   [
    "news",
    "nvidiachipssmuggledthroughchin"
@@ -38,12 +42,6 @@
   ]
  ],
  "night": [
-  [
-   "Smugglers fake damage, claim Korea fire to sneak Nvidia GPUs into China: report - The Standard (HK)",
-   "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYVpPQzlRZm9ramdfdklSLXVmM0d1dEdBVWZFUUVxNENOQ1JWbUpQUmhCVzVEVW96Z3cwdHhMNUpueG9ncElpdUxUeFZNbGZZdUhXS0tjMHRSUFM2NWZlcHdmcWhzczZnUTdTLU41UDRYbTc2M25ENmpyaUoyNmFIX2NJOERLS1RYV1FNWkFRV19qSXFZWkxWVG41UXRwczdlb2JIRDdEOHQtTzU3cF9WSnJYWmlJa05TcEMwc05HNF94ck9VLVFhcFlHY2J5aTQ?oc=5",
-   6,
-   "12/23 16:45"
-  ],
   [
    "Nvidia Credit Rating Cut to AA-: Why NVDA Stock Fell 4.6% - MEXC",
    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSEEwNlhUcjZjcEpGWFl4SnlnMVRsMXVLcmxFVS1mQVJVV00tMFFRcjVqODFOaUhsMlZRNXpPVFFhZjZKWDY1TGY3Sm9tNGVkYWRaV0dEVWV3YnJHR1JLcUNsRjczZG43V3QzSVRqWmJQNUgtLVp6aW5KMG0tX1ZaQnZuN1dkdw?oc=5",
@@ -157,6 +155,12 @@
    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPemJaSG54WkxoR0hGU2ZEa3MwTnp3X2s5cVBaajJIZjZYTkp4eGVXdHFadGhJMzNVdDNKN2otWkhpdTZsSUZHWkg2SjdDTjdla1VDcTUzZE9nbWt0M1Q4NDJyMVRPMjVOZ2xwTDFDTjUwRU1xRHdsTjMwYVZVcE04VXdyczJsZUx2bU9tMGV6MzhUX01xX2xnVmVoYlRrdmlKSFlWNlVXZw?oc=5",
    12,
    "12/24 05:26"
+  ],
+  [
+   "2027 AI Server Shipment Growth Forecast Cut to 28-29% Amid Tighter U.S. Export Controls and Component Supply Imbalances - TechPowerUp",
+   "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY2NhcWwzY2tYVFBybkdjOGJjMy1CM0NWajRuMVZNczVQZFl1TVFqRlN0NnIzTjB5UWJ2ZjJ1TW1JSFVoMnY4aTVyYWdBUXFRYmJHTUlQWk43b01aM3pzWWJVV0VQbVJmZWk2MVpPT2NsVUgzeTBoUXJsVXdqSVdEa0duV0xaanp2bENpbkk2S1BTc29BcTJqLWFzN0xfMmdLc0liYzlkVHhFdlNOWVN5ekNCX19nQ29aeGk1b1AtcEJoZFFWV0hmckExeW1Ca2Raa3ZZNWZCZ21zdlNlbXA3dXY2YkVDdFHSAewBQVVfeXFMTTBZQ3RjZWkzS3QwSU82MzdDNU9xTEdwdG9UeU43UzZBc095U1AzdzltcHRfck80dDhCRktCUTd2RGh2M3RhZHlxNWZuU1RVbldkejBLWWMtRkl3UmNpXzNjekpKMl9jMWhWQkVmVjNkVFd4NlViSXl3NEdRcGdlU0QwZlA4T2RrNWF2LXpoRkpJSHRWMDMwZUUzS2d3STFkM0ZDQnQ5WHlzclhOX2NFczN3bk82QjB2dkd4ZkFRcFJ3UnNLNWVEOEN0R1VWZ3NURUFoYktBc3kxQTJDX19GSDdBbnF2N0NFUl9OaWs?oc=5",
+   5,
+   "12/24 05:35"
   ]
  ],
  "avg_fh": null,
