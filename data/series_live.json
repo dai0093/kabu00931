@@ -64,12 +64,6 @@
   "change": "私募信用運用会社株（BX・APO・KKR・ARES）5日中央値%（代替・検証46）",
   "source": "https://finance.yahoo.com/quote/BX/"
  },
- "frspread_m": {
-  "value": 151.7,
-  "observedAt": "2026-11-28",
-  "change": "仏−独10年 月次平均（ECB）",
-  "source": "https://data.ecb.europa.eu/"
- },
  "brent": {
   "value": 93.9,
   "observedAt": "2026-12-22",
@@ -94,5 +88,5 @@
   "change": "前日比 +0.52%（Yahoo ^IXIC）",
   "source": "https://finance.yahoo.com/quote/%5EIXIC/"
  },
- "_at": "2026-12-23T18:49+09:00"
+ "_at": "2026-12-23T19:56+09:00"
 }
