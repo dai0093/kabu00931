@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T16:48+09:00",
+ "at": "2026-12-23T16:51+09:00",
  "date": "2026-12-23",
  "alerts": [
   {
@@ -622,6 +622,10 @@
   ],
   [
    "news",
+   "iraniandroneswithsmugglednvidi"
+  ],
+  [
+   "news",
    "nvidiastockfallsnearly5asspdow"
   ],
   [
@@ -711,6 +715,12 @@
    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSEEwNlhUcjZjcEpGWFl4SnlnMVRsMXVLcmxFVS1mQVJVV00tMFFRcjVqODFOaUhsMlZRNXpPVFFhZjZKWDY1TGY3Sm9tNGVkYWRaV0dEVWV3YnJHR1JLcUNsRjczZG43V3QzSVRqWmJQNUgtLVp6aW5KMG0tX1ZaQnZuN1dkdw?oc=5",
    1,
    "12/23 16:45"
+  ],
+  [
+   "Iranian drones with smuggled Nvidia chips used in attacks against US forces: Report - myind.net",
+   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUUYyVC1sdndzVFVyMmN5OUJLVEh1NGlVVzZmSjZ1bHZqa2xrcEdsMHp1Zk42SzVtdE1NckZaYUpHcmJwQmtMQ3pBMkRCSTVLeTdiNUU1SmctakZfUVFOOUlpOFdHeXVlSUN3X1JkVEpJNGtqak9BcVVidG9MWG9ZQTNfOVF2akx5MFVRWG91cWZXTFl2V1RSV2x3ZzVtb1ZaX1FHbnNmbzVTaXdwaThQak53UFdIR2ti?oc=5",
+   3,
+   "12/23 16:51"
   ]
  ],
  "avg_fh": null,
