@@ -1,7 +1,15 @@
 {
- "at": "2026-12-24T07:59+09:00",
+ "at": "2026-12-24T08:03+09:00",
  "date": "2026-12-24",
- "alerts": [],
+ "alerts": [
+  {
+   "d": "2026-12-24",
+   "t": "08:02",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/23 15:42 Nvidia's credit rating falls to AA- at S&P, with debt far below the next trigger - www.techi.com\n・12/23 15:49 NVDA: Nvidia Stock Slides 4.6% After Credit Rating Downgrade Deepens Chip Export Troubles - TradingView\n・12/23 16:20 S&P Cuts Nvidia's Credit Rating to AA- Over Governance, Expo",
+   "prio": "5"
+  }
+ ],
  "stocks": [],
  "keys": [
   [
@@ -93,128 +101,7 @@
    "oraclestocksteadiesamidaiserve"
   ]
  ],
- "night": [
-  [
-   "Allies and China unite against US chip bill as investor warns of 'obvious mistake - Dealroom",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTnpDNTBTUWUxNTRUekZEa2RYek9uQjFXLXdQUTdmWEZXb095SlA5dEtaREtuUTlibDZOTnpVVElVejVnQjRJUzMyMjlXOWJVbU9tMzNBanU2M09GcWx6N0g3VlFLQVlqNGZ0bmlHcTF3Sk5oQWs3MGRvZkNtdjhIdDJNR0FzQXloM0hoV3h1WkEycGVjOTlleF9TeFR2RmRxOGxzY2VVMFRJdWNCTV9aa2RiWVE?oc=5",
-   8,
-   "12/24 04:27"
-  ],
-  [
-   "S&P downgrades Nvidia credit rating over Huang scandal - The Daily Star",
-   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQWJmNGdJaU01SmNuczhyWnctX0hzY1pIajI5NnhoRldKZGhMakJlTnQ4bFBaRUV6dmlMa1RNZjJYdzhwa0ZjTHVBanRwUTU1YWoxTnNYTnpyLTZZcHlqTzJHdmx1XzhsLWtEdmtWbzNyMDFXSk9yTnNHdTZOSGNGX0ZqblJPQnRXbFRyRkd1LW1YdElhUTBmdVdaSHJzTnVSWHBnRm1iNElQM3RCNU9JSklsTHJpQkNNdWdJ?oc=5",
-   9,
-   "12/24 04:36"
-  ],
-  [
-   "Jensen Huang Will Start 2027 Back in Charge of Nvidia. Here's the 1 Industrial Stock I'd Buy Before the Year Begins. - The Motley Fool",
-   "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORVI2dzlQSzFJTmstRzlFQjJOWjJDdm1oRFVEM0VMNXFIVHNXdnc3YUd3eVhNajh4a3BHclphci05OFRiU0pBUkh1R2V0TEhheU5JVjlpXzVqangtajlORlY0Yl9rVXpFYnFnWDc3aWhTYTB0UVhLSXA2UEduMDI5MTFfdkwzNVkydXY1RFc4RWNmOUlNa2hPUFdPNjh3Zkl2aHFCdHFBd2lMWS01aUdxdERoZ1Q2dVBqOGNtcjdmVjJKVENkQWp5eU03SUttSnJiZVhRdEhsV3RjdGs3Q1k1blpHcHdIRldsdjBj?oc=5",
-   9,
-   "12/24 04:39"
-  ],
-  [
-   "NVIDIA Chips Smuggled Through China Found in Iranian Drones Used Against US Forces, Intelligence Report Reveals - International Business Times UK",
-   "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JOTN0dS1WNk5vYkoyRGcyUDh2N2UzTkw0VklvLW5JNkhzd0JlNmtGZk1hczJhOUF1RWRLWm0yckFHeWJ0RzhoT0RuZzM5OVdNVG1DcFhLeXU3T2V4akRINU04NnFnX0lpVkFLVnI5ZmxKeEpzeEE5Vkkwaw?oc=5",
-   6,
-   "12/24 05:01"
-  ],
-  [
-   "Oppenheimer Warns Chip Investors Are Overlooking Big Risk - TradingView",
-   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLTlER2cyNkVjeklPUWF3YW5UOHdkb0pvVTdDeVpMcFAwU1NMV29CZFRRSm1Nc1dNODh0by1BaS1JTmJoOHhLcWo4Y0ZaLTlzajdiODBxZWJ4cGhiZVphSm4xcVVFb2E3bEZXTTJEbktTeEFkaFJNbTZ1dEs5ZGIydlJQbUNtREI0MXQtTlE5aFhrWkVFcFIydDdmblNhTXBUQ2lUaFlvNlprcTZObnM5czdpUkRzODRW?oc=5",
-   9,
-   "12/24 05:07"
-  ],
-  [
-   "Oracle Stock Steadies Amid AI Server Outlook Cut and China Regulations - KuCoin",
-   "https://news.google.com/rss/articles/CBMipwFBVV95cUxPemJaSG54WkxoR0hGU2ZEa3MwTnp3X2s5cVBaajJIZjZYTkp4eGVXdHFadGhJMzNVdDNKN2otWkhpdTZsSUZHWkg2SjdDTjdla1VDcTUzZE9nbWt0M1Q4NDJyMVRPMjVOZ2xwTDFDTjUwRU1xRHdsTjMwYVZVcE04VXdyczJsZUx2bU9tMGV6MzhUX01xX2xnVmVoYlRrdmlKSFlWNlVXZw?oc=5",
-   12,
-   "12/24 05:26"
-  ],
-  [
-   "2027 AI Server Shipment Growth Forecast Cut to 28-29% Amid Tighter U.S. Export Controls and Component Supply Imbalances - TechPowerUp",
-   "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY2NhcWwzY2tYVFBybkdjOGJjMy1CM0NWajRuMVZNczVQZFl1TVFqRlN0NnIzTjB5UWJ2ZjJ1TW1JSFVoMnY4aTVyYWdBUXFRYmJHTUlQWk43b01aM3pzWWJVV0VQbVJmZWk2MVpPT2NsVUgzeTBoUXJsVXdqSVdEa0duV0xaanp2bENpbkk2S1BTc29BcTJqLWFzN0xfMmdLc0liYzlkVHhFdlNOWVN5ekNCX19nQ29aeGk1b1AtcEJoZFFWV0hmckExeW1Ca2Raa3ZZNWZCZ21zdlNlbXA3dXY2YkVDdFHSAewBQVVfeXFMTTBZQ3RjZWkzS3QwSU82MzdDNU9xTEdwdG9UeU43UzZBc095U1AzdzltcHRfck80dDhCRktCUTd2RGh2M3RhZHlxNWZuU1RVbldkejBLWWMtRkl3UmNpXzNjekpKMl9jMWhWQkVmVjNkVFd4NlViSXl3NEdRcGdlU0QwZlA4T2RrNWF2LXpoRkpJSHRWMDMwZUUzS2d3STFkM0ZDQnQ5WHlzclhOX2NFczN3bk82QjB2dkd4ZkFRcFJ3UnNLNWVEOEN0R1VWZ3NURUFoYktBc3kxQTJDX19GSDdBbnF2N0NFUl9OaWs?oc=5",
-   5,
-   "12/24 05:35"
-  ],
-  [
-   "SpaceX (SPCX) Could Miss Musk’s AI Target and Still Beat Estimates - Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3VBYmQwN1ZCZTFNTlBxaDF3dkd2c2tTNDN4a1FNVlg1TWVpOHRtNmsxOENQcnIwWWxzakN2OHV2VkdtRFVnaWM4eUU5SWVRZlplSHpvZk01cGh1bU8yalRiSzFGNi1IMGU1QXI1YkpyNUItRjFpRDhUSDdNZnRuZnhGWEZycjdVelp4aGJzeXNWdGVwZVE?oc=5",
-   12,
-   "12/24 05:39"
-  ],
-  [
-   "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy? - The Motley Fool",
-   "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnNfYkdvWldzdl9NV0wzQnZGb0tNdkQyNFNsYzgzZW5XSWRLV2trWjgtRFE3OXV4X1BkUk96amN6NkdGZl9lY3hxT1Qxdlp4aTVxR1hPcEpWV2Q5bDduZWJJbWRYaUdTN2FSTlB0SFRqcTQ5cmpSSkJfeWxpdG9TNXR2UFlkX1NCNUNIbDV5Umd6WGVpSTZrUEI4WmpLengya2JCdUJabUZYck5YVTE4RkJDSkZwU3c4WlpnXzdVNTMtdzdi?oc=5",
-   4,
-   "12/24 05:48"
-  ],
-  [
-   "Vanguard All-World ETF Recovers 0.46% as Nvidia's Credit Downgrade Tests Investors' Nerves - AD HOC NEWS",
-   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZGNPbnFncUtrek52X25Ec24xRXFmOExFUEozMDdyN1pZTGxXU3ZjRm1UdkZ6bmRhTm1lMnM3MDJ1OGxyX2ZQRFc3YmpvV2k0cUZNc2NNX3U3WGtWa2JuZGpWVmhqdFl3NC1TSVlGdzlSMkJRMTNNd1Vyb1NsRUpiT3RDendBYkkxVU45bkxqWUZQd0Etd05RTVREVDFMVm9Mb25wM3ctQlNFb1g3d1BUVEdNaWpuVWRCTWlEbm1XclUtNVM2YTlRb0NfbU0yM1BteThUUHFaaFdHLTN1czd1LU9RTU9heXlUVFpXNTMwYUpuUEJRQXNuSVhBZFI?oc=5",
-   7,
-   "12/24 06:00"
-  ],
-  [
-   "Anthropic Shares Gain as Citi Maps a $1.15 Trillion Revenue Path and METR Probes Agent Oversight - AD HOC NEWS",
-   "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZlBSZVc4N2VkSHBWb2RhVFdDQXdUTlpudkdRcUo2ZWZ2bkdlaFBWWmV1VnNzQ3ZJdHVHOHEtaWZXcGRkWkpiRDlvUVJiazI4Rm5RaFRyTVEwRG5NTVFQQklBVF9zS25yVDA4Z19SakxleE5nNm5RaWt2UEdkQlhhUFByODV1Yktud0tJTjV6NVExT1RRUEw4czdTZkJhd2hDbDd1OUVScGd1TWdad0FNMVZBdmNWVTUwNEFzNjdaTUxYRFpyY1dEVWdZbFQyS1pKOVJvSzg3S3BrbG5jZV9hOEZSZnMwSjYxSEpUbU5WYXZaWWRwLVlBTllabw?oc=5",
-   7,
-   "12/24 06:19"
-  ],
-  [
-   "Taiwan stocks plunge nearly 1,400 points as Nvidia downgrade hits AI shares - International Business Times",
-   "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QWFdrRlhsQzJ3dGlIV1ZLSmhibUpoS2FTUkdqblZIRUVKYnA4UGhYRDFMZ1RWY0ZXTUU1NWJuSXBlZTZaUzhSU3o4T0RSTVk1Y0ZzMHg3d2Uzb1FSWkNMdFdYUi1Sd2pQelRV?oc=5",
-   7,
-   "12/24 06:25"
-  ],
-  [
-   "Trump Signals Opposition To AI Chips Bill, Warns Of China Trade War - Investor's Business Daily",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVRIcmQ2WDBfQlpvc3hueHRfRldWTDlrbEJiVXotY3RVYlVDMWtlazhoSjBLRks5S0JVTlZPUkd2MjhnTHRkUlVaTmdzRy1mZjc5Ny12ZFR1RGs0ZXZLY0hObGUxVFhUR1hjalpLX2I5R243YUxWSlpSYk02b3BTdVNRbDRDemVZSWgxekpXeHozZUZ0NHNV?oc=5",
-   7,
-   "12/24 06:41"
-  ],
-  [
-   "韓国、株安・半導体不確実性で消費心理が8カ月ぶり最低…住宅価格期待も12ポイント急落 - BigGo ファイナンス",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uTk54NDlqdFZfZW5YTmQzQ3MwQk9nbW53UmlkUE5zcVd4RjRtdm91MklidTJuNm1OamJfRFk0UkhTNXl2QVNOaFRFaERVdFlab3VTdFBMenlFT0YzMjFaeTNaajRicUgyOWtIdzVxNy1tSVZy?oc=5",
-   16,
-   "12/24 06:41"
-  ],
-  [
-   "SemiAnalysis warns U.S. chip export controls could bring AI infrastructure development to a standstill - WEEX",
-   "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVVFXM3NEQWM3MXB5b0VJX2xjdzdISDJRS29tNEx2cEFSN3dvNldyclc0TWpZdTJrV2FBOHg0VUN0WWNEaE9KSTQtdVpGNV8wMXFMUko1QVg2TlJsb3NLeDF0SWhqT2ZxeEU1NFlsV29TVlFIeHhGTFlQakZWQkZNY3RnVFdQbER5RkxDTnNsMzBlX2xQR3plNTB4eENXQ2pJWXRKTjE1MXVlWktTNFBDZC02LXNxS0FVVUFPeHhkY3JVd2ViaUFERHJpUk5OeDVHalpFWGtFbzlFZ2Z2TTVRR2pjdnVZVHhYWDh5bmtETQ?oc=5",
-   1,
-   "12/24 06:54"
-  ],
-  [
-   "Citi Sets S&P 500 Target at 8,300 for End-2027, Sees Rebound Despite Slowing Chip Earnings - bloomingbit",
-   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51dlVqZEhabXFSdjVKcUhfbmhIR0JjWnd2RUNGeTZQM0I0TEJ1OFYwWHJMMUVzcThZRWRIblUyM001Z2EwTUVxNGFDWGF2bzBSNTRhbA?oc=5",
-   18,
-   "12/24 07:00"
-  ],
-  [
-   "S&P Cuts Nvidia Credit Rating Over Leadership Failures - Business explainer",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWkUzSEFUQ3FBMExFalFaUDBFZDFDN2VsT2ota2FuR3lKMFl3S1NBVmVXTzRQVWh0Y2FhN2I5QmlGMjRCS3pLeWFBdkxHSkVETU9XX2lRUTJsZGdEZ044Q1p6LWRCMmdHU1VqSnhELWRPNTBibU4wRGxuNlNENVpwaExRWm9iRk1nOGlMLWxGenN4Q1Q3OFk1eHpuY3pSZy01M21XVk42S1M5dXZJ?oc=5",
-   3,
-   "12/24 07:03"
-  ],
-  [
-   "NYT: Smuggled Nvidia chips FOUND in Iranian drones that attacked American forces - Modern Ghana",
-   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96eWdlSi1ZYjdOMGdnU1FoTGhpT0ZYb0p5NmZJUVFmYXo3UFAycGxDTzl3X1N5RHl0Mk1tN0lsRXRfRkhoV1Vtbk1yeXdmdkFTc1hVUEpWcXQxQ0h1UHpR0gFcQVVfeXFMUHBoZ3hOS3ItZGhOc1prS25uU2NGMWJkd0pfbThySmpRMkVVOFZrRHNIMXNUMGZkUWJvRno5cE5oYXBSeGRSNWdZX3Bad05sakFJS19FY3Rna2RpQkk?oc=5",
-   9,
-   "12/24 07:19"
-  ],
-  [
-   "オープンAI未公開株の人気が急落…アンソロピック上場後、売りが買いの約30倍に上昇（海外） - Yahoo!ニュース",
-   "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WQmVpdlFVUlIyUG9tcGlDYWZsRzRiYnprX1d6VWVReGI0S0xzYjhqRkRic1JQN29pTkN3c0NKREZGUVYzeGNLbkFNekd6ejJmZ2NyVzBDVTd3VFNBNEVWd3lHRUJ2VTdBTWdkYWlZWUZHTU10S0VGSmxzUU9LaTA?oc=5",
-   2,
-   "12/24 07:25"
-  ],
-  [
-   "Senator Urges FBI to Seize Nvidia CEO’s Devices in Chip Smuggling Investigation - Law Commentary",
-   "https://news.google.com/rss/articles/CBMinAFBVV95cUxNamxveVhXdFk0SEZ2YUN0R3BMTmVTSzgxMHhwOGo1Sm83dE5kd2JCTUk4MTZkX290WHpCaEVRS2xISktyVVNSN3BMUUxLM1VBSF9KMkZWN0FoRWRld3RHQTFiSjB3MXBmUDFtSXRhTXRhTDZzWG9lNUNGSjk3SHRhTkFMcVdoRm5KbHlteU1pd0FMN2hoeXlBcC05YUs?oc=5",
-   3,
-   "12/24 07:50"
-  ]
- ],
+ "night": [],
  "avg_fh": null,
  "avg_fp": null
 }
