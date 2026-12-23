@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T17:38+09:00",
+ "at": "2026-12-23T17:41+09:00",
  "date": "2026-12-23",
  "alerts": [
   {
@@ -585,6 +585,10 @@
   ],
   [
    "news",
+   "smugglersreportedlypassoffnvid"
+  ],
+  [
+   "news",
    "geminipassesopenaiandanthropic"
   ],
   [
@@ -801,6 +805,12 @@
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVUFmU2l6SUFOdzJReEROOFNBVFhJMTR0ZlpvcnNueF9jdXJqeXE4QzVnTWNYZmdISUNxSktHQmJBNEF0clhIRWVJM1hoLXZYWHlOQ2tMTks2NFBuZFdwRi00NWhMNHZSYWxDY2VKXzhnZjl5UUtWbDlSY2JnWWVtWnZPUGJIVk0?oc=5",
    5,
    "12/23 17:19"
+  ],
+  [
+   "Smugglers reportedly pass off Nvidia servers as e-waste to reach China - MLQ.ai",
+   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaklmYTJWcnhXeXBCcmREQWZfWmZ1bkd3WFd1eTlkRkVQT29Na2xnZ2FUUjlGNFBQY2ZEclo3MHdOa2t3eVVfSkdySHowUFRoRzhWNHBOMkpqNEVZT1pFYzZlSUJFcnhtWU9ULS1GQ09VZzVKSnozT2o3b1N6UEZ1REhNbkYyLWpwUklRWjlIVE5lTnFNRVE?oc=5",
+   2,
+   "12/23 17:41"
   ]
  ],
  "avg_fh": null,
