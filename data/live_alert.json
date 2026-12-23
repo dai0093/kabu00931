@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T07:00+09:00",
+ "at": "2026-12-24T07:03+09:00",
  "date": "2026-12-24",
  "alerts": [],
  "stocks": [],
@@ -50,6 +50,10 @@
   ],
   [
    "news",
+   "spcutsnvidiacreditratingoverle"
+  ],
+  [
+   "news",
    "semianalysiswarnsuschipexportc"
   ],
   [
@@ -78,12 +82,6 @@
   ]
  ],
  "night": [
-  [
-   "【↑】日経平均 大引け｜ 大幅続落、AI・半導体関連を中心に売り優勢 (12月23日)(株探ニュース) - Yahoo!ファイナンス",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVUFmU2l6SUFOdzJReEROOFNBVFhJMTR0ZlpvcnNueF9jdXJqeXE4QzVnTWNYZmdISUNxSktHQmJBNEF0clhIRWVJM1hoLXZYWHlOQ2tMTks2NFBuZFdwRi00NWhMNHZSYWxDY2VKXzhnZjl5UUtWbDlSY2JnWWVtWnZPUGJIVk0?oc=5",
-   5,
-   "12/23 17:19"
-  ],
   [
    "Smugglers reportedly pass off Nvidia servers as e-waste to reach China - MLQ.ai",
    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaklmYTJWcnhXeXBCcmREQWZfWmZ1bkd3WFd1eTlkRkVQT29Na2xnZ2FUUjlGNFBQY2ZEclo3MHdOa2t3eVVfSkdySHowUFRoRzhWNHBOMkpqNEVZT1pFYzZlSUJFcnhtWU9ULS1GQ09VZzVKSnozT2o3b1N6UEZ1REhNbkYyLWpwUklRWjlIVE5lTnFNRVE?oc=5",
@@ -197,6 +195,12 @@
    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51dlVqZEhabXFSdjVKcUhfbmhIR0JjWnd2RUNGeTZQM0I0TEJ1OFYwWHJMMUVzcThZRWRIblUyM001Z2EwTUVxNGFDWGF2bzBSNTRhbA?oc=5",
    18,
    "12/24 07:00"
+  ],
+  [
+   "S&P Cuts Nvidia Credit Rating Over Leadership Failures - Business explainer",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWkUzSEFUQ3FBMExFalFaUDBFZDFDN2VsT2ota2FuR3lKMFl3S1NBVmVXTzRQVWh0Y2FhN2I5QmlGMjRCS3pLeWFBdkxHSkVETU9XX2lRUTJsZGdEZ044Q1p6LWRCMmdHU1VqSnhELWRPNTBibU4wRGxuNlNENVpwaExRWm9iRk1nOGlMLWxGenN4Q1Q3OFk1eHpuY3pSZy01M21XVk42S1M5dXZJ?oc=5",
+   3,
+   "12/24 07:03"
   ]
  ],
  "avg_fh": null,
