@@ -44,11 +44,25 @@
    "nikkei": 7354805
   },
   {
+   "date": "2026-12-22",
+   "value": 7421237,
+   "value_def": 7000000,
+   "target": 0.0,
+   "nikkei": 7419406
+  },
+  {
    "date": "2026-12-23",
    "value": 7317386,
    "value_def": 7000000,
    "target": 0.0,
    "nikkei": 7320060
+  },
+  {
+   "date": "2026-12-24",
+   "value": 7376896,
+   "value_def": 7000000,
+   "target": 0.0,
+   "nikkei": 7370983
   }
  ],
  "trades": [],
