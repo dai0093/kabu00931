@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T17:25+09:00",
+ "at": "2026-12-24T17:28+09:00",
  "date": "2026-12-24",
  "alerts": [
   {
@@ -68,6 +68,10 @@
   [
    "news",
    "韓国株小幅高半導体懸念和らぐも外国人売り続くchosunbi"
+  ],
+  [
+   "news",
+   "oraclelayoffs41000jobsatriskam"
   ],
   [
    "news",
@@ -187,6 +191,10 @@
   [
    "news",
    "aiservermarketgrowthslowsasusr"
+  ],
+  [
+   "news",
+   "whydidcelesticasharesfallafter"
   ],
   [
    "news",
@@ -337,6 +345,18 @@
    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQXzM3TklieEd4M3dKd1N6aG9aYlJhaWNoQmZCaWEzY1dSWmtvaFdqblJwTkFTZjE5ZFRmZHJNSjJUSnFUaFZsZ09TUENzYzBZYkVQdlZNeGpiOC1tVGYwdGZTVHFmZnlsWFBJTGcwSXUyNUFyZXQzQlBkaERLZEw1REYtcWtZV3hTOWI2ZTJ3YXJsRWdYenFHbGhMUjQ?oc=5",
    26,
    "12/24 17:19"
+  ],
+  [
+   "Oracle Layoffs: 41,000 Jobs at Risk Amid AI Spending Surge - IT Voice Media",
+   "https://news.google.com/rss/articles/CBMizAFBVV95cUxObnBEWVpEMzhNSVR1TkFWa3F6VGZaTzBtem1wbnpLUmJTTk9HM3ZqZ0JweXJxeTV4MDJkQzFjZ0JXaVpOMmdrNzNfbFJKOVFPQ3hoYWUxQ2JvU2pxQmY0aHBJRm00TEdaODJFTTE0d0lveW5XM1NZSmJrNTRnaTRUbzc2dWpNZktQMEZCdUwtdTczbzllM05OYnVZeXYtNzdUY3ZaWkpYS1NoRFB0YnNHaXQ1MTBCdlNBdC0xbzlGd09fUGxDaWJBcE5ZZEU?oc=5",
+   5,
+   "12/24 17:28"
+  ],
+  [
+   "WHY Did Celestica Shares Fall After Congress Passed the AI Chip Export Bill? - kalkine.ca",
+   "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdEEwTU5xeXRKZ25sR3dCTGNVT2JsWEMzR2ZfR0ZyNE02a09KOFZvQk9oendCOHBwMW5rZERCU3kyS3VzOW5yWE0yUDJZcEZpSC0yc0YtS2wzeFFWdjRRNmw2MGtxLVRxTTNVQ3E1eUtBNHhqeWQxLTExZTJUY1h1TmxlTkNxeGZkaTBCa1NCUm1sT21yam5UcXp3NmkyR0V1RFY3ZTBkYlhDQmpaclFN?oc=5",
+   19,
+   "12/24 17:28"
   ]
  ],
  "avg_fh": null,
