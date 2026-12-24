@@ -1,6 +1,6 @@
 {
  "updatedAt": "2026-12-21T12:25:00+09:00",
- "builtAt": "2026-12-24T07:01+09:00",
+ "builtAt": "2026-12-24T09:21+09:00",
  "phase": 2,
  "phaseName": "通り道の予兆",
  "phaseDesc": "信用層に1つ点灯。　※期限切れのまま点灯・接近を保持：私募信用、HY OAS、欧州ソブリン",
@@ -64,14 +64,15 @@
    ],
    [
     "金融機関株価",
-    "ok"
+    "ok",
+    " 代替で補った16銘柄（最新値・ADR）"
    ]
   ],
   "fund": [
    [
     "NFCI",
     "ok",
-    "代替：金融ストレス合成 -0.14（≥1.5点灯・≥1.0接近、検証46で予測出来た）"
+    "代替：金融ストレス合成 -0.16（≥1.5点灯・≥1.0接近、検証46で予測出来た）"
    ],
    [
     "生保",
@@ -122,7 +123,7 @@
    "value": 15.68,
    "unit": "",
    "observedAt": "2026-12-23",
-   "change": "前日比 -1.32（Yahoo確定終値）",
+   "change": "前日比 -1.68（Yahoo確定終値）",
    "source": "https://finance.yahoo.com/quote/%5EVIX/"
   },
   "us10": {
@@ -140,10 +141,10 @@
    "source": "https://www.gaitame.com/media/entry/2026/12/18/164503"
   },
   "brent": {
-   "value": 88.33,
+   "value": 88.39,
    "unit": "$",
    "observedAt": "2026-12-23",
-   "change": "前日比 -5.93%（Yahoo BZ=F）",
+   "change": "前日比 -5.87%（Yahoo BZ=F）",
    "source": "https://finance.yahoo.com/quote/BZ%3DF/"
   },
   "hy": {
@@ -175,10 +176,10 @@
    "source": "https://fred.stlouisfed.org/data/NFCI"
   },
   "usdjpy": {
-   "value": 161.71,
+   "value": 161.61,
    "unit": "円",
    "observedAt": "2026-12-23",
-   "change": "前日比 +0.01%（Yahoo JPY=X）",
+   "change": "前日比 -0.05%（Yahoo JPY=X）",
    "source": "https://finance.yahoo.com/quote/JPY%3DX/"
   }
  },
