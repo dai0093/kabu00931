@@ -1,0 +1,294 @@
+{
+ "at": "2026-12-24T16:26+09:00",
+ "date": "2026-12-24",
+ "alerts": [
+  {
+   "d": "2026-12-24",
+   "t": "08:02",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/23 15:42 Nvidia's credit rating falls to AA- at S&P, with debt far below the next trigger - www.techi.com\n・12/23 15:49 NVDA: Nvidia Stock Slides 4.6% After Credit Rating Downgrade Deepens Chip Export Troubles - TradingView\n・12/23 16:20 S&P Cuts Nvidia's Credit Rating to AA- Over Governance, Expo",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "08:40",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・寄前【成行注文】売り越しランキング オンコリス、三菱ＵＦＪ、キオクシア [08:35] - 株探（4分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "09:28",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・韓国株、小幅高　半導体懸念和らぐも外国人売り続く - Chosunbiz（8分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "10:04",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Opinion: Micron Will “Drop Like a Stone” if Investors See 2029 Revenue Half of 2027’s. Watch the 2029 Estimates - TIKR.com（7分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "12:15",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Chip export restrictions could trigger trade war and rattle stocks, Trump warns - WGXA（2分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  }
+ ],
+ "stocks": [],
+ "keys": [
+  [
+   "news",
+   "aicutscostofcyberattacksallows"
+  ],
+  [
+   "news",
+   "anthropicsharesgainascitimapsa"
+  ],
+  [
+   "newspush",
+   "2026-12-24",
+   1798082118.6795547
+  ],
+  [
+   "news",
+   "citisetssp500targetat8300foren"
+  ],
+  [
+   "news",
+   "trumpsignalsoppositiontoaichip"
+  ],
+  [
+   "news",
+   "taiwanstocksplungenearly1400po"
+  ],
+  [
+   "newspush",
+   "2026-12-24",
+   1798074248.58038
+  ],
+  [
+   "news",
+   "alliesandchinauniteagainstusch"
+  ],
+  [
+   "news",
+   "semianalysiswarnsuschipexportc"
+  ],
+  [
+   "news",
+   "micronpricedforamemorycyclepea"
+  ],
+  [
+   "news",
+   "オープンai未公開株の人気が急落アンソロピック上場後売りが買"
+  ],
+  [
+   "news",
+   "issandiskstockabuyatabout70bel"
+  ],
+  [
+   "newspush",
+   "2026-12-24",
+   1798072115.3166823
+  ],
+  [
+   "news",
+   "senatorurgesfbitoseizenvidiace"
+  ],
+  [
+   "news",
+   "altimetercapitalnvidiaとcorewea"
+  ],
+  [
+   "news",
+   "韓国株小幅高半導体懸念和らぐも外国人売り続くchosunbi"
+  ],
+  [
+   "news",
+   "oraclemaycut41000jobswhileramp"
+  ],
+  [
+   "news",
+   "nvidiasharesreboundamidspdowng"
+  ],
+  [
+   "news",
+   "nvidiacreditratingcutamidgover"
+  ],
+  [
+   "news",
+   "singaporemovestocriminallychar"
+  ],
+  [
+   "newspush",
+   "2026-12-24",
+   1798069247.517773
+  ],
+  [
+   "news",
+   "メモリ価格の鈍化にも部品コスト急騰samsunglg来年の出"
+  ],
+  [
+   "news",
+   "cybersecuritystocksbeataiin202"
+  ],
+  [
+   "news",
+   "aiservermarketgrowthslowsasusr"
+  ],
+  [
+   "news",
+   "oraclelayoffs41000jobsatriskas"
+  ],
+  [
+   "news",
+   "oraclelikelytocut41000jobsamid"
+  ],
+  [
+   "news",
+   "spdowngradesnvidiacreditrating"
+  ],
+  [
+   "news",
+   "nvidiachipssmuggledthroughchin"
+  ],
+  [
+   "news",
+   "chipexportrestrictionscouldtri"
+  ],
+  [
+   "news",
+   "vanguardallworldetfrecovers046"
+  ],
+  [
+   "news",
+   "jensenhuangwillstart2027backin"
+  ],
+  [
+   "news",
+   "whyisoraclestockdownorclfalls0"
+  ],
+  [
+   "news",
+   "oppenheimerwarnschipinvestorsa"
+  ],
+  [
+   "news",
+   "nvidiastockdropraisesconcernsf"
+  ],
+  [
+   "news",
+   "spcutsnvidiacreditratingoverle"
+  ],
+  [
+   "news",
+   "spacexspcxcouldmissmusksaitarg"
+  ],
+  [
+   "news",
+   "couldnvidiastockreallyfallto62"
+  ],
+  [
+   "news",
+   "寄前成行注文売り越しランキングオンコリス三菱ｕｆｊキオクシア"
+  ],
+  [
+   "news",
+   "singaporetobringchargesagainst"
+  ],
+  [
+   "news",
+   "spcutsnvidiascreditratingtoaat"
+  ],
+  [
+   "news",
+   "oraclestocksteadiesamidaiserve"
+  ],
+  [
+   "news",
+   "nvidiaが50急落で大口投資家が続々回帰altimete"
+  ],
+  [
+   "news",
+   "韓国株安半導体不確実性で消費心理が8カ月ぶり最低住宅価格期待"
+  ],
+  [
+   "news",
+   "nvidianowtradesat15timesearnin"
+  ],
+  [
+   "news",
+   "openaiがgptadaチップ設計モデルを発表synops"
+  ],
+  [
+   "news",
+   "2027aiservershipmentgrowthfore"
+  ],
+  [
+   "news",
+   "trendforcenandflashpricesexpec"
+  ],
+  [
+   "news",
+   "opinionmicronwilldroplikeaston"
+  ],
+  [
+   "news",
+   "smugglednvidiachipsfoundiniran"
+  ],
+  [
+   "news",
+   "nytsmugglednvidiachipsfoundini"
+  ]
+ ],
+ "night": [
+  [
+   "Singapore to bring charges against Megaspeed in Nvidia chip-smuggling probe - Business Standard",
+   "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeV9UUFQtbzF5NzVUWFg3QldhQjc1akNsbFYwOVBXSUZjcWJrYjlScjI5MERSSnNVX1FlZHlXa3lYeTBXWGd4NUJTVVpHX2l0aDNXaWRfdEF4TFFacHllUm5QSThIdUNQdE8zbHhWQ2kyX0pmc3lVY3BwQ0NqUjFJZ2UyQkt6cHZGMVZRWFl6SHpzbHpDYWxhaVdwb3JRbnJyRUplVUhVMzJ5b01ORGJoSHhCRFVhSzlJYTdjTXgwR1I0eFYtWGtSZnJMR3d5SGhXWC1ZWjFDb9IB3AFBVV95cUxPVTc1Vm9KOWtOMmFMZENsRExtTWVVZk1NVUxXZVdpVGtmVlRGeDlGcEFDcDF0UW16ZWN0OUk0VUpfSFFEcXpSdGxYdTJzTVR4R1BWRVEtWmJPSW9LSTRYaUxqOTYtaGY1NnFxcVVldEh4VVNkdi1iaTc4VXhVSzJNRkdrdGFjaEwybzNkMnEtcGRXaVl2S3NPWTA2LUYzZHAwV19JLV9ZbmRpSzduOEh1VHFLOVRuN3loUTY3Y3AtdGYxTm5GVUgwZDV4UEZKRUcwTEthYjBqZVM5cU9N?oc=5",
+   12,
+   "12/24 15:32"
+  ],
+  [
+   "Singapore Moves to Criminally Charge Megaspeed Over 'Nvidia Chip Smuggling Allegations' - 아시아경제",
+   "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4MkFabG1hLTdPT3JxUWNuOW85V0dxaFFkMF93bm1GeUtmRXQ0eVVqMWZTbml4Smd1S3ZacFJqOHdfVjRleWxocmRmQ3FvTmNhaUNFVGdZQktrd2k3S2g4TzRYQzM?oc=5",
+   25,
+   "12/24 15:32"
+  ],
+  [
+   "Oracle likely to cut 41,000 jobs amid massive AI infrastructure spending - Moneycontrol.com",
+   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeDVYWWFnb0VKei0tVndDY0twQThHWkZicFlIa0pRVXpnSm1TWk81UkFlNmx2OS16Rks2eUhWY2xGdUViRkpZYzFkbEg3R2ZPWkYySkhpeWZHTnR5M1BtcXozOVh5UmhoMjJBdUlObG1vWDBCUWxTVnBPUUhvWDYwNEF6U1BfZlgzaUY4VDNrcEdDRVBMVnhQSmVXMFpLTk9rR1lSWlFYVFJ0VjY5dnZFS1ZweFhDalJzYmxUVnVabF9Rbms5NVNCS9IBzgFBVV95cUxNQ2p6a3AxUVRFaXFPUGs5aWs3QnhWVTJzYzRnY2JrWFVIZnBHWWRmaTNhZ1VSUVdBWS1qam1VS0NCcGNBb1YtUmdxSENNV2oxNXNiYWpzaVZiV1BpdDc3SUVUVlV3OFZLZ295QjdramstckpwY2FqRUxTY0ljUFZpU3l2R0VreC0xVWhGU2tnSXlzY0RkVjRvUHprMENXVG8wQXdyMlEzSXM5SlI0RmZLZEhtYkc0ZnlGcFZNTDI5NUlxS2FrWXhFbHJ0YTJmUQ?oc=5",
+   9,
+   "12/24 15:38"
+  ],
+  [
+   "メモリ価格の鈍化にも部品コスト急騰…Samsung・LG、来年の出荷価格にジレンマ - BigGo ファイナンス",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvMXR4WWlvdjg2WUh5TmJ2RGRjN1BRVUpERDVkQ0UzQlpnU1lZaXY1djRkOGxnV3lWUzYzTVpVSjN5Y1dYcG42S2xDX1VYVHJwS3h0d01mcFNMMTlxOUJJSFZDZ3pxSW5DYV9mUmJ1S05Zdi1h?oc=5",
+   19,
+   "12/24 15:54"
+  ],
+  [
+   "Micron: Priced For A Memory Cycle Peak While Earnings Remain Locked In (NASDAQ:MU) - Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHlEbnYtZmlIMGNVYjNXUl93Yzk3VURjWkxEUzBkY0FJWFU5ZDh5NGt4V0JReGxickV2am41bi11QnNFMDkzaXJrZzcySXliRXBnM0otc1A1bzdONUtybG03Y0MxTUpZN0xEVFIzdTlteGVwRjRHSG1vbXVQekRqLURIeENZYUgzWGIxQzlNS1BUcEp5aGNaSDJqaXgyWmNPcUlqQWtLeTRiOFNLSUg0?oc=5",
+   4,
+   "12/24 16:04"
+  ],
+  [
+   "Cybersecurity Stocks Beat AI in 2026 as Crypto Is Cut in Half - www.trendingtopics.eu",
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XcnlaV1VneDRTMW82bnBiZUFXNVoyeHBZbTNjRlN3bFRlMnRteGlVTzhzUzlWQUx5M21KTF9OaUNHcFNjOTI2Qnk2WU9xUlpKX1hUekg1MDlkZVI5dENUR1lhZVJMbVdwVTIyRjkwbVE?oc=5",
+   19,
+   "12/24 16:19"
+  ],
+  [
+   "Could Nvidia Stock Really Fall to $62 a Share? - The Motley Fool",
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcEFqQWp5QWs1RE01aXVIU1YyaXlWX2VmT1QtM21vdXctbHhkeFlWeHhyeDVJUEFRUDhjb0dzV3Z4MWhfVUtvNHJ2UGp0VUgzMjFuNVBIU1VBSXdBOC0zRmhQNHc1bVB3QmZrd0hqZlN5QU5ac3VGeEM3XzFHcHpFa3VEdmtZUEwzM0s1YzBEMFM?oc=5",
+   5,
+   "12/24 16:22"
+  ]
+ ],
+ "avg_fh": null,
+ "avg_fp": null
+}
