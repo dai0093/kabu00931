@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T16:32+09:00",
+ "at": "2026-12-24T16:35+09:00",
  "date": "2026-12-24",
  "alerts": [
   {
@@ -174,6 +174,10 @@
   ],
   [
    "news",
+   "trumpwarnschipexportcontrollaw"
+  ],
+  [
+   "news",
    "oppenheimerwarnschipinvestorsa"
   ],
   [
@@ -287,6 +291,12 @@
    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcEFqQWp5QWs1RE01aXVIU1YyaXlWX2VmT1QtM21vdXctbHhkeFlWeHhyeDVJUEFRUDhjb0dzV3Z4MWhfVUtvNHJ2UGp0VUgzMjFuNVBIU1VBSXdBOC0zRmhQNHc1bVB3QmZrd0hqZlN5QU5ac3VGeEM3XzFHcHpFa3VEdmtZUEwzM0s1YzBEMFM?oc=5",
    5,
    "12/24 16:22"
+  ],
+  [
+   "Trump Warns Chip Export Control Law Could Spark Trade War - Seoul Economic Daily",
+   "https://news.google.com/rss/articles/CBMingFBVV95cUxQM3ZsNjhkdndqNnRFc2JaeHBrYVJqVFZJM2tnNHhsOGtxSjZZQWozZlFuanI4SEVFRlduRDFzWldfc1ZFa1FLNEVfX0RVUnFndElWbVRGMm93RzNlaEVJWHhqc3FveWlCbmU4YmVpUDMzZnpmSXIyUFMtTWtWdngxSEZjZmdWajhmbk0tanUyRnhwakdOdngxcmI1djQ3Zw?oc=5",
+   23,
+   "12/24 16:35"
   ]
  ],
  "avg_fh": null,
