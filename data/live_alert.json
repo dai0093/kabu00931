@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T12:12+09:00",
+ "at": "2026-12-24T12:15+09:00",
  "date": "2026-12-24",
  "alerts": [
   {
@@ -28,6 +28,13 @@
    "t": "10:04",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Opinion: Micron Will “Drop Like a Stone” if Investors See 2029 Revenue Half of 2027’s. Watch the 2029 Estimates - TIKR.com（7分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "12:15",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Chip export restrictions could trigger trade war and rattle stocks, Trump warns - WGXA（2分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
@@ -86,6 +93,11 @@
   [
    "news",
    "anthropicsharesgainascitimapsa"
+  ],
+  [
+   "newspush",
+   "2026-12-24",
+   1798082118.6795547
   ],
   [
    "news",
@@ -149,6 +161,10 @@
   [
    "news",
    "nvidiachipssmuggledthroughchin"
+  ],
+  [
+   "news",
+   "chipexportrestrictionscouldtri"
   ],
   [
    "news",
