@@ -1,9 +1,13 @@
 {
- "at": "2026-12-25T07:38+09:00",
+ "at": "2026-12-25T07:41+09:00",
  "date": "2026-12-25",
  "alerts": [],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "singaporetochargemegaspeedover"
+  ],
   [
    "news",
    "tigresscutsnvidiastocktargetto"
@@ -50,12 +54,6 @@
   ]
  ],
  "night": [
-  [
-   "Trump Warns Chip Export Control Law Could Spark Trade War - Seoul Economic Daily",
-   "https://news.google.com/rss/articles/CBMingFBVV95cUxQM3ZsNjhkdndqNnRFc2JaeHBrYVJqVFZJM2tnNHhsOGtxSjZZQWozZlFuanI4SEVFRlduRDFzWldfc1ZFa1FLNEVfX0RVUnFndElWbVRGMm93RzNlaEVJWHhqc3FveWlCbmU4YmVpUDMzZnpmSXIyUFMtTWtWdngxSEZjZmdWajhmbk0tanUyRnhwakdOdngxcmI1djQ3Zw?oc=5",
-   23,
-   "12/24 16:35"
-  ],
   [
    "Nvidia Chip Smuggling Case Escalates as Singapore Formally Charges Megaspeed on December 28 - BigGo Finance",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJeUpSRk1ndVV6bUwzRFNyQm14eGRrdlFWU042bmRvc21LX0FmTjVOcWJjamlPOHEtb3lGdTR4T0NLRGphM1NpNlliMjlPTzBEWVFRek9sU3M2alpGMFVuSzd1ZHJwRDJLVkJYQmhZOXNxNzdNd3c?oc=5",
@@ -169,6 +167,12 @@
    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2JUS1RkVGZpZGhTNVRiR3lOT0s5QjlpYVEzYWhBbm9iU3FtZTdJbGlLOVJJRHBiTTBfaHExSXpEUHk2SjdUbWZod05CeDJWbnY3QTZ2YjRKTEJNMExfLVhGckFGR0JtWUYzZGRHMlN2MHFNd2FwU1RqckVwa1pCSmdrQTRINDcwMmZoMUVUUER6Q1MzQWNxYTdwcGZkM011a3BFYVFoZ2Y?oc=5",
    2,
    "12/25 07:29"
+  ],
+  [
+   "Singapore to charge Megaspeed over criminal proceeds in Nvidia chip-smuggling case - Social News XYZ",
+   "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcXdOM214aFFiaUN3dDc0c3hIcE40TldVaGFRNzJuU04tLWI5ZWdKdWhWZHBiVjZ4RlJLaF94c0JTTlhCNDJMYmZwN1BucU5wcGhVTjQwdWlZYlJaekN2SmlQc29VYnJUZzN4LXkzam5sZ3dxakl0Rng1VDJocnB2UXAxTFc3cnBzVDdjTi1DWlpISmVhQTI4ekc4QmlxemNDdVRITzdWWTJmcXo0YUFhSDkyUldteU9NVmVCNXVR0gG-AUFVX3lxTE5xd04zbXhoUWJpQ3d0NzRzeEhwTjROV1VoYVE3Mm5TTi0tYjllZ0p1aFZkcGJWNnhGUktoX3hzQlNOWEI0MkxiZnA3UG5xTnBwaFVONDB1aVliUlp6Q3ZKaVBzb1ViclRnM3gteTNqbmxnd3FqSXRGeDVUMmhycHZRcDFMVzdycHNUN2NOLUNaWkhKZWFBMjh6RzhCaXF6Y0N1VEhPN1ZZMmZxejRhQWFIOTJSV215T01WZUI1dVE?oc=5",
+   5,
+   "12/25 07:41"
   ]
  ],
  "avg_fh": null,
