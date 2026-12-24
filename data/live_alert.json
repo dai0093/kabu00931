@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T15:28+09:00",
+ "at": "2026-12-24T15:32+09:00",
  "date": "2026-12-24",
  "alerts": [
   {
@@ -38,57 +38,7 @@
    "prio": "5"
   }
  ],
- "stocks": [
-  {
-   "n": "アドバンテスト",
-   "px": 27345.0,
-   "fh": -2.5,
-   "fp": 0.2,
-   "hi_t": "09:05"
-  },
-  {
-   "n": "キオクシア",
-   "px": 8909.0,
-   "fh": -3.6,
-   "fp": -3.6,
-   "hi_t": "09:05"
-  },
-  {
-   "n": "イビデン",
-   "px": 5659.0,
-   "fh": -3.6,
-   "fp": 2.0,
-   "hi_t": "09:05"
-  },
-  {
-   "n": "フジクラ",
-   "px": 2388.5,
-   "fh": -1.8,
-   "fp": 0.6,
-   "hi_t": "09:05"
-  },
-  {
-   "n": "東京エレクトロン",
-   "px": 8213.0,
-   "fh": -2.6,
-   "fp": 1.9,
-   "hi_t": "09:05"
-  },
-  {
-   "n": "ソフトバンクG",
-   "px": 4519.0,
-   "fh": -0.7,
-   "fp": 1.8,
-   "hi_t": "09:05"
-  },
-  {
-   "n": "半導体ETF",
-   "px": 3098.0,
-   "fh": -1.7,
-   "fp": 0.6,
-   "hi_t": "09:05"
-  }
- ],
+ "stocks": [],
  "keys": [
   [
    "news",
@@ -166,6 +116,10 @@
    "nvidiacreditratingcutamidgover"
   ],
   [
+   "news",
+   "singaporemovestocriminallychar"
+  ],
+  [
    "newspush",
    "2026-12-24",
    1798069247.517773
@@ -224,6 +178,10 @@
   ],
   [
    "news",
+   "singaporetobringchargesagainst"
+  ],
+  [
+   "news",
    "spcutsnvidiascreditratingtoaat"
   ],
   [
@@ -267,7 +225,20 @@
    "nytsmugglednvidiachipsfoundini"
   ]
  ],
- "night": [],
- "avg_fh": -2.4,
- "avg_fp": 0.5
+ "night": [
+  [
+   "Singapore to bring charges against Megaspeed in Nvidia chip-smuggling probe - Business Standard",
+   "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeV9UUFQtbzF5NzVUWFg3QldhQjc1akNsbFYwOVBXSUZjcWJrYjlScjI5MERSSnNVX1FlZHlXa3lYeTBXWGd4NUJTVVpHX2l0aDNXaWRfdEF4TFFacHllUm5QSThIdUNQdE8zbHhWQ2kyX0pmc3lVY3BwQ0NqUjFJZ2UyQkt6cHZGMVZRWFl6SHpzbHpDYWxhaVdwb3JRbnJyRUplVUhVMzJ5b01ORGJoSHhCRFVhSzlJYTdjTXgwR1I0eFYtWGtSZnJMR3d5SGhXWC1ZWjFDb9IB3AFBVV95cUxPVTc1Vm9KOWtOMmFMZENsRExtTWVVZk1NVUxXZVdpVGtmVlRGeDlGcEFDcDF0UW16ZWN0OUk0VUpfSFFEcXpSdGxYdTJzTVR4R1BWRVEtWmJPSW9LSTRYaUxqOTYtaGY1NnFxcVVldEh4VVNkdi1iaTc4VXhVSzJNRkdrdGFjaEwybzNkMnEtcGRXaVl2S3NPWTA2LUYzZHAwV19JLV9ZbmRpSzduOEh1VHFLOVRuN3loUTY3Y3AtdGYxTm5GVUgwZDV4UEZKRUcwTEthYjBqZVM5cU9N?oc=5",
+   12,
+   "12/24 15:32"
+  ],
+  [
+   "Singapore Moves to Criminally Charge Megaspeed Over 'Nvidia Chip Smuggling Allegations' - 아시아경제",
+   "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4MkFabG1hLTdPT3JxUWNuOW85V0dxaFFkMF93bm1GeUtmRXQ0eVVqMWZTbml4Smd1S3ZacFJqOHdfVjRleWxocmRmQ3FvTmNhaUNFVGdZQktrd2k3S2g4TzRYQzM?oc=5",
+   25,
+   "12/24 15:32"
+  ]
+ ],
+ "avg_fh": null,
+ "avg_fp": null
 }
