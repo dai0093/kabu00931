@@ -41,7 +41,7 @@
   "source": "https://finance.yahoo.com/quote/%5ESOX/"
  },
  "nkf": {
-  "value": -0.27,
+  "value": -0.21,
   "observedAt": "2026-12-23",
   "change": "CME日経先物 前日比%（Yahoo）",
   "source": "https://finance.yahoo.com/quote/NKD%3DF/"
@@ -71,9 +71,9 @@
   "source": "https://data.ecb.europa.eu/"
  },
  "brent": {
-  "value": 88.34,
+  "value": 88.31,
   "observedAt": "2026-12-23",
-  "change": "前日比 -5.92%（Yahoo BZ=F）",
+  "change": "前日比 -5.95%（Yahoo BZ=F）",
   "source": "https://finance.yahoo.com/quote/BZ%3DF/"
  },
  "usdjpy": {
@@ -94,5 +94,5 @@
   "change": "前日比 +1.14%（Yahoo ^IXIC）",
   "source": "https://finance.yahoo.com/quote/%5EIXIC/"
  },
- "_at": "2026-12-24T10:39+09:00"
+ "_at": "2026-12-24T11:28+09:00"
 }
