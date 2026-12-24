@@ -4,6 +4,7 @@
     区間を外した検証では10〜90%の幅に入ったのは約70%（目標80%）だったため、幅は5〜95%に広げる。
     向き（中央値）は5年区間で符号が変わる＝予測出来ない。幅だけを使う。
 最初の予測（11/20、旧方法）は forecast_fan_first.json に固定し、答え合わせに使う"""
+import sys as _s2,os as _o2;_s2.path.insert(0,_o2.path.dirname(_o2.path.abspath(__file__)));import yf_fix  # Yahooの日足の欠けを補う
 import yfinance as yf,pandas as pd,numpy as np,json
 from datetime import datetime,timezone,timedelta
 H=250

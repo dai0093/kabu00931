@@ -1,5 +1,6 @@
 """検証13の急落予測モデルで、買い候補ごとの『5日以内に−10%以上の急落』確率を出す。
 除外ライン：学習期間の確率の上位20%（2023〜の年ごとの検証で、除外すると日経比 +1,780,441円・急落率 12.8%→8.4%）"""
+import sys as _s2,os as _o2;_s2.path.insert(0,_o2.path.dirname(_o2.path.abspath(__file__)));import yf_fix  # Yahooの日足の欠けを補う
 import pickle
 import numpy as np, pandas as pd, yfinance as yf
 

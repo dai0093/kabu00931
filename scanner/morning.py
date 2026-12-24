@@ -2,6 +2,7 @@
 前日夕方の判定から「今日出す注文」と、前夜の米国市場から「暴落警戒」を通知する。
 暴落警戒（検証8で採用）：米SOX指数の前夜騰落が −3%以下
   試験期間2017-2026：日経−3%以下の暴落40日のうち22日（55%）で事前に警告。警告175日のうち暴落は13%"""
+import sys as _s2,os as _o2;_s2.path.insert(0,_o2.path.dirname(_o2.path.abspath(__file__)));import yf_fix  # Yahooの日足の欠けを補う
 import sys as _s,os as _o;_s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__)));import ntfy_once
 import json
 import os

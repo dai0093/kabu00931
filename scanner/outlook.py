@@ -2,6 +2,7 @@
 特徴量は前半・後半で関係が安定していた市場間の連動（SOX・VIX・米銀・ドル円）と日経自身の下落幅・変動率。
 1) 前半(〜2011)で学習→後半(2012〜)で答え合わせ（基準率よりBrierが良いか・較正）  2) 全期間で学習し今日の確率を data/outlook.json へ
 3) 毎日の予測を data/outlook_log.json に残し、期限が来たものを採点（修正の材料）。 引数 --test で検証のみ"""
+import sys as _s2,os as _o2;_s2.path.insert(0,_o2.path.dirname(_o2.path.abspath(__file__)));import yf_fix  # Yahooの日足の欠けを補う
 import json, sys, warnings
 from datetime import datetime, timedelta, timezone
 import numpy as np, pandas as pd, yfinance as yf

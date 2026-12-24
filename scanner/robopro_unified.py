@@ -1,5 +1,6 @@
 """配分の一本化（2026-12-09）。持つ割合 ＝ min(防御方針Cの持ち高, 月次ルール)。中身＝FOLIO公表配分、残りは円の現金。
 防御方針Cの今日の値は data/defense.json（finwatch.py）をそのまま使う＝画面の全タブで同じ値。検証は policy_c.py で同じ規則を再現。"""
+import sys as _s2,os as _o2;_s2.path.insert(0,_o2.path.dirname(_o2.path.abspath(__file__)));import yf_fix  # Yahooの日足の欠けを補う
 import sys as _s,os as _o;_s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__)));import ntfy_once
 import json, os, urllib.parse, urllib.request, datetime as dt
 import pandas as pd, yfinance as yf

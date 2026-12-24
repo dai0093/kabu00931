@@ -1,6 +1,7 @@
 """市場リスク指標（市場リスクダッシュボードと同じ閾値）を無料データで日次に再現する。
 yfinance：VIX・米10年（^TNX）・Brent（BZ=F）・ドル円（JPY=X）
 FRED（無料・登録不要のCSV）：HY OAS（BAMLH0A0HYM2）・NFCI"""
+import sys as _s2,os as _o2;_s2.path.insert(0,_o2.path.dirname(_o2.path.abspath(__file__)));import yf_fix  # Yahooの日足の欠けを補う
 import io
 import urllib.request
 import pandas as pd

@@ -1,3 +1,4 @@
+import sys as _s2,os as _o2;_s2.path.insert(0,_o2.path.dirname(_o2.path.abspath(__file__)));import yf_fix  # Yahooの日足の欠けを補う
 import pandas as pd
 # AI関連の分野ごとの波及（毎日）。分野の中央値で、高値からの下落・20日・5日・1日を出し、状態と向きを判定。履歴を残す。
 import yfinance as yf, pandas as pd, numpy as np, json, os

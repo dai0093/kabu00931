@@ -5,6 +5,7 @@
 ・先物（NIY=F等）はYahooの日足が壊れている・寄り後の値を含む（検証128）ので使わない。
 ・言い切り＝予測の強さが直近250日の自分の予測の上位30%。それ以外の日は「参考」で、答え合わせ（信頼性の判定）に数えない。
 ・一度固定した予測は書き換えない。"""
+import sys as _s2,os as _o2;_s2.path.insert(0,_o2.path.dirname(_o2.path.abspath(__file__)));import yf_fix  # Yahooの日足の欠けを補う
 import yfinance as yf,pandas as pd,numpy as np,json,os,sys
 from datetime import datetime,timezone,timedelta
 JST=timezone(timedelta(hours=9));NOW=datetime.now(JST)
@@ -77,19 +78,25 @@ ny=NOW.astimezone(ZoneInfo("America/New_York"));ses=ny.date() if (ny.hour,ny.min
 while ses.weekday()>=5: ses-=timedelta(days=1)
 US=[t for t in PX+LV if t not in("^KS11","^HSI","^TWII","JPY=X")]
 def fill_last(t):
-    """日足にses（米国の最新の引け）の行が無い時は、30分足のその日の最後の値で補う"""
+    """日足に欠けている米国の取引日を、30分足のその日の値で補う（直近5日のどの日でも）。
+    2026-12-24修正：Yahooの日足に12/22の行が無く、「12/23の前日比」に12/21→12/23の2日分（SOX −2.91%、正しくは+1.72%）を使い、
+    半導体株の向きを逆に予測した。以前は最新の1日しか補っていなかった。"""
     d=D[t]
-    if len(d)==0 or d.index[-1].date()>=ses: return True
     try:
-        h=yf.download(t,period="5d",interval="30m",progress=False,auto_adjust=True)
+        h=yf.download(t,period="7d",interval="30m",progress=False,auto_adjust=True)
         h.columns=[c[0] if isinstance(c,tuple) else c for c in h.columns];h=h.dropna(subset=["Close"])
         h.index=h.index.tz_convert("America/New_York")
-        w=h[(h.index.date==ses)&((h.index.hour<16)|((h.index.hour==16)&(h.index.minute==0)))]
+    except Exception as e:
+        print("30分足も取れない",t,e);return len(d)>0 and d.index[-1].date()>=ses
+    have={x.date() for x in d.index};add=[]
+    for day in sorted({x.date() for x in h.index}):
+        if day>ses or day in have: continue
+        w=h[(h.index.date==day)&((h.index.hour<16)|((h.index.hour==16)&(h.index.minute==0)))]
         if len(w) and w.index[-1].hour>=15:
-            row=pd.DataFrame({"Open":[w["Open"].iloc[0]],"Close":[w["Close"].iloc[-1]]},index=[pd.Timestamp(ses)])
-            D[t]=pd.concat([d,row]).sort_index();print("30分足で補った",t,ses,round(float(w["Close"].iloc[-1]),2));return True
-    except Exception as e: print("30分足も取れない",t,e)
-    return False
+            add.append(pd.DataFrame({"Open":[w["Open"].iloc[0]],"Close":[w["Close"].iloc[-1]]},index=[pd.Timestamp(day)]))
+            print("30分足で補った",t,day,round(float(w["Close"].iloc[-1]),2))
+    if add: D[t]=pd.concat([d]+add).sort_index()
+    return len(D[t])>0 and D[t].index[-1].date()>=ses
 miss=[t for t in US if not fill_last(t)]
 if miss: print("米国の最新の引けが無い：",miss)
 EXT={}

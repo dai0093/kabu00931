@@ -1,6 +1,7 @@
 """FOLIO（ROBOPRO）配分＋現金判定（2026-12-09に規則を固定）。
 8資産の代理ETF（円換算）で月次の均等リターンを計算し、data/robopro.json の live と history を更新する。
 規則：前月の8資産均等リターン > +3.0% → 翌月は100%現金。それ以外はFOLIOの公表配分。"""
+import sys as _s2,os as _o2;_s2.path.insert(0,_o2.path.dirname(_o2.path.abspath(__file__)));import yf_fix  # Yahooの日足の欠けを補う
 import json, os, datetime as dt
 import yfinance as yf
 

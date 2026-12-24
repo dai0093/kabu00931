@@ -1,5 +1,6 @@
 """大幅安の確率（本番）：米国の引け後〜9:00に、今日の終値が前日比−5%以下になる確率を固定→引け後に採点。data/bigdrop.json
 後出しを防ぐ決まり：固定した確率は書き換えない。9時以降に出した日は採点に入れない。検証136に合格した銘柄だけ確率を出し、不合格は理由を出す。"""
+import sys as _s2,os as _o2;_s2.path.insert(0,_o2.path.dirname(_o2.path.abspath(__file__)));import yf_fix  # Yahooの日足の欠けを補う
 import sys as _s,os as _o;_s.path.insert(0,_o.path.dirname(_o.path.abspath(__file__)));import ntfy_once
 import json, os, sys, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
