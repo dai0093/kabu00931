@@ -1,0 +1,67 @@
+{
+ "at": "2026-12-25T08:13+09:00",
+ "date": "2026-12-25",
+ "alerts": [
+  {
+   "d": "2026-12-25",
+   "t": "08:00",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/24 15:32 Singapore to bring charges against Megaspeed in Nvidia chip-smuggling probe - Business Standard\n・12/24 15:32 Singapore Moves to Criminally Charge Megaspeed Over 'Nvidia Chip Smuggling Allegations' - 아시아경제\n・12/24 15:38 Oracle likely to cut 41,000 jobs amid massive AI infrastructure spend",
+   "prio": "5"
+  }
+ ],
+ "stocks": [],
+ "keys": [
+  [
+   "news",
+   "singaporetochargemegaspeedover"
+  ],
+  [
+   "news",
+   "tigresscutsnvidiastocktargetto"
+  ],
+  [
+   "news",
+   "supermicroemployeesfacechinese"
+  ],
+  [
+   "news",
+   "クレイマー氏税損失売りが半導体株を直撃する中でエヌビディアと"
+  ],
+  [
+   "news",
+   "uschipexportcurbsanthropicsnas"
+  ],
+  [
+   "news",
+   "skhynixnasdaqskhystockfalls26h"
+  ],
+  [
+   "news",
+   "singaporetochargemegaspeedwith"
+  ],
+  [
+   "news",
+   "jimcramersplitsnvidiaandamdsto"
+  ],
+  [
+   "news",
+   "trumpsayshellsignchiprestricti"
+  ],
+  [
+   "news",
+   "cloudflaresigns86baiagreementw"
+  ],
+  [
+   "news",
+   "oracleexecutivesweighcuttingwo"
+  ],
+  [
+   "news",
+   "softbankgroupstocktrades57belo"
+  ]
+ ],
+ "night": [],
+ "avg_fh": null,
+ "avg_fp": null
+}
