@@ -1,0 +1,27 @@
+name: holdings_sync
+on:
+  schedule:
+    - cron: "7 * * * *"   # 1時間おき：Toolの入力欄から送られた保有を受け取り、売りの指示を計算
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: holdings_sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install yfinance pandas cryptography
+      - run: python scanner/exits.py || echo exits失敗
+        env:
+          HOLDINGS: ${{ secrets.HOLDINGS }}
+          DASH_PASS: ${{ secrets.DASH_PASS }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      - run: |
+          git config user.name kabu-bot && git config user.email kabu-bot@users.noreply.github.com
+          for f in data/holdings_user.enc data/exits.enc; do [ -f $f ] && git add $f; done
+          git commit -qm "holdings sync" && for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 7; done || echo no change
