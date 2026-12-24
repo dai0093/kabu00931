@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T16:00+09:00",
+ "at": "2026-12-24T16:04+09:00",
  "date": "2026-12-24",
  "alerts": [
   {
@@ -77,6 +77,10 @@
   [
    "news",
    "semianalysiswarnsuschipexportc"
+  ],
+  [
+   "news",
+   "micronpricedforamemorycyclepea"
   ],
   [
    "news",
@@ -257,6 +261,12 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvMXR4WWlvdjg2WUh5TmJ2RGRjN1BRVUpERDVkQ0UzQlpnU1lZaXY1djRkOGxnV3lWUzYzTVpVSjN5Y1dYcG42S2xDX1VYVHJwS3h0d01mcFNMMTlxOUJJSFZDZ3pxSW5DYV9mUmJ1S05Zdi1h?oc=5",
    19,
    "12/24 15:54"
+  ],
+  [
+   "Micron: Priced For A Memory Cycle Peak While Earnings Remain Locked In (NASDAQ:MU) - Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHlEbnYtZmlIMGNVYjNXUl93Yzk3VURjWkxEUzBkY0FJWFU5ZDh5NGt4V0JReGxickV2am41bi11QnNFMDkzaXJrZzcySXliRXBnM0otc1A1bzdONUtybG03Y0MxTUpZN0xEVFIzdTlteGVwRjRHSG1vbXVQekRqLURIeENZYUgzWGIxQzlNS1BUcEp5aGNaSDJqaXgyWmNPcUlqQWtLeTRiOFNLSUg0?oc=5",
+   4,
+   "12/24 16:04"
   ]
  ],
  "avg_fh": null,
