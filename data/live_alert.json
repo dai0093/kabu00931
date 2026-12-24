@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T10:10+09:00",
+ "at": "2026-12-24T11:59+09:00",
  "date": "2026-12-24",
  "alerts": [
   {
@@ -34,66 +34,70 @@
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 27410.0,
-   "fh": -2.3,
-   "fp": 0.5,
+   "px": 27235.0,
+   "fh": -2.9,
+   "fp": -0.2,
    "hi_t": "09:05"
   },
   {
    "n": "キオクシア",
-   "px": 9006.0,
+   "px": 9008.0,
    "fh": -2.6,
    "fp": -2.6,
    "hi_t": "09:05"
   },
   {
    "n": "イビデン",
-   "px": 5529.0,
-   "fh": -5.9,
-   "fp": -0.3,
+   "px": 5571.0,
+   "fh": -5.1,
+   "fp": 0.4,
    "hi_t": "09:05"
   },
   {
    "n": "フジクラ",
-   "px": 2371.0,
-   "fh": -2.6,
-   "fp": -0.1,
-   "hi_t": "09:05"
-  },
-  {
-   "n": "東京エレクトロン",
-   "px": 8232.0,
-   "fh": -2.4,
-   "fp": 2.1,
-   "hi_t": "09:05"
-  },
-  {
-   "n": "ソフトバンクG",
-   "px": 4445.0,
+   "px": 2378.0,
    "fh": -2.3,
    "fp": 0.1,
    "hi_t": "09:05"
   },
   {
+   "n": "東京エレクトロン",
+   "px": 8197.0,
+   "fh": -2.8,
+   "fp": 1.7,
+   "hi_t": "09:05"
+  },
+  {
+   "n": "ソフトバンクG",
+   "px": 4502.0,
+   "fh": -1.1,
+   "fp": 1.4,
+   "hi_t": "09:05"
+  },
+  {
    "n": "半導体ETF",
-   "px": 3095.0,
-   "fh": -1.7,
-   "fp": 0.5,
+   "px": 3090.0,
+   "fh": -1.9,
+   "fp": 0.3,
    "hi_t": "09:05"
   }
  ],
  "keys": [
   [
    "news",
-   "opinionmicronwilldroplikeaston"
+   "anthropicsharesgainascitimapsa"
   ],
   [
    "news",
-   "nvidianowtradesat15timesearnin"
+   "citisetssp500targetat8300foren"
   ],
   [
    "news",
-   "nvidiastockdropraisesconcernsf"
+   "trumpsignalsoppositiontoaichip"
+  ],
+  [
+   "news",
+   "taiwanstocksplungenearly1400po"
   ],
   [
    "newspush",
@@ -102,47 +106,7 @@
   ],
   [
    "news",
-   "nvidiaが50急落で大口投資家が続々回帰altimete"
-  ],
-  [
-   "news",
    "alliesandchinauniteagainstusch"
-  ],
-  [
-   "news",
-   "韓国株安半導体不確実性で消費心理が8カ月ぶり最低住宅価格期待"
-  ],
-  [
-   "news",
-   "nvidiachipssmuggledthroughchin"
-  ],
-  [
-   "news",
-   "oppenheimerwarnschipinvestorsa"
-  ],
-  [
-   "news",
-   "anthropicsharesgainascitimapsa"
-  ],
-  [
-   "news",
-   "taiwanstocksplungenearly1400po"
-  ],
-  [
-   "news",
-   "2027aiservershipmentgrowthfore"
-  ],
-  [
-   "news",
-   "jensenhuangwillstart2027backin"
-  ],
-  [
-   "news",
-   "citisetssp500targetat8300foren"
-  ],
-  [
-   "news",
-   "spcutsnvidiacreditratingoverle"
   ],
   [
    "news",
@@ -150,36 +114,7 @@
   ],
   [
    "news",
-   "spacexspcxcouldmissmusksaitarg"
-  ],
-  [
-   "news",
-   "senatorurgesfbitoseizenvidiace"
-  ],
-  [
-   "news",
-   "nvidiacreditratingcutamidgover"
-  ],
-  [
-   "news",
-   "韓国株小幅高半導体懸念和らぐも外国人売り続くchosunbi"
-  ],
-  [
-   "news",
-   "寄前成行注文売り越しランキングオンコリス三菱ｕｆｊキオクシア"
-  ],
-  [
-   "news",
-   "trumpsignalsoppositiontoaichip"
-  ],
-  [
-   "news",
-   "vanguardallworldetfrecovers046"
-  ],
-  [
-   "newspush",
-   "2026-12-24",
-   1798069247.517773
+   "オープンai未公開株の人気が急落アンソロピック上場後売りが買"
   ],
   [
    "newspush",
@@ -188,19 +123,7 @@
   ],
   [
    "news",
-   "spdowngradesnvidiacreditrating"
-  ],
-  [
-   "news",
-   "nytsmugglednvidiachipsfoundini"
-  ],
-  [
-   "news",
-   "smugglednvidiachipsfoundiniran"
-  ],
-  [
-   "news",
-   "オープンai未公開株の人気が急落アンソロピック上場後売りが買"
+   "senatorurgesfbitoseizenvidiace"
   ],
   [
    "news",
@@ -208,10 +131,87 @@
   ],
   [
    "news",
+   "韓国株小幅高半導体懸念和らぐも外国人売り続くchosunbi"
+  ],
+  [
+   "news",
+   "nvidiacreditratingcutamidgover"
+  ],
+  [
+   "newspush",
+   "2026-12-24",
+   1798069247.517773
+  ],
+  [
+   "news",
+   "spdowngradesnvidiacreditrating"
+  ],
+  [
+   "news",
+   "nvidiachipssmuggledthroughchin"
+  ],
+  [
+   "news",
+   "vanguardallworldetfrecovers046"
+  ],
+  [
+   "news",
+   "jensenhuangwillstart2027backin"
+  ],
+  [
+   "news",
+   "oppenheimerwarnschipinvestorsa"
+  ],
+  [
+   "news",
+   "nvidiastockdropraisesconcernsf"
+  ],
+  [
+   "news",
+   "spcutsnvidiacreditratingoverle"
+  ],
+  [
+   "news",
+   "spacexspcxcouldmissmusksaitarg"
+  ],
+  [
+   "news",
+   "寄前成行注文売り越しランキングオンコリス三菱ｕｆｊキオクシア"
+  ],
+  [
+   "news",
    "oraclestocksteadiesamidaiserve"
+  ],
+  [
+   "news",
+   "nvidiaが50急落で大口投資家が続々回帰altimete"
+  ],
+  [
+   "news",
+   "韓国株安半導体不確実性で消費心理が8カ月ぶり最低住宅価格期待"
+  ],
+  [
+   "news",
+   "nvidianowtradesat15timesearnin"
+  ],
+  [
+   "news",
+   "2027aiservershipmentgrowthfore"
+  ],
+  [
+   "news",
+   "opinionmicronwilldroplikeaston"
+  ],
+  [
+   "news",
+   "smugglednvidiachipsfoundiniran"
+  ],
+  [
+   "news",
+   "nytsmugglednvidiachipsfoundini"
   ]
  ],
  "night": [],
- "avg_fh": -2.8,
- "avg_fp": 0.0
+ "avg_fh": -2.7,
+ "avg_fp": 0.2
 }
