@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T16:35+09:00",
+ "at": "2026-12-24T16:38+09:00",
  "date": "2026-12-24",
  "alerts": [
   {
@@ -81,6 +81,10 @@
   [
    "news",
    "micronpricedforamemorycyclepea"
+  ],
+  [
+   "news",
+   "nvidiachipsmugglingcaseescalat"
   ],
   [
    "news",
@@ -297,6 +301,12 @@
    "https://news.google.com/rss/articles/CBMingFBVV95cUxQM3ZsNjhkdndqNnRFc2JaeHBrYVJqVFZJM2tnNHhsOGtxSjZZQWozZlFuanI4SEVFRlduRDFzWldfc1ZFa1FLNEVfX0RVUnFndElWbVRGMm93RzNlaEVJWHhqc3FveWlCbmU4YmVpUDMzZnpmSXIyUFMtTWtWdngxSEZjZmdWajhmbk0tanUyRnhwakdOdngxcmI1djQ3Zw?oc=5",
    23,
    "12/24 16:35"
+  ],
+  [
+   "Nvidia Chip Smuggling Case Escalates as Singapore Formally Charges Megaspeed on December 28 - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJeUpSRk1ndVV6bUwzRFNyQm14eGRrdlFWU042bmRvc21LX0FmTjVOcWJjamlPOHEtb3lGdTR4T0NLRGphM1NpNlliMjlPTzBEWVFRek9sU3M2alpGMFVuSzd1ZHJwRDJLVkJYQmhZOXNxNzdNd3c?oc=5",
+   13,
+   "12/24 16:38"
   ]
  ],
  "avg_fh": null,
