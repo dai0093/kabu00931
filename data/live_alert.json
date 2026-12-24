@@ -1,0 +1,201 @@
+{
+ "at": "2026-12-24T10:01+09:00",
+ "date": "2026-12-24",
+ "alerts": [
+  {
+   "d": "2026-12-24",
+   "t": "08:02",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/23 15:42 Nvidia's credit rating falls to AA- at S&P, with debt far below the next trigger - www.techi.com\n・12/23 15:49 NVDA: Nvidia Stock Slides 4.6% After Credit Rating Downgrade Deepens Chip Export Troubles - TradingView\n・12/23 16:20 S&P Cuts Nvidia's Credit Rating to AA- Over Governance, Expo",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "08:40",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・寄前【成行注文】売り越しランキング オンコリス、三菱ＵＦＪ、キオクシア [08:35] - 株探（4分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "09:28",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・韓国株、小幅高　半導体懸念和らぐも外国人売り続く - Chosunbiz（8分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  }
+ ],
+ "stocks": [
+  {
+   "n": "アドバンテスト",
+   "px": 27210.0,
+   "fh": -3.0,
+   "fp": -0.3,
+   "hi_t": "09:05"
+  },
+  {
+   "n": "キオクシア",
+   "px": 8984.0,
+   "fh": -2.8,
+   "fp": -2.8,
+   "hi_t": "09:05"
+  },
+  {
+   "n": "イビデン",
+   "px": 5549.0,
+   "fh": -5.5,
+   "fp": 0.0,
+   "hi_t": "09:05"
+  },
+  {
+   "n": "フジクラ",
+   "px": 2361.5,
+   "fh": -3.0,
+   "fp": -0.5,
+   "hi_t": "09:05"
+  },
+  {
+   "n": "東京エレクトロン",
+   "px": 8246.0,
+   "fh": -2.2,
+   "fp": 2.3,
+   "hi_t": "09:05"
+  },
+  {
+   "n": "ソフトバンクG",
+   "px": 4445.0,
+   "fh": -2.3,
+   "fp": 0.1,
+   "hi_t": "09:05"
+  },
+  {
+   "n": "半導体ETF",
+   "px": 3090.0,
+   "fh": -1.9,
+   "fp": 0.3,
+   "hi_t": "09:05"
+  }
+ ],
+ "keys": [
+  [
+   "news",
+   "nvidianowtradesat15timesearnin"
+  ],
+  [
+   "news",
+   "nvidiastockdropraisesconcernsf"
+  ],
+  [
+   "news",
+   "nvidiaが50急落で大口投資家が続々回帰altimete"
+  ],
+  [
+   "news",
+   "alliesandchinauniteagainstusch"
+  ],
+  [
+   "news",
+   "韓国株安半導体不確実性で消費心理が8カ月ぶり最低住宅価格期待"
+  ],
+  [
+   "news",
+   "nvidiachipssmuggledthroughchin"
+  ],
+  [
+   "news",
+   "oppenheimerwarnschipinvestorsa"
+  ],
+  [
+   "news",
+   "anthropicsharesgainascitimapsa"
+  ],
+  [
+   "news",
+   "taiwanstocksplungenearly1400po"
+  ],
+  [
+   "news",
+   "2027aiservershipmentgrowthfore"
+  ],
+  [
+   "news",
+   "jensenhuangwillstart2027backin"
+  ],
+  [
+   "news",
+   "citisetssp500targetat8300foren"
+  ],
+  [
+   "news",
+   "spcutsnvidiacreditratingoverle"
+  ],
+  [
+   "news",
+   "semianalysiswarnsuschipexportc"
+  ],
+  [
+   "news",
+   "spacexspcxcouldmissmusksaitarg"
+  ],
+  [
+   "news",
+   "senatorurgesfbitoseizenvidiace"
+  ],
+  [
+   "news",
+   "nvidiacreditratingcutamidgover"
+  ],
+  [
+   "news",
+   "韓国株小幅高半導体懸念和らぐも外国人売り続くchosunbi"
+  ],
+  [
+   "news",
+   "寄前成行注文売り越しランキングオンコリス三菱ｕｆｊキオクシア"
+  ],
+  [
+   "news",
+   "trumpsignalsoppositiontoaichip"
+  ],
+  [
+   "news",
+   "vanguardallworldetfrecovers046"
+  ],
+  [
+   "newspush",
+   "2026-12-24",
+   1798069247.517773
+  ],
+  [
+   "newspush",
+   "2026-12-24",
+   1798072115.3166823
+  ],
+  [
+   "news",
+   "spdowngradesnvidiacreditrating"
+  ],
+  [
+   "news",
+   "nytsmugglednvidiachipsfoundini"
+  ],
+  [
+   "news",
+   "smugglednvidiachipsfoundiniran"
+  ],
+  [
+   "news",
+   "オープンai未公開株の人気が急落アンソロピック上場後売りが買"
+  ],
+  [
+   "news",
+   "altimetercapitalnvidiaとcorewea"
+  ],
+  [
+   "news",
+   "oraclestocksteadiesamidaiserve"
+  ]
+ ],
+ "night": [],
+ "avg_fh": -3.0,
+ "avg_fp": -0.1
+}
