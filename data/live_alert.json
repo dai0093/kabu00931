@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T15:35+09:00",
+ "at": "2026-12-24T15:38+09:00",
  "date": "2026-12-24",
  "alerts": [
   {
@@ -134,6 +134,10 @@
   ],
   [
    "news",
+   "oraclelikelytocut41000jobsamid"
+  ],
+  [
+   "news",
    "spdowngradesnvidiacreditrating"
   ],
   [
@@ -237,6 +241,12 @@
    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4MkFabG1hLTdPT3JxUWNuOW85V0dxaFFkMF93bm1GeUtmRXQ0eVVqMWZTbml4Smd1S3ZacFJqOHdfVjRleWxocmRmQ3FvTmNhaUNFVGdZQktrd2k3S2g4TzRYQzM?oc=5",
    25,
    "12/24 15:32"
+  ],
+  [
+   "Oracle likely to cut 41,000 jobs amid massive AI infrastructure spending - Moneycontrol.com",
+   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeDVYWWFnb0VKei0tVndDY0twQThHWkZicFlIa0pRVXpnSm1TWk81UkFlNmx2OS16Rks2eUhWY2xGdUViRkpZYzFkbEg3R2ZPWkYySkhpeWZHTnR5M1BtcXozOVh5UmhoMjJBdUlObG1vWDBCUWxTVnBPUUhvWDYwNEF6U1BfZlgzaUY4VDNrcEdDRVBMVnhQSmVXMFpLTk9rR1lSWlFYVFJ0VjY5dnZFS1ZweFhDalJzYmxUVnVabF9Rbms5NVNCS9IBzgFBVV95cUxNQ2p6a3AxUVRFaXFPUGs5aWs3QnhWVTJzYzRnY2JrWFVIZnBHWWRmaTNhZ1VSUVdBWS1qam1VS0NCcGNBb1YtUmdxSENNV2oxNXNiYWpzaVZiV1BpdDc3SUVUVlV3OFZLZ295QjdramstckpwY2FqRUxTY0ljUFZpU3l2R0VreC0xVWhGU2tnSXlzY0RkVjRvUHprMENXVG8wQXdyMlEzSXM5SlI0RmZLZEhtYkc0ZnlGcFZNTDI5NUlxS2FrWXhFbHJ0YTJmUQ?oc=5",
+   9,
+   "12/24 15:38"
   ]
  ],
  "avg_fh": null,
