@@ -1,9 +1,13 @@
 {
- "at": "2026-12-25T06:17+09:00",
+ "at": "2026-12-25T06:20+09:00",
  "date": "2026-12-25",
  "alerts": [],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "cloudflaresigns86baiagreementw"
+  ],
   [
    "news",
    "singaporetochargemegaspeedwith"
@@ -34,12 +38,6 @@
   ]
  ],
  "night": [
-  [
-   "メモリ価格の鈍化にも部品コスト急騰…Samsung・LG、来年の出荷価格にジレンマ - BigGo ファイナンス",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvMXR4WWlvdjg2WUh5TmJ2RGRjN1BRVUpERDVkQ0UzQlpnU1lZaXY1djRkOGxnV3lWUzYzTVpVSjN5Y1dYcG42S2xDX1VYVHJwS3h0d01mcFNMMTlxOUJJSFZDZ3pxSW5DYV9mUmJ1S05Zdi1h?oc=5",
-   19,
-   "12/24 15:54"
-  ],
   [
    "Micron: Priced For A Memory Cycle Peak While Earnings Remain Locked In (NASDAQ:MU) - Seeking Alpha",
    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHlEbnYtZmlIMGNVYjNXUl93Yzk3VURjWkxEUzBkY0FJWFU5ZDh5NGt4V0JReGxickV2am41bi11QnNFMDkzaXJrZzcySXliRXBnM0otc1A1bzdONUtybG03Y0MxTUpZN0xEVFIzdTlteGVwRjRHSG1vbXVQekRqLURIeENZYUgzWGIxQzlNS1BUcEp5aGNaSDJqaXgyWmNPcUlqQWtLeTRiOFNLSUg0?oc=5",
@@ -153,6 +151,12 @@
    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcExiUFozUEFpNkM2ekVUT3JDLU93VTNhdFAtaXFVS21NV3Q3SVV6ZUMtaVVaSHRpNGhpUGp6OURYZjNySkl4dExqdG1FT3FwOFExSlN3YXEtNGg4dUkyZ2IwZVFJdFBmamJualVsckxmc2RSWDZPQWNMR0I4RVg2dG5nSFdZcXEwWWNKeG05cDJKU0U2ZVhF?oc=5",
    19,
    "12/25 05:34"
+  ],
+  [
+   "Cloudflare Signs $8.6B+ AI Agreement, Warns of Concentration and Capex Risks - Minichart",
+   "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONlZSSTlmUlB1YmxURzFNMW40NFJxSnpBcUk1TkpPcHdJTWF1akljN1BjcjloVF9QZjFFT1lEN2I5U2hQNFhaSkJ3a2JyMmp4cVpsa3FXYk5MaXhEM2M2aFQ4RzdFTU92OUo5Z0VhaXcwQVh2a2RfYjcwSTJPbjY2cXdiY05mRzNBYTJpcFQ5VHZrdmtRbWFQTnZFOFNBZGc0RkUtb1ZWRnUyc2VpMXMxNEZ4N1ozMEdNY29fTXR5R0tQakhCcnd3dnVxeDJ1SzBObkdpMkVFZUFQVUR4TUFJeTdvWTc0c3ZvYmRj?oc=5",
+   6,
+   "12/25 06:20"
   ]
  ],
  "avg_fh": null,
