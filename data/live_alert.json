@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T04:31+09:00",
+ "at": "2026-12-25T04:34+09:00",
  "date": "2026-12-25",
  "alerts": [],
  "stocks": [],
@@ -7,6 +7,10 @@
   [
    "news",
    "jimcramersplitsnvidiaandamdsto"
+  ],
+  [
+   "news",
+   "singaporetochargemegaspeedwith"
   ]
  ],
  "night": [
@@ -111,6 +115,12 @@
    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPemxEMzhxRDFZZGZDbVNQdXZOYmZMSUxZeGFodEo3UEprWEFmZDFxQ2dXVkZmU2xKUUtKLUhLVGl5d2psT092VHFkRGpXNnhSazFKUVNMM1E3bmJhRDVSUkl2U3AtTTFvVWZMdHJtTVhtekpDSWExbFVZaThXSjJYdTliWmsyV3VYZGVTbHRHN2thODhP?oc=5",
    5,
    "12/25 04:22"
+  ],
+  [
+   "Singapore to charge Megaspeed with criminal offences in Nvidia chip smuggling probe - India Today",
+   "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOU1iYm9RTFdDNmlVelU1dFlHVzZwWmt1b2lTSV9VeEwyWVV2SmlNSmU3eTM1Tmp2bDlwQkxGaWQ3eE1UOXU2YjVkNzBGRzItNU95MThtX3ZjU2g3ZXA5LVFNV1QxY0o0VFBZVkxGd24wYWlOUFkwbEVXRlk4MThfSVJMVGs3Q09JX1lCNXdlM29hd2VYVWMzc1R2Y083VTdsWldkTkhnZGNtdHF6VjJkVVZvMk9OTDhPWlFadEtnVl9xck5xX3Z5MHNPX0lyVEx3Rml0ZGk2d2pFN21PbE0wakdneGtyUdIB5gFBVV95cUxOOU1iYm9RTFdDNmlVelU1dFlHVzZwWmt1b2lTSV9VeEwyWVV2SmlNSmU3eTM1Tmp2bDlwQkxGaWQ3eE1UOXU2YjVkNzBGRzItNU95MThtX3ZjU2g3ZXA5LVFNV1QxY0o0VFBZVkxGd24wYWlOUFkwbEVXRlk4MThfSVJMVGs3Q09JX1lCNXdlM29hd2VYVWMzc1R2Y083VTdsWldkTkhnZGNtdHF6VjJkVVZvMk9OTDhPWlFadEtnVl9xck5xX3Z5MHNPX0lyVEx3Rml0ZGk2d2pFN21PbE0wakdneGtyUQ?oc=5",
+   4,
+   "12/25 04:34"
   ]
  ],
  "avg_fh": null,
