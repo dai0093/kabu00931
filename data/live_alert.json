@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T17:10+09:00",
+ "at": "2026-12-24T17:13+09:00",
  "date": "2026-12-24",
  "alerts": [
   {
@@ -73,6 +73,10 @@
   [
    "news",
    "alliesandchinauniteagainstusch"
+  ],
+  [
+   "news",
+   "singaporetochargemegaspeedclou"
   ],
   [
    "news",
@@ -317,6 +321,12 @@
    "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IeUZzNlRtX3dibUhtdkU1YVFUMVB1c3QtSWp4Yk9yVVhCXzBRMjBsRlpVVGEtVXJJRFlFLXc3ai1MY0VGdVpCd3RKenFJYlpZRkFqU0VBRmxVVy1GU1c3NnJBSHZDTVM4X3JTOThR?oc=5",
    8,
    "12/24 17:06"
+  ],
+  [
+   "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal - www.marketscreener.com",
+   "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWC1ReXFEei1DTWZVV2FhNXUtWWhRamFkcjAxU3lLQXU2THcxZkxCM0pGMDVqNGNWdVFkNHh3TDl2Y2gzUk91Tk5XWW43V3lWc1RERGIwYTBzQm1qQV9reExSRXZ1Z0Jjcll5YS0xRFpkamZpMWtyeWNLNkxKT1BPUXdjRDVMclZsM1BUWkI0UEl6OU5hTVE0aENxYlVKZC1Ka0YxTW5WUEhkQXRlVVBqcnpqWFlFeXZ6a21jR0VXeWx1TURuZ3dqUFRYUjRucmx0SUZabGJJVTR1VFNweVBRMWVLcHdZM3hrVG1fVXZrQ1VPNTY2VGp3NEk0dW1nUQ?oc=5",
+   3,
+   "12/24 17:13"
   ]
  ],
  "avg_fh": null,
