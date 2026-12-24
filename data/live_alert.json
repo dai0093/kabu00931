@@ -1,16 +1,24 @@
 {
- "at": "2026-12-25T04:41+09:00",
+ "at": "2026-12-25T04:44+09:00",
  "date": "2026-12-25",
  "alerts": [],
  "stocks": [],
  "keys": [
   [
    "news",
-   "jimcramersplitsnvidiaandamdsto"
+   "singaporetochargemegaspeedwith"
   ],
   [
    "news",
-   "singaporetochargemegaspeedwith"
+   "tigresscutsnvidiastocktargetto"
+  ],
+  [
+   "news",
+   "softbankgroupstocktrades57belo"
+  ],
+  [
+   "news",
+   "jimcramersplitsnvidiaandamdsto"
   ]
  ],
  "night": [
@@ -121,6 +129,18 @@
    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOU1iYm9RTFdDNmlVelU1dFlHVzZwWmt1b2lTSV9VeEwyWVV2SmlNSmU3eTM1Tmp2bDlwQkxGaWQ3eE1UOXU2YjVkNzBGRzItNU95MThtX3ZjU2g3ZXA5LVFNV1QxY0o0VFBZVkxGd24wYWlOUFkwbEVXRlk4MThfSVJMVGs3Q09JX1lCNXdlM29hd2VYVWMzc1R2Y083VTdsWldkTkhnZGNtdHF6VjJkVVZvMk9OTDhPWlFadEtnVl9xck5xX3Z5MHNPX0lyVEx3Rml0ZGk2d2pFN21PbE0wakdneGtyUdIB5gFBVV95cUxOOU1iYm9RTFdDNmlVelU1dFlHVzZwWmt1b2lTSV9VeEwyWVV2SmlNSmU3eTM1Tmp2bDlwQkxGaWQ3eE1UOXU2YjVkNzBGRzItNU95MThtX3ZjU2g3ZXA5LVFNV1QxY0o0VFBZVkxGd24wYWlOUFkwbEVXRlk4MThfSVJMVGs3Q09JX1lCNXdlM29hd2VYVWMzc1R2Y083VTdsWldkTkhnZGNtdHF6VjJkVVZvMk9OTDhPWlFadEtnVl9xck5xX3Z5MHNPX0lyVEx3Rml0ZGk2d2pFN21PbE0wakdneGtyUQ?oc=5",
    4,
    "12/25 04:34"
+  ],
+  [
+   "SoftBank Group Stock Trades 57% Below Its Reported Asset Value - TradingView",
+   "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSnJkYVoyODhnRHdfMFlHcWtqRUVfeGdVN0NVYnBQdEcyRklFcmRPaTFhbjlBSWljUVRLRkkwVjVwbGRlNzJjZWZnR0ZvR1M4Q3NmRXd6UFlOVVhQVS1wWkJTNUd1aHRSdHBhcTlsZURuUTVWZ1JLbW5xWlo2Z0I1UFdYTXVya1dQWWF2N256YV9lTGkxYU9xM3ZLVDZTcmNHSnZpTXFKQlBDZVJNc29XUFNWSFd6M3c3cE9CYnVn?oc=5",
+   26,
+   "12/25 04:44"
+  ],
+  [
+   "Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price - TradingView",
+   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVXpKbVBvQkF3RHpGUFVGMmdnVmI2WTV5cnBJOTluTXVTN2N6V0xVM2cxZmlUa3Jlc1RPTkYxb2RTdWoxV1RyUG9CWDFGdXhXd0RxYzVJN3ZIWnVZbHBBcHc4al9KX1kwV2YyRW5Kd0taMFo1anVMbFhQbXo0VW1wMzB0Y3dyUlpnemtndzlDUXNuS2tuWGEwTmRVWVE2MWdUUG03MXpQSzNqOHBhUWUxdms2eVlPUWEzdHdteEpGSmctcEk?oc=5",
+   25,
+   "12/25 04:44"
   ]
  ],
  "avg_fh": null,
