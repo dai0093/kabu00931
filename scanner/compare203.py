@@ -22,22 +22,26 @@ A=pd.concat(ALL);A["blk"]=(A.index.year//5)*5
 print(" 全銘柄まとめ・5年ごと（上げすぎ+1.5%以上の日に、引けが寄りより下だった割合／ふだん）：")
 for b0,q in A.groupby("blk"):
     u=q[q.over>=0.015];print(f"  {b0}〜：{(u.oc<0).mean()*100:.0f}%（{len(u)}日）／ふだん {(q.oc<0).mean()*100:.0f}%")
-print("\n■B 場中に分かること（1時間足、直近2年）→ 10時〜引けの向き")
+print("\n■B 場中に分かること（1時間足、直近2年）→ 10時〜引けの向き。合図は10時までに確定する値だけ（先取りなし）")
 def h1(t):
-    x=yf.download(t,period="730d",interval="60m",progress=False,auto_adjust=True)["Close"].squeeze().dropna();x.index=x.index.tz_convert("Asia/Tokyo");return x
+    x=yf.download(t,period="730d",interval="60m",progress=False,auto_adjust=True)[["Open","Close"]].dropna();x.columns=["O","C"];x.index=x.index.tz_convert("Asia/Tokyo");return x
 nq=h1("NQ=F");ks=h1("^KS11")
-for nm in ["日経平均","東エレク","アドバンテスト","イビデン","SBG"]:
+for nm in ["日経平均","東エレク","アドバンテスト","イビデン","SBG","フジクラ"]:
     x=h1(T[nm]);R=[]
     for day,g in x.groupby(x.index.date):
-        g=g[(g.index.hour>=9)];
-        if len(g)<4: continue
-        o=g.iloc[0];c10=g[g.index.hour<=9];p10=c10.iloc[-1] if len(c10) else None
-        if p10 is None: continue
-        rest=np.log(g.iloc[-1]/p10);first=np.log(p10/o) if len(c10)>1 else np.nan
-        nqd=nq[(nq.index.date==day)&(nq.index.hour>=8)&(nq.index.hour<=10)];ksd=ks[(ks.index.date==day)&(ks.index.hour>=9)&(ks.index.hour<=10)]
-        R.append(dict(first=first,rest=rest,nq=np.log(nqd.iloc[-1]/nqd.iloc[0]) if len(nqd)>1 else np.nan,ks=np.log(ksd.iloc[-1]/ksd.iloc[0]) if len(ksd)>1 else np.nan))
-    R=pd.DataFrame(R).dropna(subset=["rest"])
+        g=g[g.index.hour>=9]
+        b9=g[g.index.hour==9]
+        if len(b9)!=1 or len(g)<4: continue
+        p10=float(b9.C.iloc[0]);first=np.log(p10/float(b9.O.iloc[0]));rest=np.log(float(g.C.iloc[-1])/p10)
+        n=nq[(nq.index.date==day)&(nq.index.hour>=8)&(nq.index.hour<=9)]   # 8:00〜10:00に確定
+        k=ks[(ks.index.date==day)&(ks.index.hour==9)]                         # 9:00〜10:00に確定
+        R.append(dict(first=first,rest=rest,nq=np.log(n.C.iloc[-1]/n.O.iloc[0]) if len(n) else np.nan,ks=np.log(k.C.iloc[0]/k.O.iloc[0]) if len(k) else np.nan,d=day))
+    R=pd.DataFrame(R)
     def hit(col):
         q=R.dropna(subset=[col]);q=q[q[col].abs()>0.002]
-        return f"{(np.sign(q[col])==np.sign(q.rest)).mean()*100:.0f}%（{len(q)}日、相関 {q[col].corr(q.rest):+.2f}）" if len(q)>20 else "—"
-    print(f" {nm}：最初の1時間と同じ向き {hit('first')}／ナスダック先物（8〜10時）と同じ向き {hit('nq')}／KOSPI（9〜10時）と同じ向き {hit('ks')}")
+        if len(q)<30: return "—"
+        h=(np.sign(q[col])==np.sign(q.rest));half=len(q)//2
+        return f"{h.mean()*100:.0f}%（{len(q)}日、前半の年 {h.iloc[:half].mean()*100:.0f}%・後半 {h.iloc[half:].mean()*100:.0f}%）"
+    print(f" {nm}：最初の1時間と同じ向き {hit('first')}／ナスダック先物8〜10時と同じ {hit('nq')}／KOSPI 9〜10時と同じ {hit('ks')}")
+    t=R[R.d==pd.Timestamp("2026-12-24").date()]
+    if len(t): print(f"   今日：最初の1時間 {t['first'].iloc[0]*100:+.2f}%・ナスダック先物 {t.nq.iloc[0]*100:+.2f}%・KOSPI {t.ks.iloc[0]*100:+.2f}%")
