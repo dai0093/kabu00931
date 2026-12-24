@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T12:41+09:00",
+ "at": "2026-12-24T12:44+09:00",
  "date": "2026-12-24",
  "alerts": [
   {
@@ -217,6 +217,10 @@
   [
    "news",
    "nvidianowtradesat15timesearnin"
+  ],
+  [
+   "news",
+   "openaiがgptadaチップ設計モデルを発表synops"
   ],
   [
    "news",
