@@ -1,220 +1,12 @@
 {
- "at": "2026-12-25T17:34+09:00",
- "date": "2026-12-25",
- "alerts": [
-  {
-   "d": "2026-12-25",
-   "t": "08:00",
-   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
-   "body": "・12/24 15:32 Singapore to bring charges against Megaspeed in Nvidia chip-smuggling probe - Business Standard\n・12/24 15:32 Singapore Moves to Criminally Charge Megaspeed Over 'Nvidia Chip Smuggling Allegations' - 아시아경제\n・12/24 15:38 Oracle likely to cut 41,000 jobs amid massive AI infrastructure spend",
-   "prio": "5"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "08:16",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・This is how Nvidia's AI chips are being smuggled into China, according to new report - Neowin（2分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "09:41",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Singapore firm faces charges in Nvidia chip-smuggling probe - KVOA（7分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "11:52",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Oracle may cut more than 41,000 jobs as AI data centre spending rises - EdexLive（21分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "12:33",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Singapore to Charge Megaspeed, Cloud Firm at Centre of Nvidia Chip-Smuggling Scandal - The Japan News（5分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  }
- ],
+ "at": "2026-12-26T04:11+09:00",
+ "date": "2026-12-26",
+ "alerts": [],
  "stocks": [],
  "keys": [
   [
    "news",
-   "airisksaremountingasfitchwarns"
-  ],
-  [
-   "news",
-   "singaporetochargemegaspeedwith"
-  ],
-  [
-   "news",
-   "tigresscutsnvidiastocktargetto"
-  ],
-  [
-   "news",
-   "danivescallschipselloffoverdon"
-  ],
-  [
-   "news",
-   "31billioninsalesshiftedfromout"
-  ],
-  [
-   "news",
-   "supermicrobecomeskeychannelfor"
-  ],
-  [
-   "news",
-   "singaporetochargemegaspeedclou"
-  ],
-  [
-   "news",
-   "softbankgroupstocktrades57belo"
-  ],
-  [
-   "news",
-   "memorychipcrisisdrivessmartpho"
-  ],
-  [
-   "news",
-   "50000secretaisoperatingunseeni"
-  ],
-  [
-   "newspush",
-   "2026-12-25",
-   1798169599.347142
-  ],
-  [
-   "news",
-   "megaspeedfaceschargedforallege"
-  ],
-  [
-   "news",
-   "jimcramersplitsnvidiaandamdsto"
-  ],
-  [
-   "news",
-   "spiesfrontcompaniesandsmuggler"
-  ],
-  [
-   "news",
-   "cloudflaresigns86baiagreementw"
-  ],
-  [
-   "news",
-   "寄前成行注文売り越しランキングオンコリスキオクシア三菱ｕｆｊ"
-  ],
-  [
-   "news",
-   "oraclemaycutmorethan41000jobsa"
-  ],
-  [
-   "news",
-   "skhynixnasdaqskhystockfalls26h"
-  ],
-  [
-   "news",
-   "singaporeannouncestheindictmen"
-  ],
-  [
-   "news",
-   "megaspeedfaceschargesforallege"
-  ],
-  [
-   "news",
-   "chinausesspiesfrontcompaniesan"
-  ],
-  [
-   "news",
-   "thisishownvidiasaichipsarebein"
-  ],
-  [
-   "news",
-   "goldsilverpricesaibubbleburstw"
-  ],
-  [
-   "news",
-   "singaporetochargemegaspeedover"
-  ],
-  [
-   "news",
-   "supermicroemployeesfacechinese"
-  ],
-  [
-   "newspush",
-   "2026-12-25",
-   1798154185.7852557
-  ],
-  [
-   "news",
-   "singaporefirmfaceschargesinnvi"
-  ],
-  [
-   "news",
-   "trumpdropsvetothreatagainstchi"
-  ],
-  [
-   "news",
-   "chinatargetstaiwanchipindustry"
-  ],
-  [
-   "news",
-   "usstocksfallasaiwarworriesretu"
-  ],
-  [
-   "news",
-   "r122billionnsfasshortfallspell"
-  ],
-  [
-   "news",
-   "uschipexportcurbsanthropicsnas"
-  ],
-  [
-   "news",
-   "trumpsayshellsignchiprestricti"
-  ],
-  [
-   "news",
-   "didiranusesmugglednvidiachipso"
-  ],
-  [
-   "news",
-   "310億ドル規模の売上高が売り切りからリースへ移行アナリスト"
-  ],
-  [
-   "news",
-   "クレイマー氏税損失売りが半導体株を直撃する中でエヌビディアと"
-  ],
-  [
-   "news",
-   "oracleexecutivesweighcuttingwo"
-  ],
-  [
-   "news",
-   "spdowngradesnvidiascreditratin"
-  ],
-  [
-   "newspush",
-   "2026-12-25",
-   1798167132.7429712
-  ],
-  [
-   "news",
-   "トランプ氏ai半導体の対中輸出を制限する法案に署名する東京エ"
-  ],
-  [
-   "newspush",
-   "2026-12-25",
-   1798159305.6532302
-  ],
-  [
-   "news",
-   "micronearningsresultsrecord636"
-  ],
-  [
-   "news",
-   "nytsupermicroisamongnvidiasbig"
+   "マイケルバーリ氏ai相場の次段階としてブロードコムに賭けるエ"
   ]
  ],
  "night": [
@@ -259,6 +51,12 @@
    "https://news.google.com/rss/articles/CBMihwJBVV95cUxQVi0tVDFhMzh5eDZHajNRYlVIci11eDlQWW5vV3pNUGRpSFpqbFJJdjR6UkJwcV8tMHktamNlZnpKX1VTd3BpMHBKc2dCcUNWcnZLTkxod1JBWmNQYURRMjBNOGlBRVVQNm9DcGlxSF96c1lraVozTWE4YmE0UC1OM0MzejhpVkRWTy1LejZxSzZNSm5QOXhzSG9qdkVKYllFVmRiOWtvb2V1OFQtYnRiMzlLYWhfLThqamptZ2Y2MUN2TEQ0bzQ3RUxjcDB1Rm8zT1l5VVdvdlVKMXVMSXREdjJ0RWJWUlc1bGZ5YW5mZHpNOFlndjBidFpObEpqMWN3NDJma3dwNNIBjAJBVV95cUxOWGZVQ0VJeDM5ZjF3c0hWSHgweUJBa18zZEsyeTVES1NnbW12bmpHQmlaZnhNQ0NMRUUwMzRzdE9RZDRFRmpYdnI2Zy1HemNjY01tdllWbndqTkx0WWNONGpvMV9TVjBYNU96VXFjNkN2NExuclVjU0plaGxqTGFITE9XSWhuSnpkVjNGbGdzaVJpNkNlT2FzZUduemtGMTlQcFhWcmMyeGdMR0FMajBzRDRxdC1peGVjZEFMRWRXLWpUejFFaUhxeHZCVkR5ckEtQ2Z4WThXV1NFMHUySXNiTDdsWjM3akl0bmhEQTBUMVpaYWtGeC1EMGpaV0dTdFdINm96SGZxWTZyNzJE?oc=5",
    5,
    "12/25 17:31"
+  ],
+  [
+   "マイケル・バーリ氏、AI相場の次段階としてブロードコムに賭ける―エヌビディアの支配力低下を警告 - BigGo ファイナンス",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5S0lUckhJaEJhT0dWS3J0WS1vaFRsaVdhU3VObFE4WS1lWjVEWHdMZHRxN015Y0RTMy1zdmRpTzdGM3piblozMVhNVHpPT0NRM3FrVUdtdG5KN0piRmZtdS0zeTBtaExMdjk2djdMQi1KUXhS?oc=5",
+   6,
+   "12/26 04:11"
   ]
  ],
  "avg_fh": null,
