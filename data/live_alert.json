@@ -1,9 +1,13 @@
 {
- "at": "2026-12-26T06:40+09:00",
+ "at": "2026-12-26T06:43+09:00",
  "date": "2026-12-26",
  "alerts": [],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "couldtheaistockbubbleburstin20"
+  ],
   [
    "news",
    "trumpbacksaichipexportcurbsasc"
@@ -87,6 +91,12 @@
    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenFVRy01ZENDd2FhRDYtR3VXTF9BWlU3SkxCbGFNR2Q2LUVfZEVkQmRSR0VQeElDdmIwSXlZd3ZObUZqdkExQlVFZFRJOXhoNGt5UGtJMXFUOTdETWhNVEY2NG02UXNrUUhWVUxHdE5YcXJiR21xQXNYc2cyV1dQdk15YnZwaG94VjdVdzhmQ25fMVk?oc=5",
    7,
    "12/26 05:22"
+  ],
+  [
+   "Could the AI Stock Bubble Burst in 2027? RBC Warning Puts Nvidia and AMD Stocks in Focus - Stocks Down Under",
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3bnlaX18tY2l1bXNrRUxxc2NWbFNaZ010ODlmWWJncHdnV0VOcEJyWmtUZUVmSWJxcDV4c05xRjUtajRrV3F2NVlxMW1BYVdIMmtvOFNrY2lOUHJmbmFHNjI0bnZ3Rmp0MWtfWnF6Ql9wTHNLdFFqQ2loakY?oc=5",
+   4,
+   "12/26 06:43"
   ]
  ],
  "avg_fh": null,
