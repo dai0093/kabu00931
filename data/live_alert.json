@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T17:06+09:00",
+ "at": "2026-12-25T17:09+09:00",
  "date": "2026-12-25",
  "alerts": [
   {
@@ -152,6 +152,10 @@
   ],
   [
    "news",
+   "chinatargetstaiwanchipindustry"
+  ],
+  [
+   "news",
    "usstocksfallasaiwarworriesretu"
   ],
   [
@@ -239,6 +243,12 @@
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0Z2STIzdU9sRDQzYmxCREJWSGxnMkRzcUlSVGJOejdtc2JCZ21aNURQVm5PVFpHLU5iOTRRQzZVQ1BFZVRwN1JJdHp5M2d6UDl1a0lidjJVZFJNN2ctbXg0TFNDNS1TVm4yeHJWTXdycWdIMTJGSmd3T2pPdUZ5Ul9jQnk5RTRM?oc=5",
    0,
    "12/25 17:06"
+  ],
+  [
+   "China Targets Taiwan Chip Industry Through Espionage and Smuggling - Peradaban.id",
+   "https://news.google.com/rss/articles/CBMiakFVX3lxTE15UlVoT0RvTGwwVUdsaURSOU5rNS1SazluZUJtaDBsMkY4amNpZGI2ZjBhbG5LQS1SS0J6bUVXYUFYMWNfVk5JdG5CeV9lUFJ0N2hnc3dSTGZraThCWDVkWEE2S1pHUFVVb3c?oc=5",
+   15,
+   "12/25 17:09"
   ]
  ],
  "avg_fh": null,
