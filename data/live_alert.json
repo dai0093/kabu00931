@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T16:51+09:00",
+ "at": "2026-12-25T16:54+09:00",
  "date": "2026-12-25",
  "alerts": [
   {
@@ -111,6 +111,10 @@
   ],
   [
    "news",
+   "singaporeannouncestheindictmen"
+  ],
+  [
+   "news",
    "megaspeedfaceschargesforallege"
   ],
   [
@@ -219,6 +223,12 @@
    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQazJlcmluN2M3dXZuUmhLWTEybzlpcDZWM2IwREQ4TkkwZmkxMVNSbEd1MEpTMHpRa21ZQ191Y2ZvTVZBY3RXYWpXUWNnXzRBMnYtTEp1S0luUHdEVlN1cXNTVklrRHY1aXZuYjEtdGluZWRVZ2JHY0dmZnFJZkxUMG1rY2RHSkxnMVQ1ektTa2ZfWWw2Z25uSmVSODU2Sk1XRHFodnlwaVplbUEzMmpjNVhfeGRFajhvMVkxeTVKck5zcld3bDMtTjVYLVJqc0NHcGVTcTVWQVI3d2FmX3AzRmZMckQtWEJ1NC1iQ295LTg3S25tOUphOG9B?oc=5",
    7,
    "12/25 16:07"
+  ],
+  [
+   "Singapore announces the indictment of Megaspeed, the company at the center of the Nvidia chip smuggling scandal - Informat.ro",
+   "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWDdSaGJZQlNVTXZQM01VeVFKLXdjTjJHRWdBaUg5ZG05Vi1YY3RaZHJxQ0JXRzF4LUFxeU01WVhDanpHS05QNnoydGhCMHZmaVNqZ251dGJDOFhrcWVjN0k0QkczY2VKVXA0TlhBR0kxRUtFQXpzd3VhaEVGZ2xQcHJ3Mml0UkducnZqT1oySFNVZkY3bzVjSXFB?oc=5",
+   15,
+   "12/25 16:54"
   ]
  ],
  "avg_fh": null,
