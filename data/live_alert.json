@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T05:19+09:00",
+ "at": "2026-12-26T05:22+09:00",
  "date": "2026-12-26",
  "alerts": [],
  "stocks": [],
@@ -11,6 +11,10 @@
   [
    "news",
    "ftsayschinas50000robothumanoid"
+  ],
+  [
+   "news",
+   "a2xbetagainstcoreweavelost95ev"
   ],
   [
    "news",
@@ -77,6 +81,12 @@
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUUt6NE95U1liZFZScGFsaUhsdlhTbmhjQnVVQ3pVRGplOXNlYy0zRnNVRFJhc3JVWlZtdE5mdm96TXFrSWp1MmwtOHRRNENDLTVLUDVkZnV2Nll5elNJSE0xM1YwbU5VMHFESjdUWVlFUU5BVHdCdTlGT0VscUlNZllQc0FFX185bnMwZDVTRmJtNkhTdk1uMzZwZ3BrUWY2R1BvQW9MRW1PQQ?oc=5",
    14,
    "12/26 05:10"
+  ],
+  [
+   "A 2x Bet Against CoreWeave Lost 95% Even Though the Stock Fell - Startup Fortune",
+   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenFVRy01ZENDd2FhRDYtR3VXTF9BWlU3SkxCbGFNR2Q2LUVfZEVkQmRSR0VQeElDdmIwSXlZd3ZObUZqdkExQlVFZFRJOXhoNGt5UGtJMXFUOTdETWhNVEY2NG02UXNrUUhWVUxHdE5YcXJiR21xQXNYc2cyV1dQdk15YnZwaG94VjdVdzhmQ25fMVk?oc=5",
+   7,
+   "12/26 05:22"
   ]
  ],
  "avg_fh": null,
