@@ -43,14 +43,17 @@ else:
 # 高値
 chk("終値の高値",float(c.max()),float(nk.max()),1.0)
 # 社債など
-S=L("data/sectors.json")["credit"]
-hyg,ief,lqd,kre,vix=[y(t,"1y",True) for t in ("HYG","IEF","LQD","KRE","^VIX")]
-def r20(a,b):
-    x=(a/b).dropna();return (x.iloc[-1]/x.iloc[-21]-1)*100
-chk("社債HYG÷IEF 20日",S["hy20"],r20(hyg,ief),0.15)
-chk("LQD÷IEF 20日",S["ig20"],r20(lqd,ief),0.15)
-chk("KRE 高値から",S["kre_dd"],(kre.iloc[-1]/kre.max()-1)*100,0.5)
-chk("VIX",S["vix"],float(vix.iloc[-1]),0.3)
+S=L("data/sectors.json").get("credit")  # 2026-12-26修正：欄が無い時に監査ごと止まらないようにする
+if not S: P.append("社債欄（sectors.json の credit）が無い：取得失敗")
+else:
+    if S.get("stale"): P.append(f"社債欄が古い（{S.get('staleSince','')}から取得失敗）")
+    hyg,ief,lqd,kre,vix=[y(t,"1y",True) for t in ("HYG","IEF","LQD","KRE","^VIX")]
+    def r20(a,b):
+        x=(a/b).dropna();return (x.iloc[-1]/x.iloc[-21]-1)*100
+    chk("社債HYG÷IEF 20日",S["hy20"],r20(hyg,ief),0.15)
+    chk("LQD÷IEF 20日",S["ig20"],r20(lqd,ief),0.15)
+    chk("KRE 高値から",S["kre_dd"],(kre.iloc[-1]/kre.max()-1)*100,0.5)
+    chk("VIX",S["vix"],float(vix.iloc[-1]),0.3)
 # 資産（1日・200日線）
 for it in L("data/assets.json")["items"]:
     try:

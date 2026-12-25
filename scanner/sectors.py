@@ -60,7 +60,12 @@ try:
         w=q.CRWV.dropna();c["crwv_dd"]=round(float((w.iloc[-1]/w[-252:].max()-1)*100),1)
     except Exception as e: print("PC失敗",e)
     out["credit"]=c
-except Exception as e: print("credit失敗",e)
+except Exception as e:
+    print("credit失敗",e)
+    try:  # 2026-12-26修正：取得失敗時に欄ごと消えて監査が止まっていた（12/25 10:33）。前回値を「古い」印付きで残す
+        _pc=json.load(open("data/sectors.json")).get("credit")
+        if _pc: _pc["stale"]=True;_pc.setdefault("staleSince",datetime.now(JST).isoformat(timespec="minutes"));out["credit"]=_pc
+    except Exception: pass
 # 履歴
 hp="data/sectors_hist.json";H=json.load(open(hp)) if os.path.exists(hp) else {}
 day=datetime.now(JST).strftime("%Y-%m-%d");H[day]={s["name"]:{"state":s["state"],"dd":s["dd"],"d20":s["d20"]} for s in out["sectors"]}
