@@ -1,10 +1,10 @@
-"""検証205（週次点検 2026-12-26）：12/23のように『SOX前夜≤−4%だけ』で1本鳴った日は、持ち高の目安を下げる価値があるか。
+"""検証205（前半〜2011・後半2012〜で判定）（週次点検 2026-12-26）：12/23のように『SOX前夜≤−4%だけ』で1本鳴った日は、持ち高の目安を下げる価値があるか。
 問い：①SOX単独の日は、その後10営業日以内に日経−5%/−8%が起きやすいか（予測出来たか） ②方針C（維持20日＋社債20日≤−2%で0%）で、SOX単独の日を数えない／維持10日に縮めると、前半(〜2011)・後半(2012〜)・急落40件でどう変わるか。
 採用条件：前半・後半とも最大下落が悪化せず、急落40件の最悪も悪化しないこと（暴落回避が絶対条件）。"""
 import warnings; warnings.filterwarnings("ignore")
 import numpy as np, pandas as pd, yfinance as yf
 G = {}; exec(open("scanner/compare28.py").read().split("hold = pd.Series(1.0, index=cal)")[0], G)
-cal, sc0, run, st, epi, mid, RULES, nk = G["cal"], np.asarray(G["score"]), G["run"], G["st"], G["epi"], G["mid"], G["RULES"], G["nk"]
+cal, sc0, run, st, epi, mid, RULES, nk = G["cal"], np.asarray(G["score"]), G["run"], G["st"], G["epi"], pd.Timestamp("2012-01-01"), G["RULES"], G["nk"]
 x = yf.download(["HYG", "IEF"], start="2007-01-01", auto_adjust=True, progress=False)["Close"].dropna(); x.index = pd.to_datetime(x.index).tz_localize(None)
 q = (x["HYG"] / x["IEF"]).pct_change(20)
 idx = cal.searchsorted(q.index, side="right"); m = idx < len(cal); q = pd.Series(q.values[m], index=cal[idx[m]]); q = q[~q.index.duplicated(keep="last")].reindex(cal).ffill()
