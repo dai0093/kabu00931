@@ -1,0 +1,226 @@
+{
+ "at": "2026-12-25T16:26+09:00",
+ "date": "2026-12-25",
+ "alerts": [
+  {
+   "d": "2026-12-25",
+   "t": "08:00",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/24 15:32 Singapore to bring charges against Megaspeed in Nvidia chip-smuggling probe - Business Standard\n・12/24 15:32 Singapore Moves to Criminally Charge Megaspeed Over 'Nvidia Chip Smuggling Allegations' - 아시아경제\n・12/24 15:38 Oracle likely to cut 41,000 jobs amid massive AI infrastructure spend",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "08:16",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・This is how Nvidia's AI chips are being smuggled into China, according to new report - Neowin（2分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "09:41",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Singapore firm faces charges in Nvidia chip-smuggling probe - KVOA（7分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "11:52",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Oracle may cut more than 41,000 jobs as AI data centre spending rises - EdexLive（21分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "12:33",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Singapore to Charge Megaspeed, Cloud Firm at Centre of Nvidia Chip-Smuggling Scandal - The Japan News（5分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  }
+ ],
+ "stocks": [],
+ "keys": [
+  [
+   "news",
+   "airisksaremountingasfitchwarns"
+  ],
+  [
+   "news",
+   "singaporetochargemegaspeedwith"
+  ],
+  [
+   "news",
+   "tigresscutsnvidiastocktargetto"
+  ],
+  [
+   "news",
+   "danivescallschipselloffoverdon"
+  ],
+  [
+   "news",
+   "31billioninsalesshiftedfromout"
+  ],
+  [
+   "news",
+   "singaporetochargemegaspeedclou"
+  ],
+  [
+   "news",
+   "softbankgroupstocktrades57belo"
+  ],
+  [
+   "news",
+   "memorychipcrisisdrivessmartpho"
+  ],
+  [
+   "news",
+   "50000secretaisoperatingunseeni"
+  ],
+  [
+   "newspush",
+   "2026-12-25",
+   1798169599.347142
+  ],
+  [
+   "news",
+   "megaspeedfaceschargedforallege"
+  ],
+  [
+   "news",
+   "jimcramersplitsnvidiaandamdsto"
+  ],
+  [
+   "news",
+   "spiesfrontcompaniesandsmuggler"
+  ],
+  [
+   "news",
+   "cloudflaresigns86baiagreementw"
+  ],
+  [
+   "news",
+   "寄前成行注文売り越しランキングオンコリスキオクシア三菱ｕｆｊ"
+  ],
+  [
+   "news",
+   "oraclemaycutmorethan41000jobsa"
+  ],
+  [
+   "news",
+   "skhynixnasdaqskhystockfalls26h"
+  ],
+  [
+   "news",
+   "megaspeedfaceschargesforallege"
+  ],
+  [
+   "news",
+   "chinausesspiesfrontcompaniesan"
+  ],
+  [
+   "news",
+   "thisishownvidiasaichipsarebein"
+  ],
+  [
+   "news",
+   "singaporetochargemegaspeedover"
+  ],
+  [
+   "news",
+   "supermicroemployeesfacechinese"
+  ],
+  [
+   "newspush",
+   "2026-12-25",
+   1798154185.7852557
+  ],
+  [
+   "news",
+   "singaporefirmfaceschargesinnvi"
+  ],
+  [
+   "news",
+   "trumpdropsvetothreatagainstchi"
+  ],
+  [
+   "news",
+   "usstocksfallasaiwarworriesretu"
+  ],
+  [
+   "news",
+   "r122billionnsfasshortfallspell"
+  ],
+  [
+   "news",
+   "uschipexportcurbsanthropicsnas"
+  ],
+  [
+   "news",
+   "trumpsayshellsignchiprestricti"
+  ],
+  [
+   "news",
+   "didiranusesmugglednvidiachipso"
+  ],
+  [
+   "news",
+   "310億ドル規模の売上高が売り切りからリースへ移行アナリスト"
+  ],
+  [
+   "news",
+   "クレイマー氏税損失売りが半導体株を直撃する中でエヌビディアと"
+  ],
+  [
+   "news",
+   "oracleexecutivesweighcuttingwo"
+  ],
+  [
+   "news",
+   "spdowngradesnvidiascreditratin"
+  ],
+  [
+   "newspush",
+   "2026-12-25",
+   1798167132.7429712
+  ],
+  [
+   "news",
+   "トランプ氏ai半導体の対中輸出を制限する法案に署名する東京エ"
+  ],
+  [
+   "newspush",
+   "2026-12-25",
+   1798159305.6532302
+  ],
+  [
+   "news",
+   "micronearningsresultsrecord636"
+  ],
+  [
+   "news",
+   "nytsupermicroisamongnvidiasbig"
+  ]
+ ],
+ "night": [
+  [
+   "NYT: Supermicro Is Among Nvidia's Biggest Liabilities, Accused of Facilitating China Chip Smuggling - AI Weekly",
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYS1KQy1mTG52SUM1QWVGaGpoVlJaSkdFMWdTY0lxb3FLcHdJdTRsY3lLVG9uVkh6c0RfenBuRmJRZ3NpT0h1OVZZUmNYSWU2VE9qVVdYZlJ3RzhlOVBmcWpoS09KRzFoWUkwSE1UbVd5OG1palNqQUVkX1VfWHlRRTYwekhsWk9zOVdNVTZOeGpkOE9RMjBBdE45Q1dWcjI3Vl83dQ?oc=5",
+   10,
+   "12/25 15:39"
+  ],
+  [
+   "Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQjBYVnRFY2FhVDhxbTZBVzVaSHFncjBIN1EtdWdGaDNyS3lQenJRTHZUX2RRS3hFMVlYRUFKWk9DME1YaklyeDg2dmNnT3ZFWEZRdl90amVsY3ZrLTJQZEdTN3pPYmttamNkLWhDZ2tibG9CM1gzd1NOeGNNVW9DNVN0U3lsamExNTBHcGdwQ2tQUnhkbVRsckhVQVFhYUpfUW52dTNUUVZJdl95TFHSAbMBQVVfeXFMUFduUmNKdEFRZW12bU43d21MR3FMVms2QnJTNmI0QTk1TGNfVVFDaV9TckJ3UFlpLThJNC12Zk1lRWNTTjRHREtzUmpBajhFNml6WUdmOVZiWWpUSlJ4aWJvS0ZJYmpTTS14SFg5UC1VZ3BNWXNpbzlDMnFNbXRsMktuV0hUa1lLYzMyR3RVNXJIcGN3bXYweXFtbEdYTkhoeEJXcXM2SklnWTFSWnI2TEFreEk?oc=5",
+   6,
+   "12/25 15:55"
+  ],
+  [
+   "R12.2 billion NSFAS shortfall spells trouble for thousands of students in South Africa, and Anthropic hits an all-time high - Daily Investor",
+   "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQazJlcmluN2M3dXZuUmhLWTEybzlpcDZWM2IwREQ4TkkwZmkxMVNSbEd1MEpTMHpRa21ZQ191Y2ZvTVZBY3RXYWpXUWNnXzRBMnYtTEp1S0luUHdEVlN1cXNTVklrRHY1aXZuYjEtdGluZWRVZ2JHY0dmZnFJZkxUMG1rY2RHSkxnMVQ1ektTa2ZfWWw2Z25uSmVSODU2Sk1XRHFodnlwaVplbUEzMmpjNVhfeGRFajhvMVkxeTVKck5zcld3bDMtTjVYLVJqc0NHcGVTcTVWQVI3d2FmX3AzRmZMckQtWEJ1NC1iQ295LTg3S25tOUphOG9B?oc=5",
+   7,
+   "12/25 16:07"
+  ]
+ ],
+ "avg_fh": null,
+ "avg_fp": null
+}
