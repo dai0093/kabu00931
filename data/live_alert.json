@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T15:36+09:00",
+ "at": "2026-12-25T15:39+09:00",
  "date": "2026-12-25",
  "alerts": [
   {
@@ -187,9 +187,20 @@
   [
    "news",
    "micronearningsresultsrecord636"
+  ],
+  [
+   "news",
+   "nytsupermicroisamongnvidiasbig"
   ]
  ],
- "night": [],
+ "night": [
+  [
+   "NYT: Supermicro Is Among Nvidia's Biggest Liabilities, Accused of Facilitating China Chip Smuggling - AI Weekly",
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYS1KQy1mTG52SUM1QWVGaGpoVlJaSkdFMWdTY0lxb3FLcHdJdTRsY3lLVG9uVkh6c0RfenBuRmJRZ3NpT0h1OVZZUmNYSWU2VE9qVVdYZlJ3RzhlOVBmcWpoS09KRzFoWUkwSE1UbVd5OG1palNqQUVkX1VfWHlRRTYwekhsWk9zOVdNVTZOeGpkOE9RMjBBdE45Q1dWcjI3Vl83dQ?oc=5",
+   10,
+   "12/25 15:39"
+  ]
+ ],
  "avg_fh": null,
  "avg_fp": null
 }
