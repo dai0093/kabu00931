@@ -1,21 +1,5 @@
 {
- "at": "2026-12-25T20:50+09:00",
+ "at": "2026-12-26T00:17+09:00",
  "th": -3.0,
- "hits": [
-  {
-   "code": "2914",
-   "name": "JT",
-   "r": -98.0,
-   "price": null,
-   "prev": null,
-   "note": "見出しで検知（PTS・特別気配など。値段は未確認）",
-   "news": [
-    {
-     "title": "JT株2日連続ストップ安、ロシア管理下で最大1.3兆円損失リスク - BigGo ファイナンス",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UeEFaY3M4S0ZNOERKWVQ5UWc5Z1FsYTN2dW45V01RQTI2bFFvT1hTSlF3OXVUSXU1d3E0ZDV4Z2JkNkVWTU1EbUFHUEtzS1Z6SVR2T0NtRmk5MTg1ejNUQlRuZkFrR0Rwd3U0azVUczA3SFlM?oc=5",
-     "date": "Thu, 24 Dec 2026 12:50:38 GMT"
-    }
-   ]
-  }
- ]
+ "hits": []
 }
