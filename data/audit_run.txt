@@ -1,4 +1,4 @@
-日経 Toolの最終日 2026-12-24 60686.19 Yahoo 2026-12-25 60440.21
+日経 Toolの最終日 2026-12-24 60686.19 Yahoo 2026-12-25 60432.62
 再計算：日経1日 0.81% 5日 1.54% SOX前夜 1.75%（2026-12-23）
 Traceback (most recent call last):
   File "/home/runner/work/kabu00931/kabu00931/scanner/audit.py", line 46, in <module>
