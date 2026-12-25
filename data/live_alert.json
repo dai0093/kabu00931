@@ -1,0 +1,185 @@
+{
+ "at": "2026-12-25T12:30+09:00",
+ "date": "2026-12-25",
+ "alerts": [
+  {
+   "d": "2026-12-25",
+   "t": "08:00",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/24 15:32 Singapore to bring charges against Megaspeed in Nvidia chip-smuggling probe - Business Standard\n・12/24 15:32 Singapore Moves to Criminally Charge Megaspeed Over 'Nvidia Chip Smuggling Allegations' - 아시아경제\n・12/24 15:38 Oracle likely to cut 41,000 jobs amid massive AI infrastructure spend",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "08:16",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・This is how Nvidia's AI chips are being smuggled into China, according to new report - Neowin（2分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "09:41",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Singapore firm faces charges in Nvidia chip-smuggling probe - KVOA（7分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "11:52",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Oracle may cut more than 41,000 jobs as AI data centre spending rises - EdexLive（21分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  }
+ ],
+ "stocks": [
+  {
+   "n": "アドバンテスト",
+   "px": 26700.0,
+   "fh": -1.4,
+   "fp": -2.3,
+   "hi_t": "10:00"
+  },
+  {
+   "n": "キオクシア",
+   "px": 8801.0,
+   "fh": -1.5,
+   "fp": -1.4,
+   "hi_t": "09:05"
+  },
+  {
+   "n": "イビデン",
+   "px": 5435.0,
+   "fh": -2.9,
+   "fp": -3.9,
+   "hi_t": "09:05"
+  },
+  {
+   "n": "フジクラ",
+   "px": 2340.0,
+   "fh": -1.2,
+   "fp": -2.3,
+   "hi_t": "10:00"
+  },
+  {
+   "n": "東京エレクトロン",
+   "px": 8020.0,
+   "fh": -0.9,
+   "fp": -2.3,
+   "hi_t": "10:00"
+  },
+  {
+   "n": "ソフトバンクG",
+   "px": 4371.0,
+   "fh": -4.2,
+   "fp": -3.4,
+   "hi_t": "09:10"
+  },
+  {
+   "n": "半導体ETF",
+   "px": 3052.0,
+   "fh": -0.8,
+   "fp": -1.5,
+   "hi_t": "10:00"
+  }
+ ],
+ "keys": [
+  [
+   "news",
+   "singaporetochargemegaspeedwith"
+  ],
+  [
+   "news",
+   "tigresscutsnvidiastocktargetto"
+  ],
+  [
+   "news",
+   "danivescallschipselloffoverdon"
+  ],
+  [
+   "news",
+   "softbankgroupstocktrades57belo"
+  ],
+  [
+   "news",
+   "jimcramersplitsnvidiaandamdsto"
+  ],
+  [
+   "news",
+   "cloudflaresigns86baiagreementw"
+  ],
+  [
+   "news",
+   "寄前成行注文売り越しランキングオンコリスキオクシア三菱ｕｆｊ"
+  ],
+  [
+   "news",
+   "oraclemaycutmorethan41000jobsa"
+  ],
+  [
+   "news",
+   "skhynixnasdaqskhystockfalls26h"
+  ],
+  [
+   "news",
+   "thisishownvidiasaichipsarebein"
+  ],
+  [
+   "news",
+   "singaporetochargemegaspeedover"
+  ],
+  [
+   "news",
+   "supermicroemployeesfacechinese"
+  ],
+  [
+   "newspush",
+   "2026-12-25",
+   1798154185.7852557
+  ],
+  [
+   "news",
+   "singaporefirmfaceschargesinnvi"
+  ],
+  [
+   "news",
+   "trumpdropsvetothreatagainstchi"
+  ],
+  [
+   "news",
+   "usstocksfallasaiwarworriesretu"
+  ],
+  [
+   "news",
+   "uschipexportcurbsanthropicsnas"
+  ],
+  [
+   "news",
+   "trumpsayshellsignchiprestricti"
+  ],
+  [
+   "news",
+   "クレイマー氏税損失売りが半導体株を直撃する中でエヌビディアと"
+  ],
+  [
+   "news",
+   "oracleexecutivesweighcuttingwo"
+  ],
+  [
+   "news",
+   "spdowngradesnvidiascreditratin"
+  ],
+  [
+   "newspush",
+   "2026-12-25",
+   1798167132.7429712
+  ],
+  [
+   "newspush",
+   "2026-12-25",
+   1798159305.6532302
+  ]
+ ],
+ "night": [],
+ "avg_fh": -1.8,
+ "avg_fp": -2.4
+}

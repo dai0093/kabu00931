@@ -1,0 +1,81 @@
+{
+ "start": "2026-12-11",
+ "curve": [
+  {
+   "date": "2026-12-11",
+   "value": 7000000,
+   "value_def": 7000000,
+   "target": 0.0,
+   "nikkei": 7000000
+  },
+  {
+   "date": "2026-12-14",
+   "value": 7127187,
+   "value_def": 7000000,
+   "target": 0.0,
+   "nikkei": 7136067
+  },
+  {
+   "date": "2026-12-15",
+   "value": 7079346,
+   "value_def": 7000000,
+   "target": 0.0,
+   "nikkei": 7077048
+  },
+  {
+   "date": "2026-12-16",
+   "value": 7061843,
+   "value_def": 7000000,
+   "target": 0.0,
+   "nikkei": 7056971
+  },
+  {
+   "date": "2026-12-17",
+   "value": 7253208,
+   "value_def": 7000000,
+   "target": 0.0,
+   "nikkei": 7267690
+  },
+  {
+   "date": "2026-12-18",
+   "value": 7337222,
+   "value_def": 7000000,
+   "target": 0.0,
+   "nikkei": 7354805
+  },
+  {
+   "date": "2026-12-22",
+   "value": 7421237,
+   "value_def": 7000000,
+   "target": 0.0,
+   "nikkei": 7419406
+  },
+  {
+   "date": "2026-12-23",
+   "value": 7317386,
+   "value_def": 7000000,
+   "target": 0.0,
+   "nikkei": 7320060
+  },
+  {
+   "date": "2026-12-24",
+   "value": 7376896,
+   "value_def": 7000000,
+   "target": 0.0,
+   "nikkei": 7370983
+  }
+ ],
+ "trades": [],
+ "closed": 0,
+ "hit": 0,
+ "miss": 0,
+ "pf": null,
+ "realized": 0,
+ "tax_est": 0,
+ "expect": {
+  "win_rate": 35.2,
+  "pf": 1.76,
+  "trades_per_year": 58.5,
+  "excess_per_year": 718786
+ }
+}
