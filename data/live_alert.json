@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T09:38+09:00",
+ "at": "2026-12-25T09:41+09:00",
  "date": "2026-12-25",
  "alerts": [
   {
@@ -15,49 +15,56 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・This is how Nvidia's AI chips are being smuggled into China, according to new report - Neowin（2分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "09:41",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Singapore firm faces charges in Nvidia chip-smuggling probe - KVOA（7分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 26680.0,
+   "px": 26675.0,
    "fh": -1.2,
    "fp": -2.4,
    "hi_t": "09:05"
   },
   {
    "n": "キオクシア",
-   "px": 8726.0,
-   "fh": -2.4,
-   "fp": -2.2,
+   "px": 8718.0,
+   "fh": -2.5,
+   "fp": -2.3,
    "hi_t": "09:05"
   },
   {
    "n": "イビデン",
-   "px": 5430.0,
-   "fh": -3.0,
-   "fp": -3.9,
+   "px": 5419.0,
+   "fh": -3.2,
+   "fp": -4.1,
    "hi_t": "09:05"
   },
   {
    "n": "フジクラ",
-   "px": 2320.0,
-   "fh": -1.9,
-   "fp": -3.1,
-   "hi_t": "09:05"
-  },
-  {
-   "n": "東京エレクトロン",
-   "px": 7976.0,
-   "fh": -1.4,
+   "px": 2326.5,
+   "fh": -1.7,
    "fp": -2.8,
    "hi_t": "09:05"
   },
   {
+   "n": "東京エレクトロン",
+   "px": 7990.0,
+   "fh": -1.2,
+   "fp": -2.7,
+   "hi_t": "09:05"
+  },
+  {
    "n": "ソフトバンクG",
-   "px": 4528.0,
-   "fh": -0.8,
-   "fp": 0.0,
+   "px": 4540.0,
+   "fh": -0.5,
+   "fp": 0.3,
    "hi_t": "09:10"
   },
   {
@@ -119,8 +126,17 @@
    "danivescallschipselloffoverdon"
   ],
   [
+   "newspush",
+   "2026-12-25",
+   1798159305.6532302
+  ],
+  [
    "news",
    "trumpsayshellsignchiprestricti"
+  ],
+  [
+   "news",
+   "singaporefirmfaceschargesinnvi"
   ],
   [
    "news",
@@ -144,6 +160,6 @@
   ]
  ],
  "night": [],
- "avg_fh": -1.7,
+ "avg_fh": -1.6,
  "avg_fp": -2.3
 }
