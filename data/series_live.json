@@ -47,20 +47,20 @@
   "source": "https://finance.yahoo.com/quote/NKD%3DF/"
  },
  "hy_px": {
-  "value": 1.05,
-  "observedAt": "2026-12-23",
+  "value": 1.64,
+  "observedAt": "2026-12-24",
   "change": "HYG÷IEF 20日変化%（HY OASの代替・検証46）",
   "source": "https://finance.yahoo.com/quote/HYG/"
  },
  "nfci_px": {
-  "value": -0.16,
-  "observedAt": "2026-12-23",
+  "value": -0.39,
+  "observedAt": "2026-12-24",
   "change": "金融ストレス合成（VIX・社債・米銀のzスコア平均、NFCIの代替・検証46）",
   "source": "https://finance.yahoo.com/quote/%5EVIX/"
  },
  "pc_px": {
-  "value": 7.47,
-  "observedAt": "2026-12-23",
+  "value": 4.42,
+  "observedAt": "2026-12-24",
   "change": "私募信用運用会社株（BX・APO・KKR・ARES）5日中央値%（代替・検証46）",
   "source": "https://finance.yahoo.com/quote/BX/"
  },
@@ -71,9 +71,9 @@
   "source": "https://data.ecb.europa.eu/"
  },
  "brent": {
-  "value": 88.22,
+  "value": 90.8,
   "observedAt": "2026-12-24",
-  "change": "前日比 -2.68%（Yahoo BZ=F）",
+  "change": "前日比 +0.17%（Yahoo BZ=F）",
   "source": "https://finance.yahoo.com/quote/BZ%3DF/"
  },
  "usdjpy": {
@@ -94,5 +94,5 @@
   "change": "前日比 +0.63%（Yahoo ^IXIC）",
   "source": "https://finance.yahoo.com/quote/%5EIXIC/"
  },
- "_at": "2026-12-25T11:27+09:00"
+ "_at": "2026-12-25T15:46+09:00"
 }
