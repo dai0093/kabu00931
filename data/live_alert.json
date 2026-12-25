@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T12:30+09:00",
+ "at": "2026-12-25T12:33+09:00",
  "date": "2026-12-25",
  "alerts": [
   {
@@ -28,6 +28,13 @@
    "t": "11:52",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Oracle may cut more than 41,000 jobs as AI data centre spending rises - EdexLive（21分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "12:33",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Singapore to Charge Megaspeed, Cloud Firm at Centre of Nvidia Chip-Smuggling Scandal - The Japan News（5分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
@@ -97,7 +104,16 @@
   ],
   [
    "news",
+   "singaporetochargemegaspeedclou"
+  ],
+  [
+   "news",
    "softbankgroupstocktrades57belo"
+  ],
+  [
+   "newspush",
+   "2026-12-25",
+   1798169599.347142
   ],
   [
    "news",
