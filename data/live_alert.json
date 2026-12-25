@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T04:20+09:00",
+ "at": "2026-12-26T04:23+09:00",
  "date": "2026-12-26",
  "alerts": [],
  "stocks": [],
@@ -7,6 +7,10 @@
   [
    "news",
    "マイケルバーリ氏ai相場の次段階としてブロードコムに賭けるエ"
+  ],
+  [
+   "news",
+   "trumpbacksaichipexportcurbsasc"
   ]
  ],
  "night": [
@@ -57,6 +61,12 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5S0lUckhJaEJhT0dWS3J0WS1vaFRsaVdhU3VObFE4WS1lWjVEWHdMZHRxN015Y0RTMy1zdmRpTzdGM3piblozMVhNVHpPT0NRM3FrVUdtdG5KN0piRmZtdS0zeTBtaExMdjk2djdMQi1KUXhS?oc=5",
    6,
    "12/26 04:11"
+  ],
+  [
+   "Trump Backs AI Chip Export Curbs as China Stocks Slide - cwibc.co.id",
+   "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oaUxBTEtUcGZHNXZUYkwtSEduSm1RWGZMMG50Ny1DcUtEMTl3UGI3UFVaMzN0NUo3VTNGYlNZUmdzVDFMa3IxZ1k0TjBjMC1uM0pqRlFXSVp6ZkJUOUE?oc=5",
+   5,
+   "12/26 04:23"
   ]
  ],
  "avg_fh": null,
