@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T17:03+09:00",
+ "at": "2026-12-25T17:06+09:00",
  "date": "2026-12-25",
  "alerts": [
   {
@@ -59,6 +59,10 @@
   [
    "news",
    "31billioninsalesshiftedfromout"
+  ],
+  [
+   "news",
+   "supermicrobecomeskeychannelfor"
   ],
   [
    "news",
@@ -229,6 +233,12 @@
    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWDdSaGJZQlNVTXZQM01VeVFKLXdjTjJHRWdBaUg5ZG05Vi1YY3RaZHJxQ0JXRzF4LUFxeU01WVhDanpHS05QNnoydGhCMHZmaVNqZ251dGJDOFhrcWVjN0k0QkczY2VKVXA0TlhBR0kxRUtFQXpzd3VhaEVGZ2xQcHJ3Mml0UkducnZqT1oySFNVZkY3bzVjSXFB?oc=5",
    15,
    "12/25 16:54"
+  ],
+  [
+   "Supermicro Becomes Key Channel for Smuggling AI Chips to China - 조선일보",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0Z2STIzdU9sRDQzYmxCREJWSGxnMkRzcUlSVGJOejdtc2JCZ21aNURQVm5PVFpHLU5iOTRRQzZVQ1BFZVRwN1JJdHp5M2d6UDl1a0lidjJVZFJNN2ctbXg0TFNDNS1TVm4yeHJWTXdycWdIMTJGSmd3T2pPdUZ5Ul9jQnk5RTRM?oc=5",
+   0,
+   "12/25 17:06"
   ]
  ],
  "avg_fh": null,
