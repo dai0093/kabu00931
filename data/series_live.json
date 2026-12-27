@@ -71,9 +71,9 @@
   "source": "https://data.ecb.europa.eu/"
  },
  "brent": {
-  "value": 90.8,
+  "value": 87.94,
   "observedAt": "2026-12-24",
-  "change": "前日比 +0.17%（Yahoo BZ=F）",
+  "change": "前日比 -2.99%（Yahoo BZ=F）",
   "source": "https://finance.yahoo.com/quote/BZ%3DF/"
  },
  "usdjpy": {
@@ -94,5 +94,5 @@
   "change": "前日比 +0.63%（Yahoo ^IXIC）",
   "source": "https://finance.yahoo.com/quote/%5EIXIC/"
  },
- "_at": "2026-12-26T16:15+09:00"
+ "_at": "2026-12-27T16:09+09:00"
 }
