@@ -41,7 +41,7 @@
   "source": "https://finance.yahoo.com/quote/%5ESOX/"
  },
  "nkf": {
-  "value": -0.22,
+  "value": -0.43,
   "observedAt": "2026-12-24",
   "change": "CME日経先物 前日比%（Yahoo）",
   "source": "https://finance.yahoo.com/quote/NKD%3DF/"
@@ -94,5 +94,5 @@
   "change": "前日比 +0.63%（Yahoo ^IXIC）",
   "source": "https://finance.yahoo.com/quote/%5EIXIC/"
  },
- "_at": "2026-12-27T16:09+09:00"
+ "_at": "2026-12-28T06:58+09:00"
 }
