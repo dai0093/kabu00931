@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T15:37+09:00",
+ "at": "2026-12-28T15:40+09:00",
  "date": "2026-12-28",
  "alerts": [
   {
@@ -92,6 +92,10 @@
   ],
   [
    "news",
+   "openais1trillionipofacestestas"
+  ],
+  [
+   "news",
    "米国株半導体株急落を乗り越え続伸年末相場で広がる買いの裾野2"
   ],
   [
@@ -105,7 +109,14 @@
    1798429018.3421047
   ]
  ],
- "night": [],
+ "night": [
+  [
+   "OpenAI’s $1 Trillion IPO Faces Test as Slowing Revenue Forces Accelerated Commercialization - TradingKey",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNjNQSTFId2p3eFAyZzdJam5ualFtcFVva0M4U2RlWUJlMEZNVm5OTHdpOF9YTlRhRlpMbDF1bkZNaHdKYXU4Vl9UMVYxSU1YbndwTm9hT1d2ZjRhelpQQWoxNjVQNEVpb3piRlV4T2ZTNUpZUHQ2SWlXYU8yMXZoOW5XUi1xX0VyQzVSZUp0eEpQZUZwN2o1M2U5RC1nS1I3RVFWaXhtM3R0TWlFZERfWUI5cw?oc=5",
+   19,
+   "12/28 15:40"
+  ]
+ ],
  "avg_fh": null,
  "avg_fp": null
 }
