@@ -1,9 +1,9 @@
 {
  "updatedAt": "2026-12-21T12:25:00+09:00",
- "builtAt": "2026-12-29T03:15+09:00",
+ "builtAt": "2026-12-29T06:58+09:00",
  "phase": 2,
  "phaseName": "通り道の予兆",
- "phaseDesc": "信用層に1つ点灯。　※期限切れで判定不能：原油、逆イールド、VIX、日経先物（未点灯と扱わない）　※期限切れのまま点灯・接近を保持：日米金利、私募信用、HY OAS、欧州ソブリン",
+ "phaseDesc": "信用層に1つ点灯。　※期限切れのまま点灯・接近を保持：私募信用、HY OAS、欧州ソブリン",
  "counts": {
   "origin": [
    4,
@@ -30,7 +30,7 @@
    ],
    [
     "原油",
-    "stale"
+    "ok"
    ],
    [
     "日米金利",
@@ -60,19 +60,19 @@
    ],
    [
     "逆イールド",
-    "stale"
+    "ok"
    ],
    [
     "金融機関株価",
     "ok",
-    "未更新の群あり（日本、中国：前日までの値で判定） 代替で補った13銘柄（最新値・ADR）"
+    " 代替で補った5銘柄（最新値・ADR）"
    ]
   ],
   "fund": [
    [
     "NFCI",
     "ok",
-    "代替：金融ストレス合成 -0.39（≥1.5点灯・≥1.0接近、検証46で予測出来た）"
+    "代替：金融ストレス合成 -0.11（≥1.5点灯・≥1.0接近、検証46で予測出来た）"
    ],
    [
     "生保",
@@ -82,22 +82,16 @@
   "market": [
    [
     "VIX",
-    "stale"
+    "ok"
    ],
    [
     "日経先物",
-    "stale"
+    "ok"
    ]
   ]
  },
- "unjudged": [
-  "原油",
-  "逆イールド",
-  "VIX",
-  "日経先物"
- ],
+ "unjudged": [],
  "held": [
-  "日米金利",
   "私募信用",
   "HY OAS",
   "欧州ソブリン"
@@ -126,17 +120,17 @@
  ],
  "values": {
   "vix": {
-   "value": 14.82,
+   "value": 15.43,
    "unit": "",
-   "observedAt": "2026-12-24",
-   "change": "前日比 -0.86（Yahoo確定終値）",
+   "observedAt": "2026-12-28",
+   "change": "前日比 +0.61（Yahoo確定終値）",
    "source": "https://finance.yahoo.com/quote/%5EVIX/"
   },
   "us10": {
-   "value": 5.028,
+   "value": 5.036,
    "unit": "%",
-   "observedAt": "2026-12-24",
-   "change": "前日比 +0.000（Yahoo確定終値）",
+   "observedAt": "2026-12-28",
+   "change": "前日比 +0.008（Yahoo確定終値）",
    "source": "https://finance.yahoo.com/quote/%5ETNX/"
   },
   "jgb10": {
@@ -147,10 +141,10 @@
    "source": "https://www.gaitame.com/media/entry/2026/12/18/164503"
   },
   "brent": {
-   "value": 90.8,
+   "value": 88.05,
    "unit": "$",
-   "observedAt": "2026-12-24",
-   "change": "前日比 +0.17%（Yahoo BZ=F）",
+   "observedAt": "2026-12-28",
+   "change": "前日比 -3.03%（Yahoo BZ=F）",
    "source": "https://finance.yahoo.com/quote/BZ%3DF/"
   },
   "hy": {
@@ -170,7 +164,7 @@
   "t10y2y": {
    "value": 0.19,
    "unit": "%",
-   "observedAt": "2026-12-24",
+   "observedAt": "2026-12-28",
    "change": "財務省の利回り曲線（10年−2年）",
    "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
   },
@@ -182,72 +176,17 @@
    "source": "https://fred.stlouisfed.org/data/NFCI"
   },
   "usdjpy": {
-   "value": 161.81,
+   "value": 162.75,
    "unit": "円",
-   "observedAt": "2026-12-24",
-   "change": "前日比 +0.12%（Yahoo JPY=X）",
+   "observedAt": "2026-12-28",
+   "change": "前日比 +0.58%（Yahoo JPY=X）",
    "source": "https://finance.yahoo.com/quote/JPY%3DX/"
   }
  },
  "stale": [
   {
-   "name": "Nasdaq",
-   "observedAt": "2026-12-24",
-   "freq": "日次"
-  },
-  {
-   "name": "S&P 500",
-   "observedAt": "2026-12-24",
-   "freq": "日次"
-  },
-  {
-   "name": "VIX",
-   "observedAt": "2026-12-24",
-   "freq": "日次"
-  },
-  {
-   "name": "日経225先物 夜間（前日比）",
-   "observedAt": "2026-12-24",
-   "freq": "日次"
-  },
-  {
-   "name": "SOX指数",
-   "observedAt": "2026-12-24",
-   "freq": "日次"
-  },
-  {
-   "name": "SOX 52週高値からの下落率",
-   "observedAt": "2026-12-24",
-   "freq": "日次"
-  },
-  {
-   "name": "VIX25超の連続日数",
-   "observedAt": "2026-12-24",
-   "freq": "日次"
-  },
-  {
-   "name": "米10年金利",
-   "observedAt": "2026-12-24",
-   "freq": "日次"
-  },
-  {
    "name": "日本10年金利",
    "observedAt": "2026-12-18",
-   "freq": "日次"
-  },
-  {
-   "name": "米10年−2年",
-   "observedAt": "2026-12-24",
-   "freq": "日次"
-  },
-  {
-   "name": "ドル円",
-   "observedAt": "2026-12-24",
-   "freq": "日次"
-  },
-  {
-   "name": "Brent原油",
-   "observedAt": "2026-12-24",
    "freq": "日次"
   },
   {
