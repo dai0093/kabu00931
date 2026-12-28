@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T11:58+09:00",
+ "at": "2026-12-28T12:01+09:00",
  "date": "2026-12-28",
  "alerts": [
   {
@@ -7,6 +7,13 @@
    "t": "11:35",
    "title": "【夜間のAIニュース】寝ている間の悪い見出し",
    "body": "・12/25 15:39 NYT: Supermicro Is Among Nvidia's Biggest Liabilities, Accused of Facilitating China Chip Smuggling - AI Weekly\n・12/25 15:55 Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera\n・12/25 16:07 R12.2 billion NSFAS shortfall spells trouble for thousands of stude",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "12:01",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Singapore Charges Megaspeed in Nvidia Chip Smuggling Probe - The Tech Buzz（2分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
@@ -61,7 +68,17 @@
    "hi_t": "09:05"
   }
  ],
- "keys": [],
+ "keys": [
+  [
+   "newspush",
+   "2026-12-28",
+   1798426891.4916728
+  ],
+  [
+   "news",
+   "singaporechargesmegaspeedinnvi"
+  ]
+ ],
  "night": [],
  "avg_fh": -1.0,
  "avg_fp": -0.3
