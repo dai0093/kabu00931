@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T16:21+09:00",
+ "at": "2026-12-28T16:25+09:00",
  "date": "2026-12-28",
  "alerts": [
   {
@@ -112,6 +112,10 @@
   ],
   [
    "news",
+   "marketslateststocksfallonchipc"
+  ],
+  [
+   "news",
    "openais1trillionipofacestestas"
   ],
   [
@@ -195,6 +199,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyUlZURjZRazNKVVBsTDdnTklUUjc0bFBKa1EwUl9WT296R2t1bmxlQXVYb3R5bzM1ZTFSb3AzU2VCSUxQbjhJTGQ1TmE0OWtLSTk1UHNMS29BY05Sdmlfb1lCSXNsNC1EeUtrRjRTd3h4UlJTMmc?oc=5",
    20,
    "12/28 16:15"
+  ],
+  [
+   "Markets latest: Stocks fall on chip concerns as dollar gains - Business Post",
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUnFqUGFEVFhaRWM2ODFVTmZwMUhnZEhrZXpMUjNWQ1VTdzdQbFB4OVN3SkpWcUp4Q2I4ZERCaDFqTEJFWWZBM2RZTHNKVzVNQXRCbGZQcjFtMXRwbHp1V1Ata3ZTRHR0LUtJM0JMdlYxMzFZbXFBaG42dHZfR2tISW82bW5oMXlnalp5STI2eHd2eHJuRmxmTnNJUzc?oc=5",
+   1,
+   "12/28 16:25"
   ]
  ],
  "avg_fh": null,
