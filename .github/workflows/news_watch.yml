@@ -1,0 +1,25 @@
+name: news_watch
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 23 * * 0-4"    # 8:00 JST（寄り付きの1時間前）から
+    - cron: "0 13 * * 1-5"    # 22:00 JST 米国の取引時間
+permissions:
+  contents: write
+concurrency:
+  group: news_watch
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install yfinance pandas
+      - run: git config user.name kabu-bot && git config user.email kabu-bot@users.noreply.github.com
+      - run: python scanner/news_watch.py
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RUN_SEC: "20700"
