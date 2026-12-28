@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T15:50+09:00",
+ "at": "2026-12-28T15:53+09:00",
  "date": "2026-12-28",
  "alerts": [
   {
@@ -115,6 +115,10 @@
    "newspush",
    "2026-12-28",
    1798429018.3421047
+  ],
+  [
+   "news",
+   "megaspeedchargedinsingaporenvi"
   ]
  ],
  "night": [
@@ -135,6 +139,12 @@
    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdlREeW94SDZJaWVSaDZJbGlDTDhhRUd5RGRKbWdXdHNJdzJRNzVzNzdnR2xYTGNOTzFOWGdsdVVadFFldTJIR1lUbzlpYnRvOWNtQ2owakpzaEoyYl9jaUNfaTBCaGY1b3BmSFk4ZkQxaVdKOGQxT2JRbmZwelBSQlo2YVpCVnUtczJHVUlBNlBoVmd1YlptT3VzRl8?oc=5",
    3,
    "12/28 15:47"
+  ],
+  [
+   "Megaspeed charged in Singapore: Nvidia chips, export controls and US probe - Israel Hayom",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxONW85VS1OWmZEblZIYjE5emlPalVXU29NU3EwMVRscFVHdHluU3Z0WnZBdTJCZllfRUNHZ2k5TVlsX2RCcUVWbFNrRmdtM01lS0tYMmZGSkJ5Y0xrckV5WW55LUlxeDAtQzRRNy1yTktIbEJwUmtBaG1TUEI4WXNBbU9Nb2NOc190TkUxWkF3?oc=5",
+   3,
+   "12/28 15:53"
   ]
  ],
  "avg_fh": null,
