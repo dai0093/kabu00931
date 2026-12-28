@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T08:48+09:00",
+ "at": "2026-12-29T08:51+09:00",
  "date": "2026-12-29",
  "alerts": [
   {
@@ -15,10 +15,34 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Oracle (NYSE:ORCL) Stock Falls 1.8% - What's Next? - MarketBeat（8分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "08:51",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Nebius NBIS and CoreWeave CRWV Stock Retreat after OpenAI Miss and China Chip Curbs Add to AI Sector Pressure - FXLeaders（3分前）\n・Goldman sees no US recession if AI spending slumps, but stocks are the weak link - investingLive（18分前）\n・Kyobo cuts Samsung profit forecast but maintains stock target - Cho",
+   "prio": "5"
   }
  ],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "goldmanseesnousrecessionifaisp"
+  ],
+  [
+   "news",
+   "kyobocutssamsungprofitforecast"
+  ],
+  [
+   "newspush",
+   "2026-12-29",
+   1798501907.7949698
+  ],
+  [
+   "news",
+   "nebiusnbisandcoreweavecrwvstoc"
+  ],
   [
    "newspush",
    "2026-12-29",
