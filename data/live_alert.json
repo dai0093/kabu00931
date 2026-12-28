@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T16:09+09:00",
+ "at": "2026-12-28T16:12+09:00",
  "date": "2026-12-28",
  "alerts": [
   {
@@ -120,6 +120,10 @@
    1798430951.33005
   ],
   [
+   "news",
+   "singaporedrawsfirstbloodinnvid"
+  ],
+  [
    "newspush",
    "2026-12-28",
    1798429018.3421047
@@ -165,6 +169,12 @@
    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTVF6aWpIVWt5R253cFV3dXdqb0VmZFBGOU9GUFlZNm5QRFBUR1ZReWRtWEJzM1dmSGZhTVlxQ1g5ZTlmZkd1TlVPMWJ5MndMTEVKTUM5c2hBZ2xCRmpkZ3Z3RGVJT00xSlJNaHl4QzlKN1NTWThCTHFFbnZRQzF6TtIBlAFBVV95cUxNZkhLLUJ1ZGY3eHZGZDBiR1dDTXo5YmZFQS1scm1Wd0VxRXFyeWJoMGtWTE9XSktqemQ4UWpjZF82WF8yOVBKTENzNmMwQkNIc05mM1FlM19rUHRVdGlmM3hDOHA3dHRVS05SdXlMYmhCTGpHdmJvYl9KOEY5MFNObHluVHpfbEZKdXE2YzF1S0tJSC0w?oc=5",
    12,
    "12/28 16:09"
+  ],
+  [
+   "Singapore Draws First Blood in NVIDIA Chip-Smuggling Probe, Charging Megaspeed - Analytics India Magazine",
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM2R1U3lwTzFKb19ib0t6OUlFVThkdW5LZnZlWl9nNHJabXlDR1B1VzNTWHpjbHE3Nm9rRDQ4cFdGSDFjYTByd0xoeGdQczJuVUZkUVVfcUtQbHAwdmJjaXdlV0ZRODVpVzk2UzdVVE53ek9GR0xFV1dYNDE5V3Jydl9uZTlSUDFQbVItd1FCLW5EZw?oc=5",
+   5,
+   "12/28 16:12"
   ]
  ],
  "avg_fh": null,
