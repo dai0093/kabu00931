@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T17:09+09:00",
+ "at": "2026-12-28T17:12+09:00",
  "date": "2026-12-28",
  "alerts": [
   {
@@ -101,6 +101,10 @@
   [
    "news",
    "singaporechargesmegaspeedinnvi"
+  ],
+  [
+   "news",
+   "nvidianvdastockpriceprediction"
   ],
   [
    "news",
@@ -245,6 +249,12 @@
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMVp6bExYbDlHbEhLWVZxNTJ4OGFOWlRURXlZeXBVRzJlOTAxMVNnMjEtNENWZm1yaUltbzZOODJZUE5aRXd6UHJGTXc5ZlBDUlBUcHE3VFppZHlmWldXNEJmRXdmcHQ2TUR3MXIzRk1MMXYzY2FWQlVDZDlRdXh2OXhmc3IyNE8zc19aM2dHYzktYW54RUdZdXFuVXppck0wOVBnTkkxc3ZVNXo0?oc=5",
    2,
    "12/28 16:47"
+  ],
+  [
+   "NVIDIA (NVDA) Stock Price Prediction: $137.77 tests the 20-day average after a Tigress target cut to $360 - blockchain.news",
+   "https://news.google.com/rss/articles/CBMingFBVV95cUxPMzRyU2Y5ZHo5QWt2OUtkaDVtTzNIbzlwaVhRdFBjcC1IanQ5OXhJSkNEc0JaTGs4b2UybElSeHFJUF84T1FuWFduWHFWZlpTekJSLTJOQ3dnem4tVmlzSTZ3TGxURlY1MW9OMlJyUnVtbWVWRUg0SjZCc3N2MW5vRWVJdm1RMVVkWnk2V05rWDk3VU94bWNjRmZZa2cxdw?oc=5",
+   11,
+   "12/28 17:12"
   ]
  ],
  "avg_fh": null,
