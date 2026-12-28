@@ -1,0 +1,21 @@
+name: exits-replay
+# 出口エンジンの再現検証（イビデン 目標6679円）。結果は data/exits_replay.md
+on:
+  push:
+    paths: ["scanner/exits.py", ".github/workflows/exits_replay.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install yfinance pandas cryptography
+      - run: python scanner/exits.py --replay 4062 6679
+      - run: |
+          git config user.name "kabu-bot"
+          git config user.email "kabu-bot@users.noreply.github.com"
+          git add data/exits_replay.md && git commit -m "exits replay" && for _i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep 7; done || echo "no change"
