@@ -1,0 +1,129 @@
+{
+ "at": "2026-12-28T14:07+09:00",
+ "date": "2026-12-28",
+ "alerts": [
+  {
+   "d": "2026-12-28",
+   "t": "11:35",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/25 15:39 NYT: Supermicro Is Among Nvidia's Biggest Liabilities, Accused of Facilitating China Chip Smuggling - AI Weekly\n・12/25 15:55 Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera\n・12/25 16:07 R12.2 billion NSFAS shortfall spells trouble for thousands of stude",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "12:01",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Singapore Charges Megaspeed in Nvidia Chip Smuggling Probe - The Tech Buzz（2分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "12:36",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Trump Warns Chip Export Controls Bill Could Start World War III - MishTalk（2分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "13:09",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia’s AI bubble - The Seattle Times（4分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  }
+ ],
+ "stocks": [
+  {
+   "n": "アドバンテスト",
+   "px": 26405.0,
+   "fh": -1.2,
+   "fp": -1.1,
+   "hi_t": "09:05"
+  },
+  {
+   "n": "キオクシア",
+   "px": 8554.0,
+   "fh": -3.3,
+   "fp": -3.7,
+   "hi_t": "09:05"
+  },
+  {
+   "n": "イビデン",
+   "px": 5465.0,
+   "fh": -1.9,
+   "fp": -0.6,
+   "hi_t": "10:05"
+  },
+  {
+   "n": "フジクラ",
+   "px": 2393.0,
+   "fh": -1.0,
+   "fp": 1.8,
+   "hi_t": "10:05"
+  },
+  {
+   "n": "東京エレクトロン",
+   "px": 7978.0,
+   "fh": -0.9,
+   "fp": -0.6,
+   "hi_t": "09:05"
+  },
+  {
+   "n": "ソフトバンクG",
+   "px": 4437.0,
+   "fh": -1.0,
+   "fp": -0.2,
+   "hi_t": "11:25"
+  },
+  {
+   "n": "半導体ETF",
+   "px": 3034.0,
+   "fh": -0.9,
+   "fp": -0.7,
+   "hi_t": "09:05"
+  }
+ ],
+ "keys": [
+  [
+   "news",
+   "jpmorganwarnsof930billionaicas"
+  ],
+  [
+   "news",
+   "asianchipstocksfallastrumpadva"
+  ],
+  [
+   "newspush",
+   "2026-12-28",
+   1798429018.3421047
+  ],
+  [
+   "newspush",
+   "2026-12-28",
+   1798430951.33005
+  ],
+  [
+   "newspush",
+   "2026-12-28",
+   1798426891.4916728
+  ],
+  [
+   "news",
+   "trumpwarnschipexportcontrolsbi"
+  ],
+  [
+   "news",
+   "singaporechargesmegaspeedinnvi"
+  ],
+  [
+   "news",
+   "米国株半導体株急落を乗り越え続伸年末相場で広がる買いの裾野2"
+  ],
+  [
+   "news",
+   "investorsbraceforawild2027asus"
+  ]
+ ],
+ "night": [],
+ "avg_fh": -1.5,
+ "avg_fp": -0.7
+}
