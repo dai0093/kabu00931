@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T15:56+09:00",
+ "at": "2026-12-28T15:59+09:00",
  "date": "2026-12-28",
  "alerts": [
   {
@@ -68,6 +68,10 @@
   [
    "news",
    "jpmorganwarnsof930billionaicas"
+  ],
+  [
+   "news",
+   "megaspeedchargedinnvidiachipsm"
   ],
   [
    "newspush",
@@ -145,6 +149,12 @@
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxONW85VS1OWmZEblZIYjE5emlPalVXU29NU3EwMVRscFVHdHluU3Z0WnZBdTJCZllfRUNHZ2k5TVlsX2RCcUVWbFNrRmdtM01lS0tYMmZGSkJ5Y0xrckV5WW55LUlxeDAtQzRRNy1yTktIbEJwUmtBaG1TUEI4WXNBbU9Nb2NOc190TkUxWkF3?oc=5",
    3,
    "12/28 15:53"
+  ],
+  [
+   "Megaspeed charged in NVIDIA chip smuggling case - NewsBytes",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZmlDcGRadXJ2MEZBMDdjajVGQzJYWFpPQnhTUGRLbjRJSE5tVlRERWdLelNuWl90SFNva2FuVUlfWTA0bmtHNzRRb1d4ejFPcnplWS0xdDVxRGlMLUZtNjY3QmRva2duYWNCZVNlbnN1WDlNX1BXVEhOVlFWaHlVRTNuVllZZ3pNbXFNRm9FTEx5THRoWE1kdExUbE9ETHBSX090bmxXdWMtU0JGUkxNaTJB?oc=5",
+   3,
+   "12/28 15:59"
   ]
  ],
  "avg_fh": null,
