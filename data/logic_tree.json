@@ -1,9 +1,9 @@
 {
  "updatedAt": "2026-12-21T12:25:00+09:00",
- "builtAt": "2026-12-28T07:01+09:00",
+ "builtAt": "2026-12-28T10:27+09:00",
  "phase": 2,
  "phaseName": "通り道の予兆",
- "phaseDesc": "信用層に1つ点灯。　※期限切れで判定不能：原油、逆イールド、VIX、日経先物（未点灯と扱わない）　※期限切れのまま点灯・接近を保持：日米金利、私募信用、HY OAS、欧州ソブリン",
+ "phaseDesc": "信用層に1つ点灯。　※期限切れで判定不能：逆イールド、VIX（未点灯と扱わない）　※期限切れのまま点灯・接近を保持：日米金利、私募信用、HY OAS、欧州ソブリン",
  "counts": {
   "origin": [
    4,
@@ -30,7 +30,7 @@
    ],
    [
     "原油",
-    "stale"
+    "ok"
    ],
    [
     "日米金利",
@@ -86,15 +86,13 @@
    ],
    [
     "日経先物",
-    "stale"
+    "ok"
    ]
   ]
  },
  "unjudged": [
-  "原油",
   "逆イールド",
-  "VIX",
-  "日経先物"
+  "VIX"
  ],
  "held": [
   "日米金利",
@@ -147,10 +145,10 @@
    "source": "https://www.gaitame.com/media/entry/2026/12/18/164503"
   },
   "brent": {
-   "value": 87.94,
+   "value": 87.29,
    "unit": "$",
-   "observedAt": "2026-12-24",
-   "change": "前日比 -2.99%（Yahoo BZ=F）",
+   "observedAt": "2026-12-27",
+   "change": "前日比 -3.87%（Yahoo BZ=F）",
    "source": "https://finance.yahoo.com/quote/BZ%3DF/"
   },
   "hy": {
@@ -206,11 +204,6 @@
    "freq": "日次"
   },
   {
-   "name": "日経225先物 夜間（前日比）",
-   "observedAt": "2026-12-24",
-   "freq": "日次"
-  },
-  {
    "name": "SOX指数",
    "observedAt": "2026-12-24",
    "freq": "日次"
@@ -242,11 +235,6 @@
   },
   {
    "name": "ドル円",
-   "observedAt": "2026-12-24",
-   "freq": "日次"
-  },
-  {
-   "name": "Brent原油",
    "observedAt": "2026-12-24",
    "freq": "日次"
   },
