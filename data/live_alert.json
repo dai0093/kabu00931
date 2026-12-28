@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T12:33+09:00",
+ "at": "2026-12-28T12:37+09:00",
  "date": "2026-12-28",
  "alerts": [
   {
@@ -14,6 +14,13 @@
    "t": "12:01",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Singapore Charges Megaspeed in Nvidia Chip Smuggling Probe - The Tech Buzz（2分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "12:36",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Trump Warns Chip Export Controls Bill Could Start World War III - MishTalk（2分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
@@ -76,7 +83,16 @@
   [
    "newspush",
    "2026-12-28",
+   1798429018.3421047
+  ],
+  [
+   "newspush",
+   "2026-12-28",
    1798426891.4916728
+  ],
+  [
+   "news",
+   "trumpwarnschipexportcontrolsbi"
   ],
   [
    "news",
