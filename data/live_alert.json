@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T16:43+09:00",
+ "at": "2026-12-28T16:47+09:00",
  "date": "2026-12-28",
  "alerts": [
   {
@@ -60,6 +60,10 @@
    "newspush",
    "2026-12-28",
    1798426891.4916728
+  ],
+  [
+   "news",
+   "usandsingaporetightencrackdown"
   ],
   [
    "news",
@@ -138,6 +142,10 @@
   [
    "news",
    "singaporedrawsfirstbloodinnvid"
+  ],
+  [
+   "news",
+   "ddr5chippricesfall16butyourram"
   ],
   [
    "news",
@@ -225,6 +233,18 @@
    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNS1nSm9SaUVrci1LbW1famhtZzBNTVBaSUtJMjVNTC04bTZpV3kzRllUWHNXcjFraDZHTGx1Vk1KYzdXY0NVRVd0enBsVEVMb3pVQTN3c3JJeXFuZGtWUHY3VnA3cjdvLXpHd2VFeDY0RXZFNHh4SDg1QnYwZFpFRE53VUFHb3FuVDZUczNyZ251Y0dxVHl2QWh1cTVwVlM4bzVqcVlOMDVHR1Z2dFB1aWE0aWozdkpYV01HNTUtUndGdw?oc=5",
    4,
    "12/28 16:37"
+  ],
+  [
+   "U.S. and Singapore Tighten Crackdowns and Controls on AI Chip Smuggling, Shaking Southeast Asian Supply Chains Supporting China’s Technological Rise - economy.ac",
+   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vamJDZFEtSjVFZWUtY09rZWhYTkZXQ09OUFZyQU95aG1ZeHZEc0x1Z1Z5dmNyLVJDN1BNd09tT09QSGtqYkpHV2Q0ZmtsRUN6ZERzdWRiNA?oc=5",
+   3,
+   "12/28 16:47"
+  ],
+  [
+   "DDR5 chip prices fall 16%, but your RAM kit may not follow yet - YugaTech Gaming",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMVp6bExYbDlHbEhLWVZxNTJ4OGFOWlRURXlZeXBVRzJlOTAxMVNnMjEtNENWZm1yaUltbzZOODJZUE5aRXd6UHJGTXc5ZlBDUlBUcHE3VFppZHlmWldXNEJmRXdmcHQ2TUR3MXIzRk1MMXYzY2FWQlVDZDlRdXh2OXhmc3IyNE8zc19aM2dHYzktYW54RUdZdXFuVXppck0wOVBnTkkxc3ZVNXo0?oc=5",
+   2,
+   "12/28 16:47"
   ]
  ],
  "avg_fh": null,
