@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T16:06+09:00",
+ "at": "2026-12-28T16:09+09:00",
  "date": "2026-12-28",
  "alerts": [
   {
@@ -72,6 +72,10 @@
   [
    "news",
    "megaspeedchargedinnvidiachipsm"
+  ],
+  [
+   "news",
+   "韓国株2安半導体株に売り米輸出規制を懸念chosunbiz"
   ],
   [
    "newspush",
@@ -155,6 +159,12 @@
    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZmlDcGRadXJ2MEZBMDdjajVGQzJYWFpPQnhTUGRLbjRJSE5tVlRERWdLelNuWl90SFNva2FuVUlfWTA0bmtHNzRRb1d4ejFPcnplWS0xdDVxRGlMLUZtNjY3QmRva2duYWNCZVNlbnN1WDlNX1BXVEhOVlFWaHlVRTNuVllZZ3pNbXFNRm9FTEx5THRoWE1kdExUbE9ETHBSX090bmxXdWMtU0JGUkxNaTJB?oc=5",
    3,
    "12/28 15:59"
+  ],
+  [
+   "韓国株2%安、半導体株に売り　米輸出規制を懸念 - Chosunbiz",
+   "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTVF6aWpIVWt5R253cFV3dXdqb0VmZFBGOU9GUFlZNm5QRFBUR1ZReWRtWEJzM1dmSGZhTVlxQ1g5ZTlmZkd1TlVPMWJ5MndMTEVKTUM5c2hBZ2xCRmpkZ3Z3RGVJT00xSlJNaHl4QzlKN1NTWThCTHFFbnZRQzF6TtIBlAFBVV95cUxNZkhLLUJ1ZGY3eHZGZDBiR1dDTXo5YmZFQS1scm1Wd0VxRXFyeWJoMGtWTE9XSktqemQ4UWpjZF82WF8yOVBKTENzNmMwQkNIc05mM1FlM19rUHRVdGlmM3hDOHA3dHRVS05SdXlMYmhCTGpHdmJvYl9KOEY5MFNObHluVHpfbEZKdXE2YzF1S0tJSC0w?oc=5",
+   12,
+   "12/28 16:09"
   ]
  ],
  "avg_fh": null,
