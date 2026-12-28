@@ -1,0 +1,212 @@
+{
+ "at": "2026-12-28T16:25+09:00",
+ "date": "2026-12-28",
+ "alerts": [
+  {
+   "d": "2026-12-28",
+   "t": "11:35",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/25 15:39 NYT: Supermicro Is Among Nvidia's Biggest Liabilities, Accused of Facilitating China Chip Smuggling - AI Weekly\n・12/25 15:55 Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera\n・12/25 16:07 R12.2 billion NSFAS shortfall spells trouble for thousands of stude",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "12:01",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Singapore Charges Megaspeed in Nvidia Chip Smuggling Probe - The Tech Buzz（2分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "12:36",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Trump Warns Chip Export Controls Bill Could Start World War III - MishTalk（2分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "13:09",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia’s AI bubble - The Seattle Times（4分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "14:10",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・OpenAI revenue growth slows, misses Q4 targets: FT - Crypto Briefing（3分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  }
+ ],
+ "stocks": [],
+ "keys": [
+  [
+   "news",
+   "asianchipstocksfallastrumpadva"
+  ],
+  [
+   "news",
+   "openairevenuegrowthslowsmisses"
+  ],
+  [
+   "news",
+   "singaporechargesmegaspeedovers"
+  ],
+  [
+   "news",
+   "skhynixstockfallsasusbilltarge"
+  ],
+  [
+   "newspush",
+   "2026-12-28",
+   1798426891.4916728
+  ],
+  [
+   "news",
+   "investorsbraceforawild2027asus"
+  ],
+  [
+   "news",
+   "jpmorganwarnsof930billionaicas"
+  ],
+  [
+   "news",
+   "megaspeedchargedinnvidiachipsm"
+  ],
+  [
+   "news",
+   "韓国株2安半導体株に売り米輸出規制を懸念chosunbiz"
+  ],
+  [
+   "news",
+   "openaisq4revenuesaidtomissinte"
+  ],
+  [
+   "newspush",
+   "2026-12-28",
+   1798434621.7307377
+  ],
+  [
+   "news",
+   "trumpwarnschipexportcontrolsbi"
+  ],
+  [
+   "news",
+   "sandisksndkstockfairvalueedges"
+  ],
+  [
+   "news",
+   "singaporechargesmegaspeedinnvi"
+  ],
+  [
+   "news",
+   "singaporechargesmegaspeedincas"
+  ],
+  [
+   "news",
+   "openairevenuegrowthslowsasq4re"
+  ],
+  [
+   "news",
+   "aiacceleratescyberattacksacade"
+  ],
+  [
+   "news",
+   "marketslateststocksfallonchipc"
+  ],
+  [
+   "news",
+   "openais1trillionipofacestestas"
+  ],
+  [
+   "news",
+   "米国株半導体株急落を乗り越え続伸年末相場で広がる買いの裾野2"
+  ],
+  [
+   "news",
+   "companyfoundedbynvidiaceosmist"
+  ],
+  [
+   "newspush",
+   "2026-12-28",
+   1798430951.33005
+  ],
+  [
+   "news",
+   "singaporedrawsfirstbloodinnvid"
+  ],
+  [
+   "newspush",
+   "2026-12-28",
+   1798429018.3421047
+  ],
+  [
+   "news",
+   "megaspeedchargedinsingaporenvi"
+  ]
+ ],
+ "night": [
+  [
+   "OpenAI’s $1 Trillion IPO Faces Test as Slowing Revenue Forces Accelerated Commercialization - TradingKey",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNjNQSTFId2p3eFAyZzdJam5ualFtcFVva0M4U2RlWUJlMEZNVm5OTHdpOF9YTlRhRlpMbDF1bkZNaHdKYXU4Vl9UMVYxSU1YbndwTm9hT1d2ZjRhelpQQWoxNjVQNEVpb3piRlV4T2ZTNUpZUHQ2SWlXYU8yMXZoOW5XUi1xX0VyQzVSZUp0eEpQZUZwN2o1M2U5RC1nS1I3RVFWaXhtM3R0TWlFZERfWUI5cw?oc=5",
+   19,
+   "12/28 15:40"
+  ],
+  [
+   "Company founded by Nvidia CEO’s mistress charged in Singapore for chip-smuggling - News24",
+   "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM09aLVFCS2lETy1UVlQySkYwS25HX01fb1ByY1VMOHVGTGhmcmQtUjBSTUdwM1A3b2JZdnZ1R3RHVklXR1pGOW9lV052WWZwbFVCU3JCWnhmaU14S3dWWmdFOXBZLWNaX1luM2w4Tl80SzZLMVpRYzhNdVNlRDl4YUdMWVcyQTNPUWptekx4cTBXYlJySE9fWmpheF9yNk5kajhnWWUya0N5Qm1XQUFfLVJlVjF6cUswUFZ4QzZNX1U4dGZo?oc=5",
+   5,
+   "12/28 15:47"
+  ],
+  [
+   "SK Hynix Stock Falls as U.S. Bill Targets China’s Access to AI Chips - TipRanks",
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdlREeW94SDZJaWVSaDZJbGlDTDhhRUd5RGRKbWdXdHNJdzJRNzVzNzdnR2xYTGNOTzFOWGdsdVVadFFldTJIR1lUbzlpYnRvOWNtQ2owakpzaEoyYl9jaUNfaTBCaGY1b3BmSFk4ZkQxaVdKOGQxT2JRbmZwelBSQlo2YVpCVnUtczJHVUlBNlBoVmd1YlptT3VzRl8?oc=5",
+   3,
+   "12/28 15:47"
+  ],
+  [
+   "Megaspeed charged in Singapore: Nvidia chips, export controls and US probe - Israel Hayom",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxONW85VS1OWmZEblZIYjE5emlPalVXU29NU3EwMVRscFVHdHluU3Z0WnZBdTJCZllfRUNHZ2k5TVlsX2RCcUVWbFNrRmdtM01lS0tYMmZGSkJ5Y0xrckV5WW55LUlxeDAtQzRRNy1yTktIbEJwUmtBaG1TUEI4WXNBbU9Nb2NOc190TkUxWkF3?oc=5",
+   3,
+   "12/28 15:53"
+  ],
+  [
+   "Megaspeed charged in NVIDIA chip smuggling case - NewsBytes",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZmlDcGRadXJ2MEZBMDdjajVGQzJYWFpPQnhTUGRLbjRJSE5tVlRERWdLelNuWl90SFNva2FuVUlfWTA0bmtHNzRRb1d4ejFPcnplWS0xdDVxRGlMLUZtNjY3QmRva2duYWNCZVNlbnN1WDlNX1BXVEhOVlFWaHlVRTNuVllZZ3pNbXFNRm9FTEx5THRoWE1kdExUbE9ETHBSX090bmxXdWMtU0JGUkxNaTJB?oc=5",
+   3,
+   "12/28 15:59"
+  ],
+  [
+   "韓国株2%安、半導体株に売り　米輸出規制を懸念 - Chosunbiz",
+   "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTVF6aWpIVWt5R253cFV3dXdqb0VmZFBGOU9GUFlZNm5QRFBUR1ZReWRtWEJzM1dmSGZhTVlxQ1g5ZTlmZkd1TlVPMWJ5MndMTEVKTUM5c2hBZ2xCRmpkZ3Z3RGVJT00xSlJNaHl4QzlKN1NTWThCTHFFbnZRQzF6TtIBlAFBVV95cUxNZkhLLUJ1ZGY3eHZGZDBiR1dDTXo5YmZFQS1scm1Wd0VxRXFyeWJoMGtWTE9XSktqemQ4UWpjZF82WF8yOVBKTENzNmMwQkNIc05mM1FlM19rUHRVdGlmM3hDOHA3dHRVS05SdXlMYmhCTGpHdmJvYl9KOEY5MFNObHluVHpfbEZKdXE2YzF1S0tJSC0w?oc=5",
+   12,
+   "12/28 16:09"
+  ],
+  [
+   "Singapore Draws First Blood in NVIDIA Chip-Smuggling Probe, Charging Megaspeed - Analytics India Magazine",
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM2R1U3lwTzFKb19ib0t6OUlFVThkdW5LZnZlWl9nNHJabXlDR1B1VzNTWHpjbHE3Nm9rRDQ4cFdGSDFjYTByd0xoeGdQczJuVUZkUVVfcUtQbHAwdmJjaXdlV0ZRODVpVzk2UzdVVE53ek9GR0xFV1dYNDE5V3Jydl9uZTlSUDFQbVItd1FCLW5EZw?oc=5",
+   5,
+   "12/28 16:12"
+  ],
+  [
+   "OpenAI's Q4 revenue said to miss internal targets - Breakingthenews.net",
+   "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMHlyOUd3YThLNFFwTVhMeGxqYlpYRGNJNktYcnF5NGRCOEdKM1Vndy16b1h5VzRwNHhoVVk1R21fZFZoeWdzZFRvMWEyb2M5Q0NxNktrNHpyRVFGUWtWcnZ1b0hYMER5NjhWRVJLWldqd01pckl6N0lIa0pDbjNFdlctaU9LTENqZnpKaEgzTDhLMGg5bFUzclVR?oc=5",
+   3,
+   "12/28 16:15"
+  ],
+  [
+   "AI Accelerates Cyberattacks, Academy Securities Warns: Rising Cybersecurity Budgets Will Slightly Weigh on Earnings Outside the Sector - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyUlZURjZRazNKVVBsTDdnTklUUjc0bFBKa1EwUl9WT296R2t1bmxlQXVYb3R5bzM1ZTFSb3AzU2VCSUxQbjhJTGQ1TmE0OWtLSTk1UHNMS29BY05Sdmlfb1lCSXNsNC1EeUtrRjRTd3h4UlJTMmc?oc=5",
+   20,
+   "12/28 16:15"
+  ],
+  [
+   "Markets latest: Stocks fall on chip concerns as dollar gains - Business Post",
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUnFqUGFEVFhaRWM2ODFVTmZwMUhnZEhrZXpMUjNWQ1VTdzdQbFB4OVN3SkpWcUp4Q2I4ZERCaDFqTEJFWWZBM2RZTHNKVzVNQXRCbGZQcjFtMXRwbHp1V1Ata3ZTRHR0LUtJM0JMdlYxMzFZbXFBaG42dHZfR2tISW82bW5oMXlnalp5STI2eHd2eHJuRmxmTnNJUzc?oc=5",
+   1,
+   "12/28 16:25"
+  ]
+ ],
+ "avg_fh": null,
+ "avg_fp": null
+}
