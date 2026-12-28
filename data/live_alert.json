@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T16:12+09:00",
+ "at": "2026-12-28T16:15+09:00",
  "date": "2026-12-28",
  "alerts": [
   {
@@ -78,6 +78,10 @@
    "韓国株2安半導体株に売り米輸出規制を懸念chosunbiz"
   ],
   [
+   "news",
+   "openaisq4revenuesaidtomissinte"
+  ],
+  [
    "newspush",
    "2026-12-28",
    1798434621.7307377
@@ -101,6 +105,10 @@
   [
    "news",
    "openairevenuegrowthslowsasq4re"
+  ],
+  [
+   "news",
+   "aiacceleratescyberattacksacade"
   ],
   [
    "news",
@@ -175,6 +183,18 @@
    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM2R1U3lwTzFKb19ib0t6OUlFVThkdW5LZnZlWl9nNHJabXlDR1B1VzNTWHpjbHE3Nm9rRDQ4cFdGSDFjYTByd0xoeGdQczJuVUZkUVVfcUtQbHAwdmJjaXdlV0ZRODVpVzk2UzdVVE53ek9GR0xFV1dYNDE5V3Jydl9uZTlSUDFQbVItd1FCLW5EZw?oc=5",
    5,
    "12/28 16:12"
+  ],
+  [
+   "OpenAI's Q4 revenue said to miss internal targets - Breakingthenews.net",
+   "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMHlyOUd3YThLNFFwTVhMeGxqYlpYRGNJNktYcnF5NGRCOEdKM1Vndy16b1h5VzRwNHhoVVk1R21fZFZoeWdzZFRvMWEyb2M5Q0NxNktrNHpyRVFGUWtWcnZ1b0hYMER5NjhWRVJLWldqd01pckl6N0lIa0pDbjNFdlctaU9LTENqZnpKaEgzTDhLMGg5bFUzclVR?oc=5",
+   3,
+   "12/28 16:15"
+  ],
+  [
+   "AI Accelerates Cyberattacks, Academy Securities Warns: Rising Cybersecurity Budgets Will Slightly Weigh on Earnings Outside the Sector - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyUlZURjZRazNKVVBsTDdnTklUUjc0bFBKa1EwUl9WT296R2t1bmxlQXVYb3R5bzM1ZTFSb3AzU2VCSUxQbjhJTGQ1TmE0OWtLSTk1UHNMS29BY05Sdmlfb1lCSXNsNC1EeUtrRjRTd3h4UlJTMmc?oc=5",
+   20,
+   "12/28 16:15"
   ]
  ],
  "avg_fh": null,
