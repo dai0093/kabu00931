@@ -1,0 +1,445 @@
+{
+ "日経平均": {
+  "寄り": {
+   "単独": {
+    "all": {
+     "n": 3163,
+     "hit": 0.7408,
+     "up": 0.5371,
+     "ndec": 953,
+     "hitdec": 0.8972,
+     "pdec": 0.0,
+     "runs3": 1,
+     "runs3_250": 0.2623,
+     "maxrun": 3,
+     "meanret_up": 0.0039,
+     "meanret_dn": -0.0041
+    },
+    "rec": {
+     "n": 51,
+     "hit": 0.6667,
+     "up": 0.549,
+     "ndec": 19,
+     "hitdec": 0.8947,
+     "pdec": 0.0004,
+     "runs3": 0,
+     "runs3_250": 0.0,
+     "maxrun": 1,
+     "meanret_up": 0.0029,
+     "meanret_dn": -0.0033
+    },
+    "ok": "採用"
+   },
+   "線形": {
+    "all": {
+     "n": 3163,
+     "hit": 0.7347,
+     "up": 0.5371,
+     "ndec": 951,
+     "hitdec": 0.9117,
+     "pdec": 0.0,
+     "runs3": 1,
+     "runs3_250": 0.2629,
+     "maxrun": 3,
+     "meanret_up": 0.0039,
+     "meanret_dn": -0.0042
+    },
+    "rec": {
+     "n": 51,
+     "hit": 0.6667,
+     "up": 0.549,
+     "ndec": 15,
+     "hitdec": 0.9333,
+     "pdec": 0.0005,
+     "runs3": 0,
+     "runs3_250": 0.0,
+     "maxrun": 1,
+     "meanret_up": 0.0038,
+     "meanret_dn": -0.0037
+    },
+    "ok": "不採用"
+   },
+   "組合せ": {
+    "all": {
+     "n": 3163,
+     "hit": 0.7376,
+     "up": 0.5371,
+     "ndec": 965,
+     "hitdec": 0.9047,
+     "pdec": 0.0,
+     "runs3": 1,
+     "runs3_250": 0.2591,
+     "maxrun": 3,
+     "meanret_up": 0.004,
+     "meanret_dn": -0.0042
+    },
+    "rec": {
+     "n": 51,
+     "hit": 0.6667,
+     "up": 0.549,
+     "ndec": 16,
+     "hitdec": 0.9375,
+     "pdec": 0.0003,
+     "runs3": 0,
+     "runs3_250": 0.0,
+     "maxrun": 1,
+     "meanret_up": 0.0038,
+     "meanret_dn": -0.0037
+    },
+    "ok": "不採用"
+   },
+   "木": {
+    "all": {
+     "n": 3163,
+     "hit": 0.7452,
+     "up": 0.5371,
+     "ndec": 962,
+     "hitdec": 0.9075,
+     "pdec": 0.0,
+     "runs3": 2,
+     "runs3_250": 0.5198,
+     "maxrun": 3,
+     "meanret_up": 0.0039,
+     "meanret_dn": -0.0042
+    },
+    "rec": {
+     "n": 51,
+     "hit": 0.6667,
+     "up": 0.549,
+     "ndec": 19,
+     "hitdec": 0.8947,
+     "pdec": 0.0004,
+     "runs3": 0,
+     "runs3_250": 0.0,
+     "maxrun": 1,
+     "meanret_up": 0.0038,
+     "meanret_dn": -0.0037
+    },
+    "ok": "不採用"
+   },
+   "合議": {
+    "all": {
+     "n": 3163,
+     "hit": 0.7461,
+     "up": 0.5371,
+     "ndec": 966,
+     "hitdec": 0.9089,
+     "pdec": 0.0,
+     "runs3": 1,
+     "runs3_250": 0.2588,
+     "maxrun": 3,
+     "meanret_up": 0.004,
+     "meanret_dn": -0.0042
+    },
+    "rec": {
+     "n": 51,
+     "hit": 0.6471,
+     "up": 0.549,
+     "ndec": 18,
+     "hitdec": 0.8889,
+     "pdec": 0.0007,
+     "runs3": 0,
+     "runs3_250": 0.0,
+     "maxrun": 1,
+     "meanret_up": 0.0039,
+     "meanret_dn": -0.0035
+    },
+    "ok": "不採用"
+   }
+  },
+  "終値": {
+   "単独": {
+    "all": {
+     "n": 3162,
+     "hit": 0.654,
+     "up": 0.5332,
+     "ndec": 981,
+     "hitdec": 0.7992,
+     "pdec": 0.0,
+     "runs3": 5,
+     "runs3_250": 1.2742,
+     "maxrun": 3,
+     "meanret_up": 0.0045,
+     "meanret_dn": -0.0045
+    },
+    "rec": {
+     "n": 51,
+     "hit": 0.6275,
+     "up": 0.4706,
+     "ndec": 19,
+     "hitdec": 0.8421,
+     "pdec": 0.0022,
+     "runs3": 0,
+     "runs3_250": 0.0,
+     "maxrun": 1,
+     "meanret_up": 0.0045,
+     "meanret_dn": -0.0102
+    },
+    "ok": "採用"
+   },
+   "線形": {
+    "all": {
+     "n": 3162,
+     "hit": 0.661,
+     "up": 0.5332,
+     "ndec": 996,
+     "hitdec": 0.7942,
+     "pdec": 0.0,
+     "runs3": 7,
+     "runs3_250": 1.757,
+     "maxrun": 4,
+     "meanret_up": 0.0046,
+     "meanret_dn": -0.0048
+    },
+    "rec": {
+     "n": 51,
+     "hit": 0.6863,
+     "up": 0.4706,
+     "ndec": 17,
+     "hitdec": 0.9412,
+     "pdec": 0.0001,
+     "runs3": 0,
+     "runs3_250": 0.0,
+     "maxrun": 1,
+     "meanret_up": 0.0047,
+     "meanret_dn": -0.0098
+    },
+    "ok": "不採用"
+   },
+   "組合せ": {
+    "all": {
+     "n": 3162,
+     "hit": 0.661,
+     "up": 0.5332,
+     "ndec": 974,
+     "hitdec": 0.8029,
+     "pdec": 0.0,
+     "runs3": 5,
+     "runs3_250": 1.2834,
+     "maxrun": 3,
+     "meanret_up": 0.0045,
+     "meanret_dn": -0.005
+    },
+    "rec": {
+     "n": 51,
+     "hit": 0.7059,
+     "up": 0.4706,
+     "ndec": 22,
+     "hitdec": 0.8182,
+     "pdec": 0.0022,
+     "runs3": 0,
+     "runs3_250": 0.0,
+     "maxrun": 1,
+     "meanret_up": 0.0057,
+     "meanret_dn": -0.0102
+    },
+    "ok": "不採用"
+   },
+   "木": {
+    "all": {
+     "n": 3162,
+     "hit": 0.6417,
+     "up": 0.5332,
+     "ndec": 975,
+     "hitdec": 0.7754,
+     "pdec": 0.0,
+     "runs3": 6,
+     "runs3_250": 1.5385,
+     "maxrun": 4,
+     "meanret_up": 0.0042,
+     "meanret_dn": -0.0043
+    },
+    "rec": {
+     "n": 51,
+     "hit": 0.7059,
+     "up": 0.4706,
+     "ndec": 20,
+     "hitdec": 0.85,
+     "pdec": 0.0013,
+     "runs3": 0,
+     "runs3_250": 0.0,
+     "maxrun": 1,
+     "meanret_up": 0.0073,
+     "meanret_dn": -0.0118
+    },
+    "ok": "不採用"
+   },
+   "合議": {
+    "all": {
+     "n": 3162,
+     "hit": 0.6597,
+     "up": 0.5332,
+     "ndec": 967,
+     "hitdec": 0.7932,
+     "pdec": 0.0,
+     "runs3": 7,
+     "runs3_250": 1.8097,
+     "maxrun": 3,
+     "meanret_up": 0.0044,
+     "meanret_dn": -0.0048
+    },
+    "rec": {
+     "n": 51,
+     "hit": 0.6863,
+     "up": 0.4706,
+     "ndec": 20,
+     "hitdec": 0.85,
+     "pdec": 0.0013,
+     "runs3": 0,
+     "runs3_250": 0.0,
+     "maxrun": 1,
+     "meanret_up": 0.0056,
+     "meanret_dn": -0.0108
+    },
+    "ok": "不採用"
+   }
+  },
+  "寄り引け": {
+   "単独": {
+    "all": {
+     "n": 3162,
+     "hit": 0.5161,
+     "up": 0.5003,
+     "ndec": 983,
+     "hitdec": 0.5839,
+     "pdec": 0.0,
+     "runs3": 43,
+     "runs3_250": 10.9359,
+     "maxrun": 9,
+     "meanret_up": 0.0013,
+     "meanret_dn": -0.0012
+    },
+    "rec": {
+     "n": 51,
+     "hit": 0.6667,
+     "up": 0.5098,
+     "ndec": 16,
+     "hitdec": 0.75,
+     "pdec": 0.0384,
+     "runs3": 0,
+     "runs3_250": 0.0,
+     "maxrun": 2,
+     "meanret_up": 0.0037,
+     "meanret_dn": -0.0094
+    },
+    "ok": "不採用"
+   },
+   "線形": {
+    "all": {
+     "n": 3162,
+     "hit": 0.5323,
+     "up": 0.5003,
+     "ndec": 999,
+     "hitdec": 0.5906,
+     "pdec": 0.0,
+     "runs3": 43,
+     "runs3_250": 10.7608,
+     "maxrun": 10,
+     "meanret_up": 0.0012,
+     "meanret_dn": -0.0012
+    },
+    "rec": {
+     "n": 51,
+     "hit": 0.6471,
+     "up": 0.5098,
+     "ndec": 25,
+     "hitdec": 0.68,
+     "pdec": 0.0539,
+     "runs3": 1,
+     "runs3_250": 10.0,
+     "maxrun": 3,
+     "meanret_up": 0.0028,
+     "meanret_dn": -0.0079
+    },
+    "ok": "不採用"
+   },
+   "組合せ": {
+    "all": {
+     "n": 3162,
+     "hit": 0.5234,
+     "up": 0.5003,
+     "ndec": 1002,
+     "hitdec": 0.5549,
+     "pdec": 0.0003,
+     "runs3": 44,
+     "runs3_250": 10.978,
+     "maxrun": 10,
+     "meanret_up": 0.0009,
+     "meanret_dn": -0.0009
+    },
+    "rec": {
+     "n": 51,
+     "hit": 0.5882,
+     "up": 0.5098,
+     "ndec": 21,
+     "hitdec": 0.7619,
+     "pdec": 0.0133,
+     "runs3": 1,
+     "runs3_250": 11.9048,
+     "maxrun": 3,
+     "meanret_up": 0.0022,
+     "meanret_dn": -0.0063
+    },
+    "ok": "不採用"
+   },
+   "木": {
+    "all": {
+     "n": 3162,
+     "hit": 0.5421,
+     "up": 0.5003,
+     "ndec": 946,
+     "hitdec": 0.593,
+     "pdec": 0.0,
+     "runs3": 31,
+     "runs3_250": 8.1924,
+     "maxrun": 8,
+     "meanret_up": 0.0011,
+     "meanret_dn": -0.0011
+    },
+    "rec": {
+     "n": 51,
+     "hit": 0.549,
+     "up": 0.5098,
+     "ndec": 25,
+     "hitdec": 0.56,
+     "pdec": 0.345,
+     "runs3": 1,
+     "runs3_250": 10.0,
+     "maxrun": 3,
+     "meanret_up": 0.0012,
+     "meanret_dn": -0.005
+    },
+    "ok": "不採用"
+   },
+   "合議": {
+    "all": {
+     "n": 3162,
+     "hit": 0.5231,
+     "up": 0.5003,
+     "ndec": 994,
+     "hitdec": 0.5865,
+     "pdec": 0.0,
+     "runs3": 36,
+     "runs3_250": 9.0543,
+     "maxrun": 8,
+     "meanret_up": 0.001,
+     "meanret_dn": -0.0009
+    },
+    "rec": {
+     "n": 51,
+     "hit": 0.5686,
+     "up": 0.5098,
+     "ndec": 20,
+     "hitdec": 0.7,
+     "pdec": 0.0577,
+     "runs3": 0,
+     "runs3_250": 0.0,
+     "maxrun": 2,
+     "meanret_up": 0.0018,
+     "meanret_dn": -0.0062
+    },
+    "ok": "不採用"
+   }
+  }
+ }
+}

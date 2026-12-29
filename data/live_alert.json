@@ -1,0 +1,352 @@
+{
+ "at": "2026-12-29T19:42+09:00",
+ "date": "2026-12-29",
+ "alerts": [
+  {
+   "d": "2026-12-29",
+   "t": "08:10",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/28 15:40 OpenAI’s $1 Trillion IPO Faces Test as Slowing Revenue Forces Accelerated Commercialization - TradingKey\n・12/28 15:47 Company founded by Nvidia CEO’s mistress charged in Singapore for chip-smuggling - News24\n・12/28 15:47 SK Hynix Stock Falls as U.S. Bill Targets China’s Access to AI Chi",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "08:10",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Oracle (NYSE:ORCL) Stock Falls 1.8% - What's Next? - MarketBeat（8分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "08:51",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Nebius NBIS and CoreWeave CRWV Stock Retreat after OpenAI Miss and China Chip Curbs Add to AI Sector Pressure - FXLeaders（3分前）\n・Goldman sees no US recession if AI spending slumps, but stocks are the weak link - investingLive（18分前）\n・Kyobo cuts Samsung profit forecast but maintains stock target - Cho",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "09:23",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Nvidia's share of HBM demand set to fall below 50% in 2027 - digitimes（6分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "10:20",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Trump Declines Veto on Chip Export Controls; Law Takes Effect Jan. 1 - Seoul Economic Daily（17分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  }
+ ],
+ "stocks": [],
+ "keys": [
+  [
+   "news",
+   "nebiusnbisandcoreweavecrwvstoc"
+  ],
+  [
+   "news",
+   "amdsharesfallasuschipexportlaw"
+  ],
+  [
+   "news",
+   "usmarketstodayhownvidiabroadco"
+  ],
+  [
+   "news",
+   "aiuncertaintyrisingratesandslo"
+  ],
+  [
+   "news",
+   "singaporechargesmegaspeedincas"
+  ],
+  [
+   "news",
+   "openairevenuegrowthslowsasq4re"
+  ],
+  [
+   "news",
+   "semisshoulddrive50oftheearning"
+  ],
+  [
+   "news",
+   "chipmostechnologiesstocknotbuy"
+  ],
+  [
+   "newspush",
+   "2026-12-29",
+   1798503807.6897492
+  ],
+  [
+   "news",
+   "coreweavessharpvaluationdroppu"
+  ],
+  [
+   "news",
+   "2026topgrossingmobilegamesinga"
+  ],
+  [
+   "news",
+   "nvidianvdastockpriceprediction"
+  ],
+  [
+   "news",
+   "asnvidiapullsback40jensenhuang"
+  ],
+  [
+   "news",
+   "singaporeaccusesmegaspeedofsmu"
+  ],
+  [
+   "news",
+   "goldmanseesnousrecessionifaisp"
+  ],
+  [
+   "news",
+   "michaelburrywarnsonoracleovero"
+  ],
+  [
+   "news",
+   "kyobocutssamsungprofitforecast"
+  ],
+  [
+   "news",
+   "doeseverydollarofrevenuerequir"
+  ],
+  [
+   "news",
+   "investorsbraceforawild2027asus"
+  ],
+  [
+   "news",
+   "michaelburrycalls2027theaicape"
+  ],
+  [
+   "news",
+   "thebigshortinvestorsteveeisman"
+  ],
+  [
+   "news",
+   "samsungelectronicsstockkyobocu"
+  ],
+  [
+   "news",
+   "sandisksharestumble11inaweekev"
+  ],
+  [
+   "news",
+   "usmarketstodaymetasharesfallco"
+  ],
+  [
+   "news",
+   "trumpdeclinesvetoonchipexportc"
+  ],
+  [
+   "news",
+   "megaspeedserverchargestarget57"
+  ],
+  [
+   "news",
+   "usmarketswrapstocksfallaftercu"
+  ],
+  [
+   "newspush",
+   "2026-12-29",
+   1798501907.7949698
+  ],
+  [
+   "news",
+   "stocksedgelowerafterusairstrik"
+  ],
+  [
+   "news",
+   "bigshortmichaelburrywarnsa2027"
+  ],
+  [
+   "news",
+   "softbankgrouptse9984trades34be"
+  ],
+  [
+   "news",
+   "usstocksfacetestsin2027asaispe"
+  ],
+  [
+   "news",
+   "oraclenyseorclstockfalls18what"
+  ],
+  [
+   "news",
+   "2027年の株式相場ai半導体への一極集中が終わり次の注目は"
+  ],
+  [
+   "news",
+   "micronsharesfallaspentagonmove"
+  ],
+  [
+   "news",
+   "fcawarningneversharebanklogins"
+  ],
+  [
+   "news",
+   "singaporechargesmegaspeedforsm"
+  ],
+  [
+   "newspush",
+   "2026-12-29",
+   1798507236.5568817
+  ],
+  [
+   "news",
+   "megaspeedchargedbysingaporefor"
+  ],
+  [
+   "news",
+   "goldmansachsgsuswarnsofusstock"
+  ],
+  [
+   "news",
+   "chipsmugglingscandalsingaporec"
+  ],
+  [
+   "news",
+   "ビッグショートで知られる投資家はai関連の設備投資が1年以内"
+  ],
+  [
+   "news",
+   "warninglightonaiinvestmentdebt"
+  ],
+  [
+   "news",
+   "singaporechargesmegaspeedovera"
+  ],
+  [
+   "news",
+   "oraclefacespotential41000jobcu"
+  ],
+  [
+   "news",
+   "crwvstockalertwhysteveeismanwa"
+  ],
+  [
+   "news",
+   "nvidiasshareofhbmdemandsettofa"
+  ],
+  [
+   "newspush",
+   "2026-12-29",
+   1798499459.7284467
+  ],
+  [
+   "news",
+   "chipexportcurbsandgeopolitical"
+  ],
+  [
+   "news",
+   "steveeismanwarnsthatinvestorsc"
+  ],
+  [
+   "news",
+   "mizuhonamesbloomenergybeitstop"
+  ]
+ ],
+ "night": [
+  [
+   "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia's AI bubble - San Mateo Daily Journal",
+   "https://news.google.com/rss/articles/CBMihgJBVV95cUxNb0Zha1NzZE5ReVRkcm81N2Z0ZFVYcXlLUmVpTVpzYnlYaW81TEtPc2FBTHR6QzZ3ZUhjaUpiUFpkbTVGdTR0QVpETUJCTjFlNGhzZC1CQmMwUWZRMlJXVW1JUHhhUF9MaUxWMHBTNldhVjJfdDhST2lDRGZZR0E5a09uZXJyX2NmbDM0RTRYMDJDR1ZJMFliQS1scnVyT3RlWnA5REU0dU5BMTY2WXRLUk90SExtVFhWaUtvMGw4UzgtV3pyYUxLTTVFWWRFMVJMT3IyaHl5YUw4NWRnMzdkQVJEZXhXRTdPbVFtQzN2OVBTWGlOa0x4UGFKZDJ4NHIyUTk4ZTlR?oc=5",
+   6,
+   "12/29 15:36"
+  ],
+  [
+   "「ビッグ・ショート」で知られる投資家は、AI関連の設備投資が1年以内にピークを迎えると予測する一方、現時点ではエヌビディア（NVDA.US）の空売りは行わない方針を示した。バブルは既に崩壊しているものの、空売りのタイミングはまだ到来していないとの見方だ。 - Moomoo",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMFEybV9kWjNjMHYtZVhPUmpidmEtZlF1YzJSbjNpV2NuX3F6dV9tSFFwelc4SWdUZmV6TkotTGtoLWJ0bndSLTFqZGVwdUpDM0lFSkdCUzRvSWkwM2xpUDdXcUVUZGZ6LXlmbkx2am1xNHN6VkFScGVJVDN1SVVZdnEtYTNUVGRocElzSFFTM2F2UC1sUlBTdFp2UWV5bFRvNTUtNTQzNWdlVkw4bnc?oc=5",
+   15,
+   "12/29 16:11"
+  ],
+  [
+   "As NVIDIA pulls back 40%, Jensen Huang has donated shares three times this year! Despite the shadow of congressional investigations, Wall Street still bets on a big rally in 2027. - 富途牛牛",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1JfRjFnY3QyaXJLOElDV1BIV3pLZ09VZk9IRXFfNXdUOFcxS1MxWnlldkc2bG92ZXlWQWxIbXhPZW1OUG0yN0xkZkRtNFp5VGpRYWpNdkY2ZzY4emhjVF8yTHhGMjBkN0tNMkpVcWpCMEUybWtBQ1cxODVwcWxnTlhyUk1ZS0VtZXd2UkNiNjdWcHBENDJHMi1LSV8tMUE?oc=5",
+   2,
+   "12/29 16:51"
+  ],
+  [
+   "US markets wrap: Stocks fall after Cuba strike and China chip curb - Business Post",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSHprVF9hZGQteWQ5UUNTODdtVmZQRE52LS1QdXFCRzdlelljQlNYNUM0dGpINmpOYVJ5YVJwa3ltS21RSEtOamcwcHFCeWtGYVgxZTB0NG5ud29JX1BxaWZQYVB4ai1UT2pULVVJMnpfRHBwTFNPZE90VXNJT0RmTDlvdWs4M3lVS2dRRnQxVk1ST2NuelA4RHlqZXU1cmd1RU1YTnZ0SzZ0MDBE?oc=5",
+   3,
+   "12/29 17:07"
+  ],
+  [
+   "NVIDIA (NVDA) Stock Price Prediction: Shares hold $142.74 as Tigress cuts its target to $360, with traders leaning long - Blockchain News",
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVE4ekpBR1U3cXllOXNPVXQxdmJWTGZlblVNLVBNZDVZb0lnSU1kcm9Dei0taklVS2xlSUpjN3RwdzdCYWhTRWtwR1otY1ZFRHBDbFc1SG5fTWhibDZraktVdGpESUp6RUJDQnlxQTRhRmRzUV9RUzV1ZDBRZko0SVkyWnpaTmluZzB0bkhBOXFuZzNpOFlvOWxhN3ZQQzBrUXc?oc=5",
+   8,
+   "12/29 17:13"
+  ],
+  [
+   "AI uncertainty, rising rates and slowing earnings threaten US stocks in 2027 - The Economic Times",
+   "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSHZ3cmtmYkR6WkhKR3dpQW95X01NU2RRMFFER3hJbTBrSW9mdFlSU3VuNXFubS1yeHVodGtqWHZDSWoyQnNJNUtwbVJybmRyVDFkeDFUU2xDQUlJMC1VZUt0R3dVOVg0U1hXekY5aHZtLUx6SEZsZk1rWU13Y183UlQzWnRMVTQtWFlRWjRtR3VtcFJKV2VOUlB3bXVtRExjS05FWDRjenNUTlRacmF6VHNGeVhpTF9yS3RfQTR0QXd0V3NZOTl6U1VHaVpnNnQ0ZVNtWVB0UU9RN2VqU1ZQcE1WUG1oZFFZeW1DWE9Gc3hIN3FfbFlUSdIB_gFBVV95cUxQVlJIc29Kd2d0dzhCbXJabHg5NmZxbGZldEtFX29XUHBxYzNmczhSR1BnLTNtR1FiOWFBWE96YjRxTzdRZkRfd01YeER5MHVNUDl3cXpHWUdtODdwT0VoOE9WTUtrOEp1M3FHdk5mQS1aLV9OYnZwcXVycmhCVzJfUnhwTU5NNW41VGRNdXZlVlNyS041MDc1Y2k2SlZFUXFtNnk3V3BkQnhoT1ZHYWthMUN6Um5TVTZGX1Zyb2lXSm93OHRBd0pKRU1id2E0LUZ6ZXNKWnVjdVM2aHM3cGE3bXVxeWhEWjlyajlmQjBmS21FV2cweFQ1QVBJRW15Zw?oc=5",
+   5,
+   "12/29 17:16"
+  ],
+  [
+   "Megaspeed Charged by Singapore for Smuggling Nvidia Chips - Deccan Chronicle",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxON1JqZlRZVWJFMHpRR1dHTU84NzRDQ1N5YWFmYVJJVUlXX0ZhX0tDc1EzajZWcTQ2LWtwVlhnRGZZbmhmcDgtdWg0V0pwRnMyV3pYN1M3LTV6MGZsQ09lbV9JUXAwR21tWFVOendWTmpVSWtrUDY0LUI2Q3JFeThIckdVcWZSMm5iQW5WdHdmc2pBbUhOMW5DSVR5OEk1enQyTWcyMWlkS2NRUWtO0gGyAUFVX3lxTE1SRFZCY0F6YndzNnVyS1RFQ1dod2tQdTcwbllsdE5NNlNER0lPSmhtUGVhNHFiZmJ1dWdLT0c2SUlLRjg5QllpRWRXYkZfMVMwNWYyNTdKSFJDcU1ndXJ2OHNZQzhwZ0F5d1ZuMklObVdHenhITkRFWDRyYnFqQU5JV2I0ZFZ1aFNWdWpwSFNvbmlINnhKejA3OURyUUFfNHBjREpEYlk3eTFRUGtxWndOTFE?oc=5",
+   3,
+   "12/29 17:19"
+  ],
+  [
+   "Goldman Sachs (GS.US) Warns of US Stock Market Volatility in 2027: Four Pillars Weakening, AI Bubble Bursting? - Moomoo",
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSFBjZ09xeldEQXRQZGpLcTUzbWZKb1kyMk14dEp3NGRsVGdvNThNRkxfOHh5NGs1MldDbktfaUFQR1VvSjVYUUJadUF0SjhYRHMxZENqM0N4RGxTRTZnb3NGaXI1R0U2TnZZYWlCakFaWjV3ekV5NXJIcXlPN2xjWEFpak5mZm50bG5nM0tzNzB0dDJONjVTS3k1ZkJxcGNhaGdJ?oc=5",
+   29,
+   "12/29 17:22"
+  ],
+  [
+   "SanDisk Shares Tumble 11% in a Week Even as AI Memory Demand Surges - finance.biggo.com",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EWXd3TXVGU0hlQ1hVY08yekRncTZTNXVnWlYzQ0FEMFZ5VTJGRlkydW9IcVhsVExBZVFUWWZXSjNDZHVfRUVqSHZmeHRZaTdGSHlpLUYyWXNQVHVUOW5ITkRObXQ2TVlvbm4zUElPeDlBR2xFU2c?oc=5",
+   7,
+   "12/29 17:32"
+  ],
+  [
+   "【2027年の株式相場】AI・半導体への一極集中が終わり、次の注目は…？新NISAで問われる「暴落時の心構え」 - JBpress",
+   "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoVTY1ajg5QzVjZW1Td290Wlh2U0QwbzI2b0I3QXpLSFZXeHJlSTJDd0UwczRrWFRzcFhUY3M3eUFIenJRWW5NVWktQmVibW1iWlhBMlJB?oc=5",
+   6,
+   "12/29 18:06"
+  ],
+  [
+   "Samsung Electronics stock: Kyobo cuts 2027 profit view - AD HOC NEWS",
+   "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTGtvbGZpejRzd1lRZWgxQmNCZnBuVG0ySXRlMmJqak8wN19uMF92MmI1d3UtMFRPUXBOMlI0QzJwQnFmT0IzYWhwbWVnSnk3NnBHN3dFU0ZjWGt3TmFrSGIzeTB1THkxMS1lTnMyN3pvd3RsZFhwOWYtOG1tNnhtZkZ2TGY2RVhZSlMyYWhZTVJVVUoyV1VDS1VMa3EzdUVUVllTNDcwMXI3LVI3bWFYdWlaeEszYkk?oc=5",
+   3,
+   "12/29 18:49"
+  ],
+  [
+   "CRWV Stock Alert: Why Steve Eisman Warns That CoreWeave Could Go Bankrupt - Barchart.com",
+   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQjlWSndhQmxSNGlhRFlPQVZXUUlmWnVSMnJQMHQ2VFRpckszX1dtV19LU3dSUWEzNm1TeFM4aWVsczlLZVBnaWtMS0JYc3Z5aHNjSEc5VjB0MnB2QWgzN052YllLMmVTU0lGNkRCNDhjWkJ0MGVnZjc4QjJfX3lxelk3aHZ6bDREUUlKSTVXTmh5cktWZU82RXNSNkpDa0kzYVplbkZ6eXRZWjY0TWQtYWJfSkFZbDQ?oc=5",
+   6,
+   "12/29 19:08"
+  ],
+  [
+   "Singapore Accuses Megaspeed Of Smuggling Nvidia Chips Into China - Forbes",
+   "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSTdMRVJ2dERSTkxMaHc3VlZwVnpZSkp5cFMycExvSzdNUGlkNmJraEJMMVgxRW80c1lrRDBjemZRZHRSZjBaUUc1X2VJZE41YlNoaHVTakNraHZ4bUxielRGTEQ4cW1xSEpDQ2R2RklJUkg4enN4TWhwdlpmay1JOGlFX0RyOHBSaTJjNmIyYnNWbWczZXVjZ3FwX3EyMUppdnZDdXZla05rQ1VyOGJPQllwb0dlUVRNbjdIcQ?oc=5",
+   4,
+   "12/29 19:27"
+  ],
+  [
+   "Semis Should Drive “50% of the Earnings Growth” for the S&P 500 in 2027. One Nvidia Miss Moves the Index - TIKR.com",
+   "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQLWJNZ0FPMXFzMXQ3YjhCX3FjcEhNRlk5V0w5OVllcWZyNktmRXVXcHpNTk1QZzlXbDFzR3Rqdm5QcUVTNy0tZU1RZFNCMFAxdUcyUTVvcTIyRUFYTU4tNjllQWlqZUQyelNFVTFGVW5sQVV1UE1KcTNkRGFlMGVOOVo0WTNjM1hjR0VZcmFpaEJRM0JKTHRMWkxGUmc4ZTdvMlFreHBtSHVlT3o5R3k1QWtfeTRubnV1aFBQcjNrU3dXNzMwMmlUSVE1YXRtZVIyd01UUllSOFZ6eFF6TV9VTV9mVVoydVdSVVBPMlB0R3NwWmpiWUlFdUZB?oc=5",
+   3,
+   "12/29 19:30"
+  ],
+  [
+   "U.S. stocks face tests in 2027 as AI spending growth slows - Traders Union",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdFRBOHpyUzBBaHc4bUJiX2dVcHc0MzR2MTBhcmZFTERaYjJYV1I2R0JwdjE4S3BPcFdxd0k0bl9UVnpZUVJBNmNudk90Z2VONl9rM3d3UThzdThZamgxR3pmMS0wZkw0clNiOHB5U2pTbm43Vl9YTEdhR1Bwc1VkTWlRVUhaSHBqS2JhQg?oc=5",
+   3,
+   "12/29 19:30"
+  ],
+  [
+   "US markets today: Meta shares fall continues in pre-market session; Facebook parent doubles AI investment opting layoffs - Livemint",
+   "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN29qdzdXUU1QR0ptVnJGcER3cVJQb1N5ZjVZbUJMckx2R2V6RHQtVER3aDRiVktMVXBzM3VaWktVQk9GQXpyUDlsVzRBcURzNWRVUG1hTEV0YkI5VFhUSnFCNkFJUV82ZUQxR2FsWkRKNGxSRlBScGlwUTRXQy1wUmtvU0hKckRZUHhTVF9CZTJ3MUh5QTZuamxka2hpNzJER3ZHd0V2RmtGcWxaSGhUNGFFOEd0UkM5UkN1SkcxMVkta1ptQ0lHM1VnRUwtNXZZbE81aEVfT01qQmduTzI2UnBHV2RaOW1mLXFOWDZXT0w4c3ZsYXAtNE5XclBua1HSAYQCQVVfeXFMTkFwWEJUSmw2dGhuaWY5Q0M3S05zZFlSQnJGSXA3SWtWRjd6ZEY3SkctRE4ta0FXSTlMbVVHaHdVVmx6eU1kSDJ5Z2JldjJqcW0zQkduc3E2dnF2RnpmemIyT1k5bmRHRmNEbFFyM2NZV183Z0hvX09hczhGbERYUTRBWE81NFhaUy1XY3dkd0xKdDdCejNvTU9iZHNWYjI3VDNlYm9IOU9MQmRIeU4yRTQ3ZTUyel9NbThpem84ejVYX0Z5Z2VzVmNIMFhaOGNoN0FqMDlZcktCdlFuLWtJZEdpcUJkM05yalV6MmVZRUFiTmJwdGRqZ2RhWVN0eGlYS2xfMWw?oc=5",
+   5,
+   "12/29 19:42"
+  ]
+ ],
+ "avg_fh": null,
+ "avg_fp": null
+}
