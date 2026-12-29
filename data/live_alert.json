@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T19:24+09:00",
+ "at": "2026-12-29T19:27+09:00",
  "date": "2026-12-29",
  "alerts": [
   {
@@ -88,6 +88,10 @@
   [
    "news",
    "asnvidiapullsback40jensenhuang"
+  ],
+  [
+   "news",
+   "singaporeaccusesmegaspeedofsmu"
   ],
   [
    "news",
@@ -305,6 +309,12 @@
    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQjlWSndhQmxSNGlhRFlPQVZXUUlmWnVSMnJQMHQ2VFRpckszX1dtV19LU3dSUWEzNm1TeFM4aWVsczlLZVBnaWtMS0JYc3Z5aHNjSEc5VjB0MnB2QWgzN052YllLMmVTU0lGNkRCNDhjWkJ0MGVnZjc4QjJfX3lxelk3aHZ6bDREUUlKSTVXTmh5cktWZU82RXNSNkpDa0kzYVplbkZ6eXRZWjY0TWQtYWJfSkFZbDQ?oc=5",
    6,
    "12/29 19:08"
+  ],
+  [
+   "Singapore Accuses Megaspeed Of Smuggling Nvidia Chips Into China - Forbes",
+   "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSTdMRVJ2dERSTkxMaHc3VlZwVnpZSkp5cFMycExvSzdNUGlkNmJraEJMMVgxRW80c1lrRDBjemZRZHRSZjBaUUc1X2VJZE41YlNoaHVTakNraHZ4bUxielRGTEQ4cW1xSEpDQ2R2RklJUkg4enN4TWhwdlpmay1JOGlFX0RyOHBSaTJjNmIyYnNWbWczZXVjZ3FwX3EyMUppdnZDdXZla05rQ1VyOGJPQllwb0dlUVRNbjdIcQ?oc=5",
+   4,
+   "12/29 19:27"
   ]
  ],
  "avg_fh": null,
