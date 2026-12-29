@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T09:13+09:00",
+ "at": "2026-12-29T09:17+09:00",
  "date": "2026-12-29",
  "alerts": [
   {
@@ -24,8 +24,72 @@
    "prio": "5"
   }
  ],
- "stocks": [],
+ "stocks": [
+  {
+   "n": "キオクシア",
+   "px": 8560.0,
+   "fh": 0.0,
+   "fp": 0.8,
+   "hi_t": "09:00"
+  },
+  {
+   "n": "イビデン",
+   "px": 5464.0,
+   "fh": 0.0,
+   "fp": 0.2,
+   "hi_t": "09:00"
+  },
+  {
+   "n": "フジクラ",
+   "px": 2394.0,
+   "fh": 0.0,
+   "fp": 0.0,
+   "hi_t": "09:00"
+  },
+  {
+   "n": "東京エレクトロン",
+   "px": 7987.0,
+   "fh": 0.0,
+   "fp": -0.3,
+   "hi_t": "09:00"
+  },
+  {
+   "n": "ソフトバンクG",
+   "px": 4335.0,
+   "fh": 0.0,
+   "fp": 0.0,
+   "hi_t": "09:00"
+  },
+  {
+   "n": "半導体ETF",
+   "px": 3031.0,
+   "fh": 0.0,
+   "fp": -0.1,
+   "hi_t": "09:00"
+  }
+ ],
  "keys": [
+  [
+   "news",
+   "softbankgrouptse9984trades34be"
+  ],
+  [
+   "news",
+   "amdsharesfallasuschipexportlaw"
+  ],
+  [
+   "news",
+   "chipexportcurbsandgeopolitical"
+  ],
+  [
+   "newspush",
+   "2026-12-29",
+   1798499459.7284467
+  ],
+  [
+   "news",
+   "oraclenyseorclstockfalls18what"
+  ],
   [
    "news",
    "goldmanseesnousrecessionifaisp"
@@ -35,13 +99,13 @@
    "kyobocutssamsungprofitforecast"
   ],
   [
+   "news",
+   "nebiusnbisandcoreweavecrwvstoc"
+  ],
+  [
    "newspush",
    "2026-12-29",
    1798501907.7949698
-  ],
-  [
-   "news",
-   "amdsharesfallasuschipexportlaw"
   ],
   [
    "news",
@@ -49,23 +113,10 @@
   ],
   [
    "news",
-   "nebiusnbisandcoreweavecrwvstoc"
-  ],
-  [
-   "newspush",
-   "2026-12-29",
-   1798499459.7284467
-  ],
-  [
-   "news",
    "michaelburrywarnsonoracleovero"
-  ],
-  [
-   "news",
-   "oraclenyseorclstockfalls18what"
   ]
  ],
  "night": [],
- "avg_fh": null,
- "avg_fp": null
+ "avg_fh": 0.0,
+ "avg_fp": 0.1
 }
