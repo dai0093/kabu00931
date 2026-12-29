@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T15:33+09:00",
+ "at": "2026-12-29T15:36+09:00",
  "date": "2026-12-29",
  "alerts": [
   {
@@ -95,6 +95,10 @@
   ],
   [
    "news",
+   "investorsbraceforawild2027asus"
+  ],
+  [
+   "news",
    "michaelburrycalls2027theaicape"
   ],
   [
@@ -185,7 +189,14 @@
    "mizuhonamesbloomenergybeitstop"
   ]
  ],
- "night": [],
+ "night": [
+  [
+   "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia's AI bubble - San Mateo Daily Journal",
+   "https://news.google.com/rss/articles/CBMihgJBVV95cUxNb0Zha1NzZE5ReVRkcm81N2Z0ZFVYcXlLUmVpTVpzYnlYaW81TEtPc2FBTHR6QzZ3ZUhjaUpiUFpkbTVGdTR0QVpETUJCTjFlNGhzZC1CQmMwUWZRMlJXVW1JUHhhUF9MaUxWMHBTNldhVjJfdDhST2lDRGZZR0E5a09uZXJyX2NmbDM0RTRYMDJDR1ZJMFliQS1scnVyT3RlWnA5REU0dU5BMTY2WXRLUk90SExtVFhWaUtvMGw4UzgtV3pyYUxLTTVFWWRFMVJMT3IyaHl5YUw4NWRnMzdkQVJEZXhXRTdPbVFtQzN2OVBTWGlOa0x4UGFKZDJ4NHIyUTk4ZTlR?oc=5",
+   6,
+   "12/29 15:36"
+  ]
+ ],
  "avg_fh": null,
  "avg_fp": null
 }
