@@ -1,12 +1,20 @@
 {
- "at": "2026-12-30T05:43+09:00",
+ "at": "2026-12-30T05:46+09:00",
  "date": "2026-12-30",
  "alerts": [],
  "stocks": [],
  "keys": [
   [
    "news",
+   "googlesnewgeminiheliumaimodelc"
+  ],
+  [
+   "news",
    "nvidiasharesaredown41fromtheir"
+  ],
+  [
+   "news",
+   "trendforceseesmemorypricegains"
   ],
   [
    "news",
@@ -22,18 +30,6 @@
   ]
  ],
  "night": [
-  [
-   "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia's AI bubble - San Mateo Daily Journal",
-   "https://news.google.com/rss/articles/CBMihgJBVV95cUxNb0Zha1NzZE5ReVRkcm81N2Z0ZFVYcXlLUmVpTVpzYnlYaW81TEtPc2FBTHR6QzZ3ZUhjaUpiUFpkbTVGdTR0QVpETUJCTjFlNGhzZC1CQmMwUWZRMlJXVW1JUHhhUF9MaUxWMHBTNldhVjJfdDhST2lDRGZZR0E5a09uZXJyX2NmbDM0RTRYMDJDR1ZJMFliQS1scnVyT3RlWnA5REU0dU5BMTY2WXRLUk90SExtVFhWaUtvMGw4UzgtV3pyYUxLTTVFWWRFMVJMT3IyaHl5YUw4NWRnMzdkQVJEZXhXRTdPbVFtQzN2OVBTWGlOa0x4UGFKZDJ4NHIyUTk4ZTlR?oc=5",
-   6,
-   "12/29 15:36"
-  ],
-  [
-   "「ビッグ・ショート」で知られる投資家は、AI関連の設備投資が1年以内にピークを迎えると予測する一方、現時点ではエヌビディア（NVDA.US）の空売りは行わない方針を示した。バブルは既に崩壊しているものの、空売りのタイミングはまだ到来していないとの見方だ。 - Moomoo",
-   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMFEybV9kWjNjMHYtZVhPUmpidmEtZlF1YzJSbjNpV2NuX3F6dV9tSFFwelc4SWdUZmV6TkotTGtoLWJ0bndSLTFqZGVwdUpDM0lFSkdCUzRvSWkwM2xpUDdXcUVUZGZ6LXlmbkx2am1xNHN6VkFScGVJVDN1SVVZdnEtYTNUVGRocElzSFFTM2F2UC1sUlBTdFp2UWV5bFRvNTUtNTQzNWdlVkw4bnc?oc=5",
-   15,
-   "12/29 16:11"
-  ],
   [
    "As NVIDIA pulls back 40%, Jensen Huang has donated shares three times this year! Despite the shadow of congressional investigations, Wall Street still bets on a big rally in 2027. - 富途牛牛",
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1JfRjFnY3QyaXJLOElDV1BIV3pLZ09VZk9IRXFfNXdUOFcxS1MxWnlldkc2bG92ZXlWQWxIbXhPZW1OUG0yN0xkZkRtNFp5VGpRYWpNdkY2ZzY4emhjVF8yTHhGMjBkN0tNMkpVcWpCMEUybWtBQ1cxODVwcWxnTlhyUk1ZS0VtZXd2UkNiNjdWcHBENDJHMi1LSV8tMUE?oc=5",
@@ -141,6 +137,18 @@
    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa2l5VzRnQWNLZkxZSHhSWFA1N2hMOUR2X2U5ZnFaQzNoNWlZa3E4MldmaFpRYTRnNUtaOUVPUHBfamhqQ05pS28zNU8xOXV6ejdBVm84eUJDSDZXdC1wYVh4dXBaNXhTRDY5d3ZmQ3g4bGRzMGE1WEJVak9jbXN3MlhUQXpDQkZKZV9MMmVROA?oc=5",
    1,
    "12/30 05:40"
+  ],
+  [
+   "Google’s New Gemini Helium AI Model Cuts Coding Costs Up to 30% and Impresses Elon Musk. Here’s What That Means for GOOGL Stock. - Barchart.com",
+   "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQd3FtUUxBV0VEY25vSXltejZKNllieS01cnFITlNQZHZfTkNLdERyU3BLNTlOMjdHY2RFNXpiSXo0Q255aUQ3OVp4MGtyU1ltaEFubmg4RzNIU2lfTWZRWWFtRU1MazlwWVYtSDh4TXJrNGRSNWZrRUptaUdnekNMbHdwMWNfNkRFNURQZWZ1WE5JYTJTTXUwamE1YXNFWFBRUy1Xb1ZZWXdUYzFEMkNGNktDdXRmcE44eWVLVVpDY0xRNTItcEVhSFEyREJCTVBfM2ZDcWt3Nm9CM2lSWHNhakRHR21zbG1Bc1FzX2doN1Z4RlhjbjRQY2tHbw?oc=5",
+   7,
+   "12/30 05:46"
+  ],
+  [
+   "TrendForce Sees Memory Price Gains Slowing to 3%-8%. Micron Stock Falls - GuruFocus",
+   "https://news.google.com/rss/articles/CBMitwJBVV95cUxONTg2OHBmVGhiMGRxM2NkNUFmUWs5ZkZ1aTBkMmI5bTVPLVFCRkFxMTVWU2JXY01ybF8tNFlHSzhUblBGWGhLUHRraXhKTERiOThCQUUtUm1NeXN1SWt1Umx0TjZRUWE5eUFhajRqTGFjWGF0bERvNXg0V3RjRlVVQVdfemhlZ2dJdU1UY3NGMEF1VVpjLTh5V3BPeDRVdldPdkZnOEoyS1g5Vk5Ob3BtNlMtLTB2MG5NM1U0MVpaY1dZSGp4MmRCajdaXzJNLUtPeC1GV2RCSVVwMjBXNk5rcWt3WTA1X3I3Y3RfN212c2JDbVpmenNWSVQ2Q29pY0FUQ2QxNGh5aXJTLW5LSVN1N1JmbE5pMGFrdEdhUGhrUFZLY0djNnJCUVFPRExXUk54TmYzY0Q1VQ?oc=5",
+   2,
+   "12/30 05:46"
   ]
  ],
  "avg_fh": null,
