@@ -1,0 +1,66 @@
+SOX 11/24 8,832 → 12/14 8,886：+0.6%
+使った過去の局面 11 ： ['1997-10-27', '1998-08-31', '2000-04-14', '2000-10-12', '2001-04-02', '2001-09-18', '2002-08-05', '2002-12-09', '2008-10-07', '2020-03-12', '2025-04-04']
+
+■キオクシア：11/25 6,872 → 12/15 8,702（+26.6%）・予測の真ん中 7,057（+2.7%）・β 0.78
+  予測が見込んだSOX：+3.5%／実際のSOX：+0.6%
+  分解（%pt）：予測の真ん中 +2.7・SOXの読み違い×β -2.2・残り（βのずれ＋個別） +23.1 ＝ 実績 +23.6
+  個別の揺れ：前夜SOXで説明できない日々の揺れ 6.9%/日 → 14営業日で 25.8%。予測の50%幅（p25〜p75）の半分は 6.2%
+  当日の日経半導体ETFに対するβ 1.49（予測は前夜SOXに対する0.78）
+  ④何も使わない単純な50%幅（自分の過去の同じ日数の騰落）：14日中 3日が幅の中（予測は 0日）
+
+■イビデン：11/25 4,479 → 12/15 5,590（+24.8%）・予測の真ん中 4,618（+3.1%）・β 0.9
+  予測が見込んだSOX：+3.5%／実際のSOX：+0.6%
+  分解（%pt）：予測の真ん中 +3.1・SOXの読み違い×β -2.5・残り（βのずれ＋個別） +21.6 ＝ 実績 +22.2
+  個別の揺れ：前夜SOXで説明できない日々の揺れ 6.2%/日 → 14営業日で 23.3%。予測の50%幅（p25〜p75）の半分は 7.1%
+  当日の日経半導体ETFに対するβ 1.27（予測は前夜SOXに対する0.9）
+  ④何も使わない単純な50%幅（自分の過去の同じ日数の騰落）：14日中 0日が幅の中（予測は 1日）
+
+■アドバンテスト：11/25 23,640 → 12/15 25,725（+8.8%）・予測の真ん中 24,171（+2.2%）・β 0.62
+  予測が見込んだSOX：+3.6%／実際のSOX：+0.6%
+  分解（%pt）：予測の真ん中 +2.2・SOXの読み違い×β -1.8・残り（βのずれ＋個別） +8.1 ＝ 実績 +8.5
+  個別の揺れ：前夜SOXで説明できない日々の揺れ 4.8%/日 → 14営業日で 17.8%。予測の50%幅（p25〜p75）の半分は 5.2%
+  当日の日経半導体ETFに対するβ 0.98（予測は前夜SOXに対する0.62）
+  ④何も使わない単純な50%幅（自分の過去の同じ日数の騰落）：14日中 3日が幅の中（予測は 3日）
+
+■日経（11/20起点）：予測の80%幅に入った日 5／単純な80%幅（過去全日の同じ日数の騰落）に入った日 5/15
+Traceback (most recent call last):
+  File "pandas/_libs/index.pyx", line 748, in pandas._libs.index.DatetimeEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 2767, in pandas._libs.hashtable.Int64HashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 2791, in pandas._libs.hashtable.Int64HashTable.get_item
+KeyError: 1797292800
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 3816, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 716, in pandas._libs.index.DatetimeEngine.get_loc
+  File "pandas/_libs/index.pyx", line 750, in pandas._libs.index.DatetimeEngine.get_loc
+KeyError: Timestamp('2026-12-15 00:00:00')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexes/datetimes.py", line 2240, in get_loc
+    return Index.get_loc(self, key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 3823, in get_loc
+    raise KeyError(key) from err
+KeyError: Timestamp('2026-12-15 00:00:00')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/kabu00931/kabu00931/scanner/compare120.py", line 42, in <module>
+    print(f"  予測の真ん中 12/15 {q['p50'][dates.index('2026-12-15')]:,}・実績 {nk['2026-12-15']:,.0f}")
+                                                                                ~~^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/series.py", line 1102, in __getitem__
+    return self._get_value(key)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/series.py", line 1189, in _get_value
+    loc = self.index.get_loc(label)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexes/datetimes.py", line 2242, in get_loc
+    raise KeyError(orig_key) from err
+KeyError: '2026-12-15'
