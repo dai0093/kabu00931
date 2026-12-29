@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T06:05+09:00",
+ "at": "2026-12-30T06:08+09:00",
  "date": "2026-12-30",
  "alerts": [],
  "stocks": [],
@@ -7,6 +7,22 @@
   [
    "news",
    "googlesnewgeminiheliumaimodelc"
+  ],
+  [
+   "news",
+   "nvidiasratingcutlandsasjefferi"
+  ],
+  [
+   "news",
+   "michaelburrysaysaiinfrastructu"
+  ],
+  [
+   "news",
+   "wallstreetcutsmicronspricetarg"
+  ],
+  [
+   "news",
+   "aidebtboomliftsdefaultinsuranc"
   ],
   [
    "news",
@@ -26,30 +42,10 @@
   ],
   [
    "news",
-   "wallstreetcutsmicronspricetarg"
-  ],
-  [
-   "news",
    "26billionaistockwithnvidiaties"
-  ],
-  [
-   "news",
-   "michaelburrysaysaiinfrastructu"
   ]
  ],
  "night": [
-  [
-   "NVIDIA (NVDA) Stock Price Prediction: Shares hold $142.74 as Tigress cuts its target to $360, with traders leaning long - Blockchain News",
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVE4ekpBR1U3cXllOXNPVXQxdmJWTGZlblVNLVBNZDVZb0lnSU1kcm9Dei0taklVS2xlSUpjN3RwdzdCYWhTRWtwR1otY1ZFRHBDbFc1SG5fTWhibDZraktVdGpESUp6RUJDQnlxQTRhRmRzUV9RUzV1ZDBRZko0SVkyWnpaTmluZzB0bkhBOXFuZzNpOFlvOWxhN3ZQQzBrUXc?oc=5",
-   8,
-   "12/29 17:13"
-  ],
-  [
-   "AI uncertainty, rising rates and slowing earnings threaten US stocks in 2027 - The Economic Times",
-   "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSHZ3cmtmYkR6WkhKR3dpQW95X01NU2RRMFFER3hJbTBrSW9mdFlSU3VuNXFubS1yeHVodGtqWHZDSWoyQnNJNUtwbVJybmRyVDFkeDFUU2xDQUlJMC1VZUt0R3dVOVg0U1hXekY5aHZtLUx6SEZsZk1rWU13Y183UlQzWnRMVTQtWFlRWjRtR3VtcFJKV2VOUlB3bXVtRExjS05FWDRjenNUTlRacmF6VHNGeVhpTF9yS3RfQTR0QXd0V3NZOTl6U1VHaVpnNnQ0ZVNtWVB0UU9RN2VqU1ZQcE1WUG1oZFFZeW1DWE9Gc3hIN3FfbFlUSdIB_gFBVV95cUxQVlJIc29Kd2d0dzhCbXJabHg5NmZxbGZldEtFX29XUHBxYzNmczhSR1BnLTNtR1FiOWFBWE96YjRxTzdRZkRfd01YeER5MHVNUDl3cXpHWUdtODdwT0VoOE9WTUtrOEp1M3FHdk5mQS1aLV9OYnZwcXVycmhCVzJfUnhwTU5NNW41VGRNdXZlVlNyS041MDc1Y2k2SlZFUXFtNnk3V3BkQnhoT1ZHYWthMUN6Um5TVTZGX1Zyb2lXSm93OHRBd0pKRU1id2E0LUZ6ZXNKWnVjdVM2aHM3cGE3bXVxeWhEWjlyajlmQjBmS21FV2cweFQ1QVBJRW15Zw?oc=5",
-   5,
-   "12/29 17:16"
-  ],
   [
    "Megaspeed Charged by Singapore for Smuggling Nvidia Chips - Deccan Chronicle",
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxON1JqZlRZVWJFMHpRR1dHTU84NzRDQ1N5YWFmYVJJVUlXX0ZhX0tDc1EzajZWcTQ2LWtwVlhnRGZZbmhmcDgtdWg0V0pwRnMyV3pYN1M3LTV6MGZsQ09lbV9JUXAwR21tWFVOendWTmpVSWtrUDY0LUI2Q3JFeThIckdVcWZSMm5iQW5WdHdmc2pBbUhOMW5DSVR5OEk1enQyTWcyMWlkS2NRUWtO0gGyAUFVX3lxTE1SRFZCY0F6YndzNnVyS1RFQ1dod2tQdTcwbllsdE5NNlNER0lPSmhtUGVhNHFiZmJ1dWdLT0c2SUlLRjg5QllpRWRXYkZfMVMwNWYyNTdKSFJDcU1ndXJ2OHNZQzhwZ0F5d1ZuMklObVdHenhITkRFWDRyYnFqQU5JV2I0ZFZ1aFNWdWpwSFNvbmlINnhKejA3OURyUUFfNHBjREpEYlk3eTFRUGtxWndOTFE?oc=5",
@@ -157,6 +153,18 @@
    "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0MURNTjZnbHZ0aFBtNWVmOGRwOGlFLWZONGhLNU1UM0NnSGZuWk5URnAzSmYtQ3NMbTVDV0FWTlI2WElIaHVOdUVfUmhzYkRvTmtQUmw2Y1dtM0hxOWhSdzVLWlRtTWJ1ZjJpVTRXWXhWQkxDRGpNc1k0cE9ydw?oc=5",
    7,
    "12/30 06:05"
+  ],
+  [
+   "AI Debt Boom Lifts Default-Insurance Costs as Borrowing Nears 1,250 Trillion Won - 매일경제",
+   "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NckRhRGMxMnYzV2hvc1lmTnZZMTFMZjlPWmMtOElfZUk2MThwcXUxTVVrSFlnc0xlcFdSWlBENF8yYUliNW93b09sWi1lRUU?oc=5",
+   10,
+   "12/30 06:08"
+  ],
+  [
+   "Nvidia's Rating Cut Lands as Jefferies Flags $44 Billion of Data-Center Revenue at Risk - AD HOC NEWS",
+   "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQXBMWmF3QXRNeG4zOUpuazB0SWhzVjhPRkthbGQ5aEZnTWVQRFhYa1pXMDllNkVVSm9vemdhZHBza1Z4M1I4U1JCUjNqMkxfbmowT0RvQlg1THpmYjBIUk9adjl4b0VBQk9YeXJ3OHY2ektTOVBmQXExTjJOLUdmWWl2ZjJjTlM0X3hGTVRHaWM5dnB6TXNkWkdaRXQzYTZaYVl5Q1ZGNmpIU0Rnd3BsLWM1MFZ1OXhsZTMtc1VCMFVMZ2pMSEcwdXc2OXJ2MkZ0d1FFb2lBUG9vVzVBRTdOLW91X0pQQUJSS2tjLVh6OA?oc=5",
+   5,
+   "12/30 06:08"
   ]
  ],
  "avg_fh": null,
