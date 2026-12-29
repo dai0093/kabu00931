@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T06:48+09:00",
+ "at": "2026-12-30T06:51+09:00",
  "date": "2026-12-30",
  "alerts": [],
  "stocks": [],
@@ -23,6 +23,10 @@
   [
    "news",
    "nandflashpricesfacedeeper3to8d"
+  ],
+  [
+   "news",
+   "wallstreetcutsmicronpricetarge"
   ],
   [
    "news",
@@ -62,12 +66,6 @@
   ]
  ],
  "night": [
-  [
-   "Samsung Electronics stock: Kyobo cuts 2027 profit view - AD HOC NEWS",
-   "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTGtvbGZpejRzd1lRZWgxQmNCZnBuVG0ySXRlMmJqak8wN19uMF92MmI1d3UtMFRPUXBOMlI0QzJwQnFmT0IzYWhwbWVnSnk3NnBHN3dFU0ZjWGt3TmFrSGIzeTB1THkxMS1lTnMyN3pvd3RsZFhwOWYtOG1tNnhtZkZ2TGY2RVhZSlMyYWhZTVJVVUoyV1VDS1VMa3EzdUVUVllTNDcwMXI3LVI3bWFYdWlaeEszYkk?oc=5",
-   3,
-   "12/29 18:49"
-  ],
   [
    "CRWV Stock Alert: Why Steve Eisman Warns That CoreWeave Could Go Bankrupt - Barchart.com",
    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQjlWSndhQmxSNGlhRFlPQVZXUUlmWnVSMnJQMHQ2VFRpckszX1dtV19LU3dSUWEzNm1TeFM4aWVsczlLZVBnaWtMS0JYc3Z5aHNjSEc5VjB0MnB2QWgzN052YllLMmVTU0lGNkRCNDhjWkJ0MGVnZjc4QjJfX3lxelk3aHZ6bDREUUlKSTVXTmh5cktWZU82RXNSNkpDa0kzYVplbkZ6eXRZWjY0TWQtYWJfSkFZbDQ?oc=5",
@@ -181,6 +179,12 @@
    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbnZTQ1h5SlhrM0tIcDB4R0hjMFBfUTlGWGlBSkRWQTRkVmpCSjZCZV94UG55WjlKa09DRV91bXM1cEVrRDRGN1p4cDU4eHhhNGN1S2tqUlBNM0pOeUx5OExpM2JwV1pQVVM2Q3Bvc1ZUVVY4MmRZalVXLWtKeU15N2QxWFg5bmtNanN1YllhaWY3R3JUdHRzd2oxNjJWc0JILUVUZWJ2a1hsZDJGdHV5ZnNvdGxHaWk2b1BGeVhxaUV2VTMzUGIxdVpJQUh5dkE?oc=5",
    4,
    "12/30 06:48"
+  ],
+  [
+   "Wall Street Cuts Micron Price Targets as Chinese Memory Rival Gains Ground - FXLeaders",
+   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2dyU29qandzN3VyNUhKYVV2cG93cTFjOEphVTZKZVczc0QySmZucEpQN1VteFNhUjRQRmFOMnd2eXZScG9fTmNaXzFSWklXQXJPWmxNNVdDbWQ1cEtIQ19SSnJGdVBVRmh0UTctRDVObUZXblJ4andRQU12Nmt6N0FvRnNQdnhIakcycW1pM3podEk3Ui0xb2VVZ1BrMlNWdTBoVzdONDkxdTNuSlN2Z25MTHZyUjdI?oc=5",
+   3,
+   "12/30 06:51"
   ]
  ],
  "avg_fh": null,
