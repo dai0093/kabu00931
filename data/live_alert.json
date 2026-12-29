@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T06:17+09:00",
+ "at": "2026-12-30T06:20+09:00",
  "date": "2026-12-30",
  "alerts": [],
  "stocks": [],
@@ -23,6 +23,10 @@
   [
    "news",
    "wallstreetcutsmicronspricetarg"
+  ],
+  [
+   "news",
+   "howtoplaytheselloffinanthropic"
   ],
   [
    "news",
@@ -50,12 +54,6 @@
   ]
  ],
  "night": [
-  [
-   "Goldman Sachs (GS.US) Warns of US Stock Market Volatility in 2027: Four Pillars Weakening, AI Bubble Bursting? - Moomoo",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSFBjZ09xeldEQXRQZGpLcTUzbWZKb1kyMk14dEp3NGRsVGdvNThNRkxfOHh5NGs1MldDbktfaUFQR1VvSjVYUUJadUF0SjhYRHMxZENqM0N4RGxTRTZnb3NGaXI1R0U2TnZZYWlCakFaWjV3ekV5NXJIcXlPN2xjWEFpak5mZm50bG5nM0tzNzB0dDJONjVTS3k1ZkJxcGNhaGdJ?oc=5",
-   29,
-   "12/29 17:22"
-  ],
   [
    "SanDisk Shares Tumble 11% in a Week Even as AI Memory Demand Surges - finance.biggo.com",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EWXd3TXVGU0hlQ1hVY08yekRncTZTNXVnWlYzQ0FEMFZ5VTJGRlkydW9IcVhsVExBZVFUWWZXSjNDZHVfRUVqSHZmeHRZaTdGSHlpLUYyWXNQVHVUOW5ITkRObXQ2TVlvbm4zUElPeDlBR2xFU2c?oc=5",
@@ -169,6 +167,12 @@
    "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNalFqb0R2YzFZR3lVNDNHSnB5UGc4ZEVpZ0dYRnMwRG9yaXlSQ250WVRpX21aSF82NXZDOTdwMVJjNkZoYlBNUnRfZElxSVYtZ1hMblFra2VNU0JLZzlfSEsxRkNRRERtaUVTQ2lYMXh3R3FGVC1JX1VyUTY5TWVrRTYtQWpUQzdaemdHZGstZ2RuNFZDLUFSUkx6WDdNNzE3a1BiRHFxd1NrenRaWWpTRUg3ZEpzTTd2THdHUjBxaGdUVFppZUR1bkR4OF8wSTVidVhvZ3RhZlRzcnEtYzBSZEVQYUcxYUJ5WGl3Q2ZMT0wwVElncU5pZU9MUFA3VWN6TWRZWDVPcjhPQ0RuSG90SXRjYUJtbkE4MkdMUjYtTEJxQnVxUmtESFBha3dfWlFQY3QxdW5DRnlzbDg?oc=5",
    1,
    "12/30 06:11"
+  ],
+  [
+   "How to Play the Selloff in Anthropic Stock - Barchart.com",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbXBWM1ZTVnFUMVpzaWwzaTZWY3M4bzhleUw0dFFNeXBReTQwdWxVQmd6U3JCeTZ6TUN4ZXZwMTlOWU91SzFxeGdvVkE4Q1VFNlh6SEQ5MWwxR21ZT3VZSlNvRzN0U1FwcmFNR2doRGFYUVdVSnZmWWsxdTJhblFIWE9HeURBOUEyTms3UE9lOA?oc=5",
+   7,
+   "12/30 06:20"
   ]
  ],
  "avg_fh": null,
