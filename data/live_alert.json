@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T06:45+09:00",
+ "at": "2026-12-30T06:48+09:00",
  "date": "2026-12-30",
  "alerts": [],
  "stocks": [],
@@ -19,6 +19,10 @@
   [
    "news",
    "oraclestockopenaisreportedmiss"
+  ],
+  [
+   "news",
+   "nandflashpricesfacedeeper3to8d"
   ],
   [
    "news",
@@ -58,12 +62,6 @@
   ]
  ],
  "night": [
-  [
-   "【2027年の株式相場】AI・半導体への一極集中が終わり、次の注目は…？新NISAで問われる「暴落時の心構え」 - JBpress",
-   "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoVTY1ajg5QzVjZW1Td290Wlh2U0QwbzI2b0I3QXpLSFZXeHJlSTJDd0UwczRrWFRzcFhUY3M3eUFIenJRWW5NVWktQmVibW1iWlhBMlJB?oc=5",
-   6,
-   "12/29 18:06"
-  ],
   [
    "Samsung Electronics stock: Kyobo cuts 2027 profit view - AD HOC NEWS",
    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTGtvbGZpejRzd1lRZWgxQmNCZnBuVG0ySXRlMmJqak8wN19uMF92MmI1d3UtMFRPUXBOMlI0QzJwQnFmT0IzYWhwbWVnSnk3NnBHN3dFU0ZjWGt3TmFrSGIzeTB1THkxMS1lTnMyN3pvd3RsZFhwOWYtOG1tNnhtZkZ2TGY2RVhZSlMyYWhZTVJVVUoyV1VDS1VMa3EzdUVUVllTNDcwMXI3LVI3bWFYdWlaeEszYkk?oc=5",
@@ -177,6 +175,12 @@
    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZWt5NzRqZjg1YjlSbnAwRDlVMkxoWUhLczJpQUFFUVgwYnhqQWRuX2JKUlhIWnVodFBGRHUtLVhHNnQzX3labjNEWTV1UzhndXRZWktIa1ZYX241UEczeHVkdWdSQ3pYSEVidGU4a0p1QXdlTkJ6M2FuZkhtYnZxazF4WkpULUdvLXV6bTFmaWNOc0ZmQzVtOElESlBjM3hpRmdoeVNiYzRQcHdHZnFfQjdPNjhHOG5MYXpHdjFqZzlWVnBqTHNvTjl1VGx0ZkwxVlJtYXVDLUd1NzBB?oc=5",
    3,
    "12/30 06:36"
+  ],
+  [
+   "NAND Flash Prices Face Deeper 3% to 8% Drop as US Chip Rule Curbs Chinese Server Buying - Tech Times",
+   "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbnZTQ1h5SlhrM0tIcDB4R0hjMFBfUTlGWGlBSkRWQTRkVmpCSjZCZV94UG55WjlKa09DRV91bXM1cEVrRDRGN1p4cDU4eHhhNGN1S2tqUlBNM0pOeUx5OExpM2JwV1pQVVM2Q3Bvc1ZUVVY4MmRZalVXLWtKeU15N2QxWFg5bmtNanN1YllhaWY3R3JUdHRzd2oxNjJWc0JILUVUZWJ2a1hsZDJGdHV5ZnNvdGxHaWk2b1BGeVhxaUV2VTMzUGIxdVpJQUh5dkE?oc=5",
+   4,
+   "12/30 06:48"
   ]
  ],
  "avg_fh": null,
