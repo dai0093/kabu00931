@@ -1,0 +1,95 @@
+{
+ "at": "2026-12-30T08:38+09:00",
+ "date": "2026-12-30",
+ "alerts": [
+  {
+   "d": "2026-12-30",
+   "t": "08:02",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/29 15:36 Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia's AI bubble - San Mateo Daily Journal\n・12/29 16:11 「ビッグ・ショート」で知られる投資家は、AI関連の設備投資が1年以内にピークを迎えると予測する一方、現時点ではエヌビディア（NVDA.US）の空売りは行わない方針を示した。バブルは既に崩壊しているものの、空売りのタイミングはまだ到来していないとの見方だ。 - Moomoo\n・12/29 16:51 As NVIDIA",
+   "prio": "5"
+  }
+ ],
+ "stocks": [],
+ "keys": [
+  [
+   "news",
+   "googlesnewgeminiheliumaimodelc"
+  ],
+  [
+   "news",
+   "nvidiasratingcutlandsasjefferi"
+  ],
+  [
+   "news",
+   "micronfalls5onsoftermemorypric"
+  ],
+  [
+   "news",
+   "chipstocksfallover1asexportcur"
+  ],
+  [
+   "news",
+   "oraclestockopenaisreportedmiss"
+  ],
+  [
+   "news",
+   "nandflashpricesfacedeeper3to8d"
+  ],
+  [
+   "news",
+   "wallstreetcutsmicronpricetarge"
+  ],
+  [
+   "news",
+   "michaelburrysaysaiinfrastructu"
+  ],
+  [
+   "news",
+   "wallstreetcutsmicronspricetarg"
+  ],
+  [
+   "news",
+   "howtoplaytheselloffinanthropic"
+  ],
+  [
+   "news",
+   "nvidianasdaqnvdastockfalls12ti"
+  ],
+  [
+   "news",
+   "bofasees27upsidefornvidiadespi"
+  ],
+  [
+   "news",
+   "aidebtboomliftsdefaultinsuranc"
+  ],
+  [
+   "news",
+   "nvidiasharesaredown41fromtheir"
+  ],
+  [
+   "news",
+   "trendforceseesmemorypricegains"
+  ],
+  [
+   "news",
+   "anthropicsharesfall22asoptions"
+  ],
+  [
+   "news",
+   "sonosmemorypriceshockcontinues"
+  ],
+  [
+   "news",
+   "aidatacenterconstructionoffset"
+  ],
+  [
+   "news",
+   "26billionaistockwithnvidiaties"
+  ]
+ ],
+ "night": [],
+ "avg_fh": null,
+ "avg_fp": null
+}
