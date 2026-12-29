@@ -1,0 +1,192 @@
+{
+ "at": "2026-12-30T06:54+09:00",
+ "date": "2026-12-30",
+ "alerts": [],
+ "stocks": [],
+ "keys": [
+  [
+   "news",
+   "googlesnewgeminiheliumaimodelc"
+  ],
+  [
+   "news",
+   "nvidiasratingcutlandsasjefferi"
+  ],
+  [
+   "news",
+   "micronfalls5onsoftermemorypric"
+  ],
+  [
+   "news",
+   "oraclestockopenaisreportedmiss"
+  ],
+  [
+   "news",
+   "nandflashpricesfacedeeper3to8d"
+  ],
+  [
+   "news",
+   "wallstreetcutsmicronpricetarge"
+  ],
+  [
+   "news",
+   "michaelburrysaysaiinfrastructu"
+  ],
+  [
+   "news",
+   "wallstreetcutsmicronspricetarg"
+  ],
+  [
+   "news",
+   "howtoplaytheselloffinanthropic"
+  ],
+  [
+   "news",
+   "aidebtboomliftsdefaultinsuranc"
+  ],
+  [
+   "news",
+   "nvidiasharesaredown41fromtheir"
+  ],
+  [
+   "news",
+   "trendforceseesmemorypricegains"
+  ],
+  [
+   "news",
+   "anthropicsharesfall22asoptions"
+  ],
+  [
+   "news",
+   "sonosmemorypriceshockcontinues"
+  ],
+  [
+   "news",
+   "26billionaistockwithnvidiaties"
+  ]
+ ],
+ "night": [
+  [
+   "CRWV Stock Alert: Why Steve Eisman Warns That CoreWeave Could Go Bankrupt - Barchart.com",
+   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQjlWSndhQmxSNGlhRFlPQVZXUUlmWnVSMnJQMHQ2VFRpckszX1dtV19LU3dSUWEzNm1TeFM4aWVsczlLZVBnaWtMS0JYc3Z5aHNjSEc5VjB0MnB2QWgzN052YllLMmVTU0lGNkRCNDhjWkJ0MGVnZjc4QjJfX3lxelk3aHZ6bDREUUlKSTVXTmh5cktWZU82RXNSNkpDa0kzYVplbkZ6eXRZWjY0TWQtYWJfSkFZbDQ?oc=5",
+   6,
+   "12/29 19:08"
+  ],
+  [
+   "Singapore Accuses Megaspeed Of Smuggling Nvidia Chips Into China - Forbes",
+   "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSTdMRVJ2dERSTkxMaHc3VlZwVnpZSkp5cFMycExvSzdNUGlkNmJraEJMMVgxRW80c1lrRDBjemZRZHRSZjBaUUc1X2VJZE41YlNoaHVTakNraHZ4bUxielRGTEQ4cW1xSEpDQ2R2RklJUkg4enN4TWhwdlpmay1JOGlFX0RyOHBSaTJjNmIyYnNWbWczZXVjZ3FwX3EyMUppdnZDdXZla05rQ1VyOGJPQllwb0dlUVRNbjdIcQ?oc=5",
+   4,
+   "12/29 19:27"
+  ],
+  [
+   "Semis Should Drive “50% of the Earnings Growth” for the S&P 500 in 2027. One Nvidia Miss Moves the Index - TIKR.com",
+   "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQLWJNZ0FPMXFzMXQ3YjhCX3FjcEhNRlk5V0w5OVllcWZyNktmRXVXcHpNTk1QZzlXbDFzR3Rqdm5QcUVTNy0tZU1RZFNCMFAxdUcyUTVvcTIyRUFYTU4tNjllQWlqZUQyelNFVTFGVW5sQVV1UE1KcTNkRGFlMGVOOVo0WTNjM1hjR0VZcmFpaEJRM0JKTHRMWkxGUmc4ZTdvMlFreHBtSHVlT3o5R3k1QWtfeTRubnV1aFBQcjNrU3dXNzMwMmlUSVE1YXRtZVIyd01UUllSOFZ6eFF6TV9VTV9mVVoydVdSVVBPMlB0R3NwWmpiWUlFdUZB?oc=5",
+   3,
+   "12/29 19:30"
+  ],
+  [
+   "U.S. stocks face tests in 2027 as AI spending growth slows - Traders Union",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdFRBOHpyUzBBaHc4bUJiX2dVcHc0MzR2MTBhcmZFTERaYjJYV1I2R0JwdjE4S3BPcFdxd0k0bl9UVnpZUVJBNmNudk90Z2VONl9rM3d3UThzdThZamgxR3pmMS0wZkw0clNiOHB5U2pTbm43Vl9YTEdhR1Bwc1VkTWlRVUhaSHBqS2JhQg?oc=5",
+   3,
+   "12/29 19:30"
+  ],
+  [
+   "US markets today: Meta shares fall continues in pre-market session; Facebook parent doubles AI investment opting layoffs - Livemint",
+   "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN29qdzdXUU1QR0ptVnJGcER3cVJQb1N5ZjVZbUJMckx2R2V6RHQtVER3aDRiVktMVXBzM3VaWktVQk9GQXpyUDlsVzRBcURzNWRVUG1hTEV0YkI5VFhUSnFCNkFJUV82ZUQxR2FsWkRKNGxSRlBScGlwUTRXQy1wUmtvU0hKckRZUHhTVF9CZTJ3MUh5QTZuamxka2hpNzJER3ZHd0V2RmtGcWxaSGhUNGFFOEd0UkM5UkN1SkcxMVkta1ptQ0lHM1VnRUwtNXZZbE81aEVfT01qQmduTzI2UnBHV2RaOW1mLXFOWDZXT0w4c3ZsYXAtNE5XclBua1HSAYQCQVVfeXFMTkFwWEJUSmw2dGhuaWY5Q0M3S05zZFlSQnJGSXA3SWtWRjd6ZEY3SkctRE4ta0FXSTlMbVVHaHdVVmx6eU1kSDJ5Z2JldjJqcW0zQkduc3E2dnF2RnpmemIyT1k5bmRHRmNEbFFyM2NZV183Z0hvX09hczhGbERYUTRBWE81NFhaUy1XY3dkd0xKdDdCejNvTU9iZHNWYjI3VDNlYm9IOU9MQmRIeU4yRTQ3ZTUyel9NbThpem84ejVYX0Z5Z2VzVmNIMFhaOGNoN0FqMDlZcktCdlFuLWtJZEdpcUJkM05yalV6MmVZRUFiTmJwdGRqZ2RhWVN0eGlYS2xfMWw?oc=5",
+   5,
+   "12/29 19:42"
+  ],
+  [
+   "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge - TheStreet",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxORHRKTkV3VTdLcDB4WUg0ZDA3eGtaQXh6aTdhTUJxMTRlX2xhNWVvZ2lYZFN6dzlXYlpYRlBadFF4VGxzZlhDdm9nUDBJSGlMYkxXLXE1YWc2QldLU1VsRmZrbTFUUU1yMThOVF9YUjBmZlhuaWZtTFl1SDE4ZTNYb1NkT3ZTNk1UTU5XMEJJOFFfVldzUDc0bkZXWllXOVU?oc=5",
+   29,
+   "12/30 05:37"
+  ],
+  [
+   "Sonos: Memory Price Shock Continues (Rating Downgrade) (NASDAQ:SONO) - Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOGZiLVFEaWU4dmh0LWNLMmNkZjc2RHpSeVBKV3Nwb0VCc0tneWlQbmcycDBkNTNDUGdMRTBTQlY0a0E2aTJ4Uzh5cEk0QUFxdnFnNXY1dzhNUC00YjFEOHl4U2c1RGNYbXpPQlBUckNWSVQ3bE1Wc1dQcXpJM3FyRVdBWEdPRlFINm1MVkRn?oc=5",
+   26,
+   "12/30 05:37"
+  ],
+  [
+   "Wall Street Cuts Micron’s Price Targets as Chinese Memory Rival Gains Ground - FXLeaders",
+   "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV1BjQWs4aWI3STBocEdYc2xaSVJfWi1ITnJ1dUFCaUlwRFktQU1XLW5hRkR0bEpvRVJ5YmdJaVoxa1RNMlV5a1lFenlPcDVCSXhha1lGMll6SlBVTk9JMUlGUHk4SWdPZThBcmE4THZKOU1xa2duMXQtVTdzQWk4ZmNjbE5aNmxRc1JHcy1XSFlQcWQ2ZFJZSDdiZG1MS1BSUmhYQWk5UXNZM1NwNXFyMUpCdm5NZ29jYVE?oc=5",
+   18,
+   "12/30 05:37"
+  ],
+  [
+   "Nvidia shares are down 41% from their peak as r... - Pluang",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa2l5VzRnQWNLZkxZSHhSWFA1N2hMOUR2X2U5ZnFaQzNoNWlZa3E4MldmaFpRYTRnNUtaOUVPUHBfamhqQ05pS28zNU8xOXV6ejdBVm84eUJDSDZXdC1wYVh4dXBaNXhTRDY5d3ZmQ3g4bGRzMGE1WEJVak9jbXN3MlhUQXpDQkZKZV9MMmVROA?oc=5",
+   1,
+   "12/30 05:40"
+  ],
+  [
+   "Google’s New Gemini Helium AI Model Cuts Coding Costs Up to 30% and Impresses Elon Musk. Here’s What That Means for GOOGL Stock. - Barchart.com",
+   "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQd3FtUUxBV0VEY25vSXltejZKNllieS01cnFITlNQZHZfTkNLdERyU3BLNTlOMjdHY2RFNXpiSXo0Q255aUQ3OVp4MGtyU1ltaEFubmg4RzNIU2lfTWZRWWFtRU1MazlwWVYtSDh4TXJrNGRSNWZrRUptaUdnekNMbHdwMWNfNkRFNURQZWZ1WE5JYTJTTXUwamE1YXNFWFBRUy1Xb1ZZWXdUYzFEMkNGNktDdXRmcE44eWVLVVpDY0xRNTItcEVhSFEyREJCTVBfM2ZDcWt3Nm9CM2lSWHNhakRHR21zbG1Bc1FzX2doN1Z4RlhjbjRQY2tHbw?oc=5",
+   7,
+   "12/30 05:46"
+  ],
+  [
+   "TrendForce Sees Memory Price Gains Slowing to 3%-8%. Micron Stock Falls - GuruFocus",
+   "https://news.google.com/rss/articles/CBMitwJBVV95cUxONTg2OHBmVGhiMGRxM2NkNUFmUWs5ZkZ1aTBkMmI5bTVPLVFCRkFxMTVWU2JXY01ybF8tNFlHSzhUblBGWGhLUHRraXhKTERiOThCQUUtUm1NeXN1SWt1Umx0TjZRUWE5eUFhajRqTGFjWGF0bERvNXg0V3RjRlVVQVdfemhlZ2dJdU1UY3NGMEF1VVpjLTh5V3BPeDRVdldPdkZnOEoyS1g5Vk5Ob3BtNlMtLTB2MG5NM1U0MVpaY1dZSGp4MmRCajdaXzJNLUtPeC1GV2RCSVVwMjBXNk5rcWt3WTA1X3I3Y3RfN212c2JDbVpmenNWSVQ2Q29pY0FUQ2QxNGh5aXJTLW5LSVN1N1JmbE5pMGFrdEdhUGhrUFZLY0djNnJCUVFPRExXUk54TmYzY0Q1VQ?oc=5",
+   2,
+   "12/30 05:46"
+  ],
+  [
+   "Michael Burry says AI infrastructure spending may peak within a year, renews Palantir short - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS2NzVzFTelFKMllBcU9qUlV5b2VzVjRiam9oeDRKOGM1Ykk4VmlkbXVWYnVoZ3BWYTFSUTBUQUlJOHZkZ3VLMnJQMkNxYXR2X0xEY0lJQU1qd1BYVy05Tl9jY0pVY3FnVFBiZFdIQkVXWjR3TkJpMTVrQ2dLdFhXbVhKMm81QQ?oc=5",
+   2,
+   "12/30 05:52"
+  ],
+  [
+   "Anthropic shares fall 2.2% as options traders lean bearish - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0MURNTjZnbHZ0aFBtNWVmOGRwOGlFLWZONGhLNU1UM0NnSGZuWk5URnAzSmYtQ3NMbTVDV0FWTlI2WElIaHVOdUVfUmhzYkRvTmtQUmw2Y1dtM0hxOWhSdzVLWlRtTWJ1ZjJpVTRXWXhWQkxDRGpNc1k0cE9ydw?oc=5",
+   7,
+   "12/30 06:05"
+  ],
+  [
+   "AI Debt Boom Lifts Default-Insurance Costs as Borrowing Nears 1,250 Trillion Won - 매일경제",
+   "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NckRhRGMxMnYzV2hvc1lmTnZZMTFMZjlPWmMtOElfZUk2MThwcXUxTVVrSFlnc0xlcFdSWlBENF8yYUliNW93b09sWi1lRUU?oc=5",
+   10,
+   "12/30 06:08"
+  ],
+  [
+   "Nvidia's Rating Cut Lands as Jefferies Flags $44 Billion of Data-Center Revenue at Risk - AD HOC NEWS",
+   "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQXBMWmF3QXRNeG4zOUpuazB0SWhzVjhPRkthbGQ5aEZnTWVQRFhYa1pXMDllNkVVSm9vemdhZHBza1Z4M1I4U1JCUjNqMkxfbmowT0RvQlg1THpmYjBIUk9adjl4b0VBQk9YeXJ3OHY2ektTOVBmQXExTjJOLUdmWWl2ZjJjTlM0X3hGTVRHaWM5dnB6TXNkWkdaRXQzYTZaYVl5Q1ZGNmpIU0Rnd3BsLWM1MFZ1OXhsZTMtc1VCMFVMZ2pMSEcwdXc2OXJ2MkZ0d1FFb2lBUG9vVzVBRTdOLW91X0pQQUJSS2tjLVh6OA?oc=5",
+   5,
+   "12/30 06:08"
+  ],
+  [
+   "Oracle Stock: OpenAI's Reported Miss Puts a $638 Billion Backlog in Focus - GuruFocus",
+   "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNalFqb0R2YzFZR3lVNDNHSnB5UGc4ZEVpZ0dYRnMwRG9yaXlSQ250WVRpX21aSF82NXZDOTdwMVJjNkZoYlBNUnRfZElxSVYtZ1hMblFra2VNU0JLZzlfSEsxRkNRRERtaUVTQ2lYMXh3R3FGVC1JX1VyUTY5TWVrRTYtQWpUQzdaemdHZGstZ2RuNFZDLUFSUkx6WDdNNzE3a1BiRHFxd1NrenRaWWpTRUg3ZEpzTTd2THdHUjBxaGdUVFppZUR1bkR4OF8wSTVidVhvZ3RhZlRzcnEtYzBSZEVQYUcxYUJ5WGl3Q2ZMT0wwVElncU5pZU9MUFA3VWN6TWRZWDVPcjhPQ0RuSG90SXRjYUJtbkE4MkdMUjYtTEJxQnVxUmtESFBha3dfWlFQY3QxdW5DRnlzbDg?oc=5",
+   1,
+   "12/30 06:11"
+  ],
+  [
+   "How to Play the Selloff in Anthropic Stock - Barchart.com",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbXBWM1ZTVnFUMVpzaWwzaTZWY3M4bzhleUw0dFFNeXBReTQwdWxVQmd6U3JCeTZ6TUN4ZXZwMTlOWU91SzFxeGdvVkE4Q1VFNlh6SEQ5MWwxR21ZT3VZSlNvRzN0U1FwcmFNR2doRGFYUVdVSnZmWWsxdTJhblFIWE9HeURBOUEyTms3UE9lOA?oc=5",
+   7,
+   "12/30 06:20"
+  ],
+  [
+   "Micron Falls 5% on Softer Memory Price Outlook as Pentagon Delists China Rival - TIKR.com",
+   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZWt5NzRqZjg1YjlSbnAwRDlVMkxoWUhLczJpQUFFUVgwYnhqQWRuX2JKUlhIWnVodFBGRHUtLVhHNnQzX3labjNEWTV1UzhndXRZWktIa1ZYX241UEczeHVkdWdSQ3pYSEVidGU4a0p1QXdlTkJ6M2FuZkhtYnZxazF4WkpULUdvLXV6bTFmaWNOc0ZmQzVtOElESlBjM3hpRmdoeVNiYzRQcHdHZnFfQjdPNjhHOG5MYXpHdjFqZzlWVnBqTHNvTjl1VGx0ZkwxVlJtYXVDLUd1NzBB?oc=5",
+   3,
+   "12/30 06:36"
+  ],
+  [
+   "NAND Flash Prices Face Deeper 3% to 8% Drop as US Chip Rule Curbs Chinese Server Buying - Tech Times",
+   "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbnZTQ1h5SlhrM0tIcDB4R0hjMFBfUTlGWGlBSkRWQTRkVmpCSjZCZV94UG55WjlKa09DRV91bXM1cEVrRDRGN1p4cDU4eHhhNGN1S2tqUlBNM0pOeUx5OExpM2JwV1pQVVM2Q3Bvc1ZUVVY4MmRZalVXLWtKeU15N2QxWFg5bmtNanN1YllhaWY3R3JUdHRzd2oxNjJWc0JILUVUZWJ2a1hsZDJGdHV5ZnNvdGxHaWk2b1BGeVhxaUV2VTMzUGIxdVpJQUh5dkE?oc=5",
+   4,
+   "12/30 06:48"
+  ],
+  [
+   "Wall Street Cuts Micron Price Targets as Chinese Memory Rival Gains Ground - FXLeaders",
+   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2dyU29qandzN3VyNUhKYVV2cG93cTFjOEphVTZKZVczc0QySmZucEpQN1VteFNhUjRQRmFOMnd2eXZScG9fTmNaXzFSWklXQXJPWmxNNVdDbWQ1cEtIQ19SSnJGdVBVRmh0UTctRDVObUZXblJ4andRQU12Nmt6N0FvRnNQdnhIakcycW1pM3podEk3Ui0xb2VVZ1BrMlNWdTBoVzdONDkxdTNuSlN2Z25MTHZyUjdI?oc=5",
+   3,
+   "12/30 06:51"
+  ]
+ ],
+ "avg_fh": null,
+ "avg_fp": null
+}
