@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T07:01+09:00",
+ "at": "2026-12-30T07:04+09:00",
  "date": "2026-12-30",
  "alerts": [],
  "stocks": [],
@@ -42,6 +42,10 @@
   ],
   [
    "news",
+   "bofasees27upsidefornvidiadespi"
+  ],
+  [
+   "news",
    "aidebtboomliftsdefaultinsuranc"
   ],
   [
@@ -70,12 +74,6 @@
   ]
  ],
  "night": [
-  [
-   "Singapore Accuses Megaspeed Of Smuggling Nvidia Chips Into China - Forbes",
-   "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSTdMRVJ2dERSTkxMaHc3VlZwVnpZSkp5cFMycExvSzdNUGlkNmJraEJMMVgxRW80c1lrRDBjemZRZHRSZjBaUUc1X2VJZE41YlNoaHVTakNraHZ4bUxielRGTEQ4cW1xSEpDQ2R2RklJUkg4enN4TWhwdlpmay1JOGlFX0RyOHBSaTJjNmIyYnNWbWczZXVjZ3FwX3EyMUppdnZDdXZla05rQ1VyOGJPQllwb0dlUVRNbjdIcQ?oc=5",
-   4,
-   "12/29 19:27"
-  ],
   [
    "Semis Should Drive “50% of the Earnings Growth” for the S&P 500 in 2027. One Nvidia Miss Moves the Index - TIKR.com",
    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQLWJNZ0FPMXFzMXQ3YjhCX3FjcEhNRlk5V0w5OVllcWZyNktmRXVXcHpNTk1QZzlXbDFzR3Rqdm5QcUVTNy0tZU1RZFNCMFAxdUcyUTVvcTIyRUFYTU4tNjllQWlqZUQyelNFVTFGVW5sQVV1UE1KcTNkRGFlMGVOOVo0WTNjM1hjR0VZcmFpaEJRM0JKTHRMWkxGUmc4ZTdvMlFreHBtSHVlT3o5R3k1QWtfeTRubnV1aFBQcjNrU3dXNzMwMmlUSVE1YXRtZVIyd01UUllSOFZ6eFF6TV9VTV9mVVoydVdSVVBPMlB0R3NwWmpiWUlFdUZB?oc=5",
@@ -189,6 +187,12 @@
    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWnhZU2ZqbGtwaTZ5OFZ6aGgzRDJvVkNkQnpoQXVXZVZNTGRieFI1TlBJSS1MVXNDXzlEdk5KRS1JNDJUMkQ2a3NEUE1oX2VNNUZPS1p5Xy1iTHUtSFF3RHM2a1ZtYXphdjlxckhsRnAzUU5ndHRFWl9oMzFfcXp3U2ZaSGR2OGZtVkFqOXpNeXJlZWZwUW5ZLWtqN2wtOVBjVlQyODAzUUdKclc3ZzVOVA?oc=5",
    4,
    "12/30 07:01"
+  ],
+  [
+   "BofA Sees 27% Upside for Nvidia Despite $100 Target Cut - GuruFocus",
+   "https://news.google.com/rss/articles/CBMipAJBVV95cUxNM0plMEhnSG1DblV6SGdUTUR1c2NiYjFmUTBvTVZ6eXM3YjlsTDM0NFFja25Gd0U2Z3hES3dPZGg0ZzZPcC12NmFnanQ4SDNFMzRzSDlKeUtPMU54TEJDMjZjRldzUVZsbFVrakZYQ0pUVlZoUGF1ZkNoNHJJVnlmcW4tbXFzeTBhZHlUNDl6S01BZllsYkZhZVpIWnpnMEhRM2E0LXVQTzA5eFc0bHFpVWlJWUdhelBxc0JTTFNWWXZpTG9maWx2dGRjbXI5RFlndEZkdWNFdm5paGs2bDRHajNoYUM2UmlTMFNoVXVqWjJucDZHY2M1bDNYSjJZajhKVDlXaDE1YTcwNE5meVYzMXhYMHNHX3ZuZWNqVXpkalZiZnQw?oc=5",
+   4,
+   "12/30 07:04"
   ]
  ],
  "avg_fh": null,
