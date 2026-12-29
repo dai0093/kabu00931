@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T17:04+09:00",
+ "at": "2026-12-29T17:07+09:00",
  "date": "2026-12-29",
  "alerts": [
   {
@@ -118,6 +118,10 @@
    "megaspeedserverchargestarget57"
   ],
   [
+   "news",
+   "usmarketswrapstocksfallaftercu"
+  ],
+  [
    "newspush",
    "2026-12-29",
    1798501907.7949698
@@ -215,6 +219,12 @@
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1JfRjFnY3QyaXJLOElDV1BIV3pLZ09VZk9IRXFfNXdUOFcxS1MxWnlldkc2bG92ZXlWQWxIbXhPZW1OUG0yN0xkZkRtNFp5VGpRYWpNdkY2ZzY4emhjVF8yTHhGMjBkN0tNMkpVcWpCMEUybWtBQ1cxODVwcWxnTlhyUk1ZS0VtZXd2UkNiNjdWcHBENDJHMi1LSV8tMUE?oc=5",
    2,
    "12/29 16:51"
+  ],
+  [
+   "US markets wrap: Stocks fall after Cuba strike and China chip curb - Business Post",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSHprVF9hZGQteWQ5UUNTODdtVmZQRE52LS1QdXFCRzdlelljQlNYNUM0dGpINmpOYVJ5YVJwa3ltS21RSEtOamcwcHFCeWtGYVgxZTB0NG5ud29JX1BxaWZQYVB4ai1UT2pULVVJMnpfRHBwTFNPZE90VXNJT0RmTDlvdWs4M3lVS2dRRnQxVk1ST2NuelA4RHlqZXU1cmd1RU1YTnZ0SzZ0MDBE?oc=5",
+   3,
+   "12/29 17:07"
   ]
  ],
  "avg_fh": null,
