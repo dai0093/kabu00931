@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T06:08+09:00",
+ "at": "2026-12-30T06:11+09:00",
  "date": "2026-12-30",
  "alerts": [],
  "stocks": [],
@@ -11,6 +11,10 @@
   [
    "news",
    "nvidiasratingcutlandsasjefferi"
+  ],
+  [
+   "news",
+   "oraclestockopenaisreportedmiss"
   ],
   [
    "news",
@@ -46,12 +50,6 @@
   ]
  ],
  "night": [
-  [
-   "Megaspeed Charged by Singapore for Smuggling Nvidia Chips - Deccan Chronicle",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxON1JqZlRZVWJFMHpRR1dHTU84NzRDQ1N5YWFmYVJJVUlXX0ZhX0tDc1EzajZWcTQ2LWtwVlhnRGZZbmhmcDgtdWg0V0pwRnMyV3pYN1M3LTV6MGZsQ09lbV9JUXAwR21tWFVOendWTmpVSWtrUDY0LUI2Q3JFeThIckdVcWZSMm5iQW5WdHdmc2pBbUhOMW5DSVR5OEk1enQyTWcyMWlkS2NRUWtO0gGyAUFVX3lxTE1SRFZCY0F6YndzNnVyS1RFQ1dod2tQdTcwbllsdE5NNlNER0lPSmhtUGVhNHFiZmJ1dWdLT0c2SUlLRjg5QllpRWRXYkZfMVMwNWYyNTdKSFJDcU1ndXJ2OHNZQzhwZ0F5d1ZuMklObVdHenhITkRFWDRyYnFqQU5JV2I0ZFZ1aFNWdWpwSFNvbmlINnhKejA3OURyUUFfNHBjREpEYlk3eTFRUGtxWndOTFE?oc=5",
-   3,
-   "12/29 17:19"
-  ],
   [
    "Goldman Sachs (GS.US) Warns of US Stock Market Volatility in 2027: Four Pillars Weakening, AI Bubble Bursting? - Moomoo",
    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSFBjZ09xeldEQXRQZGpLcTUzbWZKb1kyMk14dEp3NGRsVGdvNThNRkxfOHh5NGs1MldDbktfaUFQR1VvSjVYUUJadUF0SjhYRHMxZENqM0N4RGxTRTZnb3NGaXI1R0U2TnZZYWlCakFaWjV3ekV5NXJIcXlPN2xjWEFpak5mZm50bG5nM0tzNzB0dDJONjVTS3k1ZkJxcGNhaGdJ?oc=5",
@@ -165,6 +163,12 @@
    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQXBMWmF3QXRNeG4zOUpuazB0SWhzVjhPRkthbGQ5aEZnTWVQRFhYa1pXMDllNkVVSm9vemdhZHBza1Z4M1I4U1JCUjNqMkxfbmowT0RvQlg1THpmYjBIUk9adjl4b0VBQk9YeXJ3OHY2ektTOVBmQXExTjJOLUdmWWl2ZjJjTlM0X3hGTVRHaWM5dnB6TXNkWkdaRXQzYTZaYVl5Q1ZGNmpIU0Rnd3BsLWM1MFZ1OXhsZTMtc1VCMFVMZ2pMSEcwdXc2OXJ2MkZ0d1FFb2lBUG9vVzVBRTdOLW91X0pQQUJSS2tjLVh6OA?oc=5",
    5,
    "12/30 06:08"
+  ],
+  [
+   "Oracle Stock: OpenAI's Reported Miss Puts a $638 Billion Backlog in Focus - GuruFocus",
+   "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNalFqb0R2YzFZR3lVNDNHSnB5UGc4ZEVpZ0dYRnMwRG9yaXlSQ250WVRpX21aSF82NXZDOTdwMVJjNkZoYlBNUnRfZElxSVYtZ1hMblFra2VNU0JLZzlfSEsxRkNRRERtaUVTQ2lYMXh3R3FGVC1JX1VyUTY5TWVrRTYtQWpUQzdaemdHZGstZ2RuNFZDLUFSUkx6WDdNNzE3a1BiRHFxd1NrenRaWWpTRUg3ZEpzTTd2THdHUjBxaGdUVFppZUR1bkR4OF8wSTVidVhvZ3RhZlRzcnEtYzBSZEVQYUcxYUJ5WGl3Q2ZMT0wwVElncU5pZU9MUFA3VWN6TWRZWDVPcjhPQ0RuSG90SXRjYUJtbkE4MkdMUjYtTEJxQnVxUmtESFBha3dfWlFQY3QxdW5DRnlzbDg?oc=5",
+   1,
+   "12/30 06:11"
   ]
  ],
  "avg_fh": null,
