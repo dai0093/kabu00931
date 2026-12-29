@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T13:55+09:00",
+ "at": "2026-12-29T13:59+09:00",
  "date": "2026-12-29",
  "alerts": [
   {
@@ -41,116 +41,70 @@
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 26940.0,
-   "fh": -1.8,
+   "px": 26955.0,
+   "fh": -1.7,
    "fp": 2.1,
    "hi_t": "09:15"
   },
   {
    "n": "キオクシア",
-   "px": 8676.0,
-   "fh": -1.7,
-   "fp": 2.2,
+   "px": 8687.0,
+   "fh": -1.6,
+   "fp": 2.3,
    "hi_t": "09:20"
   },
   {
    "n": "イビデン",
-   "px": 5592.0,
-   "fh": -0.2,
+   "px": 5594.0,
+   "fh": -0.1,
    "fp": 2.6,
    "hi_t": "12:30"
   },
   {
    "n": "フジクラ",
-   "px": 2492.5,
+   "px": 2494.0,
    "fh": -0.2,
    "fp": 4.2,
    "hi_t": "13:05"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8139.0,
-   "fh": -2.0,
-   "fp": 1.6,
+   "px": 8148.0,
+   "fh": -1.9,
+   "fp": 1.7,
    "hi_t": "09:15"
   },
   {
    "n": "ソフトバンクG",
-   "px": 4338.0,
-   "fh": -0.5,
-   "fp": 0.1,
+   "px": 4344.0,
+   "fh": -0.3,
+   "fp": 0.3,
    "hi_t": "09:30"
   },
   {
    "n": "半導体ETF",
-   "px": 3093.0,
-   "fh": -1.0,
-   "fp": 2.0,
+   "px": 3096.0,
+   "fh": -0.9,
+   "fp": 2.1,
    "hi_t": "09:15"
   }
  ],
  "keys": [
   [
    "news",
-   "singaporechargesmegaspeedforsm"
-  ],
-  [
-   "news",
-   "michaelburrycalls2027theaicape"
-  ],
-  [
-   "news",
-   "softbankgrouptse9984trades34be"
+   "nebiusnbisandcoreweavecrwvstoc"
   ],
   [
    "news",
    "amdsharesfallasuschipexportlaw"
   ],
   [
-   "newspush",
-   "2026-12-29",
-   1798507236.5568817
+   "news",
+   "usmarketstodayhownvidiabroadco"
   ],
   [
    "news",
-   "bigshortmichaelburrywarnsa2027"
-  ],
-  [
-   "news",
-   "chipexportcurbsandgeopolitical"
-  ],
-  [
-   "newspush",
-   "2026-12-29",
-   1798499459.7284467
-  ],
-  [
-   "news",
-   "micronsharesfallaspentagonmove"
-  ],
-  [
-   "news",
-   "oraclenyseorclstockfalls18what"
-  ],
-  [
-   "news",
-   "goldmanseesnousrecessionifaisp"
-  ],
-  [
-   "news",
-   "2026topgrossingmobilegamesinga"
-  ],
-  [
-   "news",
-   "kyobocutssamsungprofitforecast"
-  ],
-  [
-   "news",
-   "mizuhonamesbloomenergybeitstop"
-  ],
-  [
-   "news",
-   "singaporechargesmegaspeedovera"
+   "openairevenuegrowthslowsasq4re"
   ],
   [
    "newspush",
@@ -159,19 +113,27 @@
   ],
   [
    "news",
-   "chipsmugglingscandalsingaporec"
+   "2026topgrossingmobilegamesinga"
   ],
   [
    "news",
-   "openairevenuegrowthslowsasq4re"
+   "goldmanseesnousrecessionifaisp"
   ],
   [
    "news",
-   "nebiusnbisandcoreweavecrwvstoc"
+   "michaelburrywarnsonoracleovero"
   ],
   [
    "news",
-   "nvidiasshareofhbmdemandsettofa"
+   "kyobocutssamsungprofitforecast"
+  ],
+  [
+   "news",
+   "michaelburrycalls2027theaicape"
+  ],
+  [
+   "news",
+   "thebigshortinvestorsteveeisman"
   ],
   [
    "news",
@@ -184,11 +146,19 @@
   ],
   [
    "news",
-   "usmarketstodayhownvidiabroadco"
+   "bigshortmichaelburrywarnsa2027"
   ],
   [
    "news",
-   "steveeismanwarnsthatinvestorsc"
+   "softbankgrouptse9984trades34be"
+  ],
+  [
+   "news",
+   "oraclenyseorclstockfalls18what"
+  ],
+  [
+   "news",
+   "micronsharesfallaspentagonmove"
   ],
   [
    "news",
@@ -196,18 +166,48 @@
   ],
   [
    "news",
-   "thebigshortinvestorsteveeisman"
+   "singaporechargesmegaspeedforsm"
+  ],
+  [
+   "newspush",
+   "2026-12-29",
+   1798507236.5568817
   ],
   [
    "news",
-   "michaelburrywarnsonoracleovero"
+   "chipsmugglingscandalsingaporec"
   ],
   [
    "news",
    "warninglightonaiinvestmentdebt"
+  ],
+  [
+   "news",
+   "singaporechargesmegaspeedovera"
+  ],
+  [
+   "news",
+   "nvidiasshareofhbmdemandsettofa"
+  ],
+  [
+   "newspush",
+   "2026-12-29",
+   1798499459.7284467
+  ],
+  [
+   "news",
+   "chipexportcurbsandgeopolitical"
+  ],
+  [
+   "news",
+   "steveeismanwarnsthatinvestorsc"
+  ],
+  [
+   "news",
+   "mizuhonamesbloomenergybeitstop"
   ]
  ],
  "night": [],
- "avg_fh": -1.1,
- "avg_fp": 2.1
+ "avg_fh": -1.0,
+ "avg_fp": 2.2
 }
