@@ -1,0 +1,212 @@
+{
+ "at": "2026-12-29T16:23+09:00",
+ "date": "2026-12-29",
+ "alerts": [
+  {
+   "d": "2026-12-29",
+   "t": "08:10",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/28 15:40 OpenAI’s $1 Trillion IPO Faces Test as Slowing Revenue Forces Accelerated Commercialization - TradingKey\n・12/28 15:47 Company founded by Nvidia CEO’s mistress charged in Singapore for chip-smuggling - News24\n・12/28 15:47 SK Hynix Stock Falls as U.S. Bill Targets China’s Access to AI Chi",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "08:10",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Oracle (NYSE:ORCL) Stock Falls 1.8% - What's Next? - MarketBeat（8分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "08:51",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Nebius NBIS and CoreWeave CRWV Stock Retreat after OpenAI Miss and China Chip Curbs Add to AI Sector Pressure - FXLeaders（3分前）\n・Goldman sees no US recession if AI spending slumps, but stocks are the weak link - investingLive（18分前）\n・Kyobo cuts Samsung profit forecast but maintains stock target - Cho",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "09:23",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Nvidia's share of HBM demand set to fall below 50% in 2027 - digitimes（6分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "10:20",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Trump Declines Veto on Chip Export Controls; Law Takes Effect Jan. 1 - Seoul Economic Daily（17分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  }
+ ],
+ "stocks": [],
+ "keys": [
+  [
+   "news",
+   "nebiusnbisandcoreweavecrwvstoc"
+  ],
+  [
+   "news",
+   "amdsharesfallasuschipexportlaw"
+  ],
+  [
+   "news",
+   "usmarketstodayhownvidiabroadco"
+  ],
+  [
+   "news",
+   "singaporechargesmegaspeedincas"
+  ],
+  [
+   "news",
+   "openairevenuegrowthslowsasq4re"
+  ],
+  [
+   "news",
+   "chipmostechnologiesstocknotbuy"
+  ],
+  [
+   "newspush",
+   "2026-12-29",
+   1798503807.6897492
+  ],
+  [
+   "news",
+   "coreweavessharpvaluationdroppu"
+  ],
+  [
+   "news",
+   "2026topgrossingmobilegamesinga"
+  ],
+  [
+   "news",
+   "goldmanseesnousrecessionifaisp"
+  ],
+  [
+   "news",
+   "michaelburrywarnsonoracleovero"
+  ],
+  [
+   "news",
+   "kyobocutssamsungprofitforecast"
+  ],
+  [
+   "news",
+   "doeseverydollarofrevenuerequir"
+  ],
+  [
+   "news",
+   "investorsbraceforawild2027asus"
+  ],
+  [
+   "news",
+   "michaelburrycalls2027theaicape"
+  ],
+  [
+   "news",
+   "thebigshortinvestorsteveeisman"
+  ],
+  [
+   "news",
+   "trumpdeclinesvetoonchipexportc"
+  ],
+  [
+   "news",
+   "megaspeedserverchargestarget57"
+  ],
+  [
+   "newspush",
+   "2026-12-29",
+   1798501907.7949698
+  ],
+  [
+   "news",
+   "stocksedgelowerafterusairstrik"
+  ],
+  [
+   "news",
+   "bigshortmichaelburrywarnsa2027"
+  ],
+  [
+   "news",
+   "softbankgrouptse9984trades34be"
+  ],
+  [
+   "news",
+   "oraclenyseorclstockfalls18what"
+  ],
+  [
+   "news",
+   "micronsharesfallaspentagonmove"
+  ],
+  [
+   "news",
+   "fcawarningneversharebanklogins"
+  ],
+  [
+   "news",
+   "singaporechargesmegaspeedforsm"
+  ],
+  [
+   "newspush",
+   "2026-12-29",
+   1798507236.5568817
+  ],
+  [
+   "news",
+   "chipsmugglingscandalsingaporec"
+  ],
+  [
+   "news",
+   "ビッグショートで知られる投資家はai関連の設備投資が1年以内"
+  ],
+  [
+   "news",
+   "warninglightonaiinvestmentdebt"
+  ],
+  [
+   "news",
+   "singaporechargesmegaspeedovera"
+  ],
+  [
+   "news",
+   "oraclefacespotential41000jobcu"
+  ],
+  [
+   "news",
+   "nvidiasshareofhbmdemandsettofa"
+  ],
+  [
+   "newspush",
+   "2026-12-29",
+   1798499459.7284467
+  ],
+  [
+   "news",
+   "chipexportcurbsandgeopolitical"
+  ],
+  [
+   "news",
+   "steveeismanwarnsthatinvestorsc"
+  ],
+  [
+   "news",
+   "mizuhonamesbloomenergybeitstop"
+  ]
+ ],
+ "night": [
+  [
+   "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia's AI bubble - San Mateo Daily Journal",
+   "https://news.google.com/rss/articles/CBMihgJBVV95cUxNb0Zha1NzZE5ReVRkcm81N2Z0ZFVYcXlLUmVpTVpzYnlYaW81TEtPc2FBTHR6QzZ3ZUhjaUpiUFpkbTVGdTR0QVpETUJCTjFlNGhzZC1CQmMwUWZRMlJXVW1JUHhhUF9MaUxWMHBTNldhVjJfdDhST2lDRGZZR0E5a09uZXJyX2NmbDM0RTRYMDJDR1ZJMFliQS1scnVyT3RlWnA5REU0dU5BMTY2WXRLUk90SExtVFhWaUtvMGw4UzgtV3pyYUxLTTVFWWRFMVJMT3IyaHl5YUw4NWRnMzdkQVJEZXhXRTdPbVFtQzN2OVBTWGlOa0x4UGFKZDJ4NHIyUTk4ZTlR?oc=5",
+   6,
+   "12/29 15:36"
+  ],
+  [
+   "「ビッグ・ショート」で知られる投資家は、AI関連の設備投資が1年以内にピークを迎えると予測する一方、現時点ではエヌビディア（NVDA.US）の空売りは行わない方針を示した。バブルは既に崩壊しているものの、空売りのタイミングはまだ到来していないとの見方だ。 - Moomoo",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMFEybV9kWjNjMHYtZVhPUmpidmEtZlF1YzJSbjNpV2NuX3F6dV9tSFFwelc4SWdUZmV6TkotTGtoLWJ0bndSLTFqZGVwdUpDM0lFSkdCUzRvSWkwM2xpUDdXcUVUZGZ6LXlmbkx2am1xNHN6VkFScGVJVDN1SVVZdnEtYTNUVGRocElzSFFTM2F2UC1sUlBTdFp2UWV5bFRvNTUtNTQzNWdlVkw4bnc?oc=5",
+   15,
+   "12/29 16:11"
+  ]
+ ],
+ "avg_fh": null,
+ "avg_fp": null
+}
