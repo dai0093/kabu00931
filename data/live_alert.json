@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T07:16+09:00",
+ "at": "2026-12-30T07:19+09:00",
  "date": "2026-12-30",
  "alerts": [],
  "stocks": [],
@@ -15,6 +15,10 @@
   [
    "news",
    "micronfalls5onsoftermemorypric"
+  ],
+  [
+   "news",
+   "chipstocksfallover1asexportcur"
   ],
   [
    "news",
@@ -74,12 +78,6 @@
   ]
  ],
  "night": [
-  [
-   "Semis Should Drive “50% of the Earnings Growth” for the S&P 500 in 2027. One Nvidia Miss Moves the Index - TIKR.com",
-   "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQLWJNZ0FPMXFzMXQ3YjhCX3FjcEhNRlk5V0w5OVllcWZyNktmRXVXcHpNTk1QZzlXbDFzR3Rqdm5QcUVTNy0tZU1RZFNCMFAxdUcyUTVvcTIyRUFYTU4tNjllQWlqZUQyelNFVTFGVW5sQVV1UE1KcTNkRGFlMGVOOVo0WTNjM1hjR0VZcmFpaEJRM0JKTHRMWkxGUmc4ZTdvMlFreHBtSHVlT3o5R3k1QWtfeTRubnV1aFBQcjNrU3dXNzMwMmlUSVE1YXRtZVIyd01UUllSOFZ6eFF6TV9VTV9mVVoydVdSVVBPMlB0R3NwWmpiWUlFdUZB?oc=5",
-   3,
-   "12/29 19:30"
-  ],
   [
    "U.S. stocks face tests in 2027 as AI spending growth slows - Traders Union",
    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdFRBOHpyUzBBaHc4bUJiX2dVcHc0MzR2MTBhcmZFTERaYjJYV1I2R0JwdjE4S3BPcFdxd0k0bl9UVnpZUVJBNmNudk90Z2VONl9rM3d3UThzdThZamgxR3pmMS0wZkw0clNiOHB5U2pTbm43Vl9YTEdhR1Bwc1VkTWlRVUhaSHBqS2JhQg?oc=5",
@@ -193,6 +191,12 @@
    "https://news.google.com/rss/articles/CBMipAJBVV95cUxNM0plMEhnSG1DblV6SGdUTUR1c2NiYjFmUTBvTVZ6eXM3YjlsTDM0NFFja25Gd0U2Z3hES3dPZGg0ZzZPcC12NmFnanQ4SDNFMzRzSDlKeUtPMU54TEJDMjZjRldzUVZsbFVrakZYQ0pUVlZoUGF1ZkNoNHJJVnlmcW4tbXFzeTBhZHlUNDl6S01BZllsYkZhZVpIWnpnMEhRM2E0LXVQTzA5eFc0bHFpVWlJWUdhelBxc0JTTFNWWXZpTG9maWx2dGRjbXI5RFlndEZkdWNFdm5paGs2bDRHajNoYUM2UmlTMFNoVXVqWjJucDZHY2M1bDNYSjJZajhKVDlXaDE1YTcwNE5meVYzMXhYMHNHX3ZuZWNqVXpkalZiZnQw?oc=5",
    4,
    "12/30 07:04"
+  ],
+  [
+   "Chip Stocks Fall Over 1% as Export Curbs, Yields Weigh - JournalArta",
+   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSHFyNF9zSnU3T3RqdUp5ekZzcEFCX1BvcGxzdnhodGhVMlREQS1LYnRWTHRSNXhkc0cyWUdENF9td3psTGx4cVlLRFdCUk5DWWpjYUhaWXRaRjFBckprcWNDRExLYV9iM1BYRWt6NFpKaTlQQXZDbkpEQk9JYjdoZHNfS1gzYTVBZ1dUZjZPSHM0aE05S3RFTEU3WUVMcDZXbU4zcHhMaUh5SWZIY3pGWlF2bjBQcHc?oc=5",
+   4,
+   "12/30 07:19"
   ]
  ],
  "avg_fh": null,
