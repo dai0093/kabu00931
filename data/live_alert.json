@@ -1,0 +1,157 @@
+{
+ "at": "2026-12-29T10:17+09:00",
+ "date": "2026-12-29",
+ "alerts": [
+  {
+   "d": "2026-12-29",
+   "t": "08:10",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/28 15:40 OpenAI’s $1 Trillion IPO Faces Test as Slowing Revenue Forces Accelerated Commercialization - TradingKey\n・12/28 15:47 Company founded by Nvidia CEO’s mistress charged in Singapore for chip-smuggling - News24\n・12/28 15:47 SK Hynix Stock Falls as U.S. Bill Targets China’s Access to AI Chi",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "08:10",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Oracle (NYSE:ORCL) Stock Falls 1.8% - What's Next? - MarketBeat（8分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "08:51",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Nebius NBIS and CoreWeave CRWV Stock Retreat after OpenAI Miss and China Chip Curbs Add to AI Sector Pressure - FXLeaders（3分前）\n・Goldman sees no US recession if AI spending slumps, but stocks are the weak link - investingLive（18分前）\n・Kyobo cuts Samsung profit forecast but maintains stock target - Cho",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "09:23",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Nvidia's share of HBM demand set to fall below 50% in 2027 - digitimes（6分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  }
+ ],
+ "stocks": [
+  {
+   "n": "アドバンテスト",
+   "px": 26950.0,
+   "fh": -1.8,
+   "fp": 2.1,
+   "hi_t": "09:15"
+  },
+  {
+   "n": "キオクシア",
+   "px": 8588.0,
+   "fh": -2.7,
+   "fp": 1.1,
+   "hi_t": "09:20"
+  },
+  {
+   "n": "イビデン",
+   "px": 5465.0,
+   "fh": -2.1,
+   "fp": 0.2,
+   "hi_t": "09:20"
+  },
+  {
+   "n": "フジクラ",
+   "px": 2439.0,
+   "fh": -0.9,
+   "fp": 1.9,
+   "hi_t": "09:15"
+  },
+  {
+   "n": "東京エレクトロン",
+   "px": 8175.0,
+   "fh": -1.6,
+   "fp": 2.0,
+   "hi_t": "09:15"
+  },
+  {
+   "n": "ソフトバンクG",
+   "px": 4284.0,
+   "fh": -1.7,
+   "fp": -1.1,
+   "hi_t": "09:30"
+  },
+  {
+   "n": "半導体ETF",
+   "px": 3088.0,
+   "fh": -1.2,
+   "fp": 1.8,
+   "hi_t": "09:15"
+  }
+ ],
+ "keys": [
+  [
+   "news",
+   "softbankgrouptse9984trades34be"
+  ],
+  [
+   "news",
+   "amdsharesfallasuschipexportlaw"
+  ],
+  [
+   "news",
+   "chipexportcurbsandgeopolitical"
+  ],
+  [
+   "newspush",
+   "2026-12-29",
+   1798499459.7284467
+  ],
+  [
+   "news",
+   "micronsharesfallaspentagonmove"
+  ],
+  [
+   "news",
+   "oraclenyseorclstockfalls18what"
+  ],
+  [
+   "news",
+   "goldmanseesnousrecessionifaisp"
+  ],
+  [
+   "news",
+   "kyobocutssamsungprofitforecast"
+  ],
+  [
+   "newspush",
+   "2026-12-29",
+   1798503807.6897492
+  ],
+  [
+   "news",
+   "nebiusnbisandcoreweavecrwvstoc"
+  ],
+  [
+   "news",
+   "nvidiasshareofhbmdemandsettofa"
+  ],
+  [
+   "newspush",
+   "2026-12-29",
+   1798501907.7949698
+  ],
+  [
+   "news",
+   "steveeismanwarnsthatinvestorsc"
+  ],
+  [
+   "news",
+   "thebigshortinvestorsteveeisman"
+  ],
+  [
+   "news",
+   "michaelburrywarnsonoracleovero"
+  ],
+  [
+   "news",
+   "warninglightonaiinvestmentdebt"
+  ]
+ ],
+ "night": [],
+ "avg_fh": -1.7,
+ "avg_fp": 1.1
+}
