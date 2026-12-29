@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T06:02+09:00",
+ "at": "2026-12-30T06:05+09:00",
  "date": "2026-12-30",
  "alerts": [],
  "stocks": [],
@@ -15,6 +15,10 @@
   [
    "news",
    "trendforceseesmemorypricegains"
+  ],
+  [
+   "news",
+   "anthropicsharesfall22asoptions"
   ],
   [
    "news",
@@ -34,12 +38,6 @@
   ]
  ],
  "night": [
-  [
-   "US markets wrap: Stocks fall after Cuba strike and China chip curb - Business Post",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSHprVF9hZGQteWQ5UUNTODdtVmZQRE52LS1QdXFCRzdlelljQlNYNUM0dGpINmpOYVJ5YVJwa3ltS21RSEtOamcwcHFCeWtGYVgxZTB0NG5ud29JX1BxaWZQYVB4ai1UT2pULVVJMnpfRHBwTFNPZE90VXNJT0RmTDlvdWs4M3lVS2dRRnQxVk1ST2NuelA4RHlqZXU1cmd1RU1YTnZ0SzZ0MDBE?oc=5",
-   3,
-   "12/29 17:07"
-  ],
   [
    "NVIDIA (NVDA) Stock Price Prediction: Shares hold $142.74 as Tigress cuts its target to $360, with traders leaning long - Blockchain News",
    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVE4ekpBR1U3cXllOXNPVXQxdmJWTGZlblVNLVBNZDVZb0lnSU1kcm9Dei0taklVS2xlSUpjN3RwdzdCYWhTRWtwR1otY1ZFRHBDbFc1SG5fTWhibDZraktVdGpESUp6RUJDQnlxQTRhRmRzUV9RUzV1ZDBRZko0SVkyWnpaTmluZzB0bkhBOXFuZzNpOFlvOWxhN3ZQQzBrUXc?oc=5",
@@ -153,6 +151,12 @@
    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS2NzVzFTelFKMllBcU9qUlV5b2VzVjRiam9oeDRKOGM1Ykk4VmlkbXVWYnVoZ3BWYTFSUTBUQUlJOHZkZ3VLMnJQMkNxYXR2X0xEY0lJQU1qd1BYVy05Tl9jY0pVY3FnVFBiZFdIQkVXWjR3TkJpMTVrQ2dLdFhXbVhKMm81QQ?oc=5",
    2,
    "12/30 05:52"
+  ],
+  [
+   "Anthropic shares fall 2.2% as options traders lean bearish - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0MURNTjZnbHZ0aFBtNWVmOGRwOGlFLWZONGhLNU1UM0NnSGZuWk5URnAzSmYtQ3NMbTVDV0FWTlI2WElIaHVOdUVfUmhzYkRvTmtQUmw2Y1dtM0hxOWhSdzVLWlRtTWJ1ZjJpVTRXWXhWQkxDRGpNc1k0cE9ydw?oc=5",
+   7,
+   "12/30 06:05"
   ]
  ],
  "avg_fh": null,
