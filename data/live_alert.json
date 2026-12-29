@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T06:33+09:00",
+ "at": "2026-12-30T06:36+09:00",
  "date": "2026-12-30",
  "alerts": [],
  "stocks": [],
@@ -11,6 +11,10 @@
   [
    "news",
    "nvidiasratingcutlandsasjefferi"
+  ],
+  [
+   "news",
+   "micronfalls5onsoftermemorypric"
   ],
   [
    "news",
@@ -54,12 +58,6 @@
   ]
  ],
  "night": [
-  [
-   "SanDisk Shares Tumble 11% in a Week Even as AI Memory Demand Surges - finance.biggo.com",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EWXd3TXVGU0hlQ1hVY08yekRncTZTNXVnWlYzQ0FEMFZ5VTJGRlkydW9IcVhsVExBZVFUWWZXSjNDZHVfRUVqSHZmeHRZaTdGSHlpLUYyWXNQVHVUOW5ITkRObXQ2TVlvbm4zUElPeDlBR2xFU2c?oc=5",
-   7,
-   "12/29 17:32"
-  ],
   [
    "【2027年の株式相場】AI・半導体への一極集中が終わり、次の注目は…？新NISAで問われる「暴落時の心構え」 - JBpress",
    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoVTY1ajg5QzVjZW1Td290Wlh2U0QwbzI2b0I3QXpLSFZXeHJlSTJDd0UwczRrWFRzcFhUY3M3eUFIenJRWW5NVWktQmVibW1iWlhBMlJB?oc=5",
@@ -173,6 +171,12 @@
    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbXBWM1ZTVnFUMVpzaWwzaTZWY3M4bzhleUw0dFFNeXBReTQwdWxVQmd6U3JCeTZ6TUN4ZXZwMTlOWU91SzFxeGdvVkE4Q1VFNlh6SEQ5MWwxR21ZT3VZSlNvRzN0U1FwcmFNR2doRGFYUVdVSnZmWWsxdTJhblFIWE9HeURBOUEyTms3UE9lOA?oc=5",
    7,
    "12/30 06:20"
+  ],
+  [
+   "Micron Falls 5% on Softer Memory Price Outlook as Pentagon Delists China Rival - TIKR.com",
+   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZWt5NzRqZjg1YjlSbnAwRDlVMkxoWUhLczJpQUFFUVgwYnhqQWRuX2JKUlhIWnVodFBGRHUtLVhHNnQzX3labjNEWTV1UzhndXRZWktIa1ZYX241UEczeHVkdWdSQ3pYSEVidGU4a0p1QXdlTkJ6M2FuZkhtYnZxazF4WkpULUdvLXV6bTFmaWNOc0ZmQzVtOElESlBjM3hpRmdoeVNiYzRQcHdHZnFfQjdPNjhHOG5MYXpHdjFqZzlWVnBqTHNvTjl1VGx0ZkwxVlJtYXVDLUd1NzBB?oc=5",
+   3,
+   "12/30 06:36"
   ]
  ],
  "avg_fh": null,
