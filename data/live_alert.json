@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T05:49+09:00",
+ "at": "2026-12-30T05:52+09:00",
  "date": "2026-12-30",
  "alerts": [],
  "stocks": [],
@@ -27,15 +27,13 @@
   [
    "news",
    "26billionaistockwithnvidiaties"
+  ],
+  [
+   "news",
+   "michaelburrysaysaiinfrastructu"
   ]
  ],
  "night": [
-  [
-   "As NVIDIA pulls back 40%, Jensen Huang has donated shares three times this year! Despite the shadow of congressional investigations, Wall Street still bets on a big rally in 2027. - 富途牛牛",
-   "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1JfRjFnY3QyaXJLOElDV1BIV3pLZ09VZk9IRXFfNXdUOFcxS1MxWnlldkc2bG92ZXlWQWxIbXhPZW1OUG0yN0xkZkRtNFp5VGpRYWpNdkY2ZzY4emhjVF8yTHhGMjBkN0tNMkpVcWpCMEUybWtBQ1cxODVwcWxnTlhyUk1ZS0VtZXd2UkNiNjdWcHBENDJHMi1LSV8tMUE?oc=5",
-   2,
-   "12/29 16:51"
-  ],
   [
    "US markets wrap: Stocks fall after Cuba strike and China chip curb - Business Post",
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSHprVF9hZGQteWQ5UUNTODdtVmZQRE52LS1QdXFCRzdlelljQlNYNUM0dGpINmpOYVJ5YVJwa3ltS21RSEtOamcwcHFCeWtGYVgxZTB0NG5ud29JX1BxaWZQYVB4ai1UT2pULVVJMnpfRHBwTFNPZE90VXNJT0RmTDlvdWs4M3lVS2dRRnQxVk1ST2NuelA4RHlqZXU1cmd1RU1YTnZ0SzZ0MDBE?oc=5",
@@ -149,6 +147,12 @@
    "https://news.google.com/rss/articles/CBMitwJBVV95cUxONTg2OHBmVGhiMGRxM2NkNUFmUWs5ZkZ1aTBkMmI5bTVPLVFCRkFxMTVWU2JXY01ybF8tNFlHSzhUblBGWGhLUHRraXhKTERiOThCQUUtUm1NeXN1SWt1Umx0TjZRUWE5eUFhajRqTGFjWGF0bERvNXg0V3RjRlVVQVdfemhlZ2dJdU1UY3NGMEF1VVpjLTh5V3BPeDRVdldPdkZnOEoyS1g5Vk5Ob3BtNlMtLTB2MG5NM1U0MVpaY1dZSGp4MmRCajdaXzJNLUtPeC1GV2RCSVVwMjBXNk5rcWt3WTA1X3I3Y3RfN212c2JDbVpmenNWSVQ2Q29pY0FUQ2QxNGh5aXJTLW5LSVN1N1JmbE5pMGFrdEdhUGhrUFZLY0djNnJCUVFPRExXUk54TmYzY0Q1VQ?oc=5",
    2,
    "12/30 05:46"
+  ],
+  [
+   "Michael Burry says AI infrastructure spending may peak within a year, renews Palantir short - Crypto Briefing",
+   "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS2NzVzFTelFKMllBcU9qUlV5b2VzVjRiam9oeDRKOGM1Ykk4VmlkbXVWYnVoZ3BWYTFSUTBUQUlJOHZkZ3VLMnJQMkNxYXR2X0xEY0lJQU1qd1BYVy05Tl9jY0pVY3FnVFBiZFdIQkVXWjR3TkJpMTVrQ2dLdFhXbVhKMm81QQ?oc=5",
+   2,
+   "12/30 05:52"
   ]
  ],
  "avg_fh": null,
