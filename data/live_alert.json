@@ -1,9 +1,13 @@
 {
- "at": "2026-12-30T05:37+09:00",
+ "at": "2026-12-30T05:40+09:00",
  "date": "2026-12-30",
  "alerts": [],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "nvidiasharesaredown41fromtheir"
+  ],
   [
    "news",
    "sonosmemorypriceshockcontinues"
@@ -131,6 +135,12 @@
    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV1BjQWs4aWI3STBocEdYc2xaSVJfWi1ITnJ1dUFCaUlwRFktQU1XLW5hRkR0bEpvRVJ5YmdJaVoxa1RNMlV5a1lFenlPcDVCSXhha1lGMll6SlBVTk9JMUlGUHk4SWdPZThBcmE4THZKOU1xa2duMXQtVTdzQWk4ZmNjbE5aNmxRc1JHcy1XSFlQcWQ2ZFJZSDdiZG1MS1BSUmhYQWk5UXNZM1NwNXFyMUpCdm5NZ29jYVE?oc=5",
    18,
    "12/30 05:37"
+  ],
+  [
+   "Nvidia shares are down 41% from their peak as r... - Pluang",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa2l5VzRnQWNLZkxZSHhSWFA1N2hMOUR2X2U5ZnFaQzNoNWlZa3E4MldmaFpRYTRnNUtaOUVPUHBfamhqQ05pS28zNU8xOXV6ejdBVm84eUJDSDZXdC1wYVh4dXBaNXhTRDY5d3ZmQ3g4bGRzMGE1WEJVak9jbXN3MlhUQXpDQkZKZV9MMmVROA?oc=5",
+   1,
+   "12/30 05:40"
   ]
  ],
  "avg_fh": null,
