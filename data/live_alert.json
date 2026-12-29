@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T07:35+09:00",
+ "at": "2026-12-30T07:38+09:00",
  "date": "2026-12-30",
  "alerts": [],
  "stocks": [],
@@ -46,6 +46,10 @@
   ],
   [
    "news",
+   "nvidianasdaqnvdastockfalls12ti"
+  ],
+  [
+   "news",
    "bofasees27upsidefornvidiadespi"
   ],
   [
@@ -78,12 +82,6 @@
   ]
  ],
  "night": [
-  [
-   "U.S. stocks face tests in 2027 as AI spending growth slows - Traders Union",
-   "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdFRBOHpyUzBBaHc4bUJiX2dVcHc0MzR2MTBhcmZFTERaYjJYV1I2R0JwdjE4S3BPcFdxd0k0bl9UVnpZUVJBNmNudk90Z2VONl9rM3d3UThzdThZamgxR3pmMS0wZkw0clNiOHB5U2pTbm43Vl9YTEdhR1Bwc1VkTWlRVUhaSHBqS2JhQg?oc=5",
-   3,
-   "12/29 19:30"
-  ],
   [
    "US markets today: Meta shares fall continues in pre-market session; Facebook parent doubles AI investment opting layoffs - Livemint",
    "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN29qdzdXUU1QR0ptVnJGcER3cVJQb1N5ZjVZbUJMckx2R2V6RHQtVER3aDRiVktMVXBzM3VaWktVQk9GQXpyUDlsVzRBcURzNWRVUG1hTEV0YkI5VFhUSnFCNkFJUV82ZUQxR2FsWkRKNGxSRlBScGlwUTRXQy1wUmtvU0hKckRZUHhTVF9CZTJ3MUh5QTZuamxka2hpNzJER3ZHd0V2RmtGcWxaSGhUNGFFOEd0UkM5UkN1SkcxMVkta1ptQ0lHM1VnRUwtNXZZbE81aEVfT01qQmduTzI2UnBHV2RaOW1mLXFOWDZXT0w4c3ZsYXAtNE5XclBua1HSAYQCQVVfeXFMTkFwWEJUSmw2dGhuaWY5Q0M3S05zZFlSQnJGSXA3SWtWRjd6ZEY3SkctRE4ta0FXSTlMbVVHaHdVVmx6eU1kSDJ5Z2JldjJqcW0zQkduc3E2dnF2RnpmemIyT1k5bmRHRmNEbFFyM2NZV183Z0hvX09hczhGbERYUTRBWE81NFhaUy1XY3dkd0xKdDdCejNvTU9iZHNWYjI3VDNlYm9IOU9MQmRIeU4yRTQ3ZTUyel9NbThpem84ejVYX0Z5Z2VzVmNIMFhaOGNoN0FqMDlZcktCdlFuLWtJZEdpcUJkM05yalV6MmVZRUFiTmJwdGRqZ2RhWVN0eGlYS2xfMWw?oc=5",
@@ -197,6 +195,12 @@
    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSHFyNF9zSnU3T3RqdUp5ekZzcEFCX1BvcGxzdnhodGhVMlREQS1LYnRWTHRSNXhkc0cyWUdENF9td3psTGx4cVlLRFdCUk5DWWpjYUhaWXRaRjFBckprcWNDRExLYV9iM1BYRWt6NFpKaTlQQXZDbkpEQk9JYjdoZHNfS1gzYTVBZ1dUZjZPSHM0aE05S3RFTEU3WUVMcDZXbU4zcHhMaUh5SWZIY3pGWlF2bjBQcHc?oc=5",
    4,
    "12/30 07:19"
+  ],
+  [
+   "NVIDIA (NASDAQ:NVDA) Stock Falls 1.2% - Time to Sell? - MarketBeat",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVHplaXpveXplaEY0ZmhMdDhWN0czZmg1cEFXQWdHSlRvdEpuMjEzMEY1aWE3SEdIamxNa0trMVZBdkpPd2M0cVNVdGpwY1haMWlIVkg5cUVKQ19MNDZ5bEFyMDVoNDdyV3dRZktrTkt5SURuUHZ4WXVyekdyUllSXzhLNmZsUW81TE9VNGhWNVUyV2h3ajMtcXlsNzVHZlBrMnUxZlI4RjZQQQ?oc=5",
+   2,
+   "12/30 07:38"
   ]
  ],
  "avg_fh": null,
