@@ -1,9 +1,13 @@
 {
- "at": "2026-12-31T06:16+09:00",
+ "at": "2026-12-31T06:19+09:00",
  "date": "2026-12-31",
  "alerts": [],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "isnappedupsamsungelectronicsan"
+  ],
   [
    "news",
    "nvidiaemployeeaccusedin25billi"
@@ -125,6 +129,12 @@
    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMVNReFV3bDFlcTdYNjkyUDZOZXIyQ1JhbmhTUTV1QmM2b3ZYem9PWWlnOVgtckZYaVVTQXNOWTdZSElrTE5sVXVBSHFEc3Rhcl9XMEJsbEdNakt5NE1uZWhSSmV6QXp6TGVrRy14ZUhsRlFocldWeEJRWm9FZ1ljVm5IR3dkNlY5RGo3bkYwRGdjcUFzMmx5TXNCeXprR205b1VWemZEeVE0SmZuLVR5Nm91WHZJNmhWSVlQYmxESFpLaXF0amtmSENZdTFVQkJGcGsxOVBoSkZVZ29Qb0ZkTFlqYkZZNWNDa3J4T1FtNks?oc=5",
    4,
    "12/31 06:07"
+  ],
+  [
+   "“I Snapped Up Samsung Electronics and SK Hynix—What Should I Do?”; NAND Prices Forecast to Fall in Q1 Next Year - 매일경제",
+   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JaEFLOWFGUnF6ZFUtYmFfckxYYWVoQU0tTElOcnh0eVBGZWkwTFIybUd1UDB1VHd3UHNVNURiVjFDd21rVlRaRVF0dVBnT3hKLWU4?oc=5",
+   12,
+   "12/31 06:19"
   ]
  ],
  "avg_fh": null,
