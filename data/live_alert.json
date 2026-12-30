@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T06:38+09:00",
+ "at": "2026-12-31T06:41+09:00",
  "date": "2026-12-31",
  "alerts": [],
  "stocks": [],
@@ -23,6 +23,10 @@
   [
    "news",
    "spacexskidsafterreportthatstaf"
+  ],
+  [
+   "news",
+   "elonmusksnvidiapostmissesabig2"
   ],
   [
    "news",
@@ -145,6 +149,12 @@
    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuM3QzNHk1ZzZtYTFqdzM4YzFITERDT2dZRl94TjNIclNWOEdzdUN2bXIzMTAtN3lIaFljM0I2a0FUdUthX0JNVmtHcnp0N0Z2YkhpN2RPZG5IYnF3MHhiVUpaZlB3Nlk2dTh6QzFfZG5Salh2VkJsYkVMa3BnY1U?oc=5",
    8,
    "12/31 06:35"
+  ],
+  [
+   "Elon Musk’s Nvidia post misses a big 2027 stock warning - TheStreet",
+   "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNldDRXIwQmhmSEdCaUNKRlJnSHlCSGJtaXByUTBFWG1XUU1acUExbFRpTjB6Y21tZnlNelhwOExNTlh1eGQzM0k3TnhkZkhpOTFsSDA1RWlXMGMzZDNKT0loazgwSm42VWRrTngtSjZ4cWpRa0pwRDNiMVN0QkQ1eFVlS1JkWFVTSFktSDJmTlZ1MUJN?oc=5",
+   4,
+   "12/31 06:41"
   ]
  ],
  "avg_fh": null,
