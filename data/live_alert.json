@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T06:04+09:00",
+ "at": "2026-12-31T06:07+09:00",
  "date": "2026-12-31",
  "alerts": [],
  "stocks": [],
@@ -19,6 +19,10 @@
   [
    "news",
    "smugglerspaidoffnvidiainspecto"
+  ],
+  [
+   "news",
+   "nvidiakeepsbuyratingattigressa"
   ],
   [
    "news",
@@ -115,6 +119,12 @@
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzZ4MWVHbDZPUTdqRUxWVVR4Q2xPWFFUUmZPRnJoRWJfQVU3bjQ2RDVmcXNtem93SFdMZ1I1eUM3emQ3Z2w4RnZOaHc0TGxGZEg3aUZhSnBSVHEtbUtxOUREZ1lTWGVYSGQxRGkwUk14UldFcU1McTRDT2hMSlY5RW9WTU9qZHRN?oc=5",
    26,
    "12/31 06:00"
+  ],
+  [
+   "Nvidia Keeps Buy Rating at Tigress as Export Scrutiny and Rating Cut Weigh on the Stock - AD HOC NEWS",
+   "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMVNReFV3bDFlcTdYNjkyUDZOZXIyQ1JhbmhTUTV1QmM2b3ZYem9PWWlnOVgtckZYaVVTQXNOWTdZSElrTE5sVXVBSHFEc3Rhcl9XMEJsbEdNakt5NE1uZWhSSmV6QXp6TGVrRy14ZUhsRlFocldWeEJRWm9FZ1ljVm5IR3dkNlY5RGo3bkYwRGdjcUFzMmx5TXNCeXprR205b1VWemZEeVE0SmZuLVR5Nm91WHZJNmhWSVlQYmxESFpLaXF0amtmSENZdTFVQkJGcGsxOVBoSkZVZ29Qb0ZkTFlqYkZZNWNDa3J4T1FtNks?oc=5",
+   4,
+   "12/31 06:07"
   ]
  ],
  "avg_fh": null,
