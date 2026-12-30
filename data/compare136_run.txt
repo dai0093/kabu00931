@@ -1,0 +1,61 @@
+期間 2015-01-27 00:00:00 2026-12-22 00:00:00 行 18047
+
+## アドバンテスト 合格
+ 全体 {'n': 2172, 'big': 97, 'base': np.float64(4.5), 'auc': 0.77, 'alerts': 103, 'hits': 29, 'miss': 68, 'prec': np.float64(28.2), 'pmean': np.float64(27.1)}
+ 前半 {'n': 1086, 'big': 31, 'base': np.float64(2.9), 'auc': 0.69, 'alerts': 11, 'hits': 2, 'miss': 29, 'prec': np.float64(18.2), 'pmean': np.float64(24.7)}
+ 後半 {'n': 1086, 'big': 66, 'base': np.float64(6.1), 'auc': 0.79, 'alerts': 92, 'hits': 27, 'miss': 39, 'prec': np.float64(29.3), 'pmean': np.float64(27.4)}
+ 2026/7/2〜 {'n': 116, 'big': 16, 'base': np.float64(13.8), 'auc': 0.69, 'alerts': 43, 'hits': 11, 'miss': 5, 'prec': np.float64(25.6), 'pmean': np.float64(28.6)}
+
+## キオクシア 合格
+ 全体 {'n': 467, 'big': 66, 'base': np.float64(14.1), 'auc': 0.72, 'alerts': 140, 'hits': 39, 'miss': 27, 'prec': np.float64(27.9), 'pmean': np.float64(29.5)}
+ 前半 {'n': 233, 'big': 24, 'base': np.float64(10.3), 'auc': 0.69, 'alerts': 44, 'hits': 9, 'miss': 15, 'prec': np.float64(20.5), 'pmean': np.float64(26.9)}
+ 後半 {'n': 234, 'big': 42, 'base': np.float64(17.9), 'auc': 0.69, 'alerts': 96, 'hits': 30, 'miss': 12, 'prec': np.float64(31.2), 'pmean': np.float64(30.7)}
+ 2026/7/2〜 {'n': 116, 'big': 30, 'base': np.float64(25.9), 'auc': 0.66, 'alerts': 66, 'hits': 25, 'miss': 5, 'prec': np.float64(37.9), 'pmean': np.float64(31.1)}
+
+## イビデン 不合格
+ 全体 {'n': 2175, 'big': 102, 'base': np.float64(4.7), 'auc': 0.86, 'alerts': 131, 'hits': 44, 'miss': 58, 'prec': np.float64(33.6), 'pmean': np.float64(28.5)}
+ 前半 {'n': 1087, 'big': 24, 'base': np.float64(2.2), 'auc': 0.8, 'alerts': 10, 'hits': 1, 'miss': 23, 'prec': np.float64(10.0), 'pmean': np.float64(24.5)}
+ 後半 {'n': 1088, 'big': 78, 'base': np.float64(7.2), 'auc': 0.85, 'alerts': 121, 'hits': 43, 'miss': 35, 'prec': np.float64(35.5), 'pmean': np.float64(28.8)}
+ 2026/7/2〜 {'n': 116, 'big': 27, 'base': np.float64(23.3), 'auc': 0.61, 'alerts': 64, 'hits': 21, 'miss': 6, 'prec': np.float64(32.8), 'pmean': np.float64(29.8)}
+
+## 東京エレクトロン 合格
+ 全体 {'n': 2174, 'big': 70, 'base': np.float64(3.2), 'auc': 0.82, 'alerts': 69, 'hits': 20, 'miss': 50, 'prec': np.float64(29.0), 'pmean': np.float64(26.8)}
+ 前半 {'n': 1087, 'big': 21, 'base': np.float64(1.9), 'auc': 0.76, 'alerts': 8, 'hits': 2, 'miss': 19, 'prec': np.float64(25.0), 'pmean': np.float64(25.0)}
+ 後半 {'n': 1087, 'big': 49, 'base': np.float64(4.5), 'auc': 0.83, 'alerts': 61, 'hits': 18, 'miss': 31, 'prec': np.float64(29.5), 'pmean': np.float64(27.0)}
+ 2026/7/2〜 {'n': 116, 'big': 17, 'base': np.float64(14.7), 'auc': 0.72, 'alerts': 28, 'hits': 9, 'miss': 8, 'prec': np.float64(32.1), 'pmean': np.float64(28.5)}
+
+## ディスコ 不合格
+ 全体 {'n': 2173, 'big': 85, 'base': np.float64(3.9), 'auc': 0.78, 'alerts': 88, 'hits': 25, 'miss': 60, 'prec': np.float64(28.4), 'pmean': np.float64(26.6)}
+ 前半 {'n': 1086, 'big': 22, 'base': np.float64(2.0), 'auc': 0.64, 'alerts': 9, 'hits': 2, 'miss': 20, 'prec': np.float64(22.2), 'pmean': np.float64(24.7)}
+ 後半 {'n': 1087, 'big': 63, 'base': np.float64(5.8), 'auc': 0.81, 'alerts': 79, 'hits': 23, 'miss': 40, 'prec': np.float64(29.1), 'pmean': np.float64(26.9)}
+ 2026/7/2〜 {'n': 116, 'big': 20, 'base': np.float64(17.2), 'auc': 0.69, 'alerts': 33, 'hits': 9, 'miss': 11, 'prec': np.float64(27.3), 'pmean': np.float64(29.1)}
+
+## レーザーテック 不合格
+ 全体 {'n': 2172, 'big': 127, 'base': np.float64(5.8), 'auc': 0.69, 'alerts': 103, 'hits': 25, 'miss': 102, 'prec': np.float64(24.3), 'pmean': np.float64(27.3)}
+ 前半 {'n': 1086, 'big': 57, 'base': np.float64(5.2), 'auc': 0.62, 'alerts': 10, 'hits': 0, 'miss': 57, 'prec': np.float64(0.0), 'pmean': np.float64(24.7)}
+ 後半 {'n': 1086, 'big': 70, 'base': np.float64(6.4), 'auc': 0.74, 'alerts': 93, 'hits': 25, 'miss': 45, 'prec': np.float64(26.9), 'pmean': np.float64(27.6)}
+ 2026/7/2〜 {'n': 116, 'big': 18, 'base': np.float64(15.5), 'auc': 0.68, 'alerts': 43, 'hits': 12, 'miss': 6, 'prec': np.float64(27.9), 'pmean': np.float64(29.5)}
+
+## ソフトバンクG 合格
+ 全体 {'n': 2173, 'big': 108, 'base': np.float64(5.0), 'auc': 0.79, 'alerts': 115, 'hits': 36, 'miss': 72, 'prec': np.float64(31.3), 'pmean': np.float64(27.6)}
+ 前半 {'n': 1086, 'big': 34, 'base': np.float64(3.1), 'auc': 0.69, 'alerts': 17, 'hits': 4, 'miss': 30, 'prec': np.float64(23.5), 'pmean': np.float64(25.7)}
+ 後半 {'n': 1087, 'big': 74, 'base': np.float64(6.8), 'auc': 0.83, 'alerts': 98, 'hits': 32, 'miss': 42, 'prec': np.float64(32.7), 'pmean': np.float64(28.0)}
+ 2026/7/2〜 {'n': 116, 'big': 20, 'base': np.float64(17.2), 'auc': 0.61, 'alerts': 45, 'hits': 12, 'miss': 8, 'prec': np.float64(26.7), 'pmean': np.float64(28.5)}
+
+## 全銘柄 {'n': 13506, 'big': 655, 'base': np.float64(4.8), 'auc': 0.79, 'alerts': 749, 'hits': 218, 'miss': 437, 'prec': np.float64(29.1), 'pmean': np.float64(27.8)}
+ 前半 {'n': 6511, 'big': 189, 'base': np.float64(2.9), 'auc': 0.7, 'alerts': 65, 'hits': 11, 'miss': 178, 'prec': np.float64(16.9), 'pmean': np.float64(25.0)}
+ 後半 {'n': 6995, 'big': 466, 'base': np.float64(6.7), 'auc': 0.81, 'alerts': 684, 'hits': 207, 'miss': 259, 'prec': np.float64(30.3), 'pmean': np.float64(28.1)}
+帯ごと：出した確率の平均→実際
+  帯0: 0.9% → 1.2%（84/6885）前半1.3% 後半1.1%
+  帯1: 3.5% → 4.1%（188/4554）前半3.8% 後半4.4%
+  帯2: 8.2% → 11.1%（132/1191）前半7.6% 後半13.1%
+  帯3: 21.7% → 24.7%（125/506）前半17.2% 後半26.9%
+  帯4: 32.7% → 34.1%（126/370）前半26.5% 後半35.2%
+最後の日           c       sox       vol     score  b    k     n         p       ret
+18040  6146 -0.006748  0.044411  0.061422  2  133  1208  0.110099 -0.026896
+18041  6857 -0.006748  0.058816  0.104759  3  127   523  0.242830 -0.036364
+18042  285A -0.006748  0.072360  0.168114  3  127   523  0.242830 -0.015706
+18043  6920 -0.006748  0.053877  0.087488  2  133  1208  0.110099 -0.026055
+18044  4062 -0.006748  0.074118  0.178272  3  127   523  0.242830 -0.052773
+18045  8035 -0.006748  0.052015  0.081675  2  133  1208  0.110099 -0.032183
+18046  9984 -0.006748  0.062352  0.118911  3  127   523  0.242830 -0.020133
