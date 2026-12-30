@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T08:55+09:00",
+ "at": "2026-12-31T08:58+09:00",
  "date": "2026-12-31",
  "alerts": [
   {
@@ -14,6 +14,13 @@
    "t": "08:02",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Stocks drop as AI uncertainty mounts - Virginia Business（19分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "08:58",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・KOSPI Slumps to the 5,100s After Hitting 9,000...“Samsung Electronics Earnings and CES Hold the Key to the First New Year Rally” [Today’s Report] - 매일경제（10分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
@@ -73,11 +80,20 @@
   ],
   [
    "news",
+   "kospislumpstothe5100safterhitt"
+  ],
+  [
+   "news",
    "nvidiainspectorwaspaidoffinchi"
   ],
   [
    "news",
    "nvidiainspectoraccusedoftaking"
+  ],
+  [
+   "newspush",
+   "2026-12-31",
+   1798675123.7067761
   ],
   [
    "news",
