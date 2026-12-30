@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T06:32+09:00",
+ "at": "2026-12-31T06:35+09:00",
  "date": "2026-12-31",
  "alerts": [],
  "stocks": [],
@@ -11,6 +11,10 @@
   [
    "news",
    "nvidiaemployeeaccusedin25billi"
+  ],
+  [
+   "news",
+   "nvidiaworkerallegedlybribedinc"
   ],
   [
    "news",
@@ -135,6 +139,12 @@
    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JaEFLOWFGUnF6ZFUtYmFfckxYYWVoQU0tTElOcnh0eVBGZWkwTFIybUd1UDB1VHd3UHNVNURiVjFDd21rVlRaRVF0dVBnT3hKLWU4?oc=5",
    12,
    "12/31 06:19"
+  ],
+  [
+   "Nvidia Worker Allegedly Bribed in Chip Smuggling Plot - Newsmax",
+   "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuM3QzNHk1ZzZtYTFqdzM4YzFITERDT2dZRl94TjNIclNWOEdzdUN2bXIzMTAtN3lIaFljM0I2a0FUdUthX0JNVmtHcnp0N0Z2YkhpN2RPZG5IYnF3MHhiVUpaZlB3Nlk2dTh6QzFfZG5Salh2VkJsYkVMa3BnY1U?oc=5",
+   8,
+   "12/31 06:35"
   ]
  ],
  "avg_fh": null,
