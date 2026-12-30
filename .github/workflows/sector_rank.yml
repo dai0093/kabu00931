@@ -1,0 +1,23 @@
+name: sector-rank
+on:
+  schedule:
+    - cron: "45 6 * * 1-5"   # 15:45 JST
+    - cron: "40 8 * * 1-5"   # 17:40 JST（予備）
+  workflow_dispatch:
+  push: {branches: [main], paths: ["scanner/sector_rank.py", ".github/workflows/sector_rank.yml"]}
+permissions: {contents: write}
+concurrency: {group: sector-rank, cancel-in-progress: false}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install yfinance pandas
+      - run: python scanner/sector_rank.py
+      - run: |
+          git config user.name "kabu-bot"; git config user.email "kabu-bot@users.noreply.github.com"
+          git add data/sector_rank.json; git diff --cached --quiet && exit 0
+          git commit -qm "sector-rank"; for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && exit 0; sleep $((RANDOM%10+5)); done; exit 1
