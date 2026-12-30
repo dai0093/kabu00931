@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T17:05+09:00",
+ "at": "2026-12-30T17:09+09:00",
  "date": "2026-12-30",
  "alerts": [
   {
@@ -128,6 +128,10 @@
   [
    "news",
    "wallstreetcutsmicronspricetarg"
+  ],
+  [
+   "news",
+   "ftsmugglergateoftheerareinvest"
   ],
   [
    "news",
@@ -309,6 +313,12 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OMVVXUU5VUmFnaTV2YkZsdUJZc0R0VjdtdUFVaWZha0wxTzhKbmFFRVRFY0Z2QURXeFhKd1Fld2c2QTI4MDNCeUd3M0RqeXlYTXg1NWx3dzJsUkR4X1AyZkpjdmVGUXVQcjNwd3c2VFZWVVd0YXc?oc=5",
    15,
    "12/30 16:50"
+  ],
+  [
+   "FT: Smuggler 'Gate of the Era' Reinvests $400M of Diverted Nvidia B200 Profits Into Its Own AI Software and Data Center - AI Weekly",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXl3eVhmckNwU1VLbExYUC1ndWphVmlMUzFZd2RLYUFlblIwSnp0V3JWcGdPLTFDekk5dWh1YlVPekRWTUxxY1dhZGdvUFloWm1ZcUhtZlBZNXAzclhHaTJ1SGJ0VFZGaE1TYWJ1NXphaTc1NENWOHJBbEtqeldkTklIWmNMeUdVQ1J3aHVNRl9CUjdVOU10NG1oeF9LbHJiX2w1bjh5bGhpQQ?oc=5",
+   4,
+   "12/30 17:09"
   ]
  ],
  "avg_fh": null,
