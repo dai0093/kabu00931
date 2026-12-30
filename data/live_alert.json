@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T05:57+09:00",
+ "at": "2026-12-31T06:00+09:00",
  "date": "2026-12-31",
  "alerts": [],
  "stocks": [],
@@ -11,6 +11,10 @@
   [
    "news",
    "nvidiastockfalls123afterhuangr"
+  ],
+  [
+   "news",
+   "spacexskidsafterreportthatstaf"
   ],
   [
    "news",
@@ -105,6 +109,12 @@
    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb1kwOTN5NTFkcHFjejBudHZJMERVbHpWYVFOMTNNUm1HbE1tSUhxTzBuVnZpRk0yd0hKVG9vcTNCN3FCdDRubkViQnVEX2lfMmJGZlNMa0Z5RlZ3X0ZReVl2UWdwa2JHLTVMcTlfNWRDWFV0RjZBSGV3V3AtMHp5SkQ0bzVzOTE5RUJ3dkJZOFVPcWw0WWFmdkdYQXI1Vkc5enJmTjAxeDctNUFYMnNYa1dsc2lVZWs3bUFv?oc=5",
    10,
    "12/31 05:36"
+  ],
+  [
+   "SpaceX Skids After Report That Staff Cut Off From Anthropic Models - Investor's Business Daily",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzZ4MWVHbDZPUTdqRUxWVVR4Q2xPWFFUUmZPRnJoRWJfQVU3bjQ2RDVmcXNtem93SFdMZ1I1eUM3emQ3Z2w4RnZOaHc0TGxGZEg3aUZhSnBSVHEtbUtxOUREZ1lTWGVYSGQxRGkwUk14UldFcU1McTRDT2hMSlY5RW9WTU9qZHRN?oc=5",
+   26,
+   "12/31 06:00"
   ]
  ],
  "avg_fh": null,
