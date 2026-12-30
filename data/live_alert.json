@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T17:12+09:00",
+ "at": "2026-12-30T17:15+09:00",
  "date": "2026-12-30",
  "alerts": [
   {
@@ -153,6 +153,10 @@
   [
    "news",
    "aidatacenterconstructionoffset"
+  ],
+  [
+   "news",
+   "nvidianvdastockpriceprediction"
   ],
   [
    "newspush",
@@ -319,6 +323,12 @@
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXl3eVhmckNwU1VLbExYUC1ndWphVmlMUzFZd2RLYUFlblIwSnp0V3JWcGdPLTFDekk5dWh1YlVPekRWTUxxY1dhZGdvUFloWm1ZcUhtZlBZNXAzclhHaTJ1SGJ0VFZGaE1TYWJ1NXphaTc1NENWOHJBbEtqeldkTklIWmNMeUdVQ1J3aHVNRl9CUjdVOU10NG1oeF9LbHJiX2w1bjh5bGhpQQ?oc=5",
    4,
    "12/30 17:09"
+  ],
+  [
+   "NVIDIA (NVDA) Stock Price Prediction: $140.47 tests support as Reuters-reported export curbs and probes meet mixed tape - Blockchain News",
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOFgxYXRGVWM2bWlSVWc4dkhvQS0tU3d1THo0LXNyMGlMM1ZMS3F6MnNGQTg4YldwUExVYnhab1pmNno3eTZja3lZTGk4OGp0Wi1hVXlQQm5TR1ZKTE0tMlFWQ1BUUnNPanBEaU1GdWNXYkkzVGs2MVV0djA3bC1wMUdDRGZNSXo2cUd5OGZ2dk9SNFNMTjJjeERoaHZrcTNr?oc=5",
+   10,
+   "12/30 17:15"
   ]
  ],
  "avg_fh": null,
