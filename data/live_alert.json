@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T12:37+09:00",
+ "at": "2026-12-30T12:40+09:00",
  "date": "2026-12-30",
  "alerts": [
   {
@@ -145,6 +145,10 @@
   [
    "news",
    "nvidianasdaqnvdastockfalls12ti"
+  ],
+  [
+   "news",
+   "aitokenpricesplunge47whilehype"
   ],
   [
    "news",
