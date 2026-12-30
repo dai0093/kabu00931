@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T07:40+09:00",
+ "at": "2026-12-31T07:43+09:00",
  "date": "2026-12-31",
  "alerts": [],
  "stocks": [],
@@ -62,6 +62,10 @@
   ],
   [
    "news",
+   "teslaandspacexanthropicdispute"
+  ],
+  [
+   "news",
    "ssdmemorypricestodropinearly20"
   ],
   [
@@ -74,12 +78,6 @@
   ]
  ],
  "night": [
-  [
-   "Gate of the Era turns $400M smuggled B200 trade into AI push - AI Weekly",
-   "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS0xIUEtvdktfRm1DV19ybmdzLXZCVVFXVUxHVWV0Z0didEcxWkJlZlpkT1lVY3FHeFdGOFE0QXBqa2hHaFVsRmx4bWQ2SnNBQ3E2MkZ1cnBqSm5MdTA1NHBuTWdnX2pPZk1KbXdTSmljTGJwNjMwd0U5dGRud0o5cGRyeXZyaTdqVXNsa09fcw?oc=5",
-   20,
-   "12/30 17:24"
-  ],
   [
    "Key facts: Micron reports $63.61B revenue; Apple production expected in 2028; analysts cut targets - TradingView",
    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeTRQZDNycUlBUHFrTDQ3RGpiRUtzdmEtZktwVG5YY2k5eFVEWGVNQUxId24wOWQ0TFVsSDE3cTIySC0zOFVrTTJVclBXc28xRDBGQnFBWVh5cHVhbWFRZzVFWXlpVkNZeG1FZmJIOWZ4WHpPdWpNZmlXbTllOUJBbFRFRldUMVVEenFPcVdHREtidlhFbXJ3YmREZkpBMlRXOHZmZmpjemlLYVhmdEZtdHQzUGRZRlQ0d2k3NGpzV05DSGlwZGNWNkVLNE9tWEZUWHJ2UVV4YzAzZGctVXN6SUNRNEVicFRpSlNGWA?oc=5",
@@ -193,6 +191,12 @@
    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbU5iNkZtempmMGVKZlVEMTFTdk1hQnVnSXQwUDV2eGFpZzdzcllxb2pSZmo2dDRaM0J5bmZmNGNIUXVwUUdaRFg1Q0daM2ZJUDdydjU0bHZMMk94UDhyMnVaTTVjcW90OGZvQXFWcTRQZ0FnbUpWTUo4T1JwSF9XWFZQcXl1MHJZbXA4Rmo0UzJhUFdyNHlKalZ2Tjdqa1ZlNUNkZk1USy1TMUh2SVpjeC03Yw?oc=5",
    3,
    "12/31 07:40"
+  ],
+  [
+   "Tesla and SpaceX Anthropic Dispute Raises Questions Ahead of 2027 as TSLA and SPCX Stock Fall - FXLeaders",
+   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM01qVjZnZ1QtZTNfZlF1RUt6Yk50NU1uV0dNZXhyLUh5OXhkVUNRbE5ZNjBqam9lV3NGN24wNGZGdVV1X2YtVXBfSTlkX2ZIV19qNHhXRmhkcTRQUlFPLVFWRFJlenJ5Rk5CMU1WVzJrT3R0bE51Y0wwS0p4c0pnRUpOek1ya2VHV0luMkRuSW8tZ05vSV9ubXhqRFZ1c0MxYVZnT0Zvb3lIRlFiZi1rVXlSaE0zNzY5UW1qaDdsaVUyZC0ycmxfUjhJM2Z3TjB2a1E?oc=5",
+   4,
+   "12/31 07:43"
   ]
  ],
  "avg_fh": null,
