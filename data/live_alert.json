@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T07:00+09:00",
+ "at": "2026-12-31T07:03+09:00",
  "date": "2026-12-31",
  "alerts": [],
  "stocks": [],
@@ -42,6 +42,10 @@
   ],
   [
    "news",
+   "ニューヨーク株式市場3日続落ダウ493ドル急落nvidia2"
+  ],
+  [
+   "news",
    "ny株式のポイント半導体スペースx売り航空セキュリティー高い"
   ],
   [
@@ -51,21 +55,13 @@
   [
    "news",
    "elonmusksnvidiapostmissesabig2"
+  ],
+  [
+   "news",
+   "newyorkstocksfallforthirdstrai"
   ]
  ],
  "night": [
-  [
-   "Nvidia shares have plunged 40% since October. Should I invest now? - Yahoo Finance UK",
-   "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTDI3NUFaaHJXVUY2MXFJc2ZIbTZ2NWR6Szd5Z0ttcG1BVm9yblVwSmZyTTdyN0hPUFczVy1Ja1ZKWC1BYzl3bmVqcXZKUDM5QlpwNTVfc2gyLWo4SUdObGxqb0l0TkRvZ1FFUjdnbXdzUWlOYTVZdVFES0NmZG1ROE5VdTBWZw?oc=5",
-   19,
-   "12/30 16:40"
-  ],
-  [
-   "'Big Short' Investor Burry: \"The AI Bubble Has Already Burst… Capex to Peak Next Year, Then Contract for Years\" - finance.biggo.com",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OMVVXUU5VUmFnaTV2YkZsdUJZc0R0VjdtdUFVaWZha0wxTzhKbmFFRVRFY0Z2QURXeFhKd1Fld2c2QTI4MDNCeUd3M0RqeXlYTXg1NWx3dzJsUkR4X1AyZkpjdmVGUXVQcjNwd3c2VFZWVVd0YXc?oc=5",
-   15,
-   "12/30 16:50"
-  ],
   [
    "FT: Smuggler 'Gate of the Era' Reinvests $400M of Diverted Nvidia B200 Profits Into Its Own AI Software and Data Center - AI Weekly",
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXl3eVhmckNwU1VLbExYUC1ndWphVmlMUzFZd2RLYUFlblIwSnp0V3JWcGdPLTFDekk5dWh1YlVPekRWTUxxY1dhZGdvUFloWm1ZcUhtZlBZNXAzclhHaTJ1SGJ0VFZGaE1TYWJ1NXphaTc1NENWOHJBbEtqeldkTklIWmNMeUdVQ1J3aHVNRl9CUjdVOU10NG1oeF9LbHJiX2w1bjh5bGhpQQ?oc=5",
@@ -173,6 +169,18 @@
    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYkIwSE5NQXVveVp6RjVJTnVFa3JsMERxRjRjRmp0cmdIdlpCTmgwZC10SGNORGFCQXVSVHZRX0pTYVdtS0E4NjV1dkRyaXhTZlRvd0d5bmZkWE4wWUlqTzU0QUFzRVpNS3hKTFN2d3R0VGVzN2FPRmloQWpxQ3RaQ054a0VpSEFhT1hiQ1oxOTFqWnNZbnE4amRMWGlqMGFzWnRKenhJaFVoV0h6ME1KZHJHWWk1a0hXblhNMEN0dzBiNW1Pb2RSejdRTGFGX3VXOHBpdkFKbw?oc=5",
    2,
    "12/31 06:57"
+  ],
+  [
+   "New York Stocks Fall for Third Straight Day, Dow Plunges 493 Points… Nvidia Drops 2.5% as AI Chip Competition Fears Spread - finance.biggo.com",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rbDJ0cFYwOVBIWHdfTGJGNFhMRHcyZlp2VEh2eFM4T1ZYLVRzZVVHbnJ6LVZhUE5oUzB1UHBoaVJ5cHotcUg4QzhlMG5sS0NHeUxTTTR4WGNvNTVDb1JsV2VDZkJGaEpkWmxzVTNndnhkUUV6U3c?oc=5",
+   8,
+   "12/31 07:03"
+  ],
+  [
+   "ニューヨーク株式市場、3日続落 ダウ493ドル急落…Nvidia2.5%安・AIチップ競争懸念が拡大 - BigGo ファイナンス",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE51Y2ZlWURkMzl3aklUenFUTGFuWjdhTFUxcXNIM0U5WkN4YXZvR2FiZ3lZdW1QTURSQnVPeFE2Q25Ic194RUlIMUxuMkpkRDVDeGlyb3lKTzQta0M0dHNTbDRBdHp4dHBHYzhOYkU4NnRCUHA5?oc=5",
+   8,
+   "12/31 07:03"
   ]
  ],
  "avg_fh": null,
