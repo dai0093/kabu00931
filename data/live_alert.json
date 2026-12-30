@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T17:21+09:00",
+ "at": "2026-12-30T17:24+09:00",
  "date": "2026-12-30",
  "alerts": [
   {
@@ -294,6 +294,10 @@
   ],
   [
    "news",
+   "gateoftheeraturns400msmuggledb"
+  ],
+  [
+   "news",
    "nvidiasratingcutlandsasjefferi"
   ]
  ],
@@ -339,6 +343,12 @@
    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb3RTU3dSYko0bTgxd0ZLN2Q2SEFrTFprLWxTamppRWJvTU5HVkZMb2UxYlJZQVNhVjRzZzBZclhVYkNIdHFEVlRSY0F2Smk2QVVqUzM5ZmZqb3NOaTY3UDFtZUVaRS1RaG81bUF1LUVVcjFuXzlYWEdIaC1DbG5EWng1M1JIREdDRUNqa1hBMG9yQ2tO?oc=5",
    2,
    "12/30 17:21"
+  ],
+  [
+   "Gate of the Era turns $400M smuggled B200 trade into AI push - AI Weekly",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS0xIUEtvdktfRm1DV19ybmdzLXZCVVFXVUxHVWV0Z0didEcxWkJlZlpkT1lVY3FHeFdGOFE0QXBqa2hHaFVsRmx4bWQ2SnNBQ3E2MkZ1cnBqSm5MdTA1NHBuTWdnX2pPZk1KbXdTSmljTGJwNjMwd0U5dGRud0o5cGRyeXZyaTdqVXNsa09fcw?oc=5",
+   20,
+   "12/30 17:24"
   ]
  ],
  "avg_fh": null,
