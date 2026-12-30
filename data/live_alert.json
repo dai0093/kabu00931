@@ -1,0 +1,217 @@
+{
+ "at": "2026-12-30T10:59+09:00",
+ "date": "2026-12-30",
+ "alerts": [
+  {
+   "d": "2026-12-30",
+   "t": "08:02",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/29 15:36 Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia's AI bubble - San Mateo Daily Journal\n・12/29 16:11 「ビッグ・ショート」で知られる投資家は、AI関連の設備投資が1年以内にピークを迎えると予測する一方、現時点ではエヌビディア（NVDA.US）の空売りは行わない方針を示した。バブルは既に崩壊しているものの、空売りのタイミングはまだ到来していないとの見方だ。 - Moomoo\n・12/29 16:51 As NVIDIA",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "09:46",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Nvidia Chip Smugglers Pitched Korean Data Center Arson Scheme to Pass Servers Off as 'Destroyed' to China - AI Weekly（19分前）\n・Micron and Sandisk's recent share-price decline... - Pluang（23分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "10:18",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Micron Stock Falls 15% Despite Record Profits: Has the Memory Boom Peaked? - Coinpaper（2分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  }
+ ],
+ "stocks": [
+  {
+   "n": "アドバンテスト",
+   "px": 27015.0,
+   "fh": -0.7,
+   "fp": -0.7,
+   "hi_t": "10:10"
+  },
+  {
+   "n": "キオクシア",
+   "px": 8713.0,
+   "fh": -0.6,
+   "fp": -0.6,
+   "hi_t": "10:35"
+  },
+  {
+   "n": "イビデン",
+   "px": 5569.0,
+   "fh": -1.0,
+   "fp": -0.7,
+   "hi_t": "10:10"
+  },
+  {
+   "n": "フジクラ",
+   "px": 2518.5,
+   "fh": -0.8,
+   "fp": -0.2,
+   "hi_t": "09:55"
+  },
+  {
+   "n": "東京エレクトロン",
+   "px": 8100.0,
+   "fh": -0.8,
+   "fp": -1.1,
+   "hi_t": "10:10"
+  },
+  {
+   "n": "ソフトバンクG",
+   "px": 4392.0,
+   "fh": -0.9,
+   "fp": 0.5,
+   "hi_t": "10:30"
+  },
+  {
+   "n": "半導体ETF",
+   "px": 3098.0,
+   "fh": -0.4,
+   "fp": -0.4,
+   "hi_t": "10:10"
+  }
+ ],
+ "keys": [
+  [
+   "news",
+   "googlesnewgeminiheliumaimodelc"
+  ],
+  [
+   "news",
+   "nvidiasratingcutlandsasjefferi"
+  ],
+  [
+   "news",
+   "micronfalls5onsoftermemorypric"
+  ],
+  [
+   "news",
+   "chipstocksfallover1asexportcur"
+  ],
+  [
+   "news",
+   "oraclestockopenaisreportedmiss"
+  ],
+  [
+   "news",
+   "samsungelectronicsskhynixprice"
+  ],
+  [
+   "news",
+   "memorypeaktheorygainsgroundasn"
+  ],
+  [
+   "news",
+   "nandflashpricesfacedeeper3to8d"
+  ],
+  [
+   "news",
+   "privatecreditmanagerbenefitstr"
+  ],
+  [
+   "news",
+   "wallstreetcutsmicronpricetarge"
+  ],
+  [
+   "news",
+   "michaelburrysaysaiinfrastructu"
+  ],
+  [
+   "news",
+   "nvidiachipsmugglerspitchedkore"
+  ],
+  [
+   "news",
+   "wallstreetcutsmicronspricetarg"
+  ],
+  [
+   "news",
+   "aitradedoubtsandgeopoliticalri"
+  ],
+  [
+   "news",
+   "howtoplaytheselloffinanthropic"
+  ],
+  [
+   "news",
+   "nvidianasdaqnvdastockfalls12ti"
+  ],
+  [
+   "news",
+   "bofasees27upsidefornvidiadespi"
+  ],
+  [
+   "news",
+   "somecompaniessurviveevenaftera"
+  ],
+  [
+   "news",
+   "aidebtboomliftsdefaultinsuranc"
+  ],
+  [
+   "news",
+   "nvidiasharesaredown41fromtheir"
+  ],
+  [
+   "news",
+   "micronandsandisksrecentsharepr"
+  ],
+  [
+   "news",
+   "韓国samsungelectronics高値から516急落証"
+  ],
+  [
+   "news",
+   "trendforceseesmemorypricegains"
+  ],
+  [
+   "newspush",
+   "2026-12-30",
+   1798591609.2954485
+  ],
+  [
+   "news",
+   "anthropicsharesfall22asoptions"
+  ],
+  [
+   "news",
+   "アドバンテスト株が一時28安米半導体株安波及持ち高調整売り日"
+  ],
+  [
+   "news",
+   "sonosmemorypriceshockcontinues"
+  ],
+  [
+   "news",
+   "southkoreassamsungelectronicsp"
+  ],
+  [
+   "news",
+   "aidatacenterconstructionoffset"
+  ],
+  [
+   "news",
+   "26billionaistockwithnvidiaties"
+  ],
+  [
+   "news",
+   "2canadiangrowthstockstobuyifyo"
+  ],
+  [
+   "news",
+   "micronstockfalls15despiterecor"
+  ],
+  [
+   "newspush",
+   "2026-12-30",
+   1798593511.6845975
+  ]
+ ],
+ "night": [],
+ "avg_fh": -0.7,
+ "avg_fp": -0.5
+}
