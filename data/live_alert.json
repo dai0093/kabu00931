@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T06:47+09:00",
+ "at": "2026-12-31T06:50+09:00",
  "date": "2026-12-31",
  "alerts": [],
  "stocks": [],
@@ -19,6 +19,10 @@
   [
    "news",
    "nvidiastockfalls123afterhuangr"
+  ],
+  [
+   "news",
+   "coreweavesharesfallonopenaimis"
   ],
   [
    "news",
@@ -46,12 +50,6 @@
   ]
  ],
  "night": [
-  [
-   "SK Hynix Falls 3.4% as TrendForce Trims DRAM Outlook and Shinhan Cuts Target to 1.9 Million KRW - AD HOC NEWS",
-   "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVElsUG9WZXczNHIyT2pzU0VCbDRKVnpwTDZBVFNNNTd3T2RpT3ZnNHBxeUZEYnJYYlBkZUdvQWROVUZGRG10X3lsdjYyY2tfdEJNT0VRSGNuNEd6VzJXUkEzZDVyZnlFZ0c1bDNjajNBTUlsQWhNTVZ5a2N4b0MxV2p5X1VZVWNNcHd0OTJPNEFyNTk0ZUhfbUhfZkFBeVBJS19nX0w5ajdLVVk2cjhyQmZ3LU5NTzctSGNZbWtLdWxNNzMwek1rSEozVmJfcmpfLW1UZlF2YTN4X0MxQTJZaHE2VVp1bVRacGZEOE1SQjhDQXJqaW5PNGxlM1BmczQ?oc=5",
-   15,
-   "12/30 15:57"
-  ],
   [
    "TSMC Shares Plunge 25% in Quarter; Morgan Stanley Doubles Down With Buy Rating and NT$3,088 Target - BigGo Finance",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzZ3JtcmozVXBONUd3ZDdvaXJRdXg5UVNYWWtlYVljZGZiVnAxUWRWU2E1aktFY2c2eWt4YkpIUkVQUHVQd0ZfVjFGTUVtdjRFWWNLZGZET2JrMDdXdzFjX1RIQkNzRFJrbVJfNG9FZ29rV3lTR1E?oc=5",
@@ -165,6 +163,12 @@
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc29YMTA2bXlkVWZNSmsxQnJTcU4xUzhlajBDWjNhbE81RXFNckNLdTlwRGMtTThBMGI1LXJaX0QyWkhPcldYVlJ1TWQxQjJtcU9CVXZSaUswbkxqaE1kYVd6WEQ3T1FPTXlmcklaYjJxQ3R4MFRoNmh0V1RTclhjTlp1dXI2ZE0?oc=5",
    5,
    "12/31 06:44"
+  ],
+  [
+   "CoreWeave shares fall on OpenAI miss and debt concerns - StreetInsider",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdmVLQTNDY2tPeDlvakFkVkVZVURGQVlzdUZUUU9rS2xnRzZDVTd2d081YjdzcUM3S3hDRks0X3RYMnNDOGRiSklUc0QxTDdMdlJVWk9MNC16UDhKSkxLMnpyQ193SGc0RjJGNmFTNXpGQWpQbzRRYzA0V1lOYWlkYmtfRXRpQXNSdzlqQmtqTDRlOWdkUVA5Szl1Zm54ZHliMmpXMkMtcnVWYmpH?oc=5",
+   16,
+   "12/31 06:50"
   ]
  ],
  "avg_fh": null,
