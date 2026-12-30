@@ -1,0 +1,296 @@
+{
+ "at": "2026-12-30T16:25+09:00",
+ "date": "2026-12-30",
+ "alerts": [
+  {
+   "d": "2026-12-30",
+   "t": "08:02",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/29 15:36 Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia's AI bubble - San Mateo Daily Journal\n・12/29 16:11 「ビッグ・ショート」で知られる投資家は、AI関連の設備投資が1年以内にピークを迎えると予測する一方、現時点ではエヌビディア（NVDA.US）の空売りは行わない方針を示した。バブルは既に崩壊しているものの、空売りのタイミングはまだ到来していないとの見方だ。 - Moomoo\n・12/29 16:51 As NVIDIA",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "09:46",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Nvidia Chip Smugglers Pitched Korean Data Center Arson Scheme to Pass Servers Off as 'Destroyed' to China - AI Weekly（19分前）\n・Micron and Sandisk's recent share-price decline... - Pluang（23分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "10:18",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Micron Stock Falls 15% Despite Record Profits: Has the Memory Boom Peaked? - Coinpaper（2分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "11:02",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・キオクシア---反落、米メモリー株の下落などで売りが先行(フィスコ) - Yahoo!ファイナンス（10分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "12:12",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Singapore Charges Megaspeed in $162M Nvidia AI Chip Smuggling Scandal - Daily Tribune（19分前）\n・China tech stocks face worst slump since 2008 amid US chip curbs - scanx.trade（6分前）\n・South Korea's Stock Market Has Fallen 40%: Is the AI Bubble Bursting? - Coinpaper（26分前）\n・NVIDIAの株価が暴落……AI市場は、バブル崩壊に向かうのか？",
+   "prio": "5"
+  }
+ ],
+ "stocks": [],
+ "keys": [
+  [
+   "news",
+   "aidebtboomliftsdefaultinsuranc"
+  ],
+  [
+   "news",
+   "micronandsandisksrecentsharepr"
+  ],
+  [
+   "news",
+   "anthropicsharesfall22asoptions"
+  ],
+  [
+   "news",
+   "somecompaniessurviveevenaftera"
+  ],
+  [
+   "news",
+   "thedramsupercyclewhymemorypric"
+  ],
+  [
+   "news",
+   "chinatechstocksfaceworstslumps"
+  ],
+  [
+   "news",
+   "southkoreassamsungelectronicsp"
+  ],
+  [
+   "news",
+   "2canadiangrowthstockstobuyifyo"
+  ],
+  [
+   "news",
+   "nvidiachipsmugglerspitchedkore"
+  ],
+  [
+   "news",
+   "micronstockfalls15despiterecor"
+  ],
+  [
+   "news",
+   "micronstockfalls45ascxmtcompet"
+  ],
+  [
+   "news",
+   "sandisksharepriceslumpsnearly7"
+  ],
+  [
+   "newspush",
+   "2026-12-30",
+   1798600325.925318
+  ],
+  [
+   "news",
+   "samsungelectronicstargetpricec"
+  ],
+  [
+   "news",
+   "nvidianasdaqnvdastockfalls12ti"
+  ],
+  [
+   "news",
+   "wallstreetcutsmicronpricetarge"
+  ],
+  [
+   "news",
+   "southkoreasstockmarkethasfalle"
+  ],
+  [
+   "news",
+   "nvidiasharesaredown41fromtheir"
+  ],
+  [
+   "news",
+   "aiブーム変調懸念韓国メモリー2社の株価直撃kospiも10"
+  ],
+  [
+   "news",
+   "wallstreetcutsmicronspricetarg"
+  ],
+  [
+   "news",
+   "sonosmemorypriceshockcontinues"
+  ],
+  [
+   "news",
+   "samsungskhynixfacesteeptargetp"
+  ],
+  [
+   "newspush",
+   "2026-12-30",
+   1798591609.2954485
+  ],
+  [
+   "news",
+   "nvidiaの株価が暴落ai市場はバブル崩壊に向かうのかその"
+  ],
+  [
+   "news",
+   "aidatacenterconstructionoffset"
+  ],
+  [
+   "newspush",
+   "2026-12-30",
+   1798593511.6845975
+  ],
+  [
+   "news",
+   "oraclestockopenaisreportedmiss"
+  ],
+  [
+   "news",
+   "micronmustockseesfairvaluecuta"
+  ],
+  [
+   "news",
+   "trendforceseesmemorypricegains"
+  ],
+  [
+   "news",
+   "キオクシア反落米メモリー株の下落などで売りが先行フィスコya"
+  ],
+  [
+   "news",
+   "wallstreetcutsmicronmustockpri"
+  ],
+  [
+   "news",
+   "memorypeaktheorygainsgroundasn"
+  ],
+  [
+   "news",
+   "韓国samsungelectronics高値から516急落証"
+  ],
+  [
+   "news",
+   "aitokenpricesplunge47whilehype"
+  ],
+  [
+   "news",
+   "nandflashpricesfacedeeper3to8d"
+  ],
+  [
+   "news",
+   "キオクシア反落米メモリー株の下落などで売りが先行執筆fisc"
+  ],
+  [
+   "news",
+   "bofasees27upsidefornvidiadespi"
+  ],
+  [
+   "news",
+   "toshibaslipsbelow10stakeinkiox"
+  ],
+  [
+   "news",
+   "skhynixfalls34astrendforcetrim"
+  ],
+  [
+   "news",
+   "アドバンテスト株が一時28安米半導体株安波及持ち高調整売り日"
+  ],
+  [
+   "news",
+   "26billionaistockwithnvidiaties"
+  ],
+  [
+   "news",
+   "singaporechargesmegaspeedin162"
+  ],
+  [
+   "newspush",
+   "2026-12-30",
+   1798596164.7654917
+  ],
+  [
+   "news",
+   "キオクシア反落米メモリー株の下落などで売りが先行ｄメニューニ"
+  ],
+  [
+   "news",
+   "micronfalls5onsoftermemorypric"
+  ],
+  [
+   "news",
+   "tsmcsharesplunge25inquartermor"
+  ],
+  [
+   "news",
+   "googlesnewgeminiheliumaimodelc"
+  ],
+  [
+   "news",
+   "aichipstocksfallasgooglecybera"
+  ],
+  [
+   "news",
+   "michaelburrysaysaiinfrastructu"
+  ],
+  [
+   "news",
+   "howtoplaytheselloffinanthropic"
+  ],
+  [
+   "news",
+   "usmarketstodaywhynvidiaamdbroa"
+  ],
+  [
+   "news",
+   "samsungelectronicstargetpricep"
+  ],
+  [
+   "news",
+   "samsungelectronicsskhynixprice"
+  ],
+  [
+   "news",
+   "privatecreditmanagerbenefitstr"
+  ],
+  [
+   "news",
+   "aitradedoubtsandgeopoliticalri"
+  ],
+  [
+   "news",
+   "chipstocksfallover1asexportcur"
+  ],
+  [
+   "news",
+   "sandiskshareshavecrashed70from"
+  ],
+  [
+   "news",
+   "nvidiasratingcutlandsasjefferi"
+  ]
+ ],
+ "night": [
+  [
+   "SK Hynix Falls 3.4% as TrendForce Trims DRAM Outlook and Shinhan Cuts Target to 1.9 Million KRW - AD HOC NEWS",
+   "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVElsUG9WZXczNHIyT2pzU0VCbDRKVnpwTDZBVFNNNTd3T2RpT3ZnNHBxeUZEYnJYYlBkZUdvQWROVUZGRG10X3lsdjYyY2tfdEJNT0VRSGNuNEd6VzJXUkEzZDVyZnlFZ0c1bDNjajNBTUlsQWhNTVZ5a2N4b0MxV2p5X1VZVWNNcHd0OTJPNEFyNTk0ZUhfbUhfZkFBeVBJS19nX0w5ajdLVVk2cjhyQmZ3LU5NTzctSGNZbWtLdWxNNzMwek1rSEozVmJfcmpfLW1UZlF2YTN4X0MxQTJZaHE2VVp1bVRacGZEOE1SQjhDQXJqaW5PNGxlM1BmczQ?oc=5",
+   15,
+   "12/30 15:57"
+  ],
+  [
+   "TSMC Shares Plunge 25% in Quarter; Morgan Stanley Doubles Down With Buy Rating and NT$3,088 Target - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzZ3JtcmozVXBONUd3ZDdvaXJRdXg5UVNYWWtlYVljZGZiVnAxUWRWU2E1aktFY2c2eWt4YkpIUkVQUHVQd0ZfVjFGTUVtdjRFWWNLZGZET2JrMDdXdzFjX1RIQkNzRFJrbVJfNG9FZ29rV3lTR1E?oc=5",
+   7,
+   "12/30 16:12"
+  ]
+ ],
+ "avg_fh": null,
+ "avg_fp": null
+}
