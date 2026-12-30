@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T16:47+09:00",
+ "at": "2026-12-30T16:50+09:00",
  "date": "2026-12-30",
  "alerts": [
   {
@@ -63,6 +63,10 @@
   [
    "news",
    "chinatechstocksfaceworstslumps"
+  ],
+  [
+   "news",
+   "bigshortinvestorburrytheaibubb"
   ],
   [
    "news",
@@ -299,6 +303,12 @@
    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTDI3NUFaaHJXVUY2MXFJc2ZIbTZ2NWR6Szd5Z0ttcG1BVm9yblVwSmZyTTdyN0hPUFczVy1Ja1ZKWC1BYzl3bmVqcXZKUDM5QlpwNTVfc2gyLWo4SUdObGxqb0l0TkRvZ1FFUjdnbXdzUWlOYTVZdVFES0NmZG1ROE5VdTBWZw?oc=5",
    19,
    "12/30 16:40"
+  ],
+  [
+   "'Big Short' Investor Burry: \"The AI Bubble Has Already Burst… Capex to Peak Next Year, Then Contract for Years\" - finance.biggo.com",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OMVVXUU5VUmFnaTV2YkZsdUJZc0R0VjdtdUFVaWZha0wxTzhKbmFFRVRFY0Z2QURXeFhKd1Fld2c2QTI4MDNCeUd3M0RqeXlYTXg1NWx3dzJsUkR4X1AyZkpjdmVGUXVQcjNwd3c2VFZWVVd0YXc?oc=5",
+   15,
+   "12/30 16:50"
   ]
  ],
  "avg_fh": null,
