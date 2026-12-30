@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T07:43+09:00",
+ "at": "2026-12-31T07:46+09:00",
  "date": "2026-12-31",
  "alerts": [],
  "stocks": [],
@@ -54,6 +54,10 @@
   ],
   [
    "news",
+   "nvidiainspectorwaspaidoffinchi"
+  ],
+  [
+   "news",
    "smugglerspaidoffnvidiainspecto"
   ],
   [
@@ -78,12 +82,6 @@
   ]
  ],
  "night": [
-  [
-   "Key facts: Micron reports $63.61B revenue; Apple production expected in 2028; analysts cut targets - TradingView",
-   "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeTRQZDNycUlBUHFrTDQ3RGpiRUtzdmEtZktwVG5YY2k5eFVEWGVNQUxId24wOWQ0TFVsSDE3cTIySC0zOFVrTTJVclBXc28xRDBGQnFBWVh5cHVhbWFRZzVFWXlpVkNZeG1FZmJIOWZ4WHpPdWpNZmlXbTllOUJBbFRFRldUMVVEenFPcVdHREtidlhFbXJ3YmREZkpBMlRXOHZmZmpjemlLYVhmdEZtdHQzUGRZRlQ0d2k3NGpzV05DSGlwZGNWNkVLNE9tWEZUWHJ2UVV4YzAzZGctVXN6SUNRNEVicFRpSlNGWA?oc=5",
-   27,
-   "12/30 17:27"
-  ],
   [
    "Microsoft AI CEO Mustafa Suleyman shares '15 predictions for AI in 2027', warns the year will see ‘AI dis - The Times of India",
    "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPRlZGejRkUFBlRWdvNWFOUGFlTmk2TnEyUmhnOUJULUlUT3dndU5fem12NkoxTldDdVFWTUxCOHRiR1FuR080Q2wyVi14Ulh5OC1xeFlmQmtTQVVtSXJVSW5ma2RNMTVDMU13dDRPZzZ0b1QybjVRR0Y3MlR6TC1rODVybm5ZbXpRQXpqRHNFWWgtRUdybEtLY3VWcVZhQXFxYnN2V3lJRXFLb1Z0TUtocUFUaThFeWZqdGthQWlxVUJvZC1jandyMk1lbXE0ZnlqbUt2c0M1blA3eG9rZkc3VG5BVTJYY0poNGdqMkRPVTJMOWFza1dFQUpCVzVBWFNDenJsU2g4ZGU2Y1F5TTFhdUF4Z1NWVUJyWC1GYlNrdms3M2xlZDd4QVBnSkI5T243MHozeWdybnFseTlHQnVjRzg0T3BsaXg1T1Z5QkhmU21GWHBwRm5hVzkzNlhJYmlYY1JpM2RNVU5ENlJWcnVjY0tyMjA3QdIB-wJBVV95cUxOMzkyZDdvdXMybkszMnJjMlhzeFdab2VUTXdXQXVveFBtTE42djU1WlZwd3AyU2JFUllOT0JmVmxxc2ozaXhWS09xblZ3akdQOU9KZURKNXdxQjJwWDlwbTgyd0dWeXVqLWdUajRrc2NLYU1oSEN5VTVnOU54eDI0TnZOcXBDaGdyRDVDUVB2UFNleUdjNEFUZElXeENLLU44ak9LWThIOHBLNF9yMDZkbjNBZHctb2Etb1UzQmhpTHFuQWZ4dmZkZkRCRnNZTDdPQlNGVHk5M0lCS1VNWUVHWmY1Rm9XaHJDeTZsbnBkTWNIQ3FOV2YybHNwV1M5blIweXRIdWRnMVBRVV9XUU4ya3p2NU1kN3MtMWNfZlRGQl9jMXdUSVkyNF84Nk1lVWhjeGYwTmNHSWMyanZYVTBRNDJDbGxzUHpjRXIzbElpVmNzTzJ0VEc3aVNuYlp5cGtyc2V4RERoODlrdHFqSmQyNThJSmhfREVER3Bj?oc=5",
@@ -197,6 +195,12 @@
    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM01qVjZnZ1QtZTNfZlF1RUt6Yk50NU1uV0dNZXhyLUh5OXhkVUNRbE5ZNjBqam9lV3NGN24wNGZGdVV1X2YtVXBfSTlkX2ZIV19qNHhXRmhkcTRQUlFPLVFWRFJlenJ5Rk5CMU1WVzJrT3R0bE51Y0wwS0p4c0pnRUpOek1ya2VHV0luMkRuSW8tZ05vSV9ubXhqRFZ1c0MxYVZnT0Zvb3lIRlFiZi1rVXlSaE0zNzY5UW1qaDdsaVUyZC0ycmxfUjhJM2Z3TjB2a1E?oc=5",
    4,
    "12/31 07:43"
+  ],
+  [
+   "Nvidia inspector was paid off in China server smuggling, suit says - The Tech Buzz",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxNREZiSU5RdXZZdlotREFvTjJHMTdSLU13eWZ2TTRsTmpNUmVZMmdUZ20tNjNhaVBGaEgwcWpCaWpHSlFhbGEya0l6anhaMzF4VGxrV0UtbXlEN3M2SEtPRWhJT2R2VVJNY1dJOHJELXFjUHZ2UllrNlByTExXR2RmLUxrWXlReE1lQ2N1cEFZSHVkeGhyVlE4cXREOXVWamc?oc=5",
+   6,
+   "12/31 07:46"
   ]
  ],
  "avg_fh": null,
