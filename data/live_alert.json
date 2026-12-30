@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T15:54+09:00",
+ "at": "2026-12-30T15:57+09:00",
  "date": "2026-12-30",
  "alerts": [
   {
@@ -187,6 +187,10 @@
   ],
   [
    "news",
+   "skhynixfalls34astrendforcetrim"
+  ],
+  [
+   "news",
    "アドバンテスト株が一時28安米半導体株安波及持ち高調整売り日"
   ],
   [
@@ -269,7 +273,14 @@
    "samsungelectronicstargetpricec"
   ]
  ],
- "night": [],
+ "night": [
+  [
+   "SK Hynix Falls 3.4% as TrendForce Trims DRAM Outlook and Shinhan Cuts Target to 1.9 Million KRW - AD HOC NEWS",
+   "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVElsUG9WZXczNHIyT2pzU0VCbDRKVnpwTDZBVFNNNTd3T2RpT3ZnNHBxeUZEYnJYYlBkZUdvQWROVUZGRG10X3lsdjYyY2tfdEJNT0VRSGNuNEd6VzJXUkEzZDVyZnlFZ0c1bDNjajNBTUlsQWhNTVZ5a2N4b0MxV2p5X1VZVWNNcHd0OTJPNEFyNTk0ZUhfbUhfZkFBeVBJS19nX0w5ajdLVVk2cjhyQmZ3LU5NTzctSGNZbWtLdWxNNzMwek1rSEozVmJfcmpfLW1UZlF2YTN4X0MxQTJZaHE2VVp1bVRacGZEOE1SQjhDQXJqaW5PNGxlM1BmczQ?oc=5",
+   15,
+   "12/30 15:57"
+  ]
+ ],
  "avg_fh": null,
  "avg_fp": null
 }
