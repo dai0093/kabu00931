@@ -1,9 +1,13 @@
 {
- "at": "2026-12-31T05:32+09:00",
+ "at": "2026-12-31T05:36+09:00",
  "date": "2026-12-31",
  "alerts": [],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "nvidiaemployeeaccusedin25billi"
+  ],
   [
    "news",
    "nvidiastockfalls123afterhuangr"
@@ -95,6 +99,12 @@
    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSkM4QklWazNVa1RabTBlalFOZ3M5X0pRZGFkUC1VUUlPRExMRWVFWWJQaVhYV1JTQjFqemlZRF9pdGNZN0dxcld0V1VXZkVoX3VHZXZudFVlT1ctRmJpSkZkOW5JeEpYaEpjZHdnZ2dDTUU1VzZabmtDVXJqdjh1RkRIdkZ0b0JNV09lbWpMYjhrb3Y1RVQyN0hDdw?oc=5",
    3,
    "12/31 05:08"
+  ],
+  [
+   "Nvidia Employee Accused in $2.5 Billion China Smuggling Scheme - JournalArta",
+   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb1kwOTN5NTFkcHFjejBudHZJMERVbHpWYVFOMTNNUm1HbE1tSUhxTzBuVnZpRk0yd0hKVG9vcTNCN3FCdDRubkViQnVEX2lfMmJGZlNMa0Z5RlZ3X0ZReVl2UWdwa2JHLTVMcTlfNWRDWFV0RjZBSGV3V3AtMHp5SkQ0bzVzOTE5RUJ3dkJZOFVPcWw0WWFmdkdYQXI1Vkc5enJmTjAxeDctNUFYMnNYa1dsc2lVZWs3bUFv?oc=5",
+   10,
+   "12/31 05:36"
   ]
  ],
  "avg_fh": null,
