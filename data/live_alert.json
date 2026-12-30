@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T11:21+09:00",
+ "at": "2026-12-30T12:12+09:00",
  "date": "2026-12-30",
  "alerts": [
   {
@@ -29,55 +29,62 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・キオクシア---反落、米メモリー株の下落などで売りが先行(フィスコ) - Yahoo!ファイナンス（10分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "12:12",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Singapore Charges Megaspeed in $162M Nvidia AI Chip Smuggling Scandal - Daily Tribune（19分前）\n・China tech stocks face worst slump since 2008 amid US chip curbs - scanx.trade（6分前）\n・South Korea's Stock Market Has Fallen 40%: Is the AI Bubble Bursting? - Coinpaper（26分前）\n・NVIDIAの株価が暴落……AI市場は、バブル崩壊に向かうのか？",
+   "prio": "5"
   }
  ],
  "stocks": [
   {
    "n": "アドバンテスト",
-   "px": 26985.0,
-   "fh": -0.8,
-   "fp": -0.8,
+   "px": 27005.0,
+   "fh": -0.7,
+   "fp": -0.7,
    "hi_t": "10:10"
   },
   {
    "n": "キオクシア",
-   "px": 8706.0,
-   "fh": -0.7,
-   "fp": -0.7,
+   "px": 8724.0,
+   "fh": -0.5,
+   "fp": -0.5,
    "hi_t": "10:35"
   },
   {
    "n": "イビデン",
-   "px": 5558.0,
-   "fh": -1.2,
-   "fp": -0.9,
+   "px": 5537.0,
+   "fh": -1.6,
+   "fp": -1.2,
    "hi_t": "10:10"
   },
   {
    "n": "フジクラ",
-   "px": 2511.5,
-   "fh": -1.1,
-   "fp": -0.5,
+   "px": 2516.5,
+   "fh": -0.9,
+   "fp": -0.3,
    "hi_t": "09:55"
   },
   {
    "n": "東京エレクトロン",
-   "px": 8101.0,
-   "fh": -0.8,
-   "fp": -1.1,
+   "px": 8097.0,
+   "fh": -0.9,
+   "fp": -1.2,
    "hi_t": "10:10"
   },
   {
    "n": "ソフトバンクG",
-   "px": 4387.0,
+   "px": 4386.0,
    "fh": -1.0,
    "fp": 0.4,
    "hi_t": "10:30"
   },
   {
    "n": "半導体ETF",
-   "px": 3093.0,
-   "fh": -0.5,
+   "px": 3092.0,
+   "fh": -0.6,
    "fp": -0.5,
    "hi_t": "10:10"
   }
@@ -85,27 +92,35 @@
  "keys": [
   [
    "news",
-   "googlesnewgeminiheliumaimodelc"
-  ],
-  [
-   "news",
-   "nvidiasratingcutlandsasjefferi"
-  ],
-  [
-   "news",
    "micronfalls5onsoftermemorypric"
   ],
   [
    "news",
-   "chipstocksfallover1asexportcur"
+   "aidebtboomliftsdefaultinsuranc"
   ],
   [
    "news",
-   "oraclestockopenaisreportedmiss"
+   "googlesnewgeminiheliumaimodelc"
   ],
   [
    "news",
-   "samsungelectronicsskhynixprice"
+   "micronandsandisksrecentsharepr"
+  ],
+  [
+   "news",
+   "trendforceseesmemorypricegains"
+  ],
+  [
+   "news",
+   "anthropicsharesfall22asoptions"
+  ],
+  [
+   "news",
+   "somecompaniessurviveevenaftera"
+  ],
+  [
+   "news",
+   "キオクシア反落米メモリー株の下落などで売りが先行フィスコya"
   ],
   [
    "news",
@@ -113,11 +128,36 @@
   ],
   [
    "news",
-   "nandflashpricesfacedeeper3to8d"
+   "michaelburrysaysaiinfrastructu"
   ],
   [
    "news",
-   "キオクシア反落米メモリー株の下落などで売りが先行執筆fisc"
+   "韓国samsungelectronics高値から516急落証"
+  ],
+  [
+   "news",
+   "chinatechstocksfaceworstslumps"
+  ],
+  [
+   "news",
+   "nvidianasdaqnvdastockfalls12ti"
+  ],
+  [
+   "news",
+   "howtoplaytheselloffinanthropic"
+  ],
+  [
+   "news",
+   "samsungelectronicstargetpricep"
+  ],
+  [
+   "news",
+   "samsungelectronicsskhynixprice"
+  ],
+  [
+   "newspush",
+   "2026-12-30",
+   1798600325.925318
   ],
   [
    "news",
@@ -129,35 +169,23 @@
   ],
   [
    "news",
-   "michaelburrysaysaiinfrastructu"
-  ],
-  [
-   "news",
-   "キオクシア反落米メモリー株の下落などで売りが先行フィスコya"
-  ],
-  [
-   "news",
-   "nvidiachipsmugglerspitchedkore"
-  ],
-  [
-   "news",
-   "wallstreetcutsmicronspricetarg"
-  ],
-  [
-   "news",
    "aitradedoubtsandgeopoliticalri"
   ],
   [
    "news",
-   "howtoplaytheselloffinanthropic"
+   "chipstocksfallover1asexportcur"
   ],
   [
    "news",
-   "nvidianasdaqnvdastockfalls12ti"
+   "nandflashpricesfacedeeper3to8d"
   ],
   [
    "news",
-   "samsungelectronicstargetpricep"
+   "キオクシア反落米メモリー株の下落などで売りが先行執筆fisc"
+  ],
+  [
+   "news",
+   "southkoreassamsungelectronicsp"
   ],
   [
    "news",
@@ -165,15 +193,7 @@
   ],
   [
    "news",
-   "キオクシア反落米メモリー株の下落などで売りが先行ｄメニューニ"
-  ],
-  [
-   "news",
-   "somecompaniessurviveevenaftera"
-  ],
-  [
-   "news",
-   "aidebtboomliftsdefaultinsuranc"
+   "southkoreasstockmarkethasfalle"
   ],
   [
    "news",
@@ -181,20 +201,40 @@
   ],
   [
    "news",
-   "micronandsandisksrecentsharepr"
+   "2canadiangrowthstockstobuyifyo"
   ],
   [
    "news",
-   "韓国samsungelectronics高値から516急落証"
+   "アドバンテスト株が一時28安米半導体株安波及持ち高調整売り日"
+  ],
+  [
+   "news",
+   "wallstreetcutsmicronspricetarg"
+  ],
+  [
+   "news",
+   "26billionaistockwithnvidiaties"
+  ],
+  [
+   "news",
+   "nvidiachipsmugglerspitchedkore"
+  ],
+  [
+   "news",
+   "micronstockfalls15despiterecor"
+  ],
+  [
+   "news",
+   "sonosmemorypriceshockcontinues"
+  ],
+  [
+   "news",
+   "singaporechargesmegaspeedin162"
   ],
   [
    "newspush",
    "2026-12-30",
    1798596164.7654917
-  ],
-  [
-   "news",
-   "trendforceseesmemorypricegains"
   ],
   [
    "newspush",
@@ -203,40 +243,28 @@
   ],
   [
    "news",
-   "anthropicsharesfall22asoptions"
+   "nvidiaの株価が暴落ai市場はバブル崩壊に向かうのかその"
   ],
   [
    "news",
-   "アドバンテスト株が一時28安米半導体株安波及持ち高調整売り日"
-  ],
-  [
-   "news",
-   "sonosmemorypriceshockcontinues"
-  ],
-  [
-   "news",
-   "southkoreassamsungelectronicsp"
+   "nvidiasratingcutlandsasjefferi"
   ],
   [
    "news",
    "aidatacenterconstructionoffset"
   ],
   [
-   "news",
-   "26billionaistockwithnvidiaties"
-  ],
-  [
-   "news",
-   "2canadiangrowthstockstobuyifyo"
-  ],
-  [
-   "news",
-   "micronstockfalls15despiterecor"
-  ],
-  [
    "newspush",
    "2026-12-30",
    1798593511.6845975
+  ],
+  [
+   "news",
+   "キオクシア反落米メモリー株の下落などで売りが先行ｄメニューニ"
+  ],
+  [
+   "news",
+   "oraclestockopenaisreportedmiss"
   ]
  ],
  "night": [],
