@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T17:24+09:00",
+ "at": "2026-12-30T17:27+09:00",
  "date": "2026-12-30",
  "alerts": [
   {
@@ -63,6 +63,10 @@
   [
    "news",
    "chinatechstocksfaceworstslumps"
+  ],
+  [
+   "news",
+   "keyfactsmicronreports6361breve"
   ],
   [
    "news",
@@ -349,6 +353,12 @@
    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS0xIUEtvdktfRm1DV19ybmdzLXZCVVFXVUxHVWV0Z0didEcxWkJlZlpkT1lVY3FHeFdGOFE0QXBqa2hHaFVsRmx4bWQ2SnNBQ3E2MkZ1cnBqSm5MdTA1NHBuTWdnX2pPZk1KbXdTSmljTGJwNjMwd0U5dGRud0o5cGRyeXZyaTdqVXNsa09fcw?oc=5",
    20,
    "12/30 17:24"
+  ],
+  [
+   "Key facts: Micron reports $63.61B revenue; Apple production expected in 2028; analysts cut targets - TradingView",
+   "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeTRQZDNycUlBUHFrTDQ3RGpiRUtzdmEtZktwVG5YY2k5eFVEWGVNQUxId24wOWQ0TFVsSDE3cTIySC0zOFVrTTJVclBXc28xRDBGQnFBWVh5cHVhbWFRZzVFWXlpVkNZeG1FZmJIOWZ4WHpPdWpNZmlXbTllOUJBbFRFRldUMVVEenFPcVdHREtidlhFbXJ3YmREZkpBMlRXOHZmZmpjemlLYVhmdEZtdHQzUGRZRlQ0d2k3NGpzV05DSGlwZGNWNkVLNE9tWEZUWHJ2UVV4YzAzZGctVXN6SUNRNEVicFRpSlNGWA?oc=5",
+   27,
+   "12/30 17:27"
   ]
  ],
  "avg_fh": null,
