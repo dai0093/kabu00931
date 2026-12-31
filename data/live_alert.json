@@ -1,0 +1,131 @@
+{
+ "at": "2026-12-31T09:49+09:00",
+ "date": "2026-12-31",
+ "alerts": [
+  {
+   "d": "2026-12-31",
+   "t": "08:02",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/30 15:57 SK Hynix Falls 3.4% as TrendForce Trims DRAM Outlook and Shinhan Cuts Target to 1.9 Million KRW - AD HOC NEWS\n・12/30 16:12 TSMC Shares Plunge 25% in Quarter; Morgan Stanley Doubles Down With Buy Rating and NT$3,088 Target - BigGo Finance\n・12/30 16:40 Nvidia shares have plunged 40% since",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "08:02",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Stocks drop as AI uncertainty mounts - Virginia Business（19分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "08:58",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・KOSPI Slumps to the 5,100s After Hitting 9,000...“Samsung Electronics Earnings and CES Hold the Key to the First New Year Rally” [Today’s Report] - 매일경제（10分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  }
+ ],
+ "stocks": [],
+ "keys": [
+  [
+   "news",
+   "isnappedupsamsungelectronicsan"
+  ],
+  [
+   "news",
+   "nvidiaemployeeaccusedin25billi"
+  ],
+  [
+   "news",
+   "nvidiaworkerallegedlybribedinc"
+  ],
+  [
+   "news",
+   "samsungskhynixstockssink34and3"
+  ],
+  [
+   "news",
+   "nvidiastockfalls123afterhuangr"
+  ],
+  [
+   "news",
+   "stocksdropasaiuncertaintymount"
+  ],
+  [
+   "news",
+   "spacexaccusedofsecretlytrainin"
+  ],
+  [
+   "news",
+   "coreweavesharesfallonopenaimis"
+  ],
+  [
+   "news",
+   "spcxsharesfall36onmusksanthrop"
+  ],
+  [
+   "news",
+   "nvidiakeepsbuyratingattigressa"
+  ],
+  [
+   "news",
+   "spacexskidsafterreportthatstaf"
+  ],
+  [
+   "news",
+   "ニューヨーク株式市場3日続落ダウ493ドル急落nvidia2"
+  ],
+  [
+   "news",
+   "ny株式のポイント半導体スペースx売り航空セキュリティー高い"
+  ],
+  [
+   "news",
+   "kospislumpstothe5100safterhitt"
+  ],
+  [
+   "news",
+   "nvidiainspectorwaspaidoffinchi"
+  ],
+  [
+   "news",
+   "nvidiainspectoraccusedoftaking"
+  ],
+  [
+   "newspush",
+   "2026-12-31",
+   1798675123.7067761
+  ],
+  [
+   "news",
+   "smugglerspaidoffnvidiainspecto"
+  ],
+  [
+   "news",
+   "elonmusksnvidiapostmissesabig2"
+  ],
+  [
+   "news",
+   "teslaandspacexanthropicdispute"
+  ],
+  [
+   "news",
+   "ssdmemorypricestodropinearly20"
+  ],
+  [
+   "news",
+   "newyorkstocksfallforthirdstrai"
+  ],
+  [
+   "news",
+   "nvidialinkedstockhits52weekhig"
+  ],
+  [
+   "newspush",
+   "2026-12-31",
+   1798671742.8669758
+  ]
+ ],
+ "night": [],
+ "avg_fh": null,
+ "avg_fp": null
+}
