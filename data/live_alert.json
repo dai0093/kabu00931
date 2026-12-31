@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T08:52+09:00",
+ "at": "2027-01-01T08:55+09:00",
  "date": "2027-01-01",
  "alerts": [
   {
@@ -15,6 +15,13 @@
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Nvidia shares close 2026 lower as chip probe fallout and Fed minutes weigh - PrimeXBT（12分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "08:55",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・AI半導体の快進撃と急落が交錯…SOX指数は昨年31.9%上昇 - 재경일보（5分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [],
@@ -22,6 +29,10 @@
   [
    "news",
    "nvidiasharesclose2026lowerasch"
+  ],
+  [
+   "news",
+   "ai半導体の快進撃と急落が交錯sox指数は昨年319上昇재경"
   ],
   [
    "news",
@@ -34,6 +45,11 @@
   [
    "news",
    "ddr5andnandpricedropsrealforch"
+  ],
+  [
+   "newspush",
+   "2027-01-01",
+   1798761329.3340037
   ],
   [
    "news",
