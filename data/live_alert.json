@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T15:54+09:00",
+ "at": "2026-12-31T15:58+09:00",
  "date": "2026-12-31",
  "alerts": [
   {
@@ -40,6 +40,10 @@
  ],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "supermicroinvestorsuitalleges2"
+  ],
   [
    "news",
    "isnappedupsamsungelectronicsan"
@@ -227,6 +231,12 @@
    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQmZpY0tGNE5kQm41eVF5S0JZcmE5MkZKU3ZlVjVONWhPajlOMXBiSDFBR0pkcmt0dFVLMU5LNldHLWRuNkRpR3RPX1VXVUc3ZEpNNGZQT1lFWU1Ib0JYbUh0UnljM05yX0RiTkpzVzI5Tjd2T3pGTmpvSTVPYVVpcHBucG5RT0hsMkdtYW5JSkUzanpQVEszMGYzbWxFQy1wcW1uNEJ2Q2JYbjlmSHVlRkpCTTRCZnZRb3ZUZmR4eFhlUXgzUHY3eA?oc=5",
    3,
    "12/31 15:54"
+  ],
+  [
+   "Super Micro Investor Suit Alleges $2.5 Billion Nvidia Chip Smuggling to China - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwUHBTZVVKN29lQngwSU5teWdWX1pRQzZPc2wyWnBVczNuekxRRHo0UGlEa3RIdlJoT1RUWGI5TDdSamN6YWJ5c05XYnNNR3FvZVRvUklCeUxKZkU5aVp3a3pKTWVyU0ZJZmJkMC14eWxUSy16WHc?oc=5",
+   22,
+   "12/31 15:57"
   ]
  ],
  "avg_fh": null,
