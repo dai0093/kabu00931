@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T08:11+09:00",
+ "at": "2027-01-01T08:14+09:00",
  "date": "2027-01-01",
  "alerts": [
   {
@@ -8,10 +8,25 @@
    "title": "【夜間のAIニュース】寝ている間の悪い見出し",
    "body": "・12/31 15:54 Apple MacBook Pro with 15-core M5 Pro chip, 24 GB RAM and 2 TB SSD gets $400 price cut - Notebookcheck\n・12/31 15:57 Super Micro Investor Suit Alleges $2.5 Billion Nvidia Chip Smuggling to China - BigGo Finance\n・12/31 16:48 Memory price surge reshapes India's smartphone market in 2026; l",
    "prio": "5"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "08:14",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Nvidia shares close 2026 lower as chip probe fallout and Fed minutes weigh - PrimeXBT（12分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
   }
  ],
  "stocks": [],
  "keys": [
+  [
+   "news",
+   "nvidiasharesclose2026lowerasch"
+  ],
+  [
+   "news",
+   "stockmarkettodaydec31nvidiaend"
+  ],
   [
    "news",
    "coreweavesharesfallonlasttradi"
@@ -22,14 +37,6 @@
   ],
   [
    "news",
-   "nvidianasdaqnvdastockfalls13he"
-  ],
-  [
-   "news",
-   "nandflashpricesin2027trendforc"
-  ],
-  [
-   "news",
    "oraclenyseorclstockfalls23shou"
   ],
   [
@@ -37,8 +44,9 @@
    "nvidiasharesfell133amidasingap"
   ],
   [
-   "news",
-   "stockmarkettodaydec31nvidiaend"
+   "newspush",
+   "2027-01-01",
+   1798758889.30661
   ],
   [
    "news",
@@ -47,6 +55,14 @@
   [
    "news",
    "serverdramspotpriceslideeasesa"
+  ],
+  [
+   "news",
+   "nvidianasdaqnvdastockfalls13he"
+  ],
+  [
+   "news",
+   "nandflashpricesin2027trendforc"
   ]
  ],
  "night": [],
