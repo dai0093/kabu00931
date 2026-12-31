@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-30",
- "updatedAt": "2026-12-31T06:59+09:00",
+ "updatedAt": "2026-12-31T10:50+09:00",
  "provisional": false,
  "policy": "C",
  "target": 0.0,
@@ -8,11 +8,11 @@
  "hold10_max": 4,
  "hold_days": 20,
  "credit_cap": false,
- "credit_d20": -0.05,
+ "credit_d20": -0.04,
  "credit_fake": {
   "fake": false,
-  "h20": -0.05,
-  "kre": -21.8,
+  "h20": -0.04,
+  "kre": -21.9,
   "low_date": "2026-12-16",
   "kre_at_low": -21.9
  },
@@ -156,6 +156,6 @@
   "sox_prev": -1.94,
   "jp_d1": 0.0
  },
- "note": "",
+ "note": "米欧の一部が未更新（6銘柄）。金融機関の信号が実際より弱く出ている可能性",
  "loosen_warn": []
 }
