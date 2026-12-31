@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T15:51+09:00",
+ "at": "2026-12-31T15:54+09:00",
  "date": "2026-12-31",
  "alerts": [
   {
@@ -132,6 +132,10 @@
   ],
   [
    "news",
+   "applemacbookprowith15corem5pro"
+  ],
+  [
+   "news",
    "nvidiaworkerallegedlybribedinc"
   ],
   [
@@ -217,7 +221,14 @@
    "nvidiainspectorwaspaidoffinchi"
   ]
  ],
- "night": [],
+ "night": [
+  [
+   "Apple MacBook Pro with 15-core M5 Pro chip, 24 GB RAM and 2 TB SSD gets $400 price cut - Notebookcheck",
+   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQmZpY0tGNE5kQm41eVF5S0JZcmE5MkZKU3ZlVjVONWhPajlOMXBiSDFBR0pkcmt0dFVLMU5LNldHLWRuNkRpR3RPX1VXVUc3ZEpNNGZQT1lFWU1Ib0JYbUh0UnljM05yX0RiTkpzVzI5Tjd2T3pGTmpvSTVPYVVpcHBucG5RT0hsMkdtYW5JSkUzanpQVEszMGYzbWxFQy1wcW1uNEJ2Q2JYbjlmSHVlRkpCTTRCZnZRb3ZUZmR4eFhlUXgzUHY3eA?oc=5",
+   3,
+   "12/31 15:54"
+  ]
+ ],
  "avg_fh": null,
  "avg_fp": null
 }
