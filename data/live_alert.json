@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T07:49+09:00",
+ "at": "2027-01-01T07:52+09:00",
  "date": "2027-01-01",
  "alerts": [],
  "stocks": [],
@@ -23,6 +23,10 @@
   [
    "news",
    "oraclenyseorclstockfalls23shou"
+  ],
+  [
+   "news",
+   "nvidiasharesfell133amidasingap"
   ],
   [
    "news",
@@ -127,6 +131,12 @@
    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb2d5aERURVN4Z1NJaUJ5bWZQUzRWQlhRRWIxMUs3cHZnTTdMT0E2WUk3YU1nZFdSN3RYVUR2M1JnTWtscWp6TXNnaXpIdHhCSjJXd2FiQnAwNl9Bd2YwWmNnOWR3MjlYUlZaRXQzMGRlZzhNUFVYQ09FYy1EanZmczdkQU9laHNDeC15b1BpNmstQ3FucGxKWFJIZXF1UHJJVUpj?oc=5",
    24,
    "01/01 07:24"
+  ],
+  [
+   "Nvidia shares fell 1.33% amid a Singapore chip-... - Pluang",
+   "https://news.google.com/rss/articles/CBMingFBVV95cUxPN1RvbXoyOFFWWWJxaVRwNVFGY1doeHR1VTl2LWI2aERyYlZ3UnJQUDhtNGFvajZaV2t4NlhVVXN2cS05R1ZadEpYdHZJcWVDNWFtaGhnTHN3S3JOM01SSy1wMEdsLUFCc3dWM0pqTlZPOGgyOFFGenNQSnZUd2l5ZmNKM0hsYm5SclBXa3M2NXdZVzNPWmgzbktUWlRoZw?oc=5",
+   3,
+   "01/01 07:52"
   ]
  ],
  "avg_fh": null,
