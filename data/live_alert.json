@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T10:43+09:00",
+ "at": "2026-12-31T10:46+09:00",
  "date": "2026-12-31",
  "alerts": [
   {
@@ -63,6 +63,10 @@
   [
    "news",
    "stocksdropasaiuncertaintymount"
+  ],
+  [
+   "news",
+   "samsungelectronicsandskhynixna"
   ],
   [
    "news",
