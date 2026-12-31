@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T06:53+09:00",
+ "at": "2027-01-01T06:56+09:00",
  "date": "2027-01-01",
  "alerts": [],
  "stocks": [],
@@ -7,6 +7,10 @@
   [
    "news",
    "coreweavesharesfallonlasttradi"
+  ],
+  [
+   "news",
+   "ddr5andnandpricedropsrealforch"
   ],
   [
    "news",
@@ -67,6 +71,12 @@
    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVJ4ZHU0X0ZuZldlMlM1TXN2a0ZYUUYtUHkzTFgyY2pnS1ptWG9QSktfNkpEWDVzRm9BM0h5R2ZLRER3ZWc4bENQMGw3R09MeDdPUEtJanAwYXUxYjRTQnpzaHdPRGc2ek1lVDlzVUJNSzlPaVRaZldWLW5pakdmQ0RzelNpOThsaklRZnlMVHBwSGtMRlRJVWFLRnA1S1RfREJYQ21B?oc=5",
    13,
    "01/01 06:50"
+  ],
+  [
+   "DDR5 and NAND Price Drops: Real for Chips, Not for RAM Kits - Hardware Busters",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE01dVNUNjhHS0tVSFV6N1FPLVRhS0VzaFNRcl9VMUpkUy1uNnUyQkhINUIzRTBRZldCbDJhbnhLQnR4eGtJMWRTam1lMGNORjB3b0JBOFI5VWJ6enExa2hnOVRDUEJpQjFoTjRHMVhZOWh3NFhDc3c?oc=5",
+   3,
+   "01/01 06:56"
   ]
  ],
  "avg_fh": null,
