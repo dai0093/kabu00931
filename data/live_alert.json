@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T10:27+09:00",
+ "at": "2026-12-31T10:30+09:00",
  "date": "2026-12-31",
  "alerts": [
   {
@@ -28,6 +28,13 @@
    "t": "09:52",
    "title": "【AIニュース】悪い見出しを検知",
    "body": "・Top Big Tech Movers: NVIDIA Falls 2.46%, Fed Minutes Flag AI Spending Risk - FXLeaders（2分前）\n・SanDisk: Memory Chip Windfall Profits Peaked – Will Another 50% Plunge Hit After Prices Already Halve? - 36Kr（1分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "10:30",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・2026年も私にとって堅調な一年でした。年間を通じて現金比率を約40%に維持しながらも、市場を上回るリターンを出し続けることができました。ポートフォリオ全体としては上昇トレンドが続いていますが、今年の成績を決定づけた最大の要因は、エヌビディアに対する空売りポジショ - Moomoo（11分前）\n先物・半導体株の動きを確認。",
    "prio": "5"
   }
  ],
@@ -107,6 +114,11 @@
    "kospislumpstothe5100safterhitt"
   ],
   [
+   "newspush",
+   "2026-12-31",
+   1798680635.1863372
+  ],
+  [
    "news",
    "nvidiainspectorwaspaidoffinchi"
   ],
@@ -117,6 +129,10 @@
   [
    "news",
    "topbigtechmoversnvidiafalls246"
+  ],
+  [
+   "news",
+   "2026年も私にとって堅調な一年でした年間を通じて現金比率を"
   ],
   [
    "newspush",
