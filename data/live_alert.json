@@ -1,0 +1,294 @@
+{
+ "at": "2026-12-31T18:02+09:00",
+ "date": "2026-12-31",
+ "alerts": [
+  {
+   "d": "2026-12-31",
+   "t": "08:02",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/30 15:57 SK Hynix Falls 3.4% as TrendForce Trims DRAM Outlook and Shinhan Cuts Target to 1.9 Million KRW - AD HOC NEWS\n・12/30 16:12 TSMC Shares Plunge 25% in Quarter; Morgan Stanley Doubles Down With Buy Rating and NT$3,088 Target - BigGo Finance\n・12/30 16:40 Nvidia shares have plunged 40% since",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "08:02",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Stocks drop as AI uncertainty mounts - Virginia Business（19分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "08:58",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・KOSPI Slumps to the 5,100s After Hitting 9,000...“Samsung Electronics Earnings and CES Hold the Key to the First New Year Rally” [Today’s Report] - 매일경제（10分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "09:52",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Top Big Tech Movers: NVIDIA Falls 2.46%, Fed Minutes Flag AI Spending Risk - FXLeaders（2分前）\n・SanDisk: Memory Chip Windfall Profits Peaked – Will Another 50% Plunge Hit After Prices Already Halve? - 36Kr（1分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "10:30",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・2026年も私にとって堅調な一年でした。年間を通じて現金比率を約40%に維持しながらも、市場を上回るリターンを出し続けることができました。ポートフォリオ全体としては上昇トレンドが続いていますが、今年の成績を決定づけた最大の要因は、エヌビディアに対する空売りポジショ - Moomoo（11分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  }
+ ],
+ "stocks": [],
+ "keys": [
+  [
+   "news",
+   "supermicroinvestorsuitalleges2"
+  ],
+  [
+   "news",
+   "isnappedupsamsungelectronicsan"
+  ],
+  [
+   "news",
+   "ニューヨーク株式市場3日続落ダウ493ドル急落nvidia2"
+  ],
+  [
+   "news",
+   "nvidiaemployeeaccusedin25billi"
+  ],
+  [
+   "news",
+   "upto71upsidewilltheseaipickeds"
+  ],
+  [
+   "news",
+   "nvidiastaffallegedlybribedtoig"
+  ],
+  [
+   "news",
+   "韓国samsungelectronicsは2倍skハイニック"
+  ],
+  [
+   "news",
+   "teslaandspacexanthropicdispute"
+  ],
+  [
+   "news",
+   "nvidiachipsmugglinglawsuitalle"
+  ],
+  [
+   "news",
+   "newyorkstocksfallforthirdstrai"
+  ],
+  [
+   "news",
+   "kospislumpstothe5100safterhitt"
+  ],
+  [
+   "news",
+   "usstocksfallforthirddayasaifea"
+  ],
+  [
+   "news",
+   "spacexaccusedofsecretlytrainin"
+  ],
+  [
+   "news",
+   "nvidiaworkerpaidofftoallowchip"
+  ],
+  [
+   "news",
+   "nvidiaemployeeallegedlybribedt"
+  ],
+  [
+   "news",
+   "spcxsharesfall36onmusksanthrop"
+  ],
+  [
+   "news",
+   "nvidiainspectoraccusedoftaking"
+  ],
+  [
+   "news",
+   "paidoffnvidiainspectorlet25bil"
+  ],
+  [
+   "news",
+   "stocksdropasaiuncertaintymount"
+  ],
+  [
+   "news",
+   "coreweavesharesfallonopenaimis"
+  ],
+  [
+   "news",
+   "elonmusksnvidiapostmissesabig2"
+  ],
+  [
+   "newspush",
+   "2026-12-31",
+   1798678353.577511
+  ],
+  [
+   "news",
+   "usstocksfallthirddayasaiworrie"
+  ],
+  [
+   "news",
+   "lawsuitalleges25billioninnvidi"
+  ],
+  [
+   "newspush",
+   "2026-12-31",
+   1798680635.1863372
+  ],
+  [
+   "news",
+   "memorypricesurgereshapesindias"
+  ],
+  [
+   "news",
+   "applemacbookprowith15corem5pro"
+  ],
+  [
+   "news",
+   "nvidiaworkerallegedlybribedinc"
+  ],
+  [
+   "news",
+   "spacexskidsafterreportthatstaf"
+  ],
+  [
+   "news",
+   "韓国株個人の純買い882兆ウォンでも収益率265samsun"
+  ],
+  [
+   "news",
+   "nvidiaemployeepaidofftoignoree"
+  ],
+  [
+   "news",
+   "nvidiakeepsbuyratingattigressa"
+  ],
+  [
+   "news",
+   "smugglerspaidoffnvidiainspecto"
+  ],
+  [
+   "newspush",
+   "2026-12-31",
+   1798675123.7067761
+  ],
+  [
+   "news",
+   "sandiskmemorychipwindfallprofi"
+  ],
+  [
+   "news",
+   "ssdmemorypricestodropinearly20"
+  ],
+  [
+   "news",
+   "nvidiaemployeeallegedlypaidtoo"
+  ],
+  [
+   "news",
+   "topbigtechmoversnvidiafalls246"
+  ],
+  [
+   "news",
+   "2026年も私にとって堅調な一年でした年間を通じて現金比率を"
+  ],
+  [
+   "news",
+   "aibubblesovereigndebtandpowerr"
+  ],
+  [
+   "news",
+   "nvidiasbusinessstrengthtrumpsu"
+  ],
+  [
+   "news",
+   "nvidialinkedstockhits52weekhig"
+  ],
+  [
+   "news",
+   "nvidiastockfalls123afterhuangr"
+  ],
+  [
+   "news",
+   "cashbribescompromisedinspectio"
+  ],
+  [
+   "news",
+   "ny株式のポイント半導体スペースx売り航空セキュリティー高い"
+  ],
+  [
+   "news",
+   "samsungelectronicsandskhynixna"
+  ],
+  [
+   "newspush",
+   "2026-12-31",
+   1798671742.8669758
+  ],
+  [
+   "news",
+   "southkoreanretailinvestorsbet9"
+  ],
+  [
+   "news",
+   "samsungskhynixstockssink34and3"
+  ],
+  [
+   "news",
+   "nvidiainspectorwaspaidoffinchi"
+  ]
+ ],
+ "night": [
+  [
+   "Apple MacBook Pro with 15-core M5 Pro chip, 24 GB RAM and 2 TB SSD gets $400 price cut - Notebookcheck",
+   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQmZpY0tGNE5kQm41eVF5S0JZcmE5MkZKU3ZlVjVONWhPajlOMXBiSDFBR0pkcmt0dFVLMU5LNldHLWRuNkRpR3RPX1VXVUc3ZEpNNGZQT1lFWU1Ib0JYbUh0UnljM05yX0RiTkpzVzI5Tjd2T3pGTmpvSTVPYVVpcHBucG5RT0hsMkdtYW5JSkUzanpQVEszMGYzbWxFQy1wcW1uNEJ2Q2JYbjlmSHVlRkpCTTRCZnZRb3ZUZmR4eFhlUXgzUHY3eA?oc=5",
+   3,
+   "12/31 15:54"
+  ],
+  [
+   "Super Micro Investor Suit Alleges $2.5 Billion Nvidia Chip Smuggling to China - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwUHBTZVVKN29lQngwSU5teWdWX1pRQzZPc2wyWnBVczNuekxRRHo0UGlEa3RIdlJoT1RUWGI5TDdSamN6YWJ5c05XYnNNR3FvZVRvUklCeUxKZkU5aVp3a3pKTWVyU0ZJZmJkMC14eWxUSy16WHc?oc=5",
+   22,
+   "12/31 15:57"
+  ],
+  [
+   "Memory price surge reshapes India's smartphone market in 2026; launches under Rs 10,000 fall 49% - Dailyhunt",
+   "https://news.google.com/rss/articles/CBMinwJBVV95cUxOUzd4VFJGanFVS3QwUjR2XzRUelNCMW8yRnJocm53VjhzWF9aNmViemNQNkFqSnVmcHFtb254R2xGYXlfZ3MyX1A5Z3FtcGNlUzdWeEVEdEFoMUpIX2k2UGZJZFVCYlhLYVhfUThXdEcxRUVjZWxEcWlqRTlUYm0yX0FxYnduT25HNzFSVURHQTJieUQ1eGdBT09hM1ktU2RyRlllVkpBaTYxYmU0a3VmVUNUa0g3cEVNRGtMZTFfbE1yNVdWZmUxTWVLVFctMW5UUGNMeUcyOW9OZVd2X0Z5Y0xUNFFYSnJFRmNmSGUyVG9Hd1A4NlY5WjRTdWlxWENTOUJzR1VqalpNNVRYSXBHSlhod1A1ZGs2OW1KNGkwRQ?oc=5",
+   3,
+   "12/31 16:48"
+  ],
+  [
+   "韓国Samsung Electronicsは2倍・SKハイニックスは3倍？証券会社の新年見通しが分かれる…営業利益1000兆ウォンでも目標株価は下方修正 - BigGo ファイナンス",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5adm5YVEdZd1pPc1doOUVOaTl3UjNFQjQ0YTh5YWY5SWJTeEUwY3B2SWl0MW9CaW1QUGpXb0J5SUlBYmRZVG1BaFZsRmRzWmF3V2VNUC1PWGlSdW1COUZtc0gzcnFiWEZnY0NDRnRuVkFaYzNI?oc=5",
+   17,
+   "12/31 17:22"
+  ],
+  [
+   "Nvidia's Business Strength, Trump Support And Mounting Probes — Wall Street's 2027 Price Targets Show A 167% Chasm - TradingView",
+   "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWm83UUFRcS1SaGJJOENKRG5QOTMxR0hrb3NzSWtaYjBHRW1maWE0RUdmZ2V4OVhVczFZNzBCTVdCRFlMZjZvQ1hqeTJjVm5VRVRrc0YzNGxKRkh3ZXpLOUJ2QUdLTHVLWDhVS2d2UklqSWlsQlQzdHUyRkVyS2ZaVklNc0Z1TU41djlwMFgzZkRFckIya2NGTUlXVmFSbUdYT1h2R1h1RTY0RnNIY0Y0SEo4QnpzMDlGUzJmZjhKaG5YaGtoQlNxaTg1c1I2VkVuQ2ZVcWtQVHV4NFo2el95Vm1kMnMxR1Zmb1JRVmxOaW1rSlhkeGVlX0tseENSaXRw?oc=5",
+   16,
+   "12/31 17:47"
+  ],
+  [
+   "Up to +71% upside: Will these AI-picked stocks make the cut for January? - Investing.com",
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcklocjFENDRPb2pCZnZNTXhSRmxHT3hrS2NPNmJoWHBQOXBSV1M3bkdBX0tISVprZVVHQVkyQjhYWng5R2x2c2JfNGVHN3FjbHZlcHhBbmRacVFhNUFIVjl0Um53WElQN09LbFd4cXM0RHFNN3d4LTQ4dW50enFUVWUzVEpGUXd1MVF1Q3lYR3RtMmhXd3ZuVGFrTUJucWt5S1o1amJpR1NMSkpuNzg2SXVjSnMycUU4ZkJzeGJENnBtQQ?oc=5",
+   3,
+   "12/31 17:50"
+  ],
+  [
+   "AI Bubble, Sovereign Debt and Power Rivalry Emerge as Gray Rhinos Threatening the Global Economy - bloomingbit",
+   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WSUtWMzNMSGF1dURwS2RWU3pyUFFmUUp1eUhfaUh6OVJzWktlLTVlYTlrZXBCSFdLWUdNU1V4Q2pIVkhxeE5iLU4yalZlM3o5bVhySw?oc=5",
+   3,
+   "12/31 17:53"
+  ]
+ ],
+ "avg_fh": null,
+ "avg_fp": null
+}
