@@ -2,7 +2,7 @@
  "fixedAt": "2026-12-09",
  "result": {
   "A": {
-   "cum": 9.97,
+   "cum": 9.93,
    "mdd": -7.47
   },
   "D": {
@@ -15,7 +15,7 @@
   "frac_b": 1.0,
   "frac": 0.0,
   "max20": 4,
-  "credit_cap": false,
+  "credit_cap": true,
   "credit_d20": -0.05,
   "lit_days": [
    {
@@ -41,7 +41,7 @@
  "state": {
   "frac": 0.0,
   "month": "2027-01",
-  "at": "2027-01-01T00:47+09:00"
+  "at": "2027-01-01T00:50+09:00"
  },
  "events": [
   {
