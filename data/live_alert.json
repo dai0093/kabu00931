@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T10:46+09:00",
+ "at": "2026-12-31T12:19+09:00",
  "date": "2026-12-31",
  "alerts": [
   {
@@ -46,43 +46,23 @@
   ],
   [
    "news",
+   "ニューヨーク株式市場3日続落ダウ493ドル急落nvidia2"
+  ],
+  [
+   "news",
    "nvidiaemployeeaccusedin25billi"
   ],
   [
    "news",
-   "nvidiaworkerallegedlybribedinc"
+   "teslaandspacexanthropicdispute"
   ],
   [
    "news",
-   "samsungskhynixstockssink34and3"
+   "newyorkstocksfallforthirdstrai"
   ],
   [
    "news",
-   "nvidiastockfalls123afterhuangr"
-  ],
-  [
-   "news",
-   "stocksdropasaiuncertaintymount"
-  ],
-  [
-   "news",
-   "samsungelectronicsandskhynixna"
-  ],
-  [
-   "news",
-   "spacexaccusedofsecretlytrainin"
-  ],
-  [
-   "news",
-   "coreweavesharesfallonopenaimis"
-  ],
-  [
-   "news",
-   "spcxsharesfall36onmusksanthrop"
-  ],
-  [
-   "news",
-   "nvidiakeepsbuyratingattigressa"
+   "kospislumpstothe5100safterhitt"
   ],
   [
    "news",
@@ -90,7 +70,15 @@
   ],
   [
    "news",
-   "spacexskidsafterreportthatstaf"
+   "spacexaccusedofsecretlytrainin"
+  ],
+  [
+   "news",
+   "spcxsharesfall36onmusksanthrop"
+  ],
+  [
+   "news",
+   "nvidiainspectoraccusedoftaking"
   ],
   [
    "news",
@@ -98,15 +86,15 @@
   ],
   [
    "news",
-   "lawsuitalleges25billioninnvidi"
+   "stocksdropasaiuncertaintymount"
   ],
   [
    "news",
-   "ニューヨーク株式市場3日続落ダウ493ドル急落nvidia2"
+   "coreweavesharesfallonopenaimis"
   ],
   [
    "news",
-   "ny株式のポイント半導体スペースx売り航空セキュリティー高い"
+   "elonmusksnvidiapostmissesabig2"
   ],
   [
    "newspush",
@@ -115,7 +103,7 @@
   ],
   [
    "news",
-   "kospislumpstothe5100safterhitt"
+   "lawsuitalleges25billioninnvidi"
   ],
   [
    "newspush",
@@ -124,36 +112,32 @@
   ],
   [
    "news",
-   "nvidiainspectorwaspaidoffinchi"
+   "nvidiaworkerallegedlybribedinc"
   ],
   [
    "news",
-   "nvidiainspectoraccusedoftaking"
+   "spacexskidsafterreportthatstaf"
   ],
   [
    "news",
-   "topbigtechmoversnvidiafalls246"
+   "韓国株個人の純買い882兆ウォンでも収益率265samsun"
   ],
   [
    "news",
-   "2026年も私にとって堅調な一年でした年間を通じて現金比率を"
+   "nvidiaemployeepaidofftoignoree"
   ],
   [
-   "newspush",
-   "2026-12-31",
-   1798675123.7067761
+   "news",
+   "nvidiakeepsbuyratingattigressa"
   ],
   [
    "news",
    "smugglerspaidoffnvidiainspecto"
   ],
   [
-   "news",
-   "elonmusksnvidiapostmissesabig2"
-  ],
-  [
-   "news",
-   "teslaandspacexanthropicdispute"
+   "newspush",
+   "2026-12-31",
+   1798675123.7067761
   ],
   [
    "news",
@@ -165,16 +149,40 @@
   ],
   [
    "news",
-   "newyorkstocksfallforthirdstrai"
+   "topbigtechmoversnvidiafalls246"
+  ],
+  [
+   "news",
+   "2026年も私にとって堅調な一年でした年間を通じて現金比率を"
   ],
   [
    "news",
    "nvidialinkedstockhits52weekhig"
   ],
   [
+   "news",
+   "nvidiastockfalls123afterhuangr"
+  ],
+  [
+   "news",
+   "ny株式のポイント半導体スペースx売り航空セキュリティー高い"
+  ],
+  [
+   "news",
+   "samsungelectronicsandskhynixna"
+  ],
+  [
    "newspush",
    "2026-12-31",
    1798671742.8669758
+  ],
+  [
+   "news",
+   "samsungskhynixstockssink34and3"
+  ],
+  [
+   "news",
+   "nvidiainspectorwaspaidoffinchi"
   ]
  ],
  "night": [],
