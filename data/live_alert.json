@@ -1,9 +1,14 @@
 {
- "at": "2027-01-01T06:01+09:00",
+ "at": "2027-01-01T06:04+09:00",
  "date": "2027-01-01",
  "alerts": [],
  "stocks": [],
- "keys": [],
+ "keys": [
+  [
+   "news",
+   "nandflashpricesin2027trendforc"
+  ]
+ ],
  "night": [
   [
    "Apple MacBook Pro with 15-core M5 Pro chip, 24 GB RAM and 2 TB SSD gets $400 price cut - Notebookcheck",
@@ -46,6 +51,12 @@
    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WSUtWMzNMSGF1dURwS2RWU3pyUFFmUUp1eUhfaUh6OVJzWktlLTVlYTlrZXBCSFdLWUdNU1V4Q2pIVkhxeE5iLU4yalZlM3o5bVhySw?oc=5",
    3,
    "12/31 17:53"
+  ],
+  [
+   "NAND flash prices in 2027: TrendForce forecasts declines as DRAM and HBM memory costs continue rising - KarloBag.eu",
+   "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcmRmbjFIZENiQ0k3V2FZOWp3V0MtdmhkNWI1dmZET2VYUFhrOThHbnA5Q1NrZ21HY09QS3o4TjR4cGpnOHIxRTQtM01vaFRvR3ZkZ3BZbzNXZHNQcERTVGg0eV9WaGQ0bzYzLU9CT0l1b1pnRFdWRDhncU12bXNQTW4taUNJVE8tbHV3XzMyRm1Qb0IxN2NLdW91Ujg5WkhqbTIxZ25wOXE4d0p4T01rd3JxdzM1ZmY5dGxXQkl3?oc=5",
+   26,
+   "01/01 06:04"
   ]
  ],
  "avg_fh": null,
