@@ -17,12 +17,6 @@
   "change": "前日比 -0.008（Yahoo確定終値）",
   "source": "https://finance.yahoo.com/quote/%5ETNX/"
  },
- "t10y2y": {
-  "value": 0.23,
-  "observedAt": "2026-12-30",
-  "change": "財務省の利回り曲線（10年−2年）",
-  "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
- },
  "soxdd": {
   "value": -35.1,
   "observedAt": "2026-12-30",
@@ -94,5 +88,5 @@
   "change": "前日比 -0.83%（Yahoo ^IXIC）",
   "source": "https://finance.yahoo.com/quote/%5EIXIC/"
  },
- "_at": "2026-12-31T21:44+09:00"
+ "_at": "2027-01-01T00:48+09:00"
 }

@@ -1,18 +1,18 @@
 {
  "asOf": "2026-12-30",
- "updatedAt": "2026-12-31T21:45+09:00",
+ "updatedAt": "2027-01-01T00:49+09:00",
  "provisional": false,
  "policy": "C",
  "target": 0.0,
  "score_today": 0,
  "hold10_max": 4,
  "hold_days": 20,
- "credit_cap": false,
+ "credit_cap": true,
  "credit_d20": -0.05,
  "credit_fake": {
-  "fake": false,
-  "h20": -0.05,
-  "kre": -21.8,
+  "fake": true,
+  "h20": 0.1,
+  "kre": -22.5,
   "low_date": "2026-12-16",
   "kre_at_low": -21.9
  },
