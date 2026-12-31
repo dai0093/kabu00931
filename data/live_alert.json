@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T12:47+09:00",
+ "at": "2026-12-31T12:51+09:00",
  "date": "2026-12-31",
  "alerts": [
   {
@@ -150,6 +150,10 @@
   [
    "news",
    "ssdmemorypricestodropinearly20"
+  ],
+  [
+   "news",
+   "nvidiaemployeeallegedlypaidtoo"
   ],
   [
    "news",
