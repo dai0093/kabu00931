@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T12:40+09:00",
+ "at": "2027-01-01T12:44+09:00",
  "date": "2027-01-01",
  "alerts": [
   {
@@ -46,45 +46,11 @@
   ],
   [
    "news",
-   "nvidiasharesfell133amidasingap"
-  ],
-  [
-   "news",
-   "nvidiasstockisexpectedtolose28"
-  ],
-  [
-   "news",
-   "anthropicpbcnasdaqantstockfall"
-  ],
-  [
-   "news",
    "3aistockstowatchforbalanceshee"
   ],
   [
    "news",
-   "nvidiasharesclose2026lowerasch"
-  ],
-  [
-   "newspush",
-   "2027-01-01",
-   1798769115.966543
-  ],
-  [
-   "news",
-   "nandflashpricesin2027trendforc"
-  ],
-  [
-   "news",
-   "米国株が年末最終日に4日続落台湾指数先物の夜間取引は509ポ"
-  ],
-  [
-   "news",
    "nvidianasdaqnvdastockfalls13he"
-  ],
-  [
-   "newspush",
-   "2027-01-01",
-   1798761329.3340037
   ],
   [
    "newspush",
@@ -100,6 +66,26 @@
    "serverdramspotpriceslideeasesa"
   ],
   [
+   "news",
+   "stockmarkettodaydec31nvidiaend"
+  ],
+  [
+   "news",
+   "nvidiasstockisexpectedtolose28"
+  ],
+  [
+   "news",
+   "anthropicpbcnasdaqantstockfall"
+  ],
+  [
+   "news",
+   "nandflashpricesin2027trendforc"
+  ],
+  [
+   "news",
+   "ai半導体の快進撃と急落が交錯sox指数は昨年319上昇재경"
+  ],
+  [
    "newspush",
    "2027-01-01",
    1798765131.1890876
@@ -110,11 +96,29 @@
   ],
   [
    "news",
-   "ai半導体の快進撃と急落が交錯sox指数は昨年319上昇재경"
+   "memorymarketstumblesatyearendd"
   ],
   [
    "news",
-   "stockmarkettodaydec31nvidiaend"
+   "nvidiasharesfell133amidasingap"
+  ],
+  [
+   "news",
+   "nvidiasharesclose2026lowerasch"
+  ],
+  [
+   "newspush",
+   "2027-01-01",
+   1798769115.966543
+  ],
+  [
+   "news",
+   "米国株が年末最終日に4日続落台湾指数先物の夜間取引は509ポ"
+  ],
+  [
+   "newspush",
+   "2027-01-01",
+   1798761329.3340037
   ]
  ],
  "night": [],
