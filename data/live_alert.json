@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T17:37+09:00",
+ "at": "2027-01-01T17:40+09:00",
  "date": "2027-01-01",
  "alerts": [
   {
@@ -47,6 +47,10 @@
   [
    "news",
    "3aistockstowatchforbalanceshee"
+  ],
+  [
+   "news",
+   "nvidiasharesplunge27in2026wors"
   ],
   [
    "news",
@@ -199,6 +203,12 @@
    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kYkQyem9UZHlQOTdWQ25nQWYxWGduNWtBOGx1ZG5aN3lyTEFybFgwaVVhLURUSnU5QTc3Y0JTbER1T0hNcVZBT0kxSGRoNTI0c3BMenNJVUs2eXJfQzVCSXRLQdIBaEFVX3lxTE81ZEFhTUM4TmQ2YnBFMzB3SDE3dTQzU0xXdjY3Ulpkb19QX0hXcVlaYXNOUkV4UlJjNVRzSUhlcjRINUp2SnRKbnFZRTR4S0RHaW1JRWJOT29DT3lseFRzZ24xN20zQ05w?oc=5",
    9,
    "01/01 17:27"
+  ],
+  [
+   "Nvidia Shares Plunge 27% in 2026, Worst Year in Four Years; Analysts Still See $223.88 Average Target, Bullish on 2027 Turnaround via Three Moves - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBROEY3SG52SkRORGUyeUJxVWlBNXVyUDhTbU0xOXZDN0Ztc0JnMnAyV0sySVh4MFZRZy0zbVBrMHQxTVJnNHNwdHFuN0lNU0MwNmFsVktoWF92WEVWOGNpWHNiT1hVRFZGbTJLU1JxbjRxNWQxRGc?oc=5",
+   15,
+   "01/01 17:40"
   ]
  ],
  "avg_fh": null,
