@@ -45,9 +45,12 @@ def pol(hold=20, caps=()):
         if any(c[i] for c in caps): v = 0.0
         e[i] = v
     return pd.Series(e, index=cal)
+def ep(r, half):
+    eq = (1 + r).cumprod().values; L = [eq[tr] / eq[a] - 1 for a, tr in G["E"] if (cal[a] >= pd.Timestamp("2012-01-01")) == bool(half) and cal[a] >= pd.Timestamp("2007-06-01")]
+    return np.mean(L) * 100 if L else float("nan")
 def show(nm, e):
-    r = run(e); a1, d1 = st(r, "2007-06-01", mid); a2, d2 = st(r, mid, None); mm, md, w = epi(r)
-    print(f"{nm} | 前半(2007/6〜) {a1:+.0f}%・最大下落{d1:.0f}% | 後半 {a2:+.0f}%・{d2:.0f}% | 急落40件 平均{mm:.1f}% 最悪{w:.1f}% | 持ち高{e.mean()*100:.0f}%")
+    r = run(e); a1, d1 = st(r, "2007-06-01", "2011-12-31"); a2, d2 = st(r, "2012-01-01", None); mm, md, w = epi(r)
+    print(f"{nm} | 前半(2007/6〜2011) {a1:+.0f}%・最大下落{d1:.0f}% | 後半(2012〜) {a2:+.0f}%・{d2:.0f}% | 急落40件 平均{mm:.1f}% 最悪{w:.1f}%（前半 {ep(r,0):.1f}% / 後半 {ep(r,1):.1f}%） | 持ち高{e.mean()*100:.0f}%")
     return r
 print("\n② 方針Cのバックテスト")
 A = pol(20, (cap_c,)); B = pol(20, (cap_c, cap_f))
