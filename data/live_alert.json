@@ -1,192 +1,12 @@
 {
- "at": "2027-01-01T18:11+09:00",
- "date": "2027-01-01",
- "alerts": [
-  {
-   "d": "2027-01-01",
-   "t": "08:02",
-   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
-   "body": "・12/31 15:54 Apple MacBook Pro with 15-core M5 Pro chip, 24 GB RAM and 2 TB SSD gets $400 price cut - Notebookcheck\n・12/31 15:57 Super Micro Investor Suit Alleges $2.5 Billion Nvidia Chip Smuggling to China - BigGo Finance\n・12/31 16:48 Memory price surge reshapes India's smartphone market in 2026; l",
-   "prio": "5"
-  },
-  {
-   "d": "2027-01-01",
-   "t": "08:14",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Nvidia shares close 2026 lower as chip probe fallout and Fed minutes weigh - PrimeXBT（12分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "d": "2027-01-01",
-   "t": "08:55",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・AI半導体の快進撃と急落が交錯…SOX指数は昨年31.9%上昇 - 재경일보（5分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "d": "2027-01-01",
-   "t": "09:58",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・Nvidia's stock is expected to lose 28% in 2026, resulting in a $1.3 trillion drop in market capitalization. - Vietnam.vn（16分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  },
-  {
-   "d": "2027-01-01",
-   "t": "11:05",
-   "title": "【AIニュース】悪い見出しを検知",
-   "body": "・3 AI Stocks to Watch for Balance Sheet Strength After the 2026 Selloff - The Globe and Mail（1分前）\n先物・半導体株の動きを確認。",
-   "prio": "5"
-  }
- ],
+ "at": "2027-01-02T05:39+09:00",
+ "date": "2027-01-02",
+ "alerts": [],
  "stocks": [],
  "keys": [
   [
    "news",
-   "ddr5andnandpricedropsrealforch"
-  ],
-  [
-   "news",
-   "3aistockstowatchforbalanceshee"
-  ],
-  [
-   "news",
-   "nvidiasharesplunge27in2026wors"
-  ],
-  [
-   "news",
-   "nvidianasdaqnvdastockfalls13he"
-  ],
-  [
-   "newspush",
-   "2027-01-01",
-   1798758889.30661
-  ],
-  [
-   "news",
-   "oraclenyseorclstockfalls23shou"
-  ],
-  [
-   "news",
-   "serverdramspotpriceslideeasesa"
-  ],
-  [
-   "news",
-   "nvidia2026年株価27急落で4年ぶり最悪アナリストは"
-  ],
-  [
-   "news",
-   "memorywinsdespitehalvedstockpr"
-  ],
-  [
-   "news",
-   "stockmarkettodaydec31nvidiaend"
-  ],
-  [
-   "news",
-   "韓国の半導体輸出額12月は2585増で過去最高メモリー価格の"
-  ],
-  [
-   "news",
-   "openaipriceprediction138836pri"
-  ],
-  [
-   "news",
-   "nvidiasstockisexpectedtolose28"
-  ],
-  [
-   "news",
-   "anthropicpbcnasdaqantstockfall"
-  ],
-  [
-   "news",
-   "nvidiastockdrops42fromalltimeh"
-  ],
-  [
-   "news",
-   "nandflashpricesin2027trendforc"
-  ],
-  [
-   "news",
-   "nvidiasharesend2026downabout28"
-  ],
-  [
-   "news",
-   "2度の半導体株急落で共通していたことai半導体株はいつ下げ止"
-  ],
-  [
-   "news",
-   "stateinvestorscutusinvestmenta"
-  ],
-  [
-   "news",
-   "ai半導体の快進撃と急落が交錯sox指数は昨年319上昇재경"
-  ],
-  [
-   "news",
-   "memorywinsdespitestockhalvingn"
-  ],
-  [
-   "news",
-   "nvidiafaces2027risksafter2026s"
-  ],
-  [
-   "newspush",
-   "2027-01-01",
-   1798765131.1890876
-  ],
-  [
-   "news",
-   "coreweavesharesfallonlasttradi"
-  ],
-  [
-   "news",
-   "memorymarketstumblesatyearendd"
-  ],
-  [
-   "news",
-   "nvidiasharesfell133amidasingap"
-  ],
-  [
-   "news",
-   "mediasharesended2026mixedbutso"
-  ],
-  [
-   "news",
-   "thursdaydecember312026nvidiast"
-  ],
-  [
-   "news",
-   "nvidiasharesclose2026lowerasch"
-  ],
-  [
-   "newspush",
-   "2027-01-01",
-   1798769115.966543
-  ],
-  [
-   "news",
-   "米国株が年末最終日に4日続落台湾指数先物の夜間取引は509ポ"
-  ],
-  [
-   "news",
-   "nvidiaemployeeallegedlypaidtoo"
-  ],
-  [
-   "news",
-   "anthropicadmitsclaudeuserdataw"
-  ],
-  [
-   "newspush",
-   "2027-01-01",
-   1798761329.3340037
-  ],
-  [
-   "news",
-   "ddr5memorychippricesdropforfir"
-  ],
-  [
-   "news",
-   "5storiesshapingtheglobalmarket"
+   "aistudentdiscountsjanuary20273"
   ]
  ],
  "night": [
@@ -249,6 +69,12 @@
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc0xlUVpta0xQSjJRZFNTdl9LQWRkRUdqTlU0LWJ3RXBDZEhqNVRFSlJpcTdkU0cydV9ENkJKY0tMUlFDU2NzSUt4V2JGbU9ic3dLWFc2dC0tYTdJeHVyVlNzMjRzaG02SWgxeUVqTGNjWVB0em1qNU4xUG8tLXpiTW9JZjg3U2tFXzlGdHlFNVZJcFNqX2VvM3pnZnI2VW5JRllieXVUa1lNUQ?oc=5",
    7,
    "01/01 18:08"
+  ],
+  [
+   "AI Student Discounts January 2027: 3 of 6 Cut the Price - FourWeekMBA",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVThtZ3dqYzM5N0ZrU0EwTUZuQVJMSlVnY3FlWkRDbm90dWY1MEhMNjVtbTE2NlVXaFpOLVNXTmJnSWlQUHhLYWFVUW44ZWdpM3FGdEhmQTJ0cHNEVGlud1EtNzFENzI5Y3VLWVBXUXNUYlNnQUJCLTB0TzFYenVIUUtxNXJTTUJnYlR4SXRn?oc=5",
+   13,
+   "01/02 05:39"
   ]
  ],
  "avg_fh": null,
