@@ -1,16 +1,20 @@
 {
- "at": "2027-01-02T07:00+09:00",
+ "at": "2027-01-02T07:03+09:00",
  "date": "2027-01-02",
  "alerts": [],
  "stocks": [],
  "keys": [
   [
    "news",
-   "appleaaplstockcouldbe31overval"
+   "aistudentdiscountsjanuary20273"
   ],
   [
    "news",
-   "aistudentdiscountsjanuary20273"
+   "アップルメモリーチップコスト警告でバリュエーションに疑問符株"
+  ],
+  [
+   "news",
+   "appleaaplstockcouldbe31overval"
   ]
  ],
  "night": [
@@ -85,6 +89,12 @@
    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0V6cGl3dkFpbWJmdFpWeFpEUlczUm1lLVNGMzlhU2VWbVZfZ1Q2MkJEcDFSTG9sV0lXa3RqTURuTHUxRzB3Vm1QeUpQaE5FbktzR1E3aG5rd3ZHRDJ0aHMtQktYNHFTdjNYc1YyWUQwZ3dtVTMtSVNJZ1VwMm4ya3J3YjZpSDF5VFA1QTNMMUd6cjFi?oc=5",
    25,
    "01/02 06:32"
+  ],
+  [
+   "アップル、メモリーチップコスト警告でバリュエーションに疑問符 株価337ドル - BigGo ファイナンス",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tWHZwVU1ndVBINy16UTctZVNJSmtaT0tVU0xwR05obXNxbHFhNnU3NjVVd09HMUxfUzFCdEp1WFJtWTBKd0ZqV0ZzR29pTVpPQngtWFlxa2x0d0tHRTRUaDBsYVIyX2F4bFlIY0FxaTJyaFhK?oc=5",
+   8,
+   "01/02 07:03"
   ]
  ],
  "avg_fh": null,
