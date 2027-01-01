@@ -71,9 +71,9 @@
   "source": "https://finance.yahoo.com/quote/BZ%3DF/"
  },
  "usdjpy": {
-  "value": 162.43,
-  "observedAt": "2026-12-31",
-  "change": "前日比 -0.19%（Yahoo JPY=X）",
+  "value": 162.55,
+  "observedAt": "2027-01-01",
+  "change": "前日比 +0.08%（Yahoo JPY=X）",
   "source": "https://finance.yahoo.com/quote/JPY%3DX/"
  },
  "spx": {
@@ -88,5 +88,5 @@
   "change": "前日比 -0.96%（Yahoo ^IXIC）",
   "source": "https://finance.yahoo.com/quote/%5EIXIC/"
  },
- "_at": "2027-01-02T01:08+09:00"
+ "_at": "2027-01-02T08:57+09:00"
 }
