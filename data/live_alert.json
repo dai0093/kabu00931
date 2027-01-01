@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T16:56+09:00",
+ "at": "2027-01-01T16:59+09:00",
  "date": "2027-01-01",
  "alerts": [
   {
@@ -110,6 +110,10 @@
    "memorywinsdespitestockhalvingn"
   ],
   [
+   "news",
+   "nvidiafaces2027risksafter2026s"
+  ],
+  [
    "newspush",
    "2027-01-01",
    1798765131.1890876
@@ -179,6 +183,12 @@
    "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94ajA2U2hITmZIOTVUTjFDeE5kZ0M4aHBWMmNEVkl1QjRxeG9XcmlkWFRvRm1nSlZPN3R5LWJhdHFPaUR2TTlJ?oc=5",
    7,
    "01/01 16:09"
+  ],
+  [
+   "Nvidia Faces 2027 Risks After 2026 Stock Market Decline - cwibc.co.id",
+   "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iRXBwaklrQ3pVMWF6VUo1X0ZiWXJHNTVWQ1VUaG9KSlU0bnZOS1U2Zm82UHpTSWw1ZHg2RFNQejRPaDJ3UWNySTZ1Ymg5MUJvLVBtR0VObDVJaEtXaE9VN3hmTWstdw?oc=5",
+   12,
+   "01/01 16:59"
   ]
  ],
  "avg_fh": null,
