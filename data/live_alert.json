@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T17:43+09:00",
+ "at": "2027-01-01T17:46+09:00",
  "date": "2027-01-01",
  "alerts": [
   {
@@ -71,6 +71,10 @@
   ],
   [
    "news",
+   "nvidia2026年株価27急落で4年ぶり最悪アナリストは"
+  ],
+  [
+   "news",
    "memorywinsdespitehalvedstockpr"
   ],
   [
@@ -80,6 +84,10 @@
   [
    "news",
    "韓国の半導体輸出額12月は2585増で過去最高メモリー価格の"
+  ],
+  [
+   "news",
+   "openaipriceprediction138836pri"
   ],
   [
    "news",
@@ -209,6 +217,18 @@
    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBROEY3SG52SkRORGUyeUJxVWlBNXVyUDhTbU0xOXZDN0Ztc0JnMnAyV0sySVh4MFZRZy0zbVBrMHQxTVJnNHNwdHFuN0lNU0MwNmFsVktoWF92WEVWOGNpWHNiT1hVRFZGbTJLU1JxbjRxNWQxRGc?oc=5",
    15,
    "01/01 17:40"
+  ],
+  [
+   "OpenAI Price Prediction: $1,388.36 price sits below short-term averages as buyers lean in at Binance Futures - Blockchain News",
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQnNKbTgtamtMVzlLbWZOS2NqZVFzX3U2elFoNDYtVEp0WkgtaFVVazJFanBrRWlUdDBUd2tHMFh3bTRRd0dPYThXNzkwYjljbTJsU09iRmw1cGNLb2E0VDBGMzJpTjVDM3g1bkVtWVQtQzQyVWI0TXB0dVJEd1FTeWxtTUVVRi12TTZnX1F1bC1BNmxvTzA3UVgtRGVsck5TYU51TVE1aEY?oc=5",
+   10,
+   "01/01 17:46"
+  ],
+  [
+   "NVIDIA、2026年株価27%急落で4年ぶり最悪 アナリストは平均目標株価223.88ドル維持、2027年の3つの巻き返し策に期待 - BigGo ファイナンス",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jR2lKT0xTVkhlWWFlV0VjYW5kMmdPejFaRTU4ZHlPZG5fQXhDODgxbUhZYUl5Ty00b0pJbV9PMmFQczNlNHZNRkU3b3JEa2RLSzZKb3NNTFIyUEl3SDlhOURDSWNseW1WTjdsVkx1M0RDb3JN?oc=5",
+   21,
+   "01/01 17:46"
   ]
  ],
  "avg_fh": null,
