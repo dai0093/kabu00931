@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T08:12+09:00",
+ "at": "2027-01-02T08:15+09:00",
  "date": "2027-01-02",
  "alerts": [],
  "stocks": [],
@@ -15,6 +15,10 @@
   [
    "news",
    "アップルメモリーチップコスト警告でバリュエーションに疑問符株"
+  ],
+  [
+   "news",
+   "エヌビディアピークから44下落ダンアイブス氏ai売りを成長へ"
   ],
   [
    "news",
@@ -115,6 +119,12 @@
    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSE9za0JwUW9FTVA5ZTlKRlFMYmNQZmJPMElfdk5VWVhhUnlqckMxWTlYTEZQZ2RydEFScGQ0eTRqeHlubFhLOGZrZmEza2xKay1MbklZRlZaMmVEblotRldQNU5TVlRVRS14a3ZIUmI1Sk1JTTZueUpKbzI2dG54a3BINHdjUmN5U3g0YW9mWmdzdHJwaU9pR1p6M29rVGpoZXNzNjU3cjR2dkNqSVZOVm1OcHZXWTBxT1ExanZCdnJGQ3JFX1Vqa0JucDY3eUZXSWc?oc=5",
    1,
    "01/02 08:02"
+  ],
+  [
+   "エヌビディア、ピークから44%下落？ダン・アイブス氏、AI売りを「成長への懸念」と評し、1.5兆ドルの設備投資の波を予測 - BigGo ファイナンス",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wTWlfU1FjR0ZXZkl5a3FybWpUMXdpbExQSjZuaHN3WHROb0NxemdGU3ZrcWtETEtrcVZPOTVNUlBiN1Z3bkJKc3NIZmRaenM5aXhMdnhrSE9WMUdTX24yZVVpdUg5b2lla0hOQ01UVGZFTW1C?oc=5",
+   10,
+   "01/02 08:15"
   ]
  ],
  "avg_fh": null,
