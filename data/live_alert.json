@@ -1,0 +1,216 @@
+{
+ "at": "2027-01-01T17:43+09:00",
+ "date": "2027-01-01",
+ "alerts": [
+  {
+   "d": "2027-01-01",
+   "t": "08:02",
+   "title": "【夜間のAIニュース】寝ている間の悪い見出し",
+   "body": "・12/31 15:54 Apple MacBook Pro with 15-core M5 Pro chip, 24 GB RAM and 2 TB SSD gets $400 price cut - Notebookcheck\n・12/31 15:57 Super Micro Investor Suit Alleges $2.5 Billion Nvidia Chip Smuggling to China - BigGo Finance\n・12/31 16:48 Memory price surge reshapes India's smartphone market in 2026; l",
+   "prio": "5"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "08:14",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Nvidia shares close 2026 lower as chip probe fallout and Fed minutes weigh - PrimeXBT（12分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "08:55",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・AI半導体の快進撃と急落が交錯…SOX指数は昨年31.9%上昇 - 재경일보（5分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "09:58",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・Nvidia's stock is expected to lose 28% in 2026, resulting in a $1.3 trillion drop in market capitalization. - Vietnam.vn（16分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "11:05",
+   "title": "【AIニュース】悪い見出しを検知",
+   "body": "・3 AI Stocks to Watch for Balance Sheet Strength After the 2026 Selloff - The Globe and Mail（1分前）\n先物・半導体株の動きを確認。",
+   "prio": "5"
+  }
+ ],
+ "stocks": [],
+ "keys": [
+  [
+   "news",
+   "ddr5andnandpricedropsrealforch"
+  ],
+  [
+   "news",
+   "3aistockstowatchforbalanceshee"
+  ],
+  [
+   "news",
+   "nvidiasharesplunge27in2026wors"
+  ],
+  [
+   "news",
+   "nvidianasdaqnvdastockfalls13he"
+  ],
+  [
+   "newspush",
+   "2027-01-01",
+   1798758889.30661
+  ],
+  [
+   "news",
+   "oraclenyseorclstockfalls23shou"
+  ],
+  [
+   "news",
+   "serverdramspotpriceslideeasesa"
+  ],
+  [
+   "news",
+   "memorywinsdespitehalvedstockpr"
+  ],
+  [
+   "news",
+   "stockmarkettodaydec31nvidiaend"
+  ],
+  [
+   "news",
+   "韓国の半導体輸出額12月は2585増で過去最高メモリー価格の"
+  ],
+  [
+   "news",
+   "nvidiasstockisexpectedtolose28"
+  ],
+  [
+   "news",
+   "anthropicpbcnasdaqantstockfall"
+  ],
+  [
+   "news",
+   "nvidiastockdrops42fromalltimeh"
+  ],
+  [
+   "news",
+   "nandflashpricesin2027trendforc"
+  ],
+  [
+   "news",
+   "nvidiasharesend2026downabout28"
+  ],
+  [
+   "news",
+   "2度の半導体株急落で共通していたことai半導体株はいつ下げ止"
+  ],
+  [
+   "news",
+   "stateinvestorscutusinvestmenta"
+  ],
+  [
+   "news",
+   "ai半導体の快進撃と急落が交錯sox指数は昨年319上昇재경"
+  ],
+  [
+   "news",
+   "memorywinsdespitestockhalvingn"
+  ],
+  [
+   "news",
+   "nvidiafaces2027risksafter2026s"
+  ],
+  [
+   "newspush",
+   "2027-01-01",
+   1798765131.1890876
+  ],
+  [
+   "news",
+   "coreweavesharesfallonlasttradi"
+  ],
+  [
+   "news",
+   "memorymarketstumblesatyearendd"
+  ],
+  [
+   "news",
+   "nvidiasharesfell133amidasingap"
+  ],
+  [
+   "news",
+   "mediasharesended2026mixedbutso"
+  ],
+  [
+   "news",
+   "nvidiasharesclose2026lowerasch"
+  ],
+  [
+   "newspush",
+   "2027-01-01",
+   1798769115.966543
+  ],
+  [
+   "news",
+   "米国株が年末最終日に4日続落台湾指数先物の夜間取引は509ポ"
+  ],
+  [
+   "news",
+   "nvidiaemployeeallegedlypaidtoo"
+  ],
+  [
+   "newspush",
+   "2027-01-01",
+   1798761329.3340037
+  ],
+  [
+   "news",
+   "ddr5memorychippricesdropforfir"
+  ],
+  [
+   "news",
+   "5storiesshapingtheglobalmarket"
+  ]
+ ],
+ "night": [
+  [
+   "Nvidia Employee Allegedly Paid To Overlook Chip Smuggling To China: Report - BW People",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaEtPTWdRWmNQLVVNd3NMU2ladFZadWRiaVlKcUZLczV5ZFJhZGd1NThyNkF2SEFuRXpnVlJtc0ZtTHhyZEdYQjNvdTdudldSZDJmcF9wd0V2clRneE5NbVZKRzJjSHllazhtczZ6RHN4djZaaVQ4bTVkZk9Bd0EzeGczOEZnOUwyNkVsVFh2SGVyVzRpeGNmZTQzQU5rcnFlRkowanNDVnRqekZoSjlLc2F3?oc=5",
+   3,
+   "01/01 15:43"
+  ],
+  [
+   "DDR5 memory chip prices drop for first time since 2025, but RAM kits stay expensive - ARYnews.tv",
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekVxSWJ2RXgtcFg0dndXOWhjVE05WXVhT2xUWDhQc0V5dGtfWmNiY1JuQTFpOEIxdGV2WUNqd2x4eV85TUo1ZlRjT2dtc01jWS16LTg0VElwaExjRm0wbTBrSmIzZDluMEhTRUY2TmVlclZucGluRDZXUnZmM0xpRXZjT0JlUHk3Qm1LV0h5VzhIWHd2QVd3TUNKMHo3ZHlyTzNV?oc=5",
+   9,
+   "01/01 15:56"
+  ],
+  [
+   "《2度の「半導体株急落」で共通していたこと》AI・半導体株はいつ下げ止まるか 元手94万円を17.5倍にした元証券マンが注視する「FRBの利上げが落ち着くタイミング」 - マネーポストWEB",
+   "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94ajA2U2hITmZIOTVUTjFDeE5kZ0M4aHBWMmNEVkl1QjRxeG9XcmlkWFRvRm1nSlZPN3R5LWJhdHFPaUR2TTlJ?oc=5",
+   7,
+   "01/01 16:09"
+  ],
+  [
+   "Nvidia Faces 2027 Risks After 2026 Stock Market Decline - cwibc.co.id",
+   "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iRXBwaklrQ3pVMWF6VUo1X0ZiWXJHNTVWQ1VUaG9KSlU0bnZOS1U2Zm82UHpTSWw1ZHg2RFNQejRPaDJ3UWNySTZ1Ymg5MUJvLVBtR0VObDVJaEtXaE9VN3hmTWstdw?oc=5",
+   12,
+   "01/01 16:59"
+  ],
+  [
+   "韓国の半導体輸出額、12月は258.5%増で過去最高―メモリー価格の上昇鈍化が焦点に - 財経新聞",
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kYkQyem9UZHlQOTdWQ25nQWYxWGduNWtBOGx1ZG5aN3lyTEFybFgwaVVhLURUSnU5QTc3Y0JTbER1T0hNcVZBT0kxSGRoNTI0c3BMenNJVUs2eXJfQzVCSXRLQdIBaEFVX3lxTE81ZEFhTUM4TmQ2YnBFMzB3SDE3dTQzU0xXdjY3Ulpkb19QX0hXcVlaYXNOUkV4UlJjNVRzSUhlcjRINUp2SnRKbnFZRTR4S0RHaW1JRWJOT29DT3lseFRzZ24xN20zQ05w?oc=5",
+   9,
+   "01/01 17:27"
+  ],
+  [
+   "Nvidia Shares Plunge 27% in 2026, Worst Year in Four Years; Analysts Still See $223.88 Average Target, Bullish on 2027 Turnaround via Three Moves - BigGo Finance",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBROEY3SG52SkRORGUyeUJxVWlBNXVyUDhTbU0xOXZDN0Ztc0JnMnAyV0sySVh4MFZRZy0zbVBrMHQxTVJnNHNwdHFuN0lNU0MwNmFsVktoWF92WEVWOGNpWHNiT1hVRFZGbTJLU1JxbjRxNWQxRGc?oc=5",
+   15,
+   "01/01 17:40"
+  ]
+ ],
+ "avg_fh": null,
+ "avg_fp": null
+}
