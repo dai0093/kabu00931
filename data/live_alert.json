@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T13:09+09:00",
+ "at": "2027-01-01T13:13+09:00",
  "date": "2027-01-01",
  "alerts": [
   {
@@ -80,6 +80,10 @@
   [
    "news",
    "nandflashpricesin2027trendforc"
+  ],
+  [
+   "news",
+   "nvidiasharesend2026downabout28"
   ],
   [
    "news",
