@@ -35,19 +35,19 @@
   "source": "https://finance.yahoo.com/quote/%5ESOX/"
  },
  "nkf": {
-  "value": -0.84,
+  "value": -0.77,
   "observedAt": "2026-12-31",
   "change": "CME日経先物 前日比%（Yahoo）",
   "source": "https://finance.yahoo.com/quote/NKD%3DF/"
  },
  "hy_px": {
-  "value": 0.08,
+  "value": 0.06,
   "observedAt": "2026-12-31",
   "change": "HYG÷IEF 20日変化%（HY OASの代替・検証46）",
   "source": "https://finance.yahoo.com/quote/HYG/"
  },
  "nfci_px": {
-  "value": 0.36,
+  "value": 0.37,
   "observedAt": "2026-12-31",
   "change": "金融ストレス合成（VIX・社債・米銀のzスコア平均、NFCIの代替・検証46）",
   "source": "https://finance.yahoo.com/quote/%5EVIX/"
@@ -65,15 +65,15 @@
   "source": "https://data.ecb.europa.eu/"
  },
  "brent": {
-  "value": 90.16,
+  "value": 90.26,
   "observedAt": "2026-12-31",
-  "change": "前日比 +3.60%（Yahoo BZ=F）",
+  "change": "前日比 +3.71%（Yahoo BZ=F）",
   "source": "https://finance.yahoo.com/quote/BZ%3DF/"
  },
  "usdjpy": {
-  "value": 162.98,
+  "value": 162.43,
   "observedAt": "2026-12-31",
-  "change": "前日比 +0.15%（Yahoo JPY=X）",
+  "change": "前日比 -0.19%（Yahoo JPY=X）",
   "source": "https://finance.yahoo.com/quote/JPY%3DX/"
  },
  "spx": {
@@ -88,5 +88,5 @@
   "change": "前日比 -0.96%（Yahoo ^IXIC）",
   "source": "https://finance.yahoo.com/quote/%5EIXIC/"
  },
- "_at": "2027-01-01T06:58+09:00"
+ "_at": "2027-01-01T10:59+09:00"
 }
