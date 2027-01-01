@@ -1,0 +1,92 @@
+{
+ "vix": {
+  "value": 17.69,
+  "observedAt": "2026-12-31",
+  "change": "前日比 +0.87（Yahoo確定終値）",
+  "source": "https://finance.yahoo.com/quote/%5EVIX/"
+ },
+ "vixd": {
+  "value": 0,
+  "observedAt": "2026-12-31",
+  "change": "VIX25以上の連続日数（確定終値から計算）",
+  "source": "https://finance.yahoo.com/quote/%5EVIX/"
+ },
+ "us10": {
+  "value": 5.2,
+  "observedAt": "2026-12-31",
+  "change": "前日比 +0.144（Yahoo確定終値）",
+  "source": "https://finance.yahoo.com/quote/%5ETNX/"
+ },
+ "soxdd": {
+  "value": -36.2,
+  "observedAt": "2026-12-31",
+  "change": "250日高値比（Yahoo）",
+  "source": "https://finance.yahoo.com/quote/%5ESOX/"
+ },
+ "sox40": {
+  "value": -36.2,
+  "on": false,
+  "observedAt": "2026-12-31"
+ },
+ "sox": {
+  "value": 9339.92,
+  "observedAt": "2026-12-31",
+  "change": "",
+  "source": "https://finance.yahoo.com/quote/%5ESOX/"
+ },
+ "nkf": {
+  "value": -0.84,
+  "observedAt": "2026-12-31",
+  "change": "CME日経先物 前日比%（Yahoo）",
+  "source": "https://finance.yahoo.com/quote/NKD%3DF/"
+ },
+ "hy_px": {
+  "value": 0.08,
+  "observedAt": "2026-12-31",
+  "change": "HYG÷IEF 20日変化%（HY OASの代替・検証46）",
+  "source": "https://finance.yahoo.com/quote/HYG/"
+ },
+ "nfci_px": {
+  "value": 0.36,
+  "observedAt": "2026-12-31",
+  "change": "金融ストレス合成（VIX・社債・米銀のzスコア平均、NFCIの代替・検証46）",
+  "source": "https://finance.yahoo.com/quote/%5EVIX/"
+ },
+ "pc_px": {
+  "value": -2.88,
+  "observedAt": "2026-12-31",
+  "change": "私募信用運用会社株（BX・APO・KKR・ARES）5日中央値%（代替・検証46）",
+  "source": "https://finance.yahoo.com/quote/BX/"
+ },
+ "frspread_m": {
+  "value": 151.7,
+  "observedAt": "2026-11-28",
+  "change": "仏−独10年 月次平均（ECB）",
+  "source": "https://data.ecb.europa.eu/"
+ },
+ "brent": {
+  "value": 90.16,
+  "observedAt": "2026-12-31",
+  "change": "前日比 +3.60%（Yahoo BZ=F）",
+  "source": "https://finance.yahoo.com/quote/BZ%3DF/"
+ },
+ "usdjpy": {
+  "value": 162.98,
+  "observedAt": "2026-12-31",
+  "change": "前日比 +0.15%（Yahoo JPY=X）",
+  "source": "https://finance.yahoo.com/quote/JPY%3DX/"
+ },
+ "spx": {
+  "value": 7265.61,
+  "observedAt": "2026-12-31",
+  "change": "前日比 -0.90%（Yahoo ^GSPC）",
+  "source": "https://finance.yahoo.com/quote/%5EGSPC/"
+ },
+ "nasdaq": {
+  "value": 24493.17,
+  "observedAt": "2026-12-31",
+  "change": "前日比 -0.96%（Yahoo ^IXIC）",
+  "source": "https://finance.yahoo.com/quote/%5EIXIC/"
+ },
+ "_at": "2027-01-01T06:58+09:00"
+}
