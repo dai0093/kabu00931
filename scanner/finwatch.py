@@ -63,9 +63,11 @@ def expected_date(t):
     now = datetime.now(ZoneInfo(tz)); d = now.date()
     if now.hour + now.minute / 60 < cut: d -= timedelta(days=1)
     def _h(x):
+        # 2027-01-02修正：東証の年末年始（12/31・1/2・1/3）と香港・上海・豪州の祝日を休場として扱う（元日に日本・中国・豪州が『未更新』と誤って出ていた）
+        if t.endswith(".T") and ((x.month == 12 and x.day == 31) or (x.month == 1 and x.day <= 3)): return True
         try:
             import holidays as _H
-            cc = "JP" if t.endswith(".T") else "US" if "." not in t else None
+            cc = "JP" if t.endswith(".T") else "HK" if t.endswith(".HK") else "CN" if t.endswith(".SS") else "AU" if t.endswith(".AX") else "US" if "." not in t else None
             return cc is not None and x in _H.country_holidays(cc, years=x.year)
         except Exception:
             return False
@@ -257,7 +259,7 @@ try:
         if _fake.get("fake"): _ccap = True
     except Exception as _e: _fake = {"err": str(_e)}
     if _ccap: target = 0.0
-    stale_us = [x for x in stale if not x.endswith((".T", ".SS", ".HK"))]
+    stale_us = [x for x in stale if not x.endswith((".T", ".SS", ".HK", ".AX"))]  # 豪州は米欧に数えない（2027-01-02修正）
     _sox5 = float((sx_s.iloc[-1] / sx_s.iloc[-6] - 1) * 100)
     _reb = {"sox5": round(_sox5, 2), "on": bool(_sox5 >= 5 and _hist[-1]["score"] == 0 and sh > 0), "rule": "SOX5日≥+5%かつ当日の信号0本（検証31：どの時期でも20日後の日経が上がる傾向）"}
     try:

@@ -55,7 +55,8 @@ jobs:
           H=$(TZ=Asia/Tokyo date +%H%M); D=$(TZ=Asia/Tokyo date +%u)
           if [ "$D" -le 5 ] && [ "$H" -ge 1500 ]; then
             [ "$H" -lt 1535 ] && sleep 600
-            gh workflow run finwatch.yml --ref main -R ${{ github.repository }} && echo "本判定を起動"
+            # 2027-01-02修正：GitHub側の一時的なHTTP 500で失敗扱いになっていた（12/31）→ 3回まで取り直す
+            for i in 1 2 3; do gh workflow run finwatch.yml --ref main -R ${{ github.repository }} && { echo "本判定を起動"; break; }; sleep 60; done || true
           fi
 # kick 2026-11-05
 # kick 2026-11-06
