@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T15:02+09:00",
+ "at": "2027-01-01T15:05+09:00",
  "date": "2027-01-01",
  "alerts": [
   {
@@ -64,6 +64,10 @@
   [
    "news",
    "serverdramspotpriceslideeasesa"
+  ],
+  [
+   "news",
+   "memorywinsdespitehalvedstockpr"
   ],
   [
    "news",
