@@ -68,6 +68,8 @@ def expected_date(t):
         try:
             import holidays as _H
             cc = "JP" if t.endswith(".T") else "HK" if t.endswith(".HK") else "CN" if t.endswith(".SS") else "AU" if t.endswith(".AX") else "US" if "." not in t else None
+            if t.endswith(".L"): return x in _H.country_holidays("GB", subdiv="ENG", years=x.year)
+            if t.endswith((".PA", ".DE", ".AS", ".SW", ".MC")): return x in _H.financial_holidays("ECB", years=x.year)  # 欧州の取引所の休場（元日・聖金曜日・復活祭月曜・12/25・12/26）の近似
             return cc is not None and x in _H.country_holidays(cc, years=x.year)
         except Exception:
             return False
